@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(__dirname, ".."),
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
+  devIndicators: false,
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "upload.wikimedia.org" },
