@@ -1,0 +1,37 @@
+{
+  "name": "bharatyatra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BharatYatra — India-Only Domestic Tourism Platform (28 States & 8 UTs)",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,cyan \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "build": "npm run build --workspace=shared && npm run build --workspace=server && npm run build --workspace=client",
+    "typecheck": "npm run typecheck --workspace=shared && npm run typecheck --workspace=server && npm run typecheck --workspace=client",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "npm run test --workspace=shared && npm run test --workspace=server && npm run test --workspace=client",
+    "test:coverage": "npm run test:coverage --workspace=server && npm run test:coverage --workspace=client",
+    "test:e2e": "playwright test",
+    "seed:geo": "npm run seed:geo --workspace=server",
+    "import:nationwide": "npm run import:nationwide --workspace=server",
+    "seed:rates": "npm run seed:rates --workspace=server",
+    "eval": "npm run eval --workspace=server"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "concurrently": "^9.1.0",
+    "eslint": "^9.16.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,684 @@
+openapi: 3.1.0
+info:
+  title: TripCraft API
+  version: 1.0.0
+  description: >
+    Configurable AI Travel Planner API (TripCraft). Supports grounded itinerary
+    generation with SSE streaming, OSM Places search, interactive editing,
+    diff-confirmed AI chat refinement, sharing, PDF/ICS exports, GDPR controls,
+    and Admin analytics.
+servers:
+  - url: http://localhost:4000/api/v1
+    description: Local Development Server
+tags:
+  - name: System
+  - name: Auth
+  - name: Users
+  - name: Places
+  - name: Trips
+  - name: Collaborators
+  - name: Exports
+  - name: Admin
+  - name: Marketing
+
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    CookieRefreshAuth:
+      type: apiKey
+      in: cookie
+      name: tripcraft_refresh
+
+  schemas:
+    ErrorResponse:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: { type: string }
+            message: { type: string }
+            details: { type: array, items: { type: object } }
+
+    Coordinates:
+      type: object
+      required: [lat, lng]
+      properties:
+        lat: { type: number, minimum: -90, maximum: 90 }
+        lng: { type: number, minimum: -180, maximum: 180 }
+
+    AttributionImage:
+      type: object
+      required: [url, attribution, sourceName]
+      properties:
+        url: { type: string, format: uri }
+        thumbnailUrl: { type: string, format: uri }
+        attribution: { type: string }
+        author: { type: string }
+        license: { type: string }
+        sourceName: { type: string, enum: [wikimedia, unsplash, fallback] }
+        sourceUrl: { type: string, format: uri }
+
+    PlaceCard:
+      type: object
+      required:
+        - id
+        - candidateId
+        - name
+        - category
+        - photo
+        - shortDescription
+        - address
+        - coordinates
+        - rating
+        - openingHours
+        - closedDays
+        - entryFee
+        - recommendedDurationMinutes
+        - bestTimeToVisit
+        - crowdLevel
+        - bookingRequired
+        - dressCodeOrEtiquette
+        - accessibility
+        - nearbyFood
+        - howToGetThere
+        - insiderTip
+        - safetyNote
+        - source
+        - lastVerifiedAt
+        - disclaimer
+      properties:
+        id: { type: string }
+        candidateId: { type: string }
+        name: { type: string }
+        category: { type: string }
+        photo: { $ref: "#/components/schemas/AttributionImage" }
+        shortDescription: { type: string }
+        address: { type: string }
+        coordinates: { $ref: "#/components/schemas/Coordinates" }
+        rating: { type: number, minimum: 0, maximum: 5 }
+        openingHours: { type: string }
+        closedDays: { type: array, items: { type: string } }
+        entryFee:
+          type: object
+          required: [amount, currency, isFree, label]
+          properties:
+            amount: { type: number }
+            currency: { type: string }
+            isFree: { type: boolean }
+            label: { type: string }
+        recommendedDurationMinutes: { type: integer, minimum: 15 }
+        bestTimeToVisit: { type: string }
+        crowdLevel: { type: string, enum: [low, moderate, high] }
+        bookingRequired:
+          type: object
+          required: [required]
+          properties:
+            required: { type: boolean }
+            bookingUrl: { type: string }
+        dressCodeOrEtiquette: { type: string }
+        accessibility:
+          type: object
+          required: [wheelchairAccessible, notes]
+          properties:
+            wheelchairAccessible: { type: boolean }
+            stepFree: { type: boolean }
+            notes: { type: string }
+        nearbyFood: { type: array, items: { type: string } }
+        howToGetThere:
+          type: object
+          required: [modes, approxCost]
+          properties:
+            modes: { type: array, items: { type: string } }
+            approxCost: { type: string }
+        insiderTip: { type: string }
+        safetyNote: { type: string }
+        source:
+          type: object
+          required: [provider, externalId, url]
+          properties:
+            provider: { type: string }
+            externalId: { type: string }
+            url: { type: string }
+        lastVerifiedAt: { type: string, format: date-time }
+        disclaimer: { type: string, example: "Confirm before you go." }
+
+    RestaurantCard:
+      type: object
+      required:
+        - id
+        - candidateId
+        - name
+        - cuisine
+        - priceLevel
+        - approxCostForTwo
+        - mustTryDishes
+        - dietaryTags
+        - rating
+        - hours
+        - reservationNeeded
+        - address
+        - coordinates
+        - whyItFits
+        - source
+        - lastVerifiedAt
+        - disclaimer
+      properties:
+        id: { type: string }
+        candidateId: { type: string }
+        name: { type: string }
+        cuisine: { type: array, items: { type: string } }
+        priceLevel: { type: string, enum: ["$", "$$", "$$$", "$$$$"] }
+        approxCostForTwo:
+          type: object
+          required: [amount, currency, label]
+          properties:
+            amount: { type: number }
+            currency: { type: string }
+            label: { type: string }
+        mustTryDishes: { type: array, items: { type: string } }
+        dietaryTags: { type: array, items: { type: string } }
+        rating: { type: number }
+        hours: { type: string }
+        reservationNeeded: { type: boolean }
+        address: { type: string }
+        coordinates: { $ref: "#/components/schemas/Coordinates" }
+        whyItFits: { type: string }
+        source:
+          type: object
+          required: [provider, externalId, url]
+          properties:
+            provider: { type: string }
+            externalId: { type: string }
+            url: { type: string }
+        lastVerifiedAt: { type: string, format: date-time }
+        disclaimer: { type: string }
+
+    TripGenerateInput:
+      type: object
+      required: [destinations, travelers, tripType, budget, interests, pace, transportMode]
+      properties:
+        destinations:
+          type: array
+          minItems: 1
+          maxItems: 6
+          items:
+            type: object
+            required: [name, country, lat, lng]
+            properties:
+              name: { type: string }
+              region: { type: string }
+              country: { type: string }
+              lat: { type: number }
+              lng: { type: number }
+              daysAllocated: { type: integer, minimum: 1 }
+        startDate: { type: string, format: date }
+        endDate: { type: string, format: date }
+        numDays: { type: integer, minimum: 1, maximum: 21 }
+        travelers:
+          type: object
+          required: [adults, children, seniors]
+          properties:
+            adults: { type: integer, minimum: 1, maximum: 20 }
+            children: { type: integer, minimum: 0, maximum: 20 }
+            seniors: { type: integer, minimum: 0, maximum: 20 }
+        tripType: { type: string, enum: [solo, couple, family, friends, business] }
+        budget:
+          type: object
+          required: [amount, mode, currency, tier]
+          properties:
+            amount: { type: number, minimum: 10 }
+            mode: { type: string, enum: [total, per_day] }
+            currency: { type: string, minLength: 3, maxLength: 3 }
+            tier: { type: string, enum: [budget, mid, luxury] }
+        interests:
+          type: array
+          minItems: 1
+          items:
+            type: string
+            enum:
+              - food
+              - culture
+              - history
+              - nature
+              - adventure
+              - shopping
+              - nightlife
+              - wellness
+              - religious_spiritual
+              - photography
+              - kid_friendly
+        pace: { type: string, enum: [relaxed, balanced, packed] }
+        transportMode: { type: string, enum: [walk, public, car, mixed] }
+        dietary: { type: array, items: { type: string } }
+        accessibilityNeeds: { type: array, items: { type: string } }
+        mustSee: { type: array, items: { type: string } }
+        avoid: { type: array, items: { type: string } }
+        stayLocation: { type: string }
+
+paths:
+  /health:
+    get:
+      tags: [System]
+      summary: Service health check (DB, Redis, AI & Places status)
+      responses:
+        "200":
+          description: Healthy
+  /config:
+    get:
+      tags: [System]
+      summary: Public app branding and active feature flags
+      responses:
+        "200":
+          description: Runtime branding and flags
+
+  /auth/csrf:
+    get:
+      tags: [Auth]
+      summary: Issue double-submit CSRF token cookie + value
+      responses:
+        "200":
+          description: CSRF token
+  /auth/register:
+    post:
+      tags: [Auth]
+      summary: Register a new user account
+      responses:
+        "201":
+          description: Registered with access token and refresh cookie
+  /auth/login:
+    post:
+      tags: [Auth]
+      summary: Login with email and password
+      responses:
+        "200":
+          description: Authenticated
+  /auth/refresh:
+    post:
+      tags: [Auth]
+      summary: Rotate refresh token cookie and return fresh access token
+      security:
+        - CookieRefreshAuth: []
+      responses:
+        "200":
+          description: New access token
+  /auth/logout:
+    post:
+      tags: [Auth]
+      summary: Revoke refresh token family and clear cookie
+      responses:
+        "204":
+          description: Logged out
+  /auth/google:
+    get:
+      tags: [Auth]
+      summary: Initiate Google OAuth flow
+      responses:
+        "302":
+          description: Redirect to Google
+  /auth/google/callback:
+    get:
+      tags: [Auth]
+      summary: Handle Google OAuth callback
+      responses:
+        "302":
+          description: Redirect to frontend with session
+  /auth/forgot-password:
+    post:
+      tags: [Auth]
+      summary: Request password reset email token
+      responses:
+        "200":
+          description: Reset link dispatched if email exists
+  /auth/reset-password:
+    post:
+      tags: [Auth]
+      summary: Reset password with valid reset token
+      responses:
+        "200":
+          description: Password updated
+
+  /users/me:
+    get:
+      tags: [Users]
+      summary: Get current authenticated profile
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: User profile }
+    patch:
+      tags: [Users]
+      summary: Update profile, currency, language preferences
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Updated profile }
+    delete:
+      tags: [Users]
+      summary: GDPR account and user data deletion
+      security: [{ BearerAuth: [] }]
+      responses:
+        "204": { description: Account deleted }
+  /users/me/export:
+    get:
+      tags: [Users]
+      summary: GDPR personal data export (JSON)
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Exported user JSON archive }
+
+  /places/autocomplete:
+    get:
+      tags: [Places]
+      summary: Destination autocomplete (cities, regions, countries)
+      parameters:
+        - in: query
+          name: q
+          required: true
+          schema: { type: string, minLength: 2 }
+      responses:
+        "200": { description: Matching destination suggestions }
+  /places/search:
+    get:
+      tags: [Places]
+      summary: Search verified POIs and restaurants near coordinates
+      parameters:
+        - in: query
+          name: lat
+          required: true
+          schema: { type: number }
+        - in: query
+          name: lng
+          required: true
+          schema: { type: number }
+        - in: query
+          name: query
+          schema: { type: string }
+        - in: query
+          name: type
+          schema: { type: string, enum: [attraction, restaurant, stay, all] }
+      responses:
+        "200": { description: Verified place candidates }
+
+  /trips/generate:
+    post:
+      tags: [Trips]
+      summary: Generate a grounded trip itinerary (SSE stream or JSON)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/TripGenerateInput" }
+      responses:
+        "200":
+          description: SSE progress events followed by complete grounded Trip
+  /trips:
+    get:
+      tags: [Trips]
+      summary: List user trips with search, status, and favorite filters
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Paginated trip summaries }
+    post:
+      tags: [Trips]
+      summary: Save a generated trip to user library
+      security: [{ BearerAuth: [] }]
+      responses:
+        "201": { description: Saved trip }
+  /trips/samples:
+    get:
+      tags: [Trips]
+      summary: Public seeded sample trips and featured destinations
+      responses:
+        "200": { description: Sample trips }
+  /trips/{tripId}:
+    get:
+      tags: [Trips]
+      summary: Fetch trip by ID (owner or collaborator)
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Full trip document }
+    patch:
+      tags: [Trips]
+      summary: Update trip title, archive status, favorite, notes, or days
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Updated trip }
+    delete:
+      tags: [Trips]
+      summary: Delete trip permanently
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "204": { description: Deleted }
+  /trips/{tripId}/duplicate:
+    post:
+      tags: [Trips]
+      summary: Duplicate trip into user library
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "201": { description: Cloned trip }
+  /trips/{tripId}/reorder:
+    post:
+      tags: [Trips]
+      summary: Reorder stops within/across days and recalculate travel times
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Updated itinerary with recalculated transit legs }
+  /trips/{tripId}/regenerate-day:
+    post:
+      tags: [Trips]
+      summary: AI-regenerate a single day and return a diff proposal
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Pending AI diff proposal }
+  /trips/{tripId}/replace-place:
+    post:
+      tags: [Trips]
+      summary: Propose a grounded replacement place and return a diff
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Pending AI diff proposal }
+  /trips/{tripId}/chat:
+    post:
+      tags: [Trips]
+      summary: Natural-language trip modification returning a diff proposal
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: AI chat message + structured diff proposal }
+  /trips/{tripId}/diff/{proposalId}/confirm:
+    post:
+      tags: [Trips]
+      summary: Confirm and apply a pending AI diff proposal
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+        - in: path
+          name: proposalId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Updated trip with diff applied }
+  /trips/{tripId}/share:
+    post:
+      tags: [Trips]
+      summary: Enable/rotate public read-only share link
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Share URL and slug }
+  /share/{slug}:
+    get:
+      tags: [Trips]
+      summary: Fetch public read-only shared trip
+      parameters:
+        - in: path
+          name: slug
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Public trip view }
+  /trips/{tripId}/collaborators:
+    post:
+      tags: [Collaborators]
+      summary: Invite collaborator by email (view/edit)
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "201": { description: Collaborator added }
+  /trips/{tripId}/presence:
+    post:
+      tags: [Collaborators]
+      summary: Heartbeat presence and fetch active collaborators
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Active collaborators }
+  /trips/{tripId}/export/pdf:
+    get:
+      tags: [Exports]
+      summary: Download branded PDF itinerary (PDFKit)
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: application/pdf binary }
+  /trips/{tripId}/export/ics:
+    get:
+      tags: [Exports]
+      summary: Download .ics calendar file
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: tripId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: text/calendar file }
+
+  /admin/metrics:
+    get:
+      tags: [Admin]
+      summary: Dashboard metrics (users, trips, AI cost, error rate, top destinations)
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Admin analytics }
+  /admin/users:
+    get:
+      tags: [Admin]
+      summary: List/search users
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Users list }
+  /admin/users/{userId}:
+    patch:
+      tags: [Admin]
+      summary: Update user role or suspended state
+      security: [{ BearerAuth: [] }]
+      parameters:
+        - in: path
+          name: userId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: User updated }
+  /admin/trips/flagged:
+    get:
+      tags: [Admin]
+      summary: List flagged or moderated trips
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Flagged trips }
+  /admin/featured:
+    get:
+      tags: [Admin]
+      summary: List featured destinations
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Featured destinations }
+    post:
+      tags: [Admin]
+      summary: Create or update featured destination
+      security: [{ BearerAuth: [] }]
+      responses:
+        "201": { description: Saved featured destination }
+  /admin/settings:
+    get:
+      tags: [Admin]
+      summary: Get feature flags and AI provider config
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: System settings }
+    patch:
+      tags: [Admin]
+      summary: Update feature flags, AI provider, and daily caps
+      security: [{ BearerAuth: [] }]
+      responses:
+        "200": { description: Updated settings }
+
+  /contact:
+    post:
+      tags: [Marketing]
+      summary: Submit contact inquiry
+      responses:
+        "201": { description: Inquiry received }

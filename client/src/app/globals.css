@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #f5f7fb;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #eef1f7;
+  --brand-indigo: #0b1437;
+  --brand-saffron: #1e327c;
+  --brand-teal: #0ea5e9;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --border-subtle: #e2e8f0;
+}
+
+.dark {
+  --bg-canvas: #070d24;
+  --bg-surface: #0f183b;
+  --bg-surface-muted: #16224f;
+  --brand-indigo: #060b22;
+  --brand-saffron: #38bdf8;
+  --brand-teal: #38bdf8;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "tnum" on, "lnum" on;
+  overflow-x: clip;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer utilities {
+  .navy-hero-gradient {
+    background: linear-gradient(135deg, #0b1437 0%, #141f52 55%, #1e327c 100%);
+  }
+
+  .navy-cta-gradient {
+    background: linear-gradient(90deg, #0f1b4c 0%, #1e327c 60%, #253b8b 100%);
+  }
+
+  .dotted-map-overlay {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1.2px, transparent 1.2px);
+    background-size: 14px 14px;
+  }
+
+  .ticket-notches {
+    position: relative;
+  }
+  .ticket-notches::before,
+  .ticket-notches::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 16px;
+    height: 16px;
+    border-radius: 9999px;
+    background: var(--bg-canvas);
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+  .ticket-notches::before {
+    left: -8px;
+  }
+  .ticket-notches::after {
+    right: -8px;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
