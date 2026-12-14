@@ -164,8 +164,9 @@ placesRouter.post("/:id/report-error", optionalAuth, async (req, res, next) => {
 
 placesRouter.get("/:id/reviews", async (req, res, next) => {
   try {
+    const placeId = ObjectIdSchema.parse(req.params.id);
     const items = await ReviewModel.find({
-      placeId: req.params.id,
+      placeId,
       status: "approved",
     })
       .sort({ createdAt: -1 })
@@ -179,16 +180,23 @@ placesRouter.get("/:id/reviews", async (req, res, next) => {
 
 placesRouter.post("/:id/reviews", requireAuth, async (req, res, next) => {
   try {
-    const place = await PlaceModel.findById(req.params.id).select("_id");
+    const placeId = ObjectIdSchema.parse(req.params.id);
+    const place = await PlaceModel.findById(placeId).select("_id");
     if (!place) throw new AppError(404, "PLACE_NOT_FOUND", "Place not found");
 
     const body = z
       .object({
         rating: z.number().int().min(1).max(5),
         comment: z.string().trim().min(5).max(1500),
-        photoUrl: z.string().url().nullable().optional(),
+        photoUrl: z
+          .string()
+          .url()
+          .refine((u) => u.startsWith("https://"), "Photo URL must use https://")
+          .nullable()
+          .optional(),
         photoAttribution: z.string().max(200).nullable().optional(),
       })
+      .strict()
       .parse(req.body);
 
     const review = await ReviewModel.create({

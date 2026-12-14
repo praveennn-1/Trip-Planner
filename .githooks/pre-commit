@@ -1,0 +1,8 @@
+#!/bin/sh
+# Pre-commit secret pattern check for staged changes
+STAGED=$(git diff --cached --diff-filter=ACM -U0)
+if echo "$STAGED" | grep -qE "(AIza[0-9A-Za-z\-_]{30,}|sk_live_[0-9A-Za-z]{20,}|-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----|mongodb\+srv://[^:]+:[^@]+@)"; then
+  echo "BLOCKED: Potential secret or private key detected in staged diff!"
+  exit 1
+fi
+exit 0

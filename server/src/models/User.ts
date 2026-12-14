@@ -11,6 +11,8 @@ export interface IUser extends Document {
   googleId: string | null;
   role: UserRole;
   status: "active" | "suspended";
+  failedLoginAttempts: number;
+  lockUntil: Date | null;
   preferences: {
     language: LocaleCode;
     homeCity: string | null;
@@ -33,6 +35,8 @@ const UserSchema = new Schema<IUser>(
     googleId: { type: String, default: undefined, sparse: true, unique: true },
     role: { type: String, enum: ["user", "editor", "admin"], default: "user", index: true },
     status: { type: String, enum: ["active", "suspended"], default: "active", index: true },
+    failedLoginAttempts: { type: Number, default: 0 },
+    lockUntil: { type: Date, default: null },
     preferences: {
       language: { type: String, enum: ["en", "ta", "hi"], default: "en" },
       homeCity: { type: String, default: null },

@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import type { NextFunction, Request, Response } from "express";
 import { env } from "../config/env.js";
+import { recordSecurityEvent } from "../services/securityLogService.js";
 import { AppError } from "../utils/errors.js";
 
 export const CSRF_COOKIE_NAME = "by_csrf";
@@ -27,6 +28,13 @@ export function requireCsrf(req: Request, _res: Response, next: NextFunction) {
     cookieToken.length < 16 ||
     cookieToken !== headerToken
   ) {
+    recordSecurityEvent({
+      eventType: "CSRF_BLOCKED",
+      severity: "warn",
+      summary: "Blocked request with invalid or missing CSRF token",
+      req,
+      statusCode: 403,
+    });
     return next(new AppError(403, "CSRF_INVALID", "Invalid or missing CSRF token"));
   }
   next();

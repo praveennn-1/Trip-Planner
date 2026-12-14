@@ -3,6 +3,7 @@ import jwt from "jsonwebtoken";
 import type { UserRole } from "@bharatyatra/shared";
 import { env } from "../config/env.js";
 import { UserModel } from "../models/User.js";
+import { recordSecurityEvent } from "../services/securityLogService.js";
 import { AppError } from "../utils/errors.js";
 
 export interface AuthUserContext {
@@ -18,7 +19,9 @@ declare module "express-serve-static-core" {
 }
 
 export function verifyAccessToken(token: string): AuthUserContext {
-  const decoded = jwt.verify(token, env.JWT_ACCESS_SECRET) as {
+  const decoded = jwt.verify(token, env.JWT_ACCESS_SECRET, {
+    algorithms: ["HS256"],
+  }) as {
     sub: string;
     email: string;
     role: UserRole;
@@ -34,9 +37,13 @@ export async function optionalAuth(req: Request, _res: Response, next: NextFunct
   const header = req.headers.authorization;
   if (header?.startsWith("Bearer ")) {
     try {
-      req.authUser = verifyAccessToken(header.slice(7));
+      const ctx = verifyAccessToken(header.slice(7));
+      const user = await UserModel.findById(ctx.userId).select("status role email").lean();
+      if (user && user.status === "active") {
+        req.authUser = { userId: ctx.userId, email: user.email, role: user.role };
+      }
     } catch {
-      // Ignore invalid optional token
+      // Invalid or expired optional token leaves req.authUser undefined
     }
   }
   next();
@@ -71,6 +78,13 @@ export function requireRole(...roles: UserRole[]) {
       return next(new AppError(401, "UNAUTHORIZED", "Authentication required"));
     }
     if (!roles.includes(req.authUser.role)) {
+      recordSecurityEvent({
+        eventType: "ACCESS_DENIED",
+        severity: "warn",
+        summary: `RBAC denial for role ${req.authUser.role} requiring [${roles.join(", ")}]`,
+        req,
+        statusCode: 403,
+      });
       return next(
         new AppError(
           403,

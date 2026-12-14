@@ -12,6 +12,7 @@ import { requireAuth, requireRole } from "../middleware/auth.js";
 import { PlaceModel } from "../models/Place.js";
 import { ImportJobModel } from "../models/ImportJob.js";
 import { DuplicateCandidateModel } from "../models/DuplicateCandidate.js";
+import { SecurityEventModel } from "../models/SecurityEvent.js";
 import { ErrorReportModel } from "../models/ErrorReport.js";
 import { AuditLogModel } from "../models/AuditLog.js";
 import { CuratedTripModel } from "../models/CuratedTrip.js";
@@ -629,6 +630,23 @@ dataPlatformRouter.post("/tier-promotions/:placeId/promote", async (req, res, ne
     });
 
     res.json({ place });
+  } catch (err) {
+    next(err);
+  }
+});
+
+dataPlatformRouter.get("/security-events", requireRole("admin"), async (req, res, next) => {
+  try {
+    const eventType = typeof req.query.eventType === "string" ? req.query.eventType : undefined;
+    const filter = eventType ? { eventType } : {};
+    const [events, summary] = await Promise.all([
+      SecurityEventModel.find(filter).sort({ createdAt: -1 }).limit(100).lean(),
+      SecurityEventModel.aggregate([
+        { $group: { _id: "$eventType", count: { $sum: 1 } } },
+        { $sort: { count: -1 } },
+      ]),
+    ]);
+    res.json({ items: events, summary });
   } catch (err) {
     next(err);
   }

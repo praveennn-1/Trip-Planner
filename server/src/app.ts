@@ -7,6 +7,12 @@ import { pinoHttp } from "pino-http";
 import * as Sentry from "@sentry/node";
 import { env } from "./config/env.js";
 import { logger } from "./utils/logger.js";
+import {
+  blockExposedFilesMiddleware,
+  enforceHttpsInProd,
+  requestIdMiddleware,
+} from "./middleware/requestContext.js";
+import { recordSecurityEvent } from "./services/securityLogService.js";
 import { systemRouter } from "./routes/system.js";
 import { authRouter } from "./routes/auth.js";
 import { usersRouter } from "./routes/users.js";
@@ -29,12 +35,33 @@ export function createApp() {
 
   const app = express();
   app.set("trust proxy", 1);
+  app.disable("x-powered-by");
+
+  app.use(requestIdMiddleware);
+  app.use(enforceHttpsInProd);
+  app.use(blockExposedFilesMiddleware);
 
   app.use(
     helmet({
       crossOriginResourcePolicy: { policy: "cross-origin" },
+      hsts: { maxAge: 31536000, includeSubDomains: true },
+      referrerPolicy: { policy: "strict-origin-when-cross-origin" },
+      contentSecurityPolicy: {
+        directives: {
+          defaultSrc: ["'self'"],
+          scriptSrc: ["'self'"],
+          imgSrc: ["'self'", "data:", "https:"],
+          objectSrc: ["'none'"],
+          frameAncestors: ["'none'"],
+        },
+      },
     }),
   );
+
+  app.use((_req, res, next) => {
+    res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=(self)");
+    next();
+  });
 
   const allowedOrigins = env.CLIENT_ORIGIN.split(",").map((s) => s.trim());
   app.use(
@@ -46,15 +73,29 @@ export function createApp() {
         if (!origin || allowedOrigins.includes(origin) || isDevLocalhost) {
           callback(null, true);
         } else {
+          recordSecurityEvent({
+            eventType: "CORS_REJECTED",
+            severity: "warn",
+            summary: `Blocked CORS request from unlisted origin ${origin}`,
+            statusCode: 403,
+          });
           callback(new Error(`Origin ${origin} not allowed by CORS`));
         }
       },
       credentials: true,
+      methods: ["GET", "POST", "PATCH", "PUT", "DELETE", "OPTIONS"],
+      allowedHeaders: [
+        "Content-Type",
+        "Authorization",
+        "x-csrf-token",
+        "x-draft-token",
+        "x-request-id",
+      ],
     }),
   );
 
   app.use(cookieParser());
-  app.use(express.json({ limit: "2mb" }));
+  app.use(express.json({ limit: "1mb" }));
 
   if (env.NODE_ENV !== "test") {
     app.use(
@@ -65,13 +106,39 @@ export function createApp() {
     );
   }
 
-  app.use(
+  const makeLimiter = (maxProd: number, maxTest: number, message: string) =>
     rateLimit({
       windowMs: 60 * 1000,
-      max: env.NODE_ENV === "test" ? 2000 : 180,
+      max: env.NODE_ENV === "test" ? maxTest : maxProd,
       standardHeaders: true,
       legacyHeaders: false,
-    }),
+      handler: (req, res) => {
+        res.setHeader("Retry-After", "60");
+        recordSecurityEvent({
+          eventType: "RATE_LIMIT_HIT",
+          severity: "warn",
+          summary: `Rate limit exceeded on ${req.path}`,
+          req,
+          statusCode: 429,
+        });
+        res.status(429).json({
+          error: {
+            code: "RATE_LIMIT_EXCEEDED",
+            message,
+            requestId: req.requestId,
+          },
+        });
+      },
+    });
+
+  app.use(makeLimiter(180, 2000, "Too many requests, please retry later."));
+  app.use(
+    ["/api/v1/auth/login", "/api/v1/auth/register", "/api/v1/auth/forgot-password", "/api/v1/auth/reset-password"],
+    makeLimiter(12, 30, "Too many authentication attempts, please wait 1 minute."),
+  );
+  app.use(
+    ["/api/v1/trips/generate"],
+    makeLimiter(15, 100, "Too many AI trip generations, please wait before retrying."),
   );
 
   app.use("/api/v1", systemRouter);

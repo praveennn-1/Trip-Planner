@@ -5,11 +5,17 @@ import type { Response } from "express";
 import { env } from "../config/env.js";
 import { UserModel, type IUser } from "../models/User.js";
 import { RefreshTokenModel } from "../models/RefreshToken.js";
+import { PasswordResetTokenModel } from "../models/PasswordResetToken.js";
 import { AuditLogModel } from "../models/AuditLog.js";
+import { recordSecurityEvent } from "./securityLogService.js";
 import { AppError } from "../utils/errors.js";
 import { issueCsrfCookie } from "../middleware/csrf.js";
 
 export const REFRESH_COOKIE_NAME = "by_refresh";
+const MAX_FAILED_LOGINS = 5;
+const LOCK_DURATION_MS = 15 * 60 * 1000;
+const DUMMY_BCRYPT_HASH =
+  "$2b$10$CwTycUXWue0Thq9StjUM0uJ8u5n3Q4K7y2X1V3uE7u8K6Y9E0r8nK";
 
 function hashToken(raw: string): string {
   return crypto.createHash("sha256").update(raw).digest("hex");
@@ -23,7 +29,10 @@ export function signAccessToken(user: Pick<IUser, "_id" | "email" | "role">): st
       role: user.role,
     },
     env.JWT_ACCESS_SECRET,
-    { expiresIn: env.JWT_ACCESS_EXPIRES_IN as jwt.SignOptions["expiresIn"] },
+    {
+      algorithm: "HS256",
+      expiresIn: env.JWT_ACCESS_EXPIRES_IN as jwt.SignOptions["expiresIn"],
+    },
   );
 }
 
@@ -84,10 +93,10 @@ export async function registerLocalUser(input: {
 }) {
   const existing = await UserModel.findOne({ email: input.email.toLowerCase() });
   if (existing) {
-    throw new AppError(409, "EMAIL_EXISTS", "An account with this email already exists");
+    throw new AppError(400, "REGISTRATION_UNAVAILABLE", "Unable to complete registration with the provided details");
   }
 
-  const rounds = env.NODE_ENV === "test" ? 4 : 10;
+  const rounds = env.NODE_ENV === "test" ? 4 : 12;
   const passwordHash = await bcrypt.hash(input.password, rounds);
 
   const user = await UserModel.create({
@@ -119,16 +128,134 @@ export async function registerLocalUser(input: {
 export async function authenticateLocalUser(email: string, password: string) {
   const user = await UserModel.findOne({ email: email.toLowerCase() });
   if (!user || !user.passwordHash) {
+    // Perform constant-time dummy compare to mitigate user-enumeration timing side-channels
+    await bcrypt.compare(password, DUMMY_BCRYPT_HASH);
+    recordSecurityEvent({
+      eventType: "LOGIN_FAILED",
+      severity: "warn",
+      email,
+      summary: "Failed login attempt for unknown or non-local account",
+      statusCode: 401,
+    });
     throw new AppError(401, "INVALID_CREDENTIALS", "Invalid email or password");
   }
-  if (user.status !== "active") {
-    throw new AppError(403, "ACCOUNT_SUSPENDED", "Account is suspended");
+
+  if (user.lockUntil && user.lockUntil.getTime() > Date.now()) {
+    recordSecurityEvent({
+      eventType: "ACCOUNT_LOCKED",
+      severity: "warn",
+      userId: user._id.toString(),
+      email: user.email,
+      summary: "Blocked login attempt on temporarily locked account",
+      statusCode: 423,
+    });
+    throw new AppError(423, "ACCOUNT_LOCKED", "Account temporarily locked due to repeated failed attempts");
   }
+
   const valid = await bcrypt.compare(password, user.passwordHash);
   if (!valid) {
+    user.failedLoginAttempts = (user.failedLoginAttempts ?? 0) + 1;
+    if (user.failedLoginAttempts >= MAX_FAILED_LOGINS) {
+      user.lockUntil = new Date(Date.now() + LOCK_DURATION_MS);
+      recordSecurityEvent({
+        eventType: "ACCOUNT_LOCKED",
+        severity: "critical",
+        userId: user._id.toString(),
+        email: user.email,
+        summary: `Account locked for 15m after ${user.failedLoginAttempts} consecutive failed logins`,
+        statusCode: 423,
+      });
+    } else {
+      recordSecurityEvent({
+        eventType: "LOGIN_FAILED",
+        severity: "warn",
+        userId: user._id.toString(),
+        email: user.email,
+        summary: `Invalid password (${user.failedLoginAttempts}/${MAX_FAILED_LOGINS})`,
+        statusCode: 401,
+      });
+    }
+    await user.save();
+    if (user.lockUntil && user.lockUntil.getTime() > Date.now()) {
+      throw new AppError(423, "ACCOUNT_LOCKED", "Account temporarily locked due to repeated failed attempts");
+    }
     throw new AppError(401, "INVALID_CREDENTIALS", "Invalid email or password");
   }
+
+  if (user.status !== "active") {
+    throw new AppError(401, "INVALID_CREDENTIALS", "Invalid email or password");
+  }
+
+  if (user.failedLoginAttempts > 0 || user.lockUntil) {
+    user.failedLoginAttempts = 0;
+    user.lockUntil = null;
+    await user.save();
+  }
   return user;
+}
+
+export async function requestPasswordReset(email: string): Promise<string | null> {
+  const user = await UserModel.findOne({ email: email.toLowerCase(), status: "active" });
+  recordSecurityEvent({
+    eventType: "PASSWORD_RESET_REQUESTED",
+    severity: "info",
+    userId: user?._id.toString() ?? null,
+    email,
+    summary: "Password reset requested",
+    statusCode: 200,
+  });
+  if (!user) return null;
+
+  await PasswordResetTokenModel.updateMany(
+    { userId: user._id, usedAt: null },
+    { $set: { usedAt: new Date() } },
+  );
+
+  const rawToken = crypto.randomBytes(32).toString("hex");
+  await PasswordResetTokenModel.create({
+    userId: user._id,
+    tokenHash: hashToken(rawToken),
+    expiresAt: new Date(Date.now() + 20 * 60 * 1000),
+  });
+  return rawToken;
+}
+
+export async function resetPasswordWithToken(rawToken: string, newPassword: string): Promise<void> {
+  const tokenHash = hashToken(rawToken);
+  const record = await PasswordResetTokenModel.findOne({ tokenHash });
+  if (!record || record.usedAt || record.expiresAt.getTime() < Date.now()) {
+    throw new AppError(400, "INVALID_RESET_TOKEN", "Password reset token is invalid or expired");
+  }
+
+  const user = await UserModel.findById(record.userId);
+  if (!user || user.status !== "active") {
+    throw new AppError(400, "INVALID_RESET_TOKEN", "Password reset token is invalid or expired");
+  }
+
+  const rounds = env.NODE_ENV === "test" ? 4 : 12;
+  user.passwordHash = await bcrypt.hash(newPassword, rounds);
+  user.failedLoginAttempts = 0;
+  user.lockUntil = null;
+  if (!user.authProviders.includes("local")) user.authProviders.push("local");
+  await user.save();
+
+  record.usedAt = new Date();
+  await record.save();
+
+  // Invalidate all active refresh tokens upon password change
+  await RefreshTokenModel.updateMany(
+    { userId: user._id, revokedAt: null },
+    { $set: { revokedAt: new Date() } },
+  );
+
+  recordSecurityEvent({
+    eventType: "PASSWORD_RESET_COMPLETED",
+    severity: "info",
+    userId: user._id.toString(),
+    email: user.email,
+    summary: "Password reset completed and active sessions revoked",
+    statusCode: 200,
+  });
 }
 
 export async function rotateRefreshToken(

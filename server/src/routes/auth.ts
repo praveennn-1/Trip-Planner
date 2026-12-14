@@ -1,4 +1,6 @@
+import crypto from "node:crypto";
 import { Router } from "express";
+import { z } from "zod";
 import { LoginInputSchema, RegisterInputSchema } from "@bharatyatra/shared";
 import { env } from "../config/env.js";
 import { requireAuth, requireRole } from "../middleware/auth.js";
@@ -8,6 +10,8 @@ import {
   authenticateLocalUser,
   issueSessionTokens,
   registerLocalUser,
+  requestPasswordReset,
+  resetPasswordWithToken,
   revokeRefreshToken,
   rotateRefreshToken,
   sanitizeUser,
@@ -119,6 +123,51 @@ authRouter.get("/rbac/admin-check", requireAuth, requireRole("admin"), (req, res
   res.json({ ok: true, role: req.authUser!.role });
 });
 
+const PasswordResetRequestSchema = z
+  .object({
+    email: z.string().trim().email().toLowerCase(),
+  })
+  .strict();
+
+const PasswordResetConfirmSchema = z
+  .object({
+    token: z.string().min(32).max(128),
+    newPassword: z
+      .string()
+      .min(8)
+      .max(128)
+      .regex(/[A-Z]/, "Must include an uppercase letter")
+      .regex(/[a-z]/, "Must include a lowercase letter")
+      .regex(/[0-9]/, "Must include a number"),
+  })
+  .strict();
+
+authRouter.post("/forgot-password", async (req, res, next) => {
+  try {
+    const { email } = PasswordResetRequestSchema.parse(req.body);
+    const rawToken = await requestPasswordReset(email);
+    res.json({
+      ok: true,
+      message: "If an account exists, password reset instructions have been sent.",
+      ...(env.NODE_ENV === "test" && rawToken ? { resetToken: rawToken } : {}),
+    });
+  } catch (err) {
+    next(err);
+  }
+});
+
+authRouter.post("/reset-password", async (req, res, next) => {
+  try {
+    const { token, newPassword } = PasswordResetConfirmSchema.parse(req.body);
+    await resetPasswordWithToken(token, newPassword);
+    res.json({ ok: true, message: "Password updated successfully. Please sign in again." });
+  } catch (err) {
+    next(err);
+  }
+});
+
+const OAUTH_STATE_COOKIE = "by_oauth_state";
+
 authRouter.get("/google", (_req, res, next) => {
   if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) {
     return next(
@@ -129,6 +178,14 @@ authRouter.get("/google", (_req, res, next) => {
       ),
     );
   }
+  const state = crypto.randomBytes(24).toString("hex");
+  res.cookie(OAUTH_STATE_COOKIE, state, {
+    httpOnly: true,
+    sameSite: "lax",
+    secure: env.COOKIE_SECURE,
+    path: "/api/v1/auth/google",
+    maxAge: 10 * 60 * 1000,
+  });
   const params = new URLSearchParams({
     client_id: env.GOOGLE_CLIENT_ID,
     redirect_uri: env.GOOGLE_CALLBACK_URL,
@@ -136,6 +193,7 @@ authRouter.get("/google", (_req, res, next) => {
     scope: "openid email profile",
     access_type: "offline",
     prompt: "consent",
+    state,
   });
   res.redirect(`https://accounts.google.com/o/oauth2/v2/auth?${params.toString()}`);
 });
@@ -147,6 +205,22 @@ authRouter.get("/google/callback", async (req, res, next) => {
     }
     const code = typeof req.query.code === "string" ? req.query.code : "";
     if (!code) throw new AppError(400, "MISSING_CODE", "Missing OAuth authorization code");
+
+    const stateParam = typeof req.query.state === "string" ? req.query.state : "";
+    const stateCookie =
+      typeof req.cookies?.[OAUTH_STATE_COOKIE] === "string"
+        ? req.cookies[OAUTH_STATE_COOKIE]
+        : "";
+    res.clearCookie(OAUTH_STATE_COOKIE, { path: "/api/v1/auth/google" });
+
+    if (
+      !stateParam ||
+      !stateCookie ||
+      stateParam.length !== stateCookie.length ||
+      !crypto.timingSafeEqual(Buffer.from(stateParam), Buffer.from(stateCookie))
+    ) {
+      throw new AppError(403, "OAUTH_STATE_INVALID", "Invalid or expired OAuth state parameter");
+    }
 
     const tokenRes = await fetch("https://oauth2.googleapis.com/token", {
       method: "POST",
