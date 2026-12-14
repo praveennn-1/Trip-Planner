@@ -219,7 +219,7 @@ export function IndiaMapLibre({
           ],
           "circle-radius": 7.5,
           "circle-stroke-width": 2,
-          "circle-stroke-color": "#ffffff",
+          "circle-stroke-color": "#D8E6F7",
         },
       });
 
@@ -236,7 +236,7 @@ export function IndiaMapLibre({
           "text-optional": true,
         },
         paint: {
-          "text-color": "#ffffff",
+          "text-color": "#D8E6F7",
           "text-halo-color": "#080F21",
           "text-halo-width": 1.6,
         },
@@ -248,13 +248,13 @@ export function IndiaMapLibre({
         const props = feat.properties as { slug: string; name: string; tier: string };
         const coords = (feat.geometry as GeoJSON.Point).coordinates as [number, number];
         const wrapper = document.createElement("div");
-        wrapper.style.cssText = "font-family:sans-serif;font-size:12px;color:#080F21";
+        wrapper.style.cssText = "font-family:sans-serif;font-size:12px;color:#DCE7F6";
         const strong = document.createElement("strong");
         strong.textContent = props.name ?? "Unknown Place";
         const br = document.createElement("br");
         const link = document.createElement("a");
         link.href = `/places/${encodeURIComponent(props.slug ?? "")}`;
-        link.style.cssText = "color:#162447;font-weight:700;text-decoration:underline";
+        link.style.cssText = "color:#F4C542;font-weight:700;text-decoration:underline";
         link.textContent = "View Place Key Notes";
         wrapper.append(strong, br, link);
         new maplibregl.Popup().setLngLat(coords).setDOMContent(wrapper).addTo(map);
@@ -335,7 +335,7 @@ export function IndiaMapLibre({
       {/* Street / Satellite Map Layer Switcher */}
       <div
         data-testid="map-layer-toggle"
-        className="absolute left-3 top-3 z-20 inline-flex items-center gap-1 rounded-full border border-[#ADC7E9]/30 bg-[#080F21]/90 p-1 text-xs font-semibold text-white shadow-lg backdrop-blur-md"
+        className="absolute left-3 top-3 z-20 inline-flex items-center gap-1 rounded-full border border-[#ADC7E9]/30 bg-[#080F21]/90 p-1 text-xs font-semibold text-[#D8E6F7] shadow-lg backdrop-blur-md"
       >
         <Layers className="ml-1.5 h-3.5 w-3.5 text-[#ADC7E9]" aria-hidden="true" />
         <button

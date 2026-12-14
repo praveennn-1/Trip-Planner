@@ -268,7 +268,7 @@ export function SplitItineraryWorkspace({
       </div>
 
       {shareUrl && (
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-xs text-emerald-950">
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-500/40 bg-emerald-950/60 px-4 py-2.5 text-xs text-emerald-200">
           <span>Share link ready: {shareUrl}</span>
           <a
             href={`https://wa.me/?text=${encodeURIComponent(`Check out my BharatYatra trip: ${shareUrl}`)}`}
@@ -334,7 +334,7 @@ export function SplitItineraryWorkspace({
                 </form>
 
                 {proposal && (
-                  <div className="rounded-xl border border-amber-300 bg-amber-50 p-3 text-xs text-amber-950">
+                  <div className="rounded-xl border border-[#F4C542]/45 bg-[#F4C542]/10 p-3 text-xs text-[#DCE7F6]">
                     <p className="font-bold">Proposed Diff: {proposal.summary}</p>
                     <p className="mt-1">
                       Added: {proposal.addedPlaceNames.join(", ") || "None"} · Removed:{" "}

@@ -320,7 +320,7 @@ export function PlaceKeyNotesCard({ place }: { place: PlaceItem }) {
         </div>
 
         {kn.safetyAndAdvisories.length > 0 && (
-          <div className="rounded-xl border border-amber-300 bg-amber-50 p-3.5 text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+          <div className="rounded-xl border border-[#F4C542]/40 bg-[#F4C542]/10 p-3.5 text-xs text-[#F4C542]">
             <p className="flex items-center gap-1.5 font-semibold">
               <AlertTriangle className="h-4 w-4" /> Official Safety Advisories
             </p>
@@ -343,7 +343,7 @@ export function PlaceKeyNotesCard({ place }: { place: PlaceItem }) {
               </span>
             ))}
             {place.aiSummarizedFromSources && (
-              <span className="rounded-full bg-blue-50 px-2.5 py-1 text-blue-800 dark:bg-blue-950 dark:text-blue-200">
+              <span className="rounded-full border border-[#ADC7E9]/30 bg-[#ADC7E9]/15 px-2.5 py-1 text-[#ADC7E9]">
                 AI-summarized strictly from verified sources
               </span>
             )}

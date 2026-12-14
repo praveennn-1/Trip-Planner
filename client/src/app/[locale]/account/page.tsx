@@ -126,14 +126,14 @@ export default function AccountPage() {
   return (
     <main className="mx-auto max-w-6xl space-y-6 px-4 py-8 pb-24">
       <Card className="overflow-hidden">
-        <div className="navy-hero-gradient flex flex-wrap items-center justify-between gap-4 p-6 text-white">
+        <div className="navy-hero-gradient flex flex-wrap items-center justify-between gap-4 border-b border-[#ADC7E9]/15 p-6 text-[#D8E6F7]">
           <div>
-            <h1 className="text-2xl font-extrabold">{user.name}</h1>
-            <p className="text-xs text-slate-200">{user.email}</p>
+            <h1 className="text-2xl font-extrabold text-[#ADC7E9]">{user.name}</h1>
+            <p className="text-xs text-[#ADC7E9]/80">{user.email}</p>
           </div>
           <div className="flex items-center gap-2">
             <Badge variant="tier1">{user.role.toUpperCase()}</Badge>
-            <Button size="sm" variant="outline" onClick={logout} className="bg-white text-[#0B1437]">
+            <Button size="sm" variant="saffron" onClick={logout}>
               <LogOut className="h-3.5 w-3.5" /> Logout
             </Button>
           </div>
@@ -141,7 +141,7 @@ export default function AccountPage() {
 
         <form onSubmit={savePreferences} className="grid gap-4 p-6 md:grid-cols-4">
           {msg && (
-            <p className="rounded-xl bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-800 md:col-span-4">
+            <p className="rounded-xl border border-emerald-500/40 bg-emerald-950/60 px-3 py-2 text-xs font-semibold text-emerald-200 md:col-span-4">
               {msg}
             </p>
           )}
@@ -247,7 +247,7 @@ export default function AccountPage() {
                           });
                           qc.invalidateQueries({ queryKey: ["my-saved-trips"] });
                         }}
-                        className="rounded-full p-1 text-rose-600 hover:bg-rose-50"
+                        className="rounded-full p-1 text-rose-400 hover:bg-rose-950/60"
                       >
                         <Trash2 className="h-3.5 w-3.5" />
                       </button>
@@ -320,7 +320,7 @@ export default function AccountPage() {
               type="button"
               size="sm"
               onClick={deleteAccount}
-              className="bg-rose-600 text-white hover:bg-rose-700"
+              className="bg-rose-700 text-[#D8E6F7] hover:bg-rose-600"
             >
               Delete Account
             </Button>

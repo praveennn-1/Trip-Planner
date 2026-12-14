@@ -45,7 +45,7 @@ export default async function StatesDirectoryPage() {
           Live database coverage across {totalDistricts} editable districts. All regions are live at
           launch; curation waves govern editorial promotion from Tier 3 to Tier 1.
         </p>
-        <p className="mt-2 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+        <p className="mt-2 rounded-xl border border-[#F4C542]/40 bg-[#F4C542]/10 px-3 py-2 text-xs text-[#F4C542]">
           Boundary Notice: Administrative boundary polygons are flagged for Survey of India legal
           review prior to public production launch.
         </p>

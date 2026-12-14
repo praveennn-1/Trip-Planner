@@ -80,7 +80,15 @@ const TripSchema = new Schema<ITrip>(
     pendingProposals: { type: Schema.Types.Mixed, default: [] },
     generationMeta: { type: Schema.Types.Mixed, required: true },
   },
-  { timestamps: true },
+  {
+    timestamps: true,
+    toJSON: {
+      transform(_doc, ret: Record<string, unknown>) {
+        delete ret.draftTokenHash;
+        return ret;
+      },
+    },
+  },
 );
 
 export const TripModel = mongoose.model<ITrip>("Trip", TripSchema);

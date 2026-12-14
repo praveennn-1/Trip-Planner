@@ -38,16 +38,16 @@ export default function RegisterPage() {
   return (
     <main className="mx-auto max-w-md px-4 py-12">
       <Card className="overflow-hidden">
-        <div className="navy-hero-gradient p-6 text-center text-white">
-          <h1 className="text-2xl font-extrabold">Create Account</h1>
-          <p className="mt-1 text-xs text-slate-200">
+        <div className="navy-hero-gradient border-b border-[#ADC7E9]/15 p-6 text-center text-[#DCE7F6]">
+          <h1 className="text-2xl font-extrabold text-[#ADC7E9]">Create Account</h1>
+          <p className="mt-1 text-xs text-[#ADC7E9]/80">
             Save Indian itineraries, wishlists, and verified reviews
           </p>
         </div>
 
         <form onSubmit={onSubmit} className="space-y-4 p-6">
           {error && (
-            <div role="alert" className="rounded-2xl bg-rose-50 px-3 py-2 text-xs text-rose-700">
+            <div role="alert" className="rounded-2xl border border-rose-500/40 bg-rose-950/60 px-3 py-2 text-xs text-rose-200">
               {error}
             </div>
           )}

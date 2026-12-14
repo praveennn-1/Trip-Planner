@@ -69,8 +69,8 @@ export default async function StateDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
-      <div className="rounded-3xl bg-brand-indigo p-6 text-white md:p-8">
-        <div className="flex flex-wrap items-center gap-2 text-xs text-amber-300">
+      <div className="navy-hero-gradient rounded-3xl border border-[#ADC7E9]/20 p-6 text-[#D8E6F7] md:p-8">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-[#F4C542]">
           <span>{state.kind === "state" ? "State" : "Union Territory"}</span>
           <span>·</span>
           <span>Wave {state.curationWave}</span>

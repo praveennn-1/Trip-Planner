@@ -86,8 +86,8 @@ export default async function CuratedTripDetailPage({
 
   return (
     <main className="mx-auto max-w-7xl space-y-8 px-4 py-8">
-      <div className="rounded-3xl bg-brand-indigo p-6 text-white md:p-8">
-        <div className="flex flex-wrap gap-2 text-xs text-amber-300">
+      <div className="navy-hero-gradient rounded-3xl border border-[#ADC7E9]/20 p-6 text-[#D8E6F7] md:p-8">
+        <div className="flex flex-wrap gap-2 text-xs text-[#F4C542]">
           <span>{trip.stateName}</span>
           <span>·</span>
           <span>{trip.durationBucket.replace(/_/g, " ")}</span>

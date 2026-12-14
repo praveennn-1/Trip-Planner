@@ -9,9 +9,9 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "navy-cta-gradient text-[#EEF4FC] border border-[#ADC7E9]/25 shadow-sm hover:opacity-95",
+          "navy-cta-gradient text-[#D8E6F7] border border-[#ADC7E9]/30 shadow-sm hover:border-[#ADC7E9]/60",
         saffron:
-          "bg-[#ADC7E9] text-[#0B1328] font-bold shadow-md hover:bg-[#bfd5f0]",
+          "bg-[#ADC7E9] text-[#080F21] font-bold shadow-md hover:bg-[#bfd5f0]",
         outline:
           "border border-border-subtle bg-surface text-text-primary hover:bg-surface-muted",
         ghost: "text-text-primary hover:bg-surface-muted",

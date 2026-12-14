@@ -254,11 +254,11 @@ export default function AdminDashboardPage() {
 
   return (
     <main className="mx-auto max-w-7xl space-y-6 px-4 py-8 pb-24">
-      <div className="navy-hero-gradient relative overflow-hidden rounded-3xl p-6 text-white">
+      <div className="navy-hero-gradient relative overflow-hidden rounded-3xl border border-[#ADC7E9]/20 p-6 text-[#D8E6F7]">
         <div className="dotted-map-overlay pointer-events-none absolute inset-0" />
         <div className="relative flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-300">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F4C542]">
               <ShieldCheck className="h-4 w-4" /> Admin & Data Operations Console
             </div>
             <h1 className="mt-1 text-2xl font-extrabold">
@@ -270,7 +270,7 @@ export default function AdminDashboardPage() {
       </div>
 
       {statusBanner && (
-        <div className="rounded-2xl bg-emerald-50 px-4 py-2.5 text-xs font-semibold text-emerald-800">
+        <div className="rounded-2xl border border-emerald-500/40 bg-emerald-950/60 px-4 py-2.5 text-xs font-semibold text-emerald-200">
           {statusBanner}
         </div>
       )}
@@ -297,7 +297,7 @@ export default function AdminDashboardPage() {
             onClick={() => setTab(id)}
             className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
               tab === id
-                ? "navy-cta-gradient text-white shadow"
+                ? "bg-[#ADC7E9] text-[#080F21] shadow"
                 : "text-text-secondary hover:text-text-primary"
             }`}
           >

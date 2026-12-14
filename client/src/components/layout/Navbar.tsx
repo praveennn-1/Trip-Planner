@@ -20,17 +20,17 @@ export function Navbar() {
     `rounded-full px-3 py-1.5 text-sm font-medium transition-colors ${
       pathname === href
         ? "bg-[#ADC7E9]/20 text-[#ADC7E9]"
-        : "text-slate-200 hover:bg-[#ADC7E9]/10 hover:text-[#ADC7E9]"
+        : "text-[#D8E6F7] hover:bg-[#ADC7E9]/10 hover:text-[#ADC7E9]"
     }`;
 
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-[#ADC7E9]/15 bg-[#080F21]/95 text-white backdrop-blur-md">
+    <header className="no-print sticky top-0 z-40 border-b border-[#ADC7E9]/15 bg-[#080F21]/95 text-[#D8E6F7] backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-4">
-        <Link href="/" className="flex shrink-0 items-center gap-2 font-extrabold text-white">
+        <Link href="/" className="flex shrink-0 items-center gap-2 font-extrabold text-[#D8E6F7]">
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-[#ADC7E9] to-[#162447] shadow sm:h-9 sm:w-9">
             <Compass className="h-4 w-4 text-[#080F21] sm:h-5 sm:w-5" />
           </span>
-          <span className="text-base tracking-tight sm:text-lg">{t("brand.name")}</span>
+          <span className="text-base tracking-tight text-[#ADC7E9] sm:text-lg">{t("brand.name")}</span>
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 md:flex">

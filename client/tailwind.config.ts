@@ -22,12 +22,20 @@ const config: Config = {
       fontFamily: {
         sans: [
           "var(--font-sans)",
-          "Plus Jakarta Sans",
-          "Noto Sans Tamil",
-          "Noto Sans Devanagari",
+          "var(--font-tamil)",
+          "var(--font-devanagari)",
           "system-ui",
+          "-apple-system",
           "sans-serif",
         ],
+        display: [
+          "var(--font-display)",
+          "var(--font-sans)",
+          "var(--font-tamil)",
+          "var(--font-devanagari)",
+          "sans-serif",
+        ],
+        mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
       },
     },
   },

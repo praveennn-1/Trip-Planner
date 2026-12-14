@@ -79,19 +79,20 @@ export function HomeExplorer({
   return (
     <div className="min-h-screen bg-canvas pb-24 md:pb-12">
       {/* Deep Midnight Navy Dotted-Map Hero Banner matching reference UI video */}
-      <section className="navy-hero-gradient relative overflow-hidden px-4 pb-24 pt-8 text-white sm:px-6 md:pt-12">
+      <section className="navy-hero-gradient relative overflow-hidden border-b border-[#ADC7E9]/15 px-4 pb-24 pt-8 text-[#D8E6F7] sm:px-6 md:pt-12">
         <div className="dotted-map-overlay pointer-events-none absolute inset-0" />
         <div className="relative mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#ADC7E9]/25 bg-[#ADC7E9]/10 px-3 py-1 text-xs font-semibold text-[#ADC7E9] backdrop-blur-sm">
-              <Compass className="h-3.5 w-3.5" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#ADC7E9]/30 bg-[#ADC7E9]/10 px-3 py-1 text-xs font-semibold text-[#ADC7E9] backdrop-blur-sm">
+              <span className="h-2 w-2 rounded-full bg-[#F4C542]" aria-hidden="true" />
+              <Compass className="h-3.5 w-3.5 text-[#F4C542]" />
               <span>{t("brand.name")}</span>
               <span>·</span>
               <span>{activeStates.length} States & UTs</span>
               <span>·</span>
               <span>{activeDistrictCount} Districts</span>
             </div>
-            <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight sm:text-4xl">
+            <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight text-[#D8E6F7] sm:text-4xl">
               {t("home.heroTitle")}
             </h1>
             <p className="mt-2 max-w-2xl text-sm text-[#ADC7E9]/90 sm:text-base">
@@ -99,11 +100,11 @@ export function HomeExplorer({
             </p>
           </div>
 
-          <div className="hidden items-center gap-3 rounded-3xl border border-[#ADC7E9]/25 bg-[#ADC7E9]/10 px-4 py-3 backdrop-blur-md lg:flex">
-            <Plane className="h-5 w-5 text-[#ADC7E9]" />
+          <div className="hidden items-center gap-3 rounded-3xl border border-[#ADC7E9]/25 bg-[#101933]/80 px-4 py-3 backdrop-blur-md lg:flex">
+            <Plane className="h-5 w-5 text-[#F4C542]" />
             <div className="text-xs">
-              <div className="font-bold text-white">India-Wide Grounded Atlas</div>
-              <div className="text-[#ADC7E9]/85">Street & Satellite · 60-30-10 Design</div>
+              <div className="font-bold text-[#ADC7E9]">India-Wide Grounded Atlas</div>
+              <div className="text-[#ADC7E9]/80">Street & Satellite · Midnight Navy & Powder Blue</div>
             </div>
           </div>
         </div>
@@ -238,7 +239,7 @@ export function HomeExplorer({
                 Verified Places Across India ({searchData?.total ?? places.length})
               </h2>
               {searchError && (
-                <span className="rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">
+                <span className="rounded-full border border-rose-500/40 bg-rose-950/60 px-3 py-1 text-xs font-semibold text-rose-200">
                   API unavailable: ensure backend server is running on port 4000
                 </span>
               )}
@@ -300,8 +301,8 @@ export function HomeExplorer({
             {activeStates.slice(0, 12).map((s) => (
               <Link key={s.code} href={`/states/${s.slug}`}>
                 <Card className="ticket-notches h-full overflow-hidden transition hover:border-sky-400">
-                  <div className="navy-hero-gradient px-3.5 py-2.5 text-white">
-                    <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-sky-300">
+                  <div className="navy-hero-gradient px-3.5 py-2.5 text-[#D8E6F7]">
+                    <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-[#F4C542]">
                       <span>Wave {s.curationWave}</span>
                       <span>{s.code}</span>
                     </div>

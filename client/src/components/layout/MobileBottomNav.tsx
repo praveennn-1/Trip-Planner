@@ -27,7 +27,7 @@ export function MobileBottomNav() {
             href={item.href}
             className={`flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-2 text-[11px] font-semibold transition-all sm:px-3 ${
               active
-                ? "navy-cta-gradient text-white shadow"
+                ? "bg-[#ADC7E9] text-[#080F21] shadow"
                 : "text-text-secondary hover:text-text-primary"
             }`}
           >
