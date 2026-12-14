@@ -217,14 +217,26 @@ export default function AccountPage() {
                       </p>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <a
-                        href={`${getApiBaseUrl()}/trips/${t._id}/export/pdf`}
-                        target="_blank"
-                        rel="noreferrer"
+                      <button
+                        type="button"
+                        onClick={async () => {
+                          const res = await fetch(`${getApiBaseUrl()}/trips/${t._id}/export/pdf`, {
+                            credentials: "include",
+                            headers: { Authorization: `Bearer ${accessToken}` },
+                          });
+                          if (!res.ok) return;
+                          const blob = await res.blob();
+                          const url = URL.createObjectURL(blob);
+                          const a = document.createElement("a");
+                          a.href = url;
+                          a.download = `bharatyatra-${t._id}.pdf`;
+                          a.click();
+                          URL.revokeObjectURL(url);
+                        }}
                         className="rounded-full bg-surface px-2.5 py-1 font-semibold hover:underline"
                       >
                         PDF
-                      </a>
+                      </button>
                       <button
                         type="button"
                         aria-label={`Delete ${t.title}`}

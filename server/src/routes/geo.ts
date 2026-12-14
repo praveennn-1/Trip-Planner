@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { z } from "zod";
-import { CityTierSchema, IndiaCoordinatesSchema } from "@bharatyatra/shared";
+import { CityTierSchema, IndiaCoordinatesSchema, escapeRegex } from "@bharatyatra/shared";
 import { StateUtModel } from "../models/StateUt.js";
 import { DistrictModel } from "../models/District.js";
 import { AuditLogModel } from "../models/AuditLog.js";
@@ -94,10 +94,11 @@ geoRouter.get("/districts", async (req, res, next) => {
     if (stateCode) filter.stateCode = stateCode;
     if (cityTier) filter.cityTier = cityTier;
     if (q) {
+      const safeQ = escapeRegex(q);
       filter.$or = [
-        { "name.en": { $regex: q, $options: "i" } },
-        { "name.ta": { $regex: q, $options: "i" } },
-        { "name.hi": { $regex: q, $options: "i" } },
+        { "name.en": { $regex: safeQ, $options: "i" } },
+        { "name.ta": { $regex: safeQ, $options: "i" } },
+        { "name.hi": { $regex: safeQ, $options: "i" } },
       ];
     }
 

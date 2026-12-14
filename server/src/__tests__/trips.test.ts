@@ -36,10 +36,15 @@ describe("DB-Grounded Trip Generator, Curated Trips, Reorder & Diff-Confirmed AI
     });
     expect(genRes.status).toBe(201);
     const trip = genRes.body.trip;
+    const draftToken = genRes.body.draftToken as string;
     expect(trip.stateCode).toBe("TN");
     expect(trip.days.length).toBeGreaterThanOrEqual(1);
     expect(trip.costEstimate.currency).toBe("INR");
     expect(trip.costEstimate.totalGroup.low).toBeGreaterThan(0);
+
+    // Unauthenticated IDOR attempt without draftToken must be rejected
+    const idorRead = await request(app).get(`/api/v1/trips/${trip._id}`);
+    expect(idorRead.status).toBe(403);
 
     // Verify every stop exists in MongoDB (0% hallucination)
     const stopIds = trip.days.flatMap((d: { stops: Array<{ placeId: string }> }) =>
@@ -48,11 +53,12 @@ describe("DB-Grounded Trip Generator, Curated Trips, Reorder & Diff-Confirmed AI
     const dbCount = await PlaceModel.countDocuments({ _id: { $in: stopIds } });
     expect(dbCount).toBe(stopIds.length);
 
-    // Reorder stops and verify recalculation
+    // Reorder stops with draftToken and verify recalculation
     const firstDay = trip.days[0];
     const reversedIds = [...firstDay.stops.map((s: { placeId: string }) => s.placeId)].reverse();
     const reorderRes = await request(app)
       .patch(`/api/v1/trips/${trip._id}/reorder`)
+      .set("x-draft-token", draftToken)
       .send({
         days: [
           { dayNumber: 1, theme: firstDay.theme, placeIds: reversedIds },
@@ -68,14 +74,15 @@ describe("DB-Grounded Trip Generator, Curated Trips, Reorder & Diff-Confirmed AI
     // AI chat edit returns diff proposal without mutating trip until confirmed
     const chatRes = await request(app)
       .post(`/api/v1/trips/${trip._id}/chat-edit`)
+      .set("x-draft-token", draftToken)
       .send({ instruction: "Make day 2 cheaper" });
     expect(chatRes.status).toBe(200);
     const proposalId = chatRes.body.proposal.proposalId as string;
     expect(chatRes.body.proposal.summary).toBeTruthy();
 
-    const confirmRes = await request(app).post(
-      `/api/v1/trips/${trip._id}/chat-edit/${proposalId}/confirm`,
-    );
+    const confirmRes = await request(app)
+      .post(`/api/v1/trips/${trip._id}/chat-edit/${proposalId}/confirm`)
+      .set("x-draft-token", draftToken);
     expect(confirmRes.status).toBe(200);
   });
 

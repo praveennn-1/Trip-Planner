@@ -114,11 +114,14 @@ function SortableStopCard({ stop }: { stop: TripStopView }) {
 
 export function SplitItineraryWorkspace({
   initialTrip,
+  draftToken,
 }: {
   initialTrip: TripView;
+  draftToken?: string | null;
 }) {
   const { accessToken } = useAppStore();
   const [trip, setTrip] = useState<TripView>(initialTrip);
+  const draftHeaders = draftToken ? { "x-draft-token": draftToken } : undefined;
   const [chatInput, setChatInput] = useState("");
   const [proposal, setProposal] = useState<{
     proposalId: string;
@@ -150,6 +153,8 @@ export function SplitItineraryWorkspace({
 
     const res = await apiFetch<{ trip: TripView }>(`/trips/${trip._id}/reorder`, {
       method: "PATCH",
+      token: accessToken,
+      headers: draftHeaders,
       body: JSON.stringify({
         days: nextDays.map((d) => ({
           dayNumber: d.dayNumber,
@@ -168,6 +173,8 @@ export function SplitItineraryWorkspace({
       `/trips/${trip._id}/chat-edit`,
       {
         method: "POST",
+        token: accessToken,
+        headers: draftHeaders,
         body: JSON.stringify({ instruction: chatInput }),
       },
     );
@@ -178,7 +185,7 @@ export function SplitItineraryWorkspace({
     if (!proposal) return;
     const res = await apiFetch<{ trip: TripView }>(
       `/trips/${trip._id}/chat-edit/${proposal.proposalId}/confirm`,
-      { method: "POST" },
+      { method: "POST", token: accessToken, headers: draftHeaders },
     );
     setTrip(res.trip);
     setProposal(null);
@@ -189,9 +196,28 @@ export function SplitItineraryWorkspace({
     const res = await apiFetch<{ shareSlug: string }>(`/trips/${trip._id}/share`, {
       method: "POST",
       token: accessToken,
+      headers: draftHeaders,
     });
     const url = `${window.location.origin}/share/${res.shareSlug}`;
     setShareUrl(url);
+  };
+
+  const downloadFile = async (ext: "pdf" | "ics") => {
+    const headers: Record<string, string> = {};
+    if (accessToken) headers.Authorization = `Bearer ${accessToken}`;
+    if (draftToken) headers["x-draft-token"] = draftToken;
+    const res = await fetch(`${getApiBaseUrl()}/trips/${trip._id}/export/${ext}`, {
+      credentials: "include",
+      headers,
+    });
+    if (!res.ok) return;
+    const blob = await res.blob();
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `bharatyatra-${trip._id}.${ext}`;
+    a.click();
+    URL.revokeObjectURL(url);
   };
 
   const mapPins: MapPlacePin[] = trip.days.flatMap((d) =>
@@ -224,15 +250,11 @@ export function SplitItineraryWorkspace({
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <Button asChild size="sm" variant="outline">
-            <a href={`${getApiBaseUrl()}/trips/${trip._id}/export/pdf`} target="_blank" rel="noreferrer">
-              <Download className="h-3.5 w-3.5" /> PDF
-            </a>
+          <Button type="button" size="sm" variant="outline" onClick={() => downloadFile("pdf")}>
+            <Download className="h-3.5 w-3.5" /> PDF
           </Button>
-          <Button asChild size="sm" variant="outline">
-            <a href={`${getApiBaseUrl()}/trips/${trip._id}/export/ics`}>
-              <CalendarPlus className="h-3.5 w-3.5" /> .ICS
-            </a>
+          <Button type="button" size="sm" variant="outline" onClick={() => downloadFile("ics")}>
+            <CalendarPlus className="h-3.5 w-3.5" /> .ICS
           </Button>
           <Button asChild size="sm" variant="outline">
             <a href={googleMapsRouteUrl} target="_blank" rel="noopener noreferrer">

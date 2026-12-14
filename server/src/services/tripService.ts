@@ -1,5 +1,6 @@
 import crypto from "node:crypto";
 import {
+  escapeRegex,
   haversineKm,
   type CityTier,
   type IntercityMode,
@@ -188,6 +189,7 @@ export async function generateGroundedTrip(
     mustIncludePlaceIds: string[];
   },
   userId: string | null,
+  draftTokenHash?: string,
 ) {
   const started = Date.now();
   const today = new Date().toISOString().slice(0, 10);
@@ -270,7 +272,7 @@ export async function generateGroundedTrip(
   let originCoords = input.originCoordinates;
   if (!originCoords) {
     const originDist = await DistrictModel.findOne({
-      "name.en": { $regex: `^${input.originCity}$`, $options: "i" },
+      "name.en": { $regex: `^${escapeRegex(input.originCity.trim())}$`, $options: "i" },
     })
       .select("centroid")
       .lean();
@@ -316,6 +318,7 @@ export async function generateGroundedTrip(
 
   const trip = await TripModel.create({
     ownerId: userId,
+    draftTokenHash,
     title: `${state.name.en} ${input.days}-Day ${input.theme.replace(/_/g, " ")} Trip`,
     stateCode: state.code,
     status: userId ? "saved" : "draft",
@@ -512,7 +515,7 @@ export async function confirmAiChatProposal(tripId: string, proposalId: string) 
 
 export async function getTripsFromMyCity(originCity: string, maxDistanceKm = 400) {
   const originDist = await DistrictModel.findOne({
-    "name.en": { $regex: originCity.trim(), $options: "i" },
+    "name.en": { $regex: escapeRegex(originCity.trim()), $options: "i" },
     status: "active",
   })
     .select("name centroid stateCode")

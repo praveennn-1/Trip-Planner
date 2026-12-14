@@ -124,3 +124,7 @@ export function jaroWinklerSimilarity(aRaw: string, bRaw: string): number {
   }
   return jaro + prefix * 0.1 * (1 - jaro);
 }
+
+export function escapeRegex(input: string): string {
+  return input.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}

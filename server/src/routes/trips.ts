@@ -1,9 +1,10 @@
 import crypto from "node:crypto";
-import { Router } from "express";
+import { Router, type Request } from "express";
 import { z } from "zod";
-import { TripGenerateInputSchema } from "@bharatyatra/shared";
+import { ObjectIdSchema, TripGenerateInputSchema } from "@bharatyatra/shared";
 import { CuratedTripModel } from "../models/CuratedTrip.js";
 import { TripModel } from "../models/Trip.js";
+import { env } from "../config/env.js";
 import { optionalAuth, requireAuth } from "../middleware/auth.js";
 import {
   confirmAiChatProposal,
@@ -16,6 +17,61 @@ import { generateTripIcs, generateTripPdfBuffer } from "../services/exportServic
 import { AppError } from "../utils/errors.js";
 
 export const tripsRouter = Router();
+
+const DRAFT_COOKIE_NAME = "by_draft";
+
+function sha256Hex(raw: string): string {
+  return crypto.createHash("sha256").update(raw).digest("hex");
+}
+
+function safeHashEqual(a: string, b: string): boolean {
+  const bufA = Buffer.from(a, "utf8");
+  const bufB = Buffer.from(b, "utf8");
+  if (bufA.length !== bufB.length) return false;
+  return crypto.timingSafeEqual(bufA, bufB);
+}
+
+function assertTripAccess(
+  trip: {
+    ownerId?: { toString(): string } | null;
+    draftTokenHash?: string;
+    isPublicShare: boolean;
+    isFlagged: boolean;
+  },
+  req: Request,
+  options?: { allowPublicShare?: boolean },
+) {
+  if (options?.allowPublicShare && trip.isPublicShare && !trip.isFlagged) {
+    return;
+  }
+  if (trip.ownerId) {
+    if (!req.authUser) {
+      throw new AppError(401, "UNAUTHORIZED", "Authentication required to access this trip");
+    }
+    if (
+      trip.ownerId.toString() !== req.authUser.userId &&
+      req.authUser.role !== "admin"
+    ) {
+      throw new AppError(403, "FORBIDDEN", "You do not have permission to access this trip");
+    }
+    return;
+  }
+
+  // Unowned guest draft: verify signed draft token via httpOnly cookie or x-draft-token header
+  const headerToken =
+    typeof req.headers["x-draft-token"] === "string" ? req.headers["x-draft-token"] : null;
+  const cookieToken =
+    typeof req.cookies?.[DRAFT_COOKIE_NAME] === "string"
+      ? req.cookies[DRAFT_COOKIE_NAME]
+      : null;
+  const candidate = headerToken || cookieToken;
+  if (!candidate || !trip.draftTokenHash) {
+    throw new AppError(403, "FORBIDDEN", "Missing draft session token for this trip");
+  }
+  if (!safeHashEqual(sha256Hex(candidate), trip.draftTokenHash)) {
+    throw new AppError(403, "FORBIDDEN", "Invalid draft session token for this trip");
+  }
+}
 
 tripsRouter.get("/curated", async (req, res, next) => {
   try {
@@ -67,8 +123,23 @@ tripsRouter.get("/from-my-city", async (req, res, next) => {
 tripsRouter.post("/generate", optionalAuth, async (req, res, next) => {
   try {
     const input = TripGenerateInputSchema.parse(req.body);
-    const trip = await generateGroundedTrip(input, req.authUser?.userId ?? null);
-    res.status(201).json({ trip });
+    const draftToken = req.authUser ? undefined : crypto.randomBytes(24).toString("hex");
+    const draftTokenHash = draftToken ? sha256Hex(draftToken) : undefined;
+    const trip = await generateGroundedTrip(
+      input,
+      req.authUser?.userId ?? null,
+      draftTokenHash,
+    );
+    if (draftToken) {
+      res.cookie(DRAFT_COOKIE_NAME, draftToken, {
+        httpOnly: true,
+        sameSite: "lax",
+        secure: env.COOKIE_SECURE,
+        path: "/api/v1/trips",
+        maxAge: 7 * 24 * 60 * 60 * 1000,
+      });
+    }
+    res.status(201).json({ trip, ...(draftToken ? { draftToken } : {}) });
   } catch (err) {
     next(err);
   }
@@ -102,11 +173,14 @@ tripsRouter.get("/share/:slug", async (req, res, next) => {
   }
 });
 
-tripsRouter.get("/:id", async (req, res, next) => {
+tripsRouter.get("/:id", optionalAuth, async (req, res, next) => {
   try {
-    const trip = await TripModel.findById(req.params.id).lean();
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const trip = await TripModel.findById(tripId).select("+draftTokenHash").lean();
     if (!trip) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
-    res.json({ trip });
+    assertTripAccess(trip, req, { allowPublicShare: true });
+    const safeTrip = { ...trip, draftTokenHash: undefined };
+    res.json({ trip: safeTrip });
   } catch (err) {
     next(err);
   }
@@ -114,18 +188,21 @@ tripsRouter.get("/:id", async (req, res, next) => {
 
 tripsRouter.patch("/:id", requireAuth, async (req, res, next) => {
   try {
+    const tripId = ObjectIdSchema.parse(req.params.id);
     const body = z
       .object({
         title: z.string().min(2).max(140).optional(),
         status: z.enum(["draft", "saved", "archived"]).optional(),
       })
+      .strict()
       .parse(req.body);
-    const trip = await TripModel.findById(req.params.id);
+    const trip = await TripModel.findById(tripId).select("+draftTokenHash");
     if (!trip) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
-    if (trip.ownerId && trip.ownerId.toString() !== req.authUser!.userId) {
-      throw new AppError(403, "FORBIDDEN", "Not owner of this trip");
+    assertTripAccess(trip, req);
+    if (!trip.ownerId) {
+      trip.ownerId = req.authUser!.userId as unknown as typeof trip.ownerId;
+      trip.draftTokenHash = undefined;
     }
-    if (!trip.ownerId) trip.ownerId = req.authUser!.userId as unknown as typeof trip.ownerId;
     if (body.title) trip.title = body.title.trim();
     if (body.status) trip.status = body.status;
     await trip.save();
@@ -137,11 +214,10 @@ tripsRouter.patch("/:id", requireAuth, async (req, res, next) => {
 
 tripsRouter.delete("/:id", requireAuth, async (req, res, next) => {
   try {
-    const trip = await TripModel.findById(req.params.id);
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const trip = await TripModel.findById(tripId).select("+draftTokenHash");
     if (!trip) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
-    if (trip.ownerId && trip.ownerId.toString() !== req.authUser!.userId) {
-      throw new AppError(403, "FORBIDDEN", "Not owner of this trip");
-    }
+    assertTripAccess(trip, req);
     await trip.deleteOne();
     res.status(204).send();
   } catch (err) {
@@ -151,11 +227,10 @@ tripsRouter.delete("/:id", requireAuth, async (req, res, next) => {
 
 tripsRouter.post("/:id/share", optionalAuth, async (req, res, next) => {
   try {
-    const trip = await TripModel.findById(req.params.id);
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const trip = await TripModel.findById(tripId).select("+draftTokenHash");
     if (!trip) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
-    if (trip.ownerId && req.authUser && trip.ownerId.toString() !== req.authUser.userId) {
-      throw new AppError(403, "FORBIDDEN", "Not owner of this trip");
-    }
+    assertTripAccess(trip, req);
     trip.isPublicShare = true;
     if (!trip.shareSlug) {
       trip.shareSlug = crypto.randomBytes(6).toString("hex");
@@ -167,10 +242,12 @@ tripsRouter.post("/:id/share", optionalAuth, async (req, res, next) => {
   }
 });
 
-tripsRouter.get("/:id/export/pdf", async (req, res, next) => {
+tripsRouter.get("/:id/export/pdf", optionalAuth, async (req, res, next) => {
   try {
-    const trip = await TripModel.findById(req.params.id);
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const trip = await TripModel.findById(tripId).select("+draftTokenHash");
     if (!trip) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
+    assertTripAccess(trip, req, { allowPublicShare: true });
     const pdfBuffer = await generateTripPdfBuffer(trip);
     res.setHeader("Content-Type", "application/pdf");
     res.setHeader("Content-Disposition", `attachment; filename="bharatyatra-${trip._id}.pdf"`);
@@ -180,10 +257,12 @@ tripsRouter.get("/:id/export/pdf", async (req, res, next) => {
   }
 });
 
-tripsRouter.get("/:id/export/ics", async (req, res, next) => {
+tripsRouter.get("/:id/export/ics", optionalAuth, async (req, res, next) => {
   try {
-    const trip = await TripModel.findById(req.params.id);
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const trip = await TripModel.findById(tripId).select("+draftTokenHash");
     if (!trip) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
+    assertTripAccess(trip, req, { allowPublicShare: true });
     const ics = generateTripIcs(trip);
     res.setHeader("Content-Type", "text/calendar; charset=utf-8");
     res.setHeader("Content-Disposition", `attachment; filename="bharatyatra-${trip._id}.ics"`);
@@ -193,8 +272,12 @@ tripsRouter.get("/:id/export/ics", async (req, res, next) => {
   }
 });
 
-tripsRouter.patch("/:id/reorder", async (req, res, next) => {
+tripsRouter.patch("/:id/reorder", optionalAuth, async (req, res, next) => {
   try {
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const tripDoc = await TripModel.findById(tripId).select("+draftTokenHash");
+    if (!tripDoc) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
+    assertTripAccess(tripDoc, req);
     const body = z
       .object({
         days: z.array(
@@ -205,29 +288,39 @@ tripsRouter.patch("/:id/reorder", async (req, res, next) => {
           }),
         ),
       })
+      .strict()
       .parse(req.body);
-    const trip = await reorderTripStops(req.params.id, body.days);
+    const trip = await reorderTripStops(tripId, body.days);
     res.json({ trip });
   } catch (err) {
     next(err);
   }
 });
 
-tripsRouter.post("/:id/chat-edit", async (req, res, next) => {
+tripsRouter.post("/:id/chat-edit", optionalAuth, async (req, res, next) => {
   try {
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const tripDoc = await TripModel.findById(tripId).select("+draftTokenHash");
+    if (!tripDoc) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
+    assertTripAccess(tripDoc, req);
     const { instruction } = z
       .object({ instruction: z.string().min(3).max(400) })
+      .strict()
       .parse(req.body);
-    const proposal = await proposeAiChatEdit(req.params.id, instruction);
+    const proposal = await proposeAiChatEdit(tripId, instruction);
     res.json({ proposal });
   } catch (err) {
     next(err);
   }
 });
 
-tripsRouter.post("/:id/chat-edit/:proposalId/confirm", async (req, res, next) => {
+tripsRouter.post("/:id/chat-edit/:proposalId/confirm", optionalAuth, async (req, res, next) => {
   try {
-    const trip = await confirmAiChatProposal(req.params.id, req.params.proposalId);
+    const tripId = ObjectIdSchema.parse(req.params.id);
+    const tripDoc = await TripModel.findById(tripId).select("+draftTokenHash");
+    if (!tripDoc) throw new AppError(404, "TRIP_NOT_FOUND", "Trip not found");
+    assertTripAccess(tripDoc, req);
+    const trip = await confirmAiChatProposal(tripId, req.params.proposalId);
     res.json({ trip });
   } catch (err) {
     next(err);

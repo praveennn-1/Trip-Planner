@@ -25,6 +25,7 @@ export interface ITripDay {
 export interface ITrip extends Document {
   _id: Types.ObjectId;
   ownerId: Types.ObjectId | null;
+  draftTokenHash?: string;
   title: string;
   stateCode: string;
   shareSlug?: string;
@@ -60,6 +61,7 @@ export interface ITrip extends Document {
 const TripSchema = new Schema<ITrip>(
   {
     ownerId: { type: Schema.Types.ObjectId, ref: "User", default: null, index: true },
+    draftTokenHash: { type: String, default: undefined, select: false },
     title: { type: String, required: true },
     stateCode: { type: String, required: true, uppercase: true, index: true },
     shareSlug: { type: String, default: undefined, sparse: true, unique: true },

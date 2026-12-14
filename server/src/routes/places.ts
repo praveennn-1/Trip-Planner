@@ -1,5 +1,6 @@
 import { Router } from "express";
 import { z } from "zod";
+import { ObjectIdSchema } from "@bharatyatra/shared";
 import { PlaceModel } from "../models/Place.js";
 import { ErrorReportModel } from "../models/ErrorReport.js";
 import { ReviewModel } from "../models/Review.js";
@@ -10,20 +11,33 @@ import { AppError } from "../utils/errors.js";
 
 export const placesRouter = Router();
 
+const PlacesSearchQuerySchema = z.object({
+  q: z.string().max(120).optional(),
+  stateCode: z.string().min(2).max(4).optional(),
+  districtSlug: z.string().max(100).optional(),
+  type: z.string().max(40).optional(),
+  tier: z.string().max(30).optional(),
+  wave: z.coerce.number().int().min(1).max(5).optional(),
+  seasonMonth: z.coerce.number().int().min(1).max(12).optional(),
+  wheelchairAccessible: z.enum(["true", "false"]).optional(),
+  limit: z.coerce.number().int().min(1).max(100).default(24),
+  page: z.coerce.number().int().min(1).max(200).default(1),
+});
+
 placesRouter.get("/", async (req, res, next) => {
   try {
+    const query = PlacesSearchQuerySchema.parse(req.query);
     const result = await searchPlaces({
-      q: typeof req.query.q === "string" ? req.query.q : undefined,
-      stateCode: typeof req.query.stateCode === "string" ? req.query.stateCode : undefined,
-      districtSlug:
-        typeof req.query.districtSlug === "string" ? req.query.districtSlug : undefined,
-      type: typeof req.query.type === "string" ? req.query.type : undefined,
-      tier: typeof req.query.tier === "string" ? req.query.tier : undefined,
-      wave: req.query.wave ? Number(req.query.wave) : undefined,
-      seasonMonth: req.query.seasonMonth ? Number(req.query.seasonMonth) : undefined,
-      wheelchairAccessible: req.query.wheelchairAccessible === "true",
-      limit: req.query.limit ? Number(req.query.limit) : 24,
-      page: req.query.page ? Number(req.query.page) : 1,
+      q: query.q,
+      stateCode: query.stateCode,
+      districtSlug: query.districtSlug,
+      type: query.type,
+      tier: query.tier,
+      wave: query.wave,
+      seasonMonth: query.seasonMonth,
+      wheelchairAccessible: query.wheelchairAccessible === "true",
+      limit: query.limit,
+      page: query.page,
     });
     res.json(result);
   } catch (err) {
@@ -35,7 +49,12 @@ placesRouter.get("/viewport", async (req, res, next) => {
   try {
     const bboxStr = typeof req.query.bbox === "string" ? req.query.bbox : "";
     const parts = bboxStr.split(",").map(Number);
-    if (parts.length !== 4 || parts.some((n) => !Number.isFinite(n))) {
+    if (
+      parts.length !== 4 ||
+      parts.some((n) => !Number.isFinite(n)) ||
+      parts[0] >= parts[2] ||
+      parts[1] >= parts[3]
+    ) {
       throw new AppError(400, "INVALID_BBOX", "bbox must be minLng,minLat,maxLng,maxLat");
     }
     const [minLng, minLat, maxLng, maxLat] = parts;
@@ -120,7 +139,8 @@ const ReportErrorSchema = z.object({
 
 placesRouter.post("/:id/report-error", optionalAuth, async (req, res, next) => {
   try {
-    const place = await PlaceModel.findById(req.params.id).select("_id");
+    const placeId = ObjectIdSchema.parse(req.params.id);
+    const place = await PlaceModel.findById(placeId).select("_id");
     if (!place) throw new AppError(404, "PLACE_NOT_FOUND", "Place not found");
 
     const input = ReportErrorSchema.parse(req.body);

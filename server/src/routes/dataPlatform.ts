@@ -2,9 +2,11 @@ import { Router } from "express";
 import { z } from "zod";
 import {
   IndiaCoordinatesSchema,
+  ObjectIdSchema,
   PlaceTypeSchema,
   VerificationStatusSchema,
   VerificationTierSchema,
+  escapeRegex,
 } from "@bharatyatra/shared";
 import { requireAuth, requireRole } from "../middleware/auth.js";
 import { PlaceModel } from "../models/Place.js";
@@ -184,7 +186,7 @@ dataPlatformRouter.get("/places", async (req, res, next) => {
     const q = typeof req.query.q === "string" ? req.query.q.trim() : "";
     const stateCode = typeof req.query.stateCode === "string" ? req.query.stateCode.toUpperCase() : "";
     const filter: Record<string, unknown> = {};
-    if (q) filter["name.en"] = { $regex: q, $options: "i" };
+    if (q) filter["name.en"] = { $regex: escapeRegex(q), $options: "i" };
     if (stateCode) filter.stateCode = stateCode;
     const items = await PlaceModel.find(filter)
       .select("slug name type stateCode districtSlug verificationTier verificationStatus curationWave location lastVerified")
@@ -199,8 +201,9 @@ dataPlatformRouter.get("/places", async (req, res, next) => {
 
 dataPlatformRouter.delete("/places/:id", async (req, res, next) => {
   try {
+    const id = ObjectIdSchema.parse(req.params.id);
     const place = await PlaceModel.findByIdAndUpdate(
-      req.params.id,
+      id,
       { $set: { verificationStatus: "archived" } },
       { new: true },
     );

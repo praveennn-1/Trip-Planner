@@ -1,5 +1,7 @@
 import { z } from "zod";
 
+export const ObjectIdSchema = z.string().regex(/^[a-f\d]{24}$/i, "Invalid resource identifier");
+
 export const LocaleSchema = z.enum(["en", "ta", "hi"]);
 export const UserRoleSchema = z.enum(["user", "editor", "admin"]);
 export const CurationWaveSchema = z.union([

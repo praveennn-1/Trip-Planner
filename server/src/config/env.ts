@@ -72,6 +72,38 @@ const EnvSchema = z.object({
   OPEN_METEO_BASE_URL: z.string().default("https://api.open-meteo.com/v1"),
   PUPPETEER_EXECUTABLE_PATH: z.string().default(""),
   SENTRY_DSN: z.string().default(""),
+}).superRefine((val, ctx) => {
+  if (val.NODE_ENV === "production") {
+    if (val.USE_IN_MEMORY_DB) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["USE_IN_MEMORY_DB"],
+        message: "USE_IN_MEMORY_DB must not be enabled in production",
+      });
+    }
+    if (
+      val.JWT_ACCESS_SECRET.length < 32 ||
+      val.JWT_ACCESS_SECRET.startsWith("dev-only")
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["JWT_ACCESS_SECRET"],
+        message: "Production JWT_ACCESS_SECRET must be at least 32 characters and non-default",
+      });
+    }
+    if (
+      val.JWT_REFRESH_SECRET.length < 32 ||
+      val.JWT_REFRESH_SECRET.startsWith("dev-only") ||
+      val.JWT_REFRESH_SECRET === val.JWT_ACCESS_SECRET
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["JWT_REFRESH_SECRET"],
+        message:
+          "Production JWT_REFRESH_SECRET must be unique, at least 32 characters, and non-default",
+      });
+    }
+  }
 });
 
 export const env = EnvSchema.parse(process.env);

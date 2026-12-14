@@ -54,6 +54,7 @@ type PlannerFormValues = z.infer<typeof PlannerFormSchema>;
 export default function PlannerPage() {
   const { accessToken, homeCity } = useAppStore();
   const [generatedTrip, setGeneratedTrip] = useState<TripView | null>(null);
+  const [draftToken, setDraftToken] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -81,12 +82,13 @@ export default function PlannerPage() {
     setLoading(true);
     setErrorMsg(null);
     try {
-      const res = await apiFetch<{ trip: TripView }>("/trips/generate", {
+      const res = await apiFetch<{ trip: TripView; draftToken?: string }>("/trips/generate", {
         method: "POST",
         token: accessToken,
         body: JSON.stringify(values),
       });
       setGeneratedTrip(res.trip);
+      setDraftToken(res.draftToken ?? null);
     } catch (err) {
       setErrorMsg((err as Error).message);
     } finally {
@@ -217,7 +219,9 @@ export default function PlannerPage() {
         </CardContent>
       </Card>
 
-      {generatedTrip && <SplitItineraryWorkspace initialTrip={generatedTrip} />}
+      {generatedTrip && (
+        <SplitItineraryWorkspace initialTrip={generatedTrip} draftToken={draftToken} />
+      )}
     </main>
   );
 }

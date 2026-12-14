@@ -8,7 +8,7 @@ import { logger } from "./utils/logger.js";
 
 async function start() {
   await connectMongo();
-  if (env.USE_IN_MEMORY_DB) {
+  if (env.USE_IN_MEMORY_DB && env.NODE_ENV !== "production") {
     await bootstrapAllData();
   }
   initQueues();
