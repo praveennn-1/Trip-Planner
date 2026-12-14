@@ -83,7 +83,7 @@ export function HomeExplorer({
         <div className="dotted-map-overlay pointer-events-none absolute inset-0" />
         <div className="relative mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-sky-300 backdrop-blur-sm">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#ADC7E9]/25 bg-[#ADC7E9]/10 px-3 py-1 text-xs font-semibold text-[#ADC7E9] backdrop-blur-sm">
               <Compass className="h-3.5 w-3.5" />
               <span>{t("brand.name")}</span>
               <span>·</span>
@@ -94,16 +94,16 @@ export function HomeExplorer({
             <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight sm:text-4xl">
               {t("home.heroTitle")}
             </h1>
-            <p className="mt-2 max-w-2xl text-sm text-slate-200 sm:text-base">
+            <p className="mt-2 max-w-2xl text-sm text-[#ADC7E9]/90 sm:text-base">
               {t("home.heroSubtitle")}
             </p>
           </div>
 
-          <div className="hidden items-center gap-3 rounded-3xl border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-md lg:flex">
-            <Plane className="h-5 w-5 text-sky-300" />
+          <div className="hidden items-center gap-3 rounded-3xl border border-[#ADC7E9]/25 bg-[#ADC7E9]/10 px-4 py-3 backdrop-blur-md lg:flex">
+            <Plane className="h-5 w-5 text-[#ADC7E9]" />
             <div className="text-xs">
-              <div className="font-bold">India-Wide Grounded Atlas</div>
-              <div className="text-slate-300">Street & Satellite · INR Cost Engine</div>
+              <div className="font-bold text-white">India-Wide Grounded Atlas</div>
+              <div className="text-[#ADC7E9]/85">Street & Satellite · 60-30-10 Design</div>
             </div>
           </div>
         </div>

@@ -3,27 +3,29 @@
 @tailwind utilities;
 
 :root {
-  --bg-canvas: #f5f7fb;
+  --bg-canvas: #eaf1fb;
   --bg-surface: #ffffff;
-  --bg-surface-muted: #eef1f7;
-  --brand-indigo: #0b1437;
-  --brand-saffron: #1e327c;
-  --brand-teal: #0ea5e9;
-  --text-primary: #0f172a;
-  --text-secondary: #64748b;
-  --border-subtle: #e2e8f0;
+  --bg-surface-muted: #dce8f8;
+  --brand-indigo: #0b1328;
+  --brand-saffron: #162447;
+  --brand-teal: #adc7e9;
+  --brand-accent: #f4c542;
+  --text-primary: #0b1328;
+  --text-secondary: #3d5275;
+  --border-subtle: #c5d7ee;
 }
 
 .dark {
-  --bg-canvas: #070d24;
-  --bg-surface: #0f183b;
-  --bg-surface-muted: #16224f;
-  --brand-indigo: #060b22;
-  --brand-saffron: #38bdf8;
-  --brand-teal: #38bdf8;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --border-subtle: rgba(255, 255, 255, 0.12);
+  --bg-canvas: #080f21;
+  --bg-surface: #101933;
+  --bg-surface-muted: #162244;
+  --brand-indigo: #060b19;
+  --brand-saffron: #adc7e9;
+  --brand-teal: #adc7e9;
+  --brand-accent: #f4c542;
+  --text-primary: #eef4fc;
+  --text-secondary: #adc7e9;
+  --border-subtle: rgba(173, 199, 233, 0.18);
 }
 
 html,
@@ -40,15 +42,20 @@ body {
 
 @layer utilities {
   .navy-hero-gradient {
-    background: linear-gradient(135deg, #0b1437 0%, #141f52 55%, #1e327c 100%);
+    background: linear-gradient(135deg, #080f21 0%, #0f1936 55%, #18274d 100%);
   }
 
   .navy-cta-gradient {
-    background: linear-gradient(90deg, #0f1b4c 0%, #1e327c 60%, #253b8b 100%);
+    background: linear-gradient(90deg, #0b1328 0%, #162447 65%, #1e325e 100%);
+  }
+
+  .powder-surface {
+    background-color: #adc7e9;
+    color: #0b1328;
   }
 
   .dotted-map-overlay {
-    background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1.2px, transparent 1.2px);
+    background-image: radial-gradient(rgba(173, 199, 233, 0.18) 1.2px, transparent 1.2px);
     background-size: 14px 14px;
   }
 

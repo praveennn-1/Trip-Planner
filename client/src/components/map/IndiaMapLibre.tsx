@@ -183,10 +183,10 @@ export function IndiaMapLibre({
         source: "places",
         filter: ["has", "point_count"],
         paint: {
-          "circle-color": "#0B1437",
+          "circle-color": "#080F21",
           "circle-radius": ["step", ["get", "point_count"], 16, 20, 22, 80, 28],
           "circle-stroke-width": 2.5,
-          "circle-stroke-color": "#38bdf8",
+          "circle-stroke-color": "#ADC7E9",
         },
       });
 
@@ -199,7 +199,7 @@ export function IndiaMapLibre({
           "text-field": "{point_count_abbreviated}",
           "text-size": 12,
         },
-        paint: { "text-color": "#ffffff" },
+        paint: { "text-color": "#ADC7E9" },
       });
 
       map.addLayer({
@@ -223,17 +223,41 @@ export function IndiaMapLibre({
         },
       });
 
+      map.addLayer({
+        id: "unclustered-label",
+        type: "symbol",
+        source: "places",
+        filter: ["!", ["has", "point_count"]],
+        layout: {
+          "text-field": ["get", "name"],
+          "text-size": 11,
+          "text-offset": [0, 1.3],
+          "text-anchor": "top",
+          "text-optional": true,
+        },
+        paint: {
+          "text-color": "#ffffff",
+          "text-halo-color": "#080F21",
+          "text-halo-width": 1.6,
+        },
+      });
+
       map.on("click", "unclustered-point", (e) => {
         const feat = e.features?.[0];
         if (!feat) return;
         const props = feat.properties as { slug: string; name: string; tier: string };
         const coords = (feat.geometry as GeoJSON.Point).coordinates as [number, number];
-        new maplibregl.Popup()
-          .setLngLat(coords)
-          .setHTML(
-            `<div style="font-family:sans-serif;font-size:12px;color:#0f172a"><strong>${props.name}</strong><br/><a href="/places/${props.slug}" style="color:#1e327c;font-weight:600;text-decoration:underline">View Place Key Notes</a></div>`,
-          )
-          .addTo(map);
+        const wrapper = document.createElement("div");
+        wrapper.style.cssText = "font-family:sans-serif;font-size:12px;color:#080F21";
+        const strong = document.createElement("strong");
+        strong.textContent = props.name ?? "Unknown Place";
+        const br = document.createElement("br");
+        const link = document.createElement("a");
+        link.href = `/places/${encodeURIComponent(props.slug ?? "")}`;
+        link.style.cssText = "color:#162447;font-weight:700;text-decoration:underline";
+        link.textContent = "View Place Key Notes";
+        wrapper.append(strong, br, link);
+        new maplibregl.Popup().setLngLat(coords).setDOMContent(wrapper).addTo(map);
         onSelectPlace?.(props.slug);
       });
 
@@ -311,15 +335,15 @@ export function IndiaMapLibre({
       {/* Street / Satellite Map Layer Switcher */}
       <div
         data-testid="map-layer-toggle"
-        className="absolute left-3 top-3 z-20 inline-flex items-center gap-1 rounded-full border border-white/25 bg-[#0B1437]/85 p-1 text-xs font-semibold text-white shadow-lg backdrop-blur-md"
+        className="absolute left-3 top-3 z-20 inline-flex items-center gap-1 rounded-full border border-[#ADC7E9]/30 bg-[#080F21]/90 p-1 text-xs font-semibold text-white shadow-lg backdrop-blur-md"
       >
-        <Layers className="ml-1.5 h-3.5 w-3.5 text-sky-300" aria-hidden="true" />
+        <Layers className="ml-1.5 h-3.5 w-3.5 text-[#ADC7E9]" aria-hidden="true" />
         <button
           type="button"
           onClick={() => setMapMode("street")}
           aria-pressed={mapMode === "street"}
           className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 transition ${
-            mapMode === "street" ? "bg-white text-[#0B1437]" : "text-slate-200 hover:text-white"
+            mapMode === "street" ? "bg-[#ADC7E9] text-[#080F21]" : "text-slate-200 hover:text-[#ADC7E9]"
           }`}
         >
           <MapIcon className="h-3 w-3" />
@@ -331,8 +355,8 @@ export function IndiaMapLibre({
           aria-pressed={mapMode === "satellite"}
           className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 transition ${
             mapMode === "satellite"
-              ? "bg-sky-400 text-[#0B1437]"
-              : "text-slate-200 hover:text-white"
+              ? "bg-[#ADC7E9] text-[#080F21]"
+              : "text-slate-200 hover:text-[#ADC7E9]"
           }`}
         >
           <Satellite className="h-3 w-3" />

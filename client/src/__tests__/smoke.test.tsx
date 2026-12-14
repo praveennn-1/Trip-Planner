@@ -20,6 +20,7 @@ vi.mock("maplibre-gl", () => {
       Popup: vi.fn().mockImplementation(() => ({
         setLngLat: vi.fn().mockReturnThis(),
         setHTML: vi.fn().mockReturnThis(),
+        setDOMContent: vi.fn().mockReturnThis(),
         addTo: vi.fn(),
       })),
     },

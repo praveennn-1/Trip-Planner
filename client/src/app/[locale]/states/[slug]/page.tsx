@@ -66,7 +66,7 @@ export default async function StateDetailPage({
     <main className="mx-auto max-w-7xl space-y-8 px-4 py-8">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
       <div className="rounded-3xl bg-brand-indigo p-6 text-white md:p-8">

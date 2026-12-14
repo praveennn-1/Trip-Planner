@@ -72,7 +72,7 @@ export default async function PlaceDetailPage({
     <main className="mx-auto max-w-6xl space-y-6 px-4 py-8">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
       <div className="flex items-center gap-2 text-xs text-text-secondary">
