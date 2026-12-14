@@ -237,7 +237,7 @@ export default function AdminDashboardPage() {
         <Card className="p-6 text-center">
           <h1 className="text-xl font-extrabold">Admin & Editor Access Required</h1>
           <p className="mt-2 text-xs text-text-secondary">
-            Sign in with an admin or editor account (e.g. demo admin on the login page).
+            Sign in with an authorized admin or editor account.
           </p>
           <Button asChild className="mt-4">
             <Link href="/login">Sign In</Link>

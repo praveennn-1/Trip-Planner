@@ -1,6 +1,4 @@
-import bcrypt from "bcrypt";
 import { FestivalModel } from "../models/Festival.js";
-import { UserModel } from "../models/User.js";
 import { seedIndiaGeography } from "../services/geoService.js";
 import { runNationwideImport } from "../services/nationwideImportService.js";
 import { seedCostRateTables } from "../services/costEngineService.js";
@@ -101,55 +99,11 @@ export async function seedFestivals(): Promise<number> {
   return FestivalModel.countDocuments();
 }
 
-export async function seedDemoAccounts(): Promise<void> {
-  const accounts = [
-    {
-      email: "traveler@bharatyatra.example",
-      name: "Ananya Rao",
-      role: "user" as const,
-      pass: "Traveler123!",
-    },
-    {
-      email: "editor@bharatyatra.example",
-      name: "Karthik Subramanian",
-      role: "editor" as const,
-      pass: "Editor123!",
-    },
-    {
-      email: "admin@bharatyatra.example",
-      name: "Vikramaditya Singh",
-      role: "admin" as const,
-      pass: "Admin123!",
-    },
-  ];
-
-  for (const acc of accounts) {
-    const exists = await UserModel.exists({ email: acc.email });
-    if (exists) continue;
-    const passwordHash = await bcrypt.hash(acc.pass, 8);
-    await UserModel.create({
-      email: acc.email,
-      name: acc.name,
-      passwordHash,
-      role: acc.role,
-      authProviders: ["local"],
-      preferences: {
-        language: "en",
-        homeCity: "Bengaluru",
-        homeCoordinates: [77.5946, 12.9716],
-        dietary: "none",
-        wheelchairAccessible: false,
-      },
-    });
-  }
-}
-
 export async function bootstrapAllData(): Promise<void> {
   await seedIndiaGeography();
   await runNationwideImport();
   await seedCostRateTables();
   await seedCuratedTripsForAllStates();
   await seedFestivals();
-  await seedDemoAccounts();
   logger.info("BharatYatra bootstrap data ready");
 }

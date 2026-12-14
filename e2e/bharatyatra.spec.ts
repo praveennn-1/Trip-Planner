@@ -91,7 +91,7 @@ test.describe("BharatYatra End-to-End Verification", () => {
     await page.screenshot({ path: `${SCREENSHOT_DIR}/planner-split.png`, fullPage: false });
   });
 
-  test("From-My-City, Curated Trips, Demo Traveler Account & Admin Dashboard", async ({
+  test("From-My-City, Curated Trips, Traveler Account & Admin RBAC Guard", async ({
     page,
   }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
@@ -102,23 +102,22 @@ test.describe("BharatYatra End-to-End Verification", () => {
     await page.goto("/en/trips", { waitUntil: "networkidle" });
     await expect(page.getByRole("heading").first()).toBeVisible();
 
-    // Demo Traveler login
+    // Ensure login page has no hardcoded demo buttons
     await page.goto("/login", { waitUntil: "networkidle" });
-    await page.getByRole("button", { name: "Fill demo traveler" }).click();
-    await page.getByRole("button", { name: "Login" }).click();
+    await expect(page.getByRole("button", { name: /Fill demo/i })).toHaveCount(0);
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/login-desktop.png`, fullPage: false });
+
+    // Register a real user and verify /account + /admin RBAC guard
+    const uniqueEmail = `e2e-${Date.now()}@bharatyatra.in`;
+    await page.goto("/register", { waitUntil: "networkidle" });
+    await page.getByPlaceholder("Full name").fill("E2E Traveler");
+    await page.getByPlaceholder("Email address").fill(uniqueEmail);
+    await page.getByPlaceholder("Password (min 8 characters)").fill("StrongPass123!");
+    await page.getByRole("button", { name: /Create Account/i }).click();
     await expect(page).toHaveURL(/\/account$/, { timeout: 15000 });
     await expect(page.getByRole("heading", { name: /Saved Trips/i })).toBeVisible();
 
-    // Demo Admin login
-    await page.goto("/login", { waitUntil: "networkidle" });
-    await page.getByRole("button", { name: "Fill demo admin" }).click();
-    await page.getByRole("button", { name: "Login" }).click();
-    await expect(page).toHaveURL(/\/admin$/, { timeout: 15000 });
-    await expect(page.getByText(/Places in DB/i)).toBeVisible();
-
-    await page.getByRole("button", { name: "Waves 1–5 Queue" }).click();
-    await page.getByRole("button", { name: "Feature Flags" }).click();
-    await page.getByRole("button", { name: "Analytics & AI Costs" }).click();
-    await page.screenshot({ path: `${SCREENSHOT_DIR}/admin-desktop.png`, fullPage: false });
+    await page.goto("/admin", { waitUntil: "networkidle" });
+    await expect(page.getByRole("heading", { name: /Admin & Editor Access Required/i })).toBeVisible();
   });
 });

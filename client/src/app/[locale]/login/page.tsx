@@ -88,29 +88,6 @@ export default function LoginPage() {
             </div>
           </div>
 
-          <div className="flex flex-wrap justify-between gap-2 text-xs">
-            <button
-              type="button"
-              onClick={() => {
-                setEmail("traveler@bharatyatra.example");
-                setPassword("Traveler123!");
-              }}
-              className="font-semibold text-brand-teal hover:underline"
-            >
-              Fill demo traveler
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setEmail("admin@bharatyatra.example");
-                setPassword("Admin123!");
-              }}
-              className="font-semibold text-brand-saffron hover:underline"
-            >
-              Fill demo admin
-            </button>
-          </div>
-
           <Button type="submit" size="lg" disabled={loading} className="w-full">
             {loading ? "Signing in..." : "Login"}
           </Button>
