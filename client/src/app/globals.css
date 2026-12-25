@@ -1,5 +1,5 @@
 /* Editorial Dispatch — Contemporary Travel Magazine (0px corners, 4px ink top rules + 1px hairlines) */
-@import "../../../design-system/bharatyatra/tokens.css";
+@import "../../../design-system/goindia/tokens.css";
 
 @tailwind base;
 @tailwind components;
