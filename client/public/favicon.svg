@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="g" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5693C4" />
+      <stop offset="50%" stop-color="#376F9D" />
+      <stop offset="100%" stop-color="#224A6B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#EDF4FA" />
+  <path
+    d="M32 6 C40 13 55 18 55 31 V55 Q55 58 52 58 H12 Q9 58 9 55 V31 C9 18 24 13 32 6 Z"
+    fill="url(#g)"
+  />
+  <rect x="31.3" y="12.2" width="1.4" height="4" fill="#EDF4FA" />
+  <path
+    d="M32 15.8 C26 18.4 24.8 24.5 26.4 29 H37.6 C39.2 24.5 38 18.4 32 15.8 Z"
+    fill="#EDF4FA"
+  />
+  <path
+    d="M21.5 23.5 C19.4 24.8 19.2 27.4 19.8 29.2 H23.2 C23.8 27.4 23.6 24.8 21.5 23.5 Z"
+    fill="#EDF4FA"
+  />
+  <path
+    d="M42.5 23.5 C40.4 24.8 40.2 27.4 40.8 29.2 H44.2 C44.8 27.4 44.6 24.8 42.5 23.5 Z"
+    fill="#EDF4FA"
+  />
+  <rect x="18" y="30.5" width="28" height="25.5" fill="#EDF4FA" />
+  <rect x="12.8" y="30" width="2.6" height="26" rx="1" fill="#EDF4FA" />
+  <circle cx="14.1" cy="28.4" r="1.4" fill="#EDF4FA" />
+  <rect x="48.6" y="30" width="2.6" height="26" rx="1" fill="#EDF4FA" />
+  <circle cx="49.9" cy="28.4" r="1.4" fill="#EDF4FA" />
+  <path
+    d="M27.8 56 V43.2 C27.8 39.6 30 37.2 32 36 C34 37.2 36.2 39.6 36.2 43.2 V56 Z"
+    fill="url(#g)"
+  />
+  <path
+    d="M20.2 41.5 V36.2 C20.2 34.8 21.1 33.9 22.2 33.9 C23.3 33.9 24.2 34.8 24.2 36.2 V41.5 Z"
+    fill="url(#g)"
+  />
+  <path
+    d="M20.2 53.5 V46.5 C20.2 45.1 21.1 44.2 22.2 44.2 C23.3 44.2 24.2 45.1 24.2 46.5 V53.5 Z"
+    fill="url(#g)"
+  />
+  <path
+    d="M39.8 41.5 V36.2 C39.8 34.8 40.7 33.9 41.8 33.9 C42.9 33.9 43.8 34.8 43.8 36.2 V41.5 Z"
+    fill="url(#g)"
+  />
+  <path
+    d="M39.8 53.5 V46.5 C39.8 45.1 40.7 44.2 41.8 44.2 C42.9 44.2 43.8 45.1 43.8 46.5 V53.5 Z"
+    fill="url(#g)"
+  />
+</svg>

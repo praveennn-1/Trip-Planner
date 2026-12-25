@@ -1,0 +1,213 @@
+/* Editorial Dispatch — Contemporary Travel Magazine (0px corners, 4px ink top rules + 1px hairlines) */
+@import "../../../design-system/bharatyatra/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-source-serif), var(--font-tamil), var(--font-devanagari), Georgia, serif;
+  font-size: 16px;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+h1,
+h2,
+.font-display {
+  font-family: var(--font-bricolage), var(--font-tamil), var(--font-devanagari), system-ui,
+    sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  overflow-wrap: break-word;
+}
+
+h3,
+h4,
+button,
+label,
+nav,
+.font-heading,
+.font-sans {
+  font-family: var(--font-bricolage), var(--font-tamil), var(--font-devanagari), system-ui,
+    sans-serif;
+  overflow-wrap: break-word;
+}
+
+p,
+article,
+.font-serif {
+  font-family: var(--font-source-serif), var(--font-tamil), var(--font-devanagari), Georgia, serif;
+}
+
+code,
+pre,
+.tabular-nums,
+.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@layer utilities {
+  .wayfind-plate {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-rule);
+    border-top: 4px solid var(--color-border);
+    color: var(--color-foreground);
+  }
+
+  .wayfind-well {
+    background-color: var(--color-surface-muted);
+    border: 1px solid var(--color-rule);
+    color: var(--color-foreground);
+  }
+
+  .wayfind-ink-band {
+    background-color: var(--color-hero-bg);
+    border: 1px solid var(--color-hero-border);
+    border-top: 4px solid var(--color-border);
+    color: var(--color-hero-fg);
+  }
+
+  .dispatch-section-head {
+    border-top: 4px solid var(--color-foreground);
+    border-bottom: 1px solid var(--color-rule);
+    padding-top: 0.75rem;
+    padding-bottom: 0.65rem;
+  }
+
+  .wayfind-figure-amber {
+    color: var(--color-hero-accent);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .wayfind-row {
+    border-bottom: 1px solid var(--color-rule);
+  }
+}
+
+select,
+select option {
+  background-color: var(--color-surface);
+  color: var(--color-foreground);
+}
+
+.maplibregl-popup-content {
+  background-color: var(--color-surface) !important;
+  color: var(--color-foreground) !important;
+  border: 2px solid var(--color-border) !important;
+  border-radius: 0 !important;
+  box-shadow: var(--shadow-popup) !important;
+}
+
+.maplibregl-popup-tip {
+  border-top-color: var(--color-border) !important;
+  border-bottom-color: var(--color-border) !important;
+}
+
+.maplibregl-ctrl-group {
+  background-color: var(--color-surface) !important;
+  border: 2px solid var(--color-border) !important;
+  border-radius: 0 !important;
+}
+
+.maplibregl-ctrl-group button {
+  color: var(--color-foreground) !important;
+}
+
+.maplibregl-ctrl-attrib {
+  background-color: var(--color-surface) !important;
+  color: var(--color-muted-foreground) !important;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: var(--color-link) !important;
+}
+
+@keyframes goindia-shine {
+  0%,
+  15% {
+    transform: translate3d(-76px, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.72;
+  }
+  52% {
+    transform: translate3d(88px, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(88px, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+@keyframes goindia-text-shimmer {
+  0%,
+  20% {
+    background-position: 120% 50%;
+  }
+  65%,
+  100% {
+    background-position: -80% 50%;
+  }
+}
+
+.goindia-shine-sweep {
+  animation: goindia-shine 4.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  will-change: transform, opacity;
+}
+
+.goindia-india-gradient {
+  background-image: linear-gradient(
+    115deg,
+    #254f73 0%,
+    #376f9d 36%,
+    #77b6e8 50%,
+    #376f9d 64%,
+    #254f73 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goindia-text-shimmer 4.2s ease-in-out infinite;
+}
+
+.dark .goindia-india-gradient {
+  background-image: linear-gradient(
+    115deg,
+    #5f9ed0 0%,
+    #7cb8e8 36%,
+    #d2ebff 50%,
+    #7cb8e8 64%,
+    #5f9ed0 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

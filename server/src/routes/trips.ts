@@ -250,7 +250,7 @@ tripsRouter.get("/:id/export/pdf", optionalAuth, async (req, res, next) => {
     assertTripAccess(trip, req, { allowPublicShare: true });
     const pdfBuffer = await generateTripPdfBuffer(trip);
     res.setHeader("Content-Type", "application/pdf");
-    res.setHeader("Content-Disposition", `attachment; filename="bharatyatra-${trip._id}.pdf"`);
+    res.setHeader("Content-Disposition", `attachment; filename="goindia-ai-${trip._id}.pdf"`);
     res.send(pdfBuffer);
   } catch (err) {
     next(err);
@@ -265,7 +265,7 @@ tripsRouter.get("/:id/export/ics", optionalAuth, async (req, res, next) => {
     assertTripAccess(trip, req, { allowPublicShare: true });
     const ics = generateTripIcs(trip);
     res.setHeader("Content-Type", "text/calendar; charset=utf-8");
-    res.setHeader("Content-Disposition", `attachment; filename="bharatyatra-${trip._id}.ics"`);
+    res.setHeader("Content-Disposition", `attachment; filename="goindia-ai-${trip._id}.ics"`);
     res.send(ics);
   } catch (err) {
     next(err);

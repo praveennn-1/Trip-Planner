@@ -108,7 +108,70 @@ placesRouter.get("/:slug", async (req, res, next) => {
   try {
     const place = await PlaceModel.findOne({ slug: req.params.slug.toLowerCase() }).lean();
     if (!place) throw new AppError(404, "PLACE_NOT_FOUND", "Place not found");
-    res.json({ place });
+
+    const primaryUrl = place.photos?.[0]?.url ?? "";
+    const stateCandidates = await PlaceModel.find({
+      slug: { $ne: place.slug },
+      stateCode: place.stateCode,
+      "photos.0.url": { $exists: true, $ne: "" },
+    })
+      .select("slug name districtSlug stateCode type photos keyNotes.description.value verificationTier")
+      .sort({ verificationTier: 1, "name.en": 1 })
+      .limit(36)
+      .lean();
+
+    stateCandidates.sort((a, b) => {
+      const score = (item: typeof a) =>
+        (item.districtSlug === place.districtSlug ? 4 : 0) +
+        (item.type === place.type ? 2 : 0) +
+        (item.verificationTier === "tier1_hero" ? 1 : 0);
+      return score(b) - score(a);
+    });
+
+    const fallbackCandidates =
+      stateCandidates.length < 6
+        ? await PlaceModel.find({
+            slug: { $ne: place.slug },
+            stateCode: { $ne: place.stateCode },
+            verificationTier: "tier1_hero",
+            "photos.0.url": { $exists: true, $ne: "" },
+          })
+            .select(
+              "slug name districtSlug stateCode type photos keyNotes.description.value verificationTier",
+            )
+            .sort({ "name.en": 1 })
+            .limit(18)
+            .lean()
+        : [];
+
+    const seenUrls = new Set<string>(primaryUrl ? [primaryUrl] : []);
+    const relatedVisuals: Array<{
+      slug: string;
+      name: { en: string; ta?: string; hi?: string };
+      districtSlug: string;
+      stateCode: string;
+      type: string;
+      description: string | null;
+      photo: (typeof place.photos)[number];
+    }> = [];
+
+    for (const candidate of [...stateCandidates, ...fallbackCandidates]) {
+      const photo = candidate.photos?.[0];
+      if (!photo?.url || seenUrls.has(photo.url)) continue;
+      seenUrls.add(photo.url);
+      relatedVisuals.push({
+        slug: candidate.slug,
+        name: candidate.name,
+        districtSlug: candidate.districtSlug,
+        stateCode: candidate.stateCode,
+        type: candidate.type,
+        description: candidate.keyNotes?.description?.value ?? null,
+        photo,
+      });
+      if (relatedVisuals.length >= 3) break;
+    }
+
+    res.json({ place, relatedVisuals });
   } catch (err) {
     next(err);
   }

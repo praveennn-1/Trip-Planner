@@ -1,0 +1,21 @@
+{
+  "name": "GoIndia | Plan India Smarter",
+  "short_name": "GoIndia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EDF4FA",
+  "theme_color": "#376F9D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "description": "Plan India Smarter with GoIndia: travel guides, maps, and INR budgets across India's 28 states and 8 union territories."
+}

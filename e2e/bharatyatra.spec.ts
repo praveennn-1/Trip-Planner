@@ -28,12 +28,7 @@ test.describe("BharatYatra End-to-End Verification", () => {
     await toggle.getByRole("button", { name: /Street/i }).click();
     await expect(map).toHaveAttribute("data-map-mode", "street");
 
-    // i18n switching en -> ta -> hi -> en (as-needed localePrefix maps English to "/")
-    await page.getByRole("button", { name: "Switch language to ta" }).click();
-    await expect(page).toHaveURL(/\/ta/);
-    await page.getByRole("button", { name: "Switch language to hi" }).click();
-    await expect(page).toHaveURL(/\/hi/);
-    await page.getByRole("button", { name: "Switch language to en" }).click();
+    // English-only site configuration
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
 
     // Dark mode toggle

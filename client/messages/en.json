@@ -1,0 +1,55 @@
+{
+  "brand": {
+    "name": "GoIndia",
+    "tagline": "Plan India Smarter — travel guides, maps, and INR budgets across India's 28 states and 8 union territories."
+  },
+  "nav": {
+    "explore": "States & UTs",
+    "trips": "Trips",
+    "fromMyCity": "From My City",
+    "festivals": "Festivals",
+    "planner": "Trip Planner",
+    "compare": "Compare",
+    "admin": "Admin",
+    "login": "Sign in",
+    "account": "Account"
+  },
+  "home": {
+    "heroEyebrow": "Across 28 states and 8 union territories",
+    "heroTitle": "Travel India without the guesswork",
+    "heroSubtitle": "Build day-by-day India itineraries with confirmed timings, real road routes, and transparent INR costs before you book.",
+    "planCta": "Build My India Trip",
+    "exploreCta": "Explore Destinations",
+    "scrollHint": "Scroll to glide across India's regions",
+    "searchPlaceholder": "Search places, districts, temples, forts, or parks",
+    "exploreStates": "All 28 states and 8 union territories",
+    "problemTitle": "Planning an India trip should never mean second-guessing every mile",
+    "problemBody": "Too many blogs omit temple closure days, quote old ticket fees, and suggest impossible drives between hills and highways.",
+    "guideTitle": "Built around real places and honest INR ranges",
+    "guideBody": "Every stop includes checked timings, nearest rail and airport distances, elevation, permit guidance, and seasonal INR travel budgets across India.",
+    "stepsTitle": "Three quiet steps to a ready route",
+    "step1Title": "Choose your state, days, and style",
+    "step1Body": "Set origin city, sleeper or 3AC rail, season, and accessibility priorities.",
+    "step2Title": "Adjust stops directly beside the map",
+    "step2Body": "Reorder days, preview budget edits clearly, and inspect distance between gates.",
+    "step3Title": "Leave with realistic INR totals",
+    "step3Body": "Compare stay, food, rail, and ticket estimates or export your calendar and PDF.",
+    "stakesLine": "Skip arriving at a closed monument gate. Travel with opening hours, nearby stations, and five-day weather in one view.",
+    "chapters": {
+      "himalayaTitle": "Northern Passes",
+      "himalayaNote": "High valleys, mountain roads, and seasonal permit checks before you climb.",
+      "heritageTitle": "Sandstone & Forts",
+      "heritageNote": "Monument gates, ASI ticket bands, and daylight timing across western circuits.",
+      "southTitle": "Stone Gopurams",
+      "southNote": "Temple towns, rail hubs, and morning dress or entry guidance across the south.",
+      "coastTitle": "Lagoons & Coasts",
+      "coastNote": "Monsoon alerts, coastal transfers, and five-day rain forecasts down to the shore."
+    }
+  },
+  "tiers": {
+    "tier1_hero": "Verified guide",
+    "tier2_standard": "Checked entry",
+    "tier3_long_tail": "Needs local check",
+    "unverified": "Unverified"
+  }
+}
