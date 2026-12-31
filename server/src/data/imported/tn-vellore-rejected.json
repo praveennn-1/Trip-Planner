@@ -1,0 +1,407 @@
+[
+  {
+    "osmId": "node/4407650190",
+    "name": null,
+    "coordinates": [
+      79.1887117,
+      12.6808367
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/4430684890",
+    "name": null,
+    "coordinates": [
+      79.2468117,
+      12.7037383
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5124896637",
+    "name": "Pasal Kuppe",
+    "coordinates": [
+      78.8014125,
+      12.7758942
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5124896638",
+    "name": "Parthi Kondai",
+    "coordinates": [
+      78.7705134,
+      12.7947273
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5124896639",
+    "name": "Thanival Kuppe",
+    "coordinates": [
+      78.8045856,
+      12.8266722
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145907141",
+    "name": "Iswaran Kovil",
+    "coordinates": [
+      79.142214,
+      12.7372296
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145980902",
+    "name": "Kota Malai",
+    "coordinates": [
+      79.05442,
+      12.6621334
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145980909",
+    "name": "Durgam Malai",
+    "coordinates": [
+      79.0533471,
+      12.6579672
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145980912",
+    "name": "Pura Kallu",
+    "coordinates": [
+      79.0306234,
+      12.6663834
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145980915",
+    "name": "Attu Pārai",
+    "coordinates": [
+      79.0736675,
+      12.6791537
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145980917",
+    "name": "Kanlyan Kallu",
+    "coordinates": [
+      79.0767574,
+      12.7140071
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145980918",
+    "name": "Valal Pārai",
+    "coordinates": [
+      79.0554714,
+      12.7065554
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145981431",
+    "name": "Perunkadu Malai",
+    "coordinates": [
+      79.039421,
+      12.6818333
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145981432",
+    "name": "Sengana Kallu",
+    "coordinates": [
+      79.0455901,
+      12.6977009
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145981434",
+    "name": "Tenkal Malai",
+    "coordinates": [
+      79.0619731,
+      12.6985592
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145981435",
+    "name": "Idiviludhan Malai",
+    "coordinates": [
+      79.0761995,
+      12.7255401
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145981436",
+    "name": "Danou Malai",
+    "coordinates": [
+      79.1157675,
+      12.7312541
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5145981437",
+    "name": "Manmot Malai",
+    "coordinates": [
+      79.1020345,
+      12.7200353
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5146093050",
+    "name": "Amman Kovil",
+    "coordinates": [
+      79.1138899,
+      12.6605528
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5146093051",
+    "name": "Perumāl Kovil",
+    "coordinates": [
+      79.1037431,
+      12.657347
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5146093053",
+    "name": "Periya Malai",
+    "coordinates": [
+      78.8780808,
+      12.6591605
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5146093054",
+    "name": "Musakiri Malai",
+    "coordinates": [
+      78.9117908,
+      12.6588466
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5146093058",
+    "name": "Nacha Kallu",
+    "coordinates": [
+      78.960843,
+      12.665211
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5148043557",
+    "name": "Vira Kovil",
+    "coordinates": [
+      79.1540265,
+      12.7307309
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5148043564",
+    "name": "Dharmārājā Kovil",
+    "coordinates": [
+      79.1326439,
+      12.720433
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5159808089",
+    "name": "Gāll Malai",
+    "coordinates": [
+      78.7977813,
+      12.7391202
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5159808090",
+    "name": "Kuska Malai",
+    "coordinates": [
+      78.8035777,
+      12.7512585
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5159808091",
+    "name": "Durgatta Malai",
+    "coordinates": [
+      78.7338637,
+      12.6665509
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5159808092",
+    "name": "Kadamba Malai",
+    "coordinates": [
+      78.7601279,
+      12.6787769
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5163095876",
+    "name": "Kadamai Kallu",
+    "coordinates": [
+      78.8411994,
+      12.8415603
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5163096257",
+    "name": "Domban Kallu",
+    "coordinates": [
+      78.7370946,
+      12.6992828
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5163096258",
+    "name": "Irulan kallu",
+    "coordinates": [
+      78.7394209,
+      12.6769798
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5163096259",
+    "name": "Nadupattan Kallu",
+    "coordinates": [
+      78.7344475,
+      12.6884836
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/5176879267",
+    "name": null,
+    "coordinates": [
+      78.7288964,
+      12.7744188
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/7723614620",
+    "name": "Mohideen pura Masjid",
+    "coordinates": [
+      78.716911,
+      12.7846033
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/9457788879",
+    "name": "Sri Badhrakali Amma Temple",
+    "coordinates": [
+      79.1361819,
+      13.0803981
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/9539298299",
+    "name": null,
+    "coordinates": [
+      78.5998939,
+      12.7452251
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/10268821469",
+    "name": "Sri Muthumariamman Temple",
+    "coordinates": [
+      79.2088092,
+      13.0318388
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/10268821543",
+    "name": "St. Peters Church",
+    "coordinates": [
+      79.1949444,
+      13.0407886
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/10268821544",
+    "name": null,
+    "coordinates": [
+      79.1919189,
+      13.0423475
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/10921968676",
+    "name": "Talakkal malai",
+    "coordinates": [
+      78.7509495,
+      12.7267654
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/10922002872",
+    "name": "Munukal malai",
+    "coordinates": [
+      78.7654953,
+      12.7106317
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/11471955973",
+    "name": "Arulmigu Vallimalai Murugan Temple",
+    "coordinates": [
+      79.2630231,
+      13.0733055
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/12120352139",
+    "name": null,
+    "coordinates": [
+      79.2311474,
+      12.9337462
+    ],
+    "reason": "outside_vellore_polygon"
+  },
+  {
+    "osmId": "node/12120370478",
+    "name": "Chapel",
+    "coordinates": [
+      79.2376004,
+      12.9381002
+    ],
+    "reason": "outside_vellore_polygon"
+  }
+]

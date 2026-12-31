@@ -1,0 +1,11 @@
+[
+  {
+    "osmId": "node/14533843847",
+    "name": null,
+    "coordinates": [
+      72.641202,
+      10.5772916
+    ],
+    "reason": "outside_lakshadweep_polygon"
+  }
+]

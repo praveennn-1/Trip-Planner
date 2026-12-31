@@ -1,0 +1,551 @@
+[
+  {
+    "osmId": "node/1616159458",
+    "name": "Vaideeswaran Kovil",
+    "coordinates": [
+      79.7124686,
+      11.1970135
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/2150471094",
+    "name": "Mulanathaswami Temple, Bahour",
+    "coordinates": [
+      79.7425499,
+      11.8070146
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3741142849",
+    "name": "Muthalamman Koil",
+    "coordinates": [
+      79.7099427,
+      11.9007318
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3741142850",
+    "name": "Perumal Koil",
+    "coordinates": [
+      79.7099328,
+      11.9005667
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3741455835",
+    "name": "Marriamman Koil",
+    "coordinates": [
+      79.7074921,
+      11.9017784
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3759849399",
+    "name": "Thiru Van Purushottaman",
+    "coordinates": [
+      79.776907,
+      11.1786931
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3759860951",
+    "name": "Temple",
+    "coordinates": [
+      79.7788802,
+      11.178228
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3759860952",
+    "name": "Thiru Senpon Sei",
+    "coordinates": [
+      79.7795287,
+      11.1784287
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3759880292",
+    "name": "Thiru Mani Koodam",
+    "coordinates": [
+      79.7882418,
+      11.179798
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3760034617",
+    "name": "Brahmapureeshwarar Temple",
+    "coordinates": [
+      79.739157,
+      11.2380022
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3760034618",
+    "name": "Thadalaan Koil",
+    "coordinates": [
+      79.7315113,
+      11.2408049
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3760063346",
+    "name": "Thiruvaali",
+    "coordinates": [
+      79.7744564,
+      11.203015
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3760088996",
+    "name": "Thiru Thevanaar Thogai",
+    "coordinates": [
+      79.7755596,
+      11.1968458
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3760176134",
+    "name": "Annan Perumal",
+    "coordinates": [
+      79.7648374,
+      11.1901324
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/3824121263",
+    "name": "Thiru Nandipura Vinnnagaram",
+    "coordinates": [
+      79.7782659,
+      11.1803012
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/4255649689",
+    "name": "Veppur Temple",
+    "coordinates": [
+      79.0639642,
+      11.3266556
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/4592097578",
+    "name": "Hanuman temple",
+    "coordinates": [
+      79.2992613,
+      11.6913078
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/4592111233",
+    "name": "Angalamman Temple",
+    "coordinates": [
+      79.2932977,
+      11.692866
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/4681231490",
+    "name": null,
+    "coordinates": [
+      79.7134933,
+      11.3219012
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/4707069998",
+    "name": null,
+    "coordinates": [
+      79.7758528,
+      11.718009
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5104952146",
+    "name": "Folk Goddess",
+    "coordinates": [
+      79.7598566,
+      11.7922576
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5105258829",
+    "name": "Koil",
+    "coordinates": [
+      79.7513461,
+      11.7930757
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5105263264",
+    "name": "Ayinar Temple in middle farms",
+    "coordinates": [
+      79.7591629,
+      11.7847548
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5226958264",
+    "name": null,
+    "coordinates": [
+      79.286778,
+      11.6917393
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5227114468",
+    "name": "Fish Market",
+    "coordinates": [
+      79.2923319,
+      11.6913657
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5228585974",
+    "name": "kaileshanathar Temple",
+    "coordinates": [
+      79.2913366,
+      11.6928978
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5228596059",
+    "name": "Eshwaran Temple",
+    "coordinates": [
+      79.2910509,
+      11.6932656
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5235107207",
+    "name": "Angalamman Temple",
+    "coordinates": [
+      79.2923027,
+      11.6931392
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/5658256008",
+    "name": null,
+    "coordinates": [
+      79.7137137,
+      11.3161165
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/6295659886",
+    "name": "Chunnambar Boat boarding",
+    "coordinates": [
+      79.79983,
+      11.8854305
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/6516698123",
+    "name": "St. Xavier Church",
+    "coordinates": [
+      79.774487,
+      11.7192455
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/7339779894",
+    "name": "place of workship",
+    "coordinates": [
+      79.0849211,
+      11.3263382
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/7339877720",
+    "name": ".park",
+    "coordinates": [
+      79.1223309,
+      11.3415706
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/8312253265",
+    "name": "Shivan Kovil",
+    "coordinates": [
+      79.6331253,
+      11.8661677
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/8312253287",
+    "name": null,
+    "coordinates": [
+      79.6323985,
+      11.8699279
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/9671389992",
+    "name": "Kalladikuttai Mariamman Koil",
+    "coordinates": [
+      79.5009577,
+      11.2428625
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/9671446569",
+    "name": "Kalladikuttai Muneeshwaran Temple",
+    "coordinates": [
+      79.49982,
+      11.2440626
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/9813590320",
+    "name": null,
+    "coordinates": [
+      79.4463572,
+      11.7754293
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/9813590418",
+    "name": null,
+    "coordinates": [
+      79.3591787,
+      11.8379211
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/9813590820",
+    "name": null,
+    "coordinates": [
+      79.4054582,
+      11.7949873
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/9813590917",
+    "name": null,
+    "coordinates": [
+      79.3863897,
+      11.8217324
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/10197726129",
+    "name": null,
+    "coordinates": [
+      79.1893583,
+      11.7446034
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/10703105219",
+    "name": null,
+    "coordinates": [
+      79.7954527,
+      11.8720321
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/10946074800",
+    "name": "Church",
+    "coordinates": [
+      79.7355023,
+      11.2359078
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/11164804026",
+    "name": null,
+    "coordinates": [
+      79.5488917,
+      11.9041921
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/11164804028",
+    "name": null,
+    "coordinates": [
+      79.5495588,
+      11.8854626
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/11174451813",
+    "name": null,
+    "coordinates": [
+      79.7152626,
+      11.3268007
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/11174451816",
+    "name": null,
+    "coordinates": [
+      79.7188673,
+      11.2755029
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/11782310529",
+    "name": null,
+    "coordinates": [
+      79.4763068,
+      11.2367469
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/11799305071",
+    "name": null,
+    "coordinates": [
+      79.7743009,
+      11.7988193
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12077064234",
+    "name": "Gangaiyamman Temple",
+    "coordinates": [
+      79.4466515,
+      11.900867
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12078410430",
+    "name": null,
+    "coordinates": [
+      78.9727941,
+      11.3812438
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12078410432",
+    "name": null,
+    "coordinates": [
+      78.95854,
+      11.3613599
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12078460065",
+    "name": null,
+    "coordinates": [
+      78.9341199,
+      11.3278342
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12078839286",
+    "name": null,
+    "coordinates": [
+      79.7832658,
+      11.8311411
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12090210913",
+    "name": "sri mariyamman kovil",
+    "coordinates": [
+      79.485414,
+      11.8737253
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12090548565",
+    "name": "perumal kovil street",
+    "coordinates": [
+      79.4853541,
+      11.873308
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12090552567",
+    "name": "Pillayar kovil",
+    "coordinates": [
+      79.4853956,
+      11.8729607
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12090566976",
+    "name": "kalli amman kovil",
+    "coordinates": [
+      79.4861325,
+      11.8686251
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12187054164",
+    "name": null,
+    "coordinates": [
+      79.802652,
+      11.8964593
+    ],
+    "reason": "outside_cuddalore_polygon"
+  },
+  {
+    "osmId": "node/12187070406",
+    "name": null,
+    "coordinates": [
+      79.7819472,
+      11.8198317
+    ],
+    "reason": "outside_cuddalore_polygon"
+  }
+]

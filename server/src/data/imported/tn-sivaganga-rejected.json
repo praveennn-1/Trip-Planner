@@ -1,0 +1,452 @@
+[
+  {
+    "osmId": "node/522685811",
+    "name": "Muthumariamman Kovil",
+    "coordinates": [
+      78.8095469,
+      10.2496636
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/525483480",
+    "name": "Elanjavur Muthumariamman Temple",
+    "coordinates": [
+      78.7654831,
+      10.248752
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/2859571325",
+    "name": "Government Museum",
+    "coordinates": [
+      78.7998193,
+      10.3889261
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4438997132",
+    "name": "Sri Sai Baba",
+    "coordinates": [
+      78.1889628,
+      9.9668639
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4439102110",
+    "name": "Asthagrisvara temple",
+    "coordinates": [
+      78.2518272,
+      9.9031979
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4439102111",
+    "name": "Jain sculptures & Jain Monks rock shelter",
+    "coordinates": [
+      78.186756,
+      9.9633692
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4439102112",
+    "name": "Laden Temple",
+    "coordinates": [
+      78.1888581,
+      9.9659432
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4439102113",
+    "name": "Ponoor Kavalan Swamy temple",
+    "coordinates": [
+      78.2530684,
+      9.9019729
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4439102114",
+    "name": "Subramaniam temple",
+    "coordinates": [
+      78.2535974,
+      9.9030661
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4439102115",
+    "name": "Udayagirisvarar Temple",
+    "coordinates": [
+      78.2541325,
+      9.9038237
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4881692109",
+    "name": null,
+    "coordinates": [
+      78.1595263,
+      9.9278232
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4881692110",
+    "name": null,
+    "coordinates": [
+      78.1612248,
+      9.9284519
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4881692111",
+    "name": "Jain Temple",
+    "coordinates": [
+      78.1619714,
+      9.9279692
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4881692112",
+    "name": null,
+    "coordinates": [
+      78.1616771,
+      9.9275165
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/4881692114",
+    "name": null,
+    "coordinates": [
+      78.1576141,
+      9.9230401
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/5195230424",
+    "name": null,
+    "coordinates": [
+      78.1593812,
+      9.9640455
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/5395577824",
+    "name": null,
+    "coordinates": [
+      78.6505383,
+      10.2559511
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/5579210006",
+    "name": null,
+    "coordinates": [
+      78.7945065,
+      10.2646118
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/5595069657",
+    "name": "Puram",
+    "coordinates": [
+      78.8743686,
+      10.273117
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/5650180566",
+    "name": "Sevalimalai",
+    "coordinates": [
+      78.613379,
+      10.2780787
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/5806643254",
+    "name": "C.V.R.M. House",
+    "coordinates": [
+      78.7779049,
+      10.1767916
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/6227534406",
+    "name": null,
+    "coordinates": [
+      78.8986582,
+      10.2016191
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/6231660310",
+    "name": "Water Body",
+    "coordinates": [
+      78.8715396,
+      10.2858253
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/6779794606",
+    "name": null,
+    "coordinates": [
+      78.8133216,
+      9.6343987
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/6908004985",
+    "name": null,
+    "coordinates": [
+      78.159029,
+      10.0992996
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/6919771185",
+    "name": null,
+    "coordinates": [
+      78.160605,
+      10.0942011
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/6985902216",
+    "name": null,
+    "coordinates": [
+      78.7753214,
+      9.7313501
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/9300072320",
+    "name": "Karunai Sabai",
+    "coordinates": [
+      78.1734234,
+      9.9565981
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/9688980117",
+    "name": null,
+    "coordinates": [
+      78.1876419,
+      9.9573268
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/11243225621",
+    "name": "Arasumugam Temple Alappiranthan",
+    "coordinates": [
+      78.9526843,
+      10.1839468
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/11758840969",
+    "name": null,
+    "coordinates": [
+      78.7726202,
+      10.3352448
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078306332",
+    "name": "Palkulam Shri Selvamuthu Mariyamma Kovil",
+    "coordinates": [
+      78.8945651,
+      9.5681873
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078377434",
+    "name": "Sri Sakthi Mariyamman Temple",
+    "coordinates": [
+      78.9158895,
+      9.6008963
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078382163",
+    "name": "Sri Kaaliamman Temple",
+    "coordinates": [
+      78.9163038,
+      9.5897194
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078395293",
+    "name": "St. Michael's Church",
+    "coordinates": [
+      78.944461,
+      9.6541432
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078409071",
+    "name": "Madha Kebi Puthu Oranankudi",
+    "coordinates": [
+      78.9184375,
+      9.6238049
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078409417",
+    "name": "Karudaiya Ayyanar Kovil Kadalur",
+    "coordinates": [
+      78.9360364,
+      9.6291861
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078449991",
+    "name": "St. Sebastian's Church, Sambai",
+    "coordinates": [
+      78.9806826,
+      9.6992465
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12078460066",
+    "name": "ஜெகமாரியம்மன் ஆலயம்",
+    "coordinates": [
+      78.9415542,
+      9.693171
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12400402157",
+    "name": "Meenakishipuram Mangulam inscription",
+    "coordinates": [
+      78.2536716,
+      10.0190397
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12400413529",
+    "name": "Mangulam Tamil inscription",
+    "coordinates": [
+      78.2633287,
+      10.0275525
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12400416120",
+    "name": "Thamizhi inscription",
+    "coordinates": [
+      78.255592,
+      10.021063
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12400416121",
+    "name": "Tamil Brahmi inscriptions",
+    "coordinates": [
+      78.2620508,
+      10.0267259
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12400421032",
+    "name": "Kalugumalai (Ovamalai)",
+    "coordinates": [
+      78.2583678,
+      10.0223446
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12496025402",
+    "name": "Arulmigu Sri Pandi Muneeswaran Temple",
+    "coordinates": [
+      78.1686229,
+      9.9343619
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/12843471253",
+    "name": "Parvatamalai temple",
+    "coordinates": [
+      78.2335837,
+      10.0985657
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/13375422801",
+    "name": "முனியப்பசாமி கோவில்",
+    "coordinates": [
+      78.1918373,
+      9.9843997
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/14040911382",
+    "name": null,
+    "coordinates": [
+      78.9581669,
+      10.1786582
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/14040911383",
+    "name": null,
+    "coordinates": [
+      78.9649041,
+      10.1811962
+    ],
+    "reason": "outside_sivaganga_polygon"
+  },
+  {
+    "osmId": "node/14040911384",
+    "name": null,
+    "coordinates": [
+      78.9730509,
+      10.1695836
+    ],
+    "reason": "outside_sivaganga_polygon"
+  }
+]

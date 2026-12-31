@@ -1,0 +1,5451 @@
+[
+  {
+    "slug": "mosque-tiruvallur-tn",
+    "name": {
+      "en": "Mosque",
+      "local": "Mosque"
+    },
+    "names": {
+      "en": "Mosque"
+    },
+    "searchText": "Mosque Mosque Mosque mosque Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0989659,
+      13.0500445
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/384727116"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/384727116",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "tiruvallur-tn",
+    "name": {
+      "en": "ஶ்ரீ சுயம்பு தீ பாஞ்ச அம்மன் ஆலயம்",
+      "local": "ஶ்ரீ சுயம்பு தீ பாஞ்ச அம்மன் ஆலயம்"
+    },
+    "names": {
+      "en": "ஶ்ரீ சுயம்பு தீ பாஞ்ச அம்மன் ஆலயம்"
+    },
+    "searchText": "ஶ்ரீ சுயம்பு தீ பாஞ்ச அம்மன் ஆலயம் ஶ்ரீ சுயம்பு தீ பாஞ்ச அம்மன் ஆலயம் ஶ்ரீ சுயம்பு தீ பாஞ்ச அம்மன் ஆலயம் Local Goddess / Amman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.1912853,
+      13.0743858
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/687176066"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/687176066",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "murugan-temple-tiruvallur-tn",
+    "name": {
+      "en": "Murugan temple",
+      "local": "Murugan temple"
+    },
+    "names": {
+      "en": "Murugan temple"
+    },
+    "searchText": "Murugan temple Murugan temple Murugan temple Murugan hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      80.1492967,
+      13.1283677
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/953110025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/953110025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "karumariamman-temple-tiruvallur-tn",
+    "name": {
+      "en": "Karumariamman Temple",
+      "local": "Karumariamman Temple"
+    },
+    "names": {
+      "en": "Karumariamman Temple"
+    },
+    "searchText": "Karumariamman Temple Karumariamman Temple Karumariamman Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0916293,
+      13.1124786
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1185698199"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1185698199",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-tiruvallur-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed shrine near Tiruvallur",
+      "local": "Unnamed shrine near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed shrine near Tiruvallur"
+    },
+    "searchText": "Unnamed shrine near Tiruvallur Unnamed shrine near Tiruvallur shrine Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1056843,
+      13.1361146
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1896345706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1896345706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "pancha-muga-anjaneya-temple-tiruvallur-tn",
+    "name": {
+      "en": "Pancha Muga Anjaneya Temple",
+      "local": "Pancha Muga Anjaneya Temple"
+    },
+    "names": {
+      "en": "Pancha Muga Anjaneya Temple"
+    },
+    "searchText": "Pancha Muga Anjaneya Temple Pancha Muga Anjaneya Temple Pancha Muga Anjaneya Temple Hanuman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.9223157,
+      13.1215937
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2357345553"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2357345553",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "karpaga-vinayagar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Karpaga Vinayagar Temple",
+      "local": "Karpaga Vinayagar Temple"
+    },
+    "names": {
+      "en": "Karpaga Vinayagar Temple"
+    },
+    "searchText": "Karpaga Vinayagar Temple Karpaga Vinayagar Temple Karpaga Vinayagar Temple Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.9208613,
+      13.1189456
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2357354919"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2357354919",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "mosque-tiruvallur-tn-node-2607462944",
+    "name": {
+      "en": "Mosque",
+      "local": "Mosque"
+    },
+    "names": {
+      "en": "Mosque"
+    },
+    "searchText": "Mosque Mosque Mosque mosque Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2606973,
+      13.2821734
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2607462944"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2607462944",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.773Z"
+  },
+  {
+    "slug": "karumari-amman-koil-tiruvallur-tn",
+    "name": {
+      "en": "Karumari Amman Koil",
+      "local": "Karumari Amman Koil"
+    },
+    "names": {
+      "en": "Karumari Amman Koil"
+    },
+    "searchText": "Karumari Amman Koil Karumari Amman Koil Karumari Amman Koil Chennai Local Goddess / Amman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:chennai",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Chennai",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.0935586,
+      13.1133897
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4135636773"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4135636773",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "full-gospel-telugu-baptist-church-tiruvallur-tn",
+    "name": {
+      "en": "Full Gospel Telugu Baptist Church",
+      "local": "Full Gospel Telugu Baptist Church"
+    },
+    "names": {
+      "en": "Full Gospel Telugu Baptist Church"
+    },
+    "searchText": "Full Gospel Telugu Baptist Church Full Gospel Telugu Baptist Church Full Gospel Telugu Baptist Church Chennai church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:chennai",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Chennai",
+    "deity": null,
+    "coordinates": [
+      80.1176193,
+      13.1197508
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4256273251"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4256273251",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "my-room-tiruvallur-tn",
+    "name": {
+      "en": "MY ROOM",
+      "local": "MY ROOM"
+    },
+    "names": {
+      "en": "MY ROOM"
+    },
+    "searchText": "MY ROOM MY ROOM MY ROOM viewpoint Tiruvallur TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1617538,
+      13.0754203
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4333728290"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4333728290",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "nirutha-lingam-astalingam-balleswarar-tiruvallur-tn",
+    "name": {
+      "en": "Nirutha Lingam - Astalingam (Balleswarar)",
+      "local": "Nirutha Lingam - Astalingam (Balleswarar)"
+    },
+    "names": {
+      "en": "Nirutha Lingam - Astalingam (Balleswarar)"
+    },
+    "searchText": "Nirutha Lingam - Astalingam (Balleswarar) Nirutha Lingam - Astalingam (Balleswarar) Nirutha Lingam - Astalingam (Balleswarar) Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.0896568,
+      13.0659156
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451573034"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451573034",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "varuna-lingam-astalingam-jalagandeswarar-tiruvallur-tn",
+    "name": {
+      "en": "Varuna Lingam - Astalingam (Jalagandeswarar)",
+      "local": "Varuna Lingam - Astalingam (Jalagandeswarar)"
+    },
+    "names": {
+      "en": "Varuna Lingam - Astalingam (Jalagandeswarar)"
+    },
+    "searchText": "Varuna Lingam - Astalingam (Jalagandeswarar) Varuna Lingam - Astalingam (Jalagandeswarar) Varuna Lingam - Astalingam (Jalagandeswarar) Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.0998614,
+      13.0761284
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451591721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451591721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "varu-lingam-astalingam-vayulingeswarar-tiruvallur-tn",
+    "name": {
+      "en": "Varu Lingam - Astalingam (Vayulingeswarar)",
+      "local": "Varu Lingam - Astalingam (Vayulingeswarar)"
+    },
+    "names": {
+      "en": "Varu Lingam - Astalingam (Vayulingeswarar)"
+    },
+    "searchText": "Varu Lingam - Astalingam (Vayulingeswarar) Varu Lingam - Astalingam (Vayulingeswarar) Varu Lingam - Astalingam (Vayulingeswarar) Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.1040183,
+      13.0936757
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451598467"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451598467",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "kubera-lingam-astalingam-keberalingeswarar-tiruvallur-tn",
+    "name": {
+      "en": "Kubera Lingam - Astalingam(Keberalingeswarar)",
+      "local": "Kubera Lingam - Astalingam(Keberalingeswarar)"
+    },
+    "names": {
+      "en": "Kubera Lingam - Astalingam(Keberalingeswarar)"
+    },
+    "searchText": "Kubera Lingam - Astalingam(Keberalingeswarar) Kubera Lingam - Astalingam(Keberalingeswarar) Kubera Lingam - Astalingam(Keberalingeswarar) Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.1163984,
+      13.0817957
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451608628"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451608628",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "esanya-lingam-astalingam-esanyalingeswarar-tiruvallur-tn",
+    "name": {
+      "en": "Esanya Lingam - Astalingam (Esanyalingeswarar)",
+      "local": "Esanya Lingam - Astalingam (Esanyalingeswarar)"
+    },
+    "names": {
+      "en": "Esanya Lingam - Astalingam (Esanyalingeswarar)"
+    },
+    "searchText": "Esanya Lingam - Astalingam (Esanyalingeswarar) Esanya Lingam - Astalingam (Esanyalingeswarar) Esanya Lingam - Astalingam (Esanyalingeswarar) Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.1252658,
+      13.0871828
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451610037"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451610037",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "yema-lingam-astalingam-tiruvallur-tn",
+    "name": {
+      "en": "Yema Lingam - Astalingam",
+      "local": "Yema Lingam - Astalingam"
+    },
+    "names": {
+      "en": "Yema Lingam - Astalingam"
+    },
+    "searchText": "Yema Lingam - Astalingam Yema Lingam - Astalingam Yema Lingam - Astalingam Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.1144732,
+      13.0551803
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451613721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451613721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "agni-lingam-astalingam-noombal-sivan-temple-tiruvallur-tn",
+    "name": {
+      "en": "Agni Lingam - Astalingam(Noombal Sivan Temple)",
+      "local": "Agni Lingam - Astalingam(Noombal Sivan Temple)"
+    },
+    "names": {
+      "en": "Agni Lingam - Astalingam(Noombal Sivan Temple)"
+    },
+    "searchText": "Agni Lingam - Astalingam(Noombal Sivan Temple) Agni Lingam - Astalingam(Noombal Sivan Temple) Agni Lingam - Astalingam(Noombal Sivan Temple) Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.1400532,
+      13.0553473
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451622524"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451622524",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "indra-lingam-astalingam-indrasenathipatheeswarar-tiruvallur-tn",
+    "name": {
+      "en": "Indra Lingam - Astalingam(Indrasenathipatheeswarar)",
+      "local": "Indra Lingam - Astalingam(Indrasenathipatheeswarar)"
+    },
+    "names": {
+      "en": "Indra Lingam - Astalingam(Indrasenathipatheeswarar)"
+    },
+    "searchText": "Indra Lingam - Astalingam(Indrasenathipatheeswarar) Indra Lingam - Astalingam(Indrasenathipatheeswarar) Indra Lingam - Astalingam(Indrasenathipatheeswarar) Shiva hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      80.1276511,
+      13.0679152
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451655915"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451655915",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "tazuvikuzandheeswarar-temple-thiruvalangadu-tiruvallur-tn",
+    "name": {
+      "en": "Tazuvikuzandheeswarar Temple-Thiruvalangadu",
+      "local": "Tazuvikuzandheeswarar Temple-Thiruvalangadu"
+    },
+    "names": {
+      "en": "Tazuvikuzandheeswarar Temple-Thiruvalangadu"
+    },
+    "searchText": "Tazuvikuzandheeswarar Temple-Thiruvalangadu Tazuvikuzandheeswarar Temple-Thiruvalangadu Tazuvikuzandheeswarar Temple-Thiruvalangadu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7846518,
+      13.1243392
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4524159393"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4524159393",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "vaitheeswarar-temple-poonamalle-sevai-stalam-tiruvallur-tn",
+    "name": {
+      "en": "Vaitheeswarar Temple Poonamalle - Sevai Stalam",
+      "local": "Vaitheeswarar Temple Poonamalle - Sevai Stalam"
+    },
+    "names": {
+      "en": "Vaitheeswarar Temple Poonamalle - Sevai Stalam"
+    },
+    "searchText": "Vaitheeswarar Temple Poonamalle - Sevai Stalam Vaitheeswarar Temple Poonamalle - Sevai Stalam Vaitheeswarar Temple Poonamalle - Sevai Stalam hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0981543,
+      13.0481915
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4524159591"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4524159591",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "vedhapureeswarar-temple-thiruverkadu-tiruvallur-tn",
+    "name": {
+      "en": "Vedhapureeswarar Temple - Thiruverkadu",
+      "local": "Vedhapureeswarar Temple - Thiruverkadu"
+    },
+    "names": {
+      "en": "Vedhapureeswarar Temple - Thiruverkadu"
+    },
+    "searchText": "Vedhapureeswarar Temple - Thiruverkadu Vedhapureeswarar Temple - Thiruverkadu Vedhapureeswarar Temple - Thiruverkadu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1147984,
+      13.0716113
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4524178791"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4524178791",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "jambukeswarar-temple-water-korattur-tiruvallur-tn",
+    "name": {
+      "en": "Jambukeswarar Temple - Water (Korattur )",
+      "local": "Jambukeswarar Temple - Water (Korattur )"
+    },
+    "names": {
+      "en": "Jambukeswarar Temple - Water (Korattur )"
+    },
+    "searchText": "Jambukeswarar Temple - Water (Korattur ) Jambukeswarar Temple - Water (Korattur ) Jambukeswarar Temple - Water (Korattur ) hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.182878,
+      13.103999
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4530032597"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4530032597",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "somanatheswar-temple-chandran-stalam-tiruvallur-tn",
+    "name": {
+      "en": "Somanatheswar Temple - chandran Stalam",
+      "local": "Somanatheswar Temple - chandran Stalam"
+    },
+    "names": {
+      "en": "Somanatheswar Temple - chandran Stalam"
+    },
+    "searchText": "Somanatheswar Temple - chandran Stalam Somanatheswar Temple - chandran Stalam Somanatheswar Temple - chandran Stalam hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2156088,
+      13.1246246
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4532181592"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4532181592",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-tiruvallur-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed mosque near Tiruvallur",
+      "local": "Unnamed mosque near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed mosque near Tiruvallur"
+    },
+    "searchText": "Unnamed mosque near Tiruvallur Unnamed mosque near Tiruvallur mosque Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0979937,
+      13.105703
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4549755544"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4549755544",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "pillayar-koil-tiruvallur-tn",
+    "name": {
+      "en": "Pillayar Koil",
+      "local": "Pillayar Koil"
+    },
+    "names": {
+      "en": "Pillayar Koil"
+    },
+    "searchText": "Pillayar Koil Pillayar Koil Pillayar Koil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.096826,
+      13.1091638
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4554263253"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4554263253",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "pillayar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Pillayar Temple",
+      "local": "Pillayar Temple"
+    },
+    "names": {
+      "en": "Pillayar Temple"
+    },
+    "searchText": "Pillayar Temple Pillayar Temple Pillayar Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.098363,
+      13.1098238
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4554263266"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4554263266",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "pillayar-temple-tiruvallur-tn-node-4554265018",
+    "name": {
+      "en": "pillayar temple",
+      "local": "pillayar temple"
+    },
+    "names": {
+      "en": "pillayar temple"
+    },
+    "searchText": "pillayar temple pillayar temple pillayar temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1003391,
+      13.1065738
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4554265018"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4554265018",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "vinayakar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Vinayakar Temple",
+      "local": "Vinayakar Temple"
+    },
+    "names": {
+      "en": "Vinayakar Temple"
+    },
+    "searchText": "Vinayakar Temple Vinayakar Temple Vinayakar Temple Thiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:thiruvallur",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Thiruvallur",
+    "deity": null,
+    "coordinates": [
+      80.2255098,
+      13.2778648
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4582290319"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4582290319",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "chennai-railway-museum-tiruvallur-tn",
+    "name": {
+      "en": "Chennai Railway Museum",
+      "ta": "சென்னை ரயில் அருங்காட்சியகம்",
+      "local": "Chennai Railway Museum"
+    },
+    "names": {
+      "ta": "சென்னை ரயில் அருங்காட்சியகம்",
+      "en": "Chennai Railway Museum"
+    },
+    "searchText": "Chennai Railway Museum சென்னை ரயில் அருங்காட்சியகம் Chennai Railway Museum சென்னை ரயில் அருங்காட்சியகம் Chennai Railway Museum museum Tiruvallur TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2087325,
+      13.1004324
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4691858189",
+      "wikidataId": "Q7309131"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4691858189",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "pushparatheeswarar-temple-surian-stalam-tiruvallur-tn",
+    "name": {
+      "en": "Pushparatheeswarar Temple - Surian Stalam",
+      "local": "Pushparatheeswarar Temple - Surian Stalam"
+    },
+    "names": {
+      "en": "Pushparatheeswarar Temple - Surian Stalam"
+    },
+    "searchText": "Pushparatheeswarar Temple - Surian Stalam Pushparatheeswarar Temple - Surian Stalam Pushparatheeswarar Temple - Surian Stalam hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2143729,
+      13.2613493
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4758897022"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4758897022",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "balasubramanian-temple-siruvapuri-tiruvallur-tn",
+    "name": {
+      "en": "Balasubramanian Temple - Siruvapuri",
+      "local": "Balasubramanian Temple - Siruvapuri"
+    },
+    "names": {
+      "en": "Balasubramanian Temple - Siruvapuri"
+    },
+    "searchText": "Balasubramanian Temple - Siruvapuri Balasubramanian Temple - Siruvapuri Balasubramanian Temple - Siruvapuri hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1169592,
+      13.3215294
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4880203721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4880203721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "ganesha-temple-tiruvallur-tn",
+    "name": {
+      "en": "Ganesha Temple ( முச்சந்தி விநாயகர் கோவில் )",
+      "local": "Ganesha Temple ( முச்சந்தி விநாயகர் கோவில் )"
+    },
+    "names": {
+      "en": "Ganesha Temple ( முச்சந்தி விநாயகர் கோவில் )"
+    },
+    "searchText": "Ganesha Temple ( முச்சந்தி விநாயகர் கோவில் ) Ganesha Temple ( முச்சந்தி விநாயகர் கோவில் ) Ganesha Temple ( முச்சந்தி விநாயகர் கோவில் ) Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.191621,
+      13.0915789
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4923857014"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4923857014",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "agatheeswarar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Agatheeswarar Temple",
+      "local": "Agatheeswarar Temple"
+    },
+    "names": {
+      "en": "Agatheeswarar Temple"
+    },
+    "searchText": "Agatheeswarar Temple Agatheeswarar Temple Agatheeswarar Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1179365,
+      13.3213995
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4970183822"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4970183822",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "varadharaja-perumal-temple-tiruvallur-tn",
+    "name": {
+      "en": "Varadharaja Perumal Temple",
+      "local": "Varadharaja Perumal Temple"
+    },
+    "names": {
+      "en": "Varadharaja Perumal Temple"
+    },
+    "searchText": "Varadharaja Perumal Temple Varadharaja Perumal Temple Varadharaja Perumal Temple Vishnu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      80.1169177,
+      13.3207748
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4970183823"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4970183823",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "amman-temple-tiruvallur-tn",
+    "name": {
+      "en": "Amman Temple",
+      "local": "Amman Temple"
+    },
+    "names": {
+      "en": "Amman Temple"
+    },
+    "searchText": "Amman Temple Amman Temple Amman Temple Local Goddess / Amman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.0609697,
+      13.1098329
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5225793643"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5225793643",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "perumal-koil-tiruvallur-tn",
+    "name": {
+      "en": "Perumal Koil",
+      "local": "Perumal Koil"
+    },
+    "names": {
+      "en": "Perumal Koil"
+    },
+    "searchText": "Perumal Koil Perumal Koil Perumal Koil Vishnu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      80.0605146,
+      13.1108395
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5225868742"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5225868742",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "amman-koil-tiruvallur-tn",
+    "name": {
+      "en": "Amman Koil",
+      "local": "Amman Koil"
+    },
+    "names": {
+      "en": "Amman Koil"
+    },
+    "searchText": "Amman Koil Amman Koil Amman Koil Local Goddess / Amman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.060205,
+      13.1126644
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5225870538"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5225870538",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sivan-koil-tiruvallur-tn",
+    "name": {
+      "en": "Sivan Koil",
+      "local": "Sivan Koil"
+    },
+    "names": {
+      "en": "Sivan Koil"
+    },
+    "searchText": "Sivan Koil Sivan Koil Sivan Koil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0624286,
+      13.113068
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5225871624"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5225871624",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "egathman-koil-tiruvallur-tn",
+    "name": {
+      "en": "egathman Koil",
+      "local": "egathman Koil"
+    },
+    "names": {
+      "en": "egathman Koil"
+    },
+    "searchText": "egathman Koil egathman Koil egathman Koil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0629752,
+      13.1138171
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5225873405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5225873405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "devi-karumariamman-kovil-tiruvallur-tn",
+    "name": {
+      "en": "Devi Karumariamman Kovil",
+      "local": "தேவி கருமாரியம்மன் கோவில்"
+    },
+    "names": {
+      "en": "Devi Karumariamman Kovil"
+    },
+    "searchText": "Devi Karumariamman Kovil தேவி கருமாரியம்மன் கோவில் Devi Karumariamman Kovil Thirumangalam, Chennai Local Goddess / Amman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:thirumangalam, chennai",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Thirumangalam, Chennai",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.1984073,
+      13.084021
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5227394520"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5227394520",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "pattabiram-mosque-tiruvallur-tn",
+    "name": {
+      "en": "Pattabiram Mosque",
+      "local": "Pattabiram Mosque"
+    },
+    "names": {
+      "en": "Pattabiram Mosque"
+    },
+    "searchText": "Pattabiram Mosque Pattabiram Mosque Pattabiram Mosque mosque Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0644339,
+      13.120541
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5227837224"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5227837224",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "the-pentacoastal-mission-tiruvallur-tn",
+    "name": {
+      "en": "The Pentacoastal Mission",
+      "local": "The Pentacoastal Mission"
+    },
+    "names": {
+      "en": "The Pentacoastal Mission"
+    },
+    "searchText": "The Pentacoastal Mission The Pentacoastal Mission The Pentacoastal Mission church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0626073,
+      13.1184545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5227851434"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5227851434",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "temple-tiruvallur-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple Thirumangalam, Chennai hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:thirumangalam, chennai",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Thirumangalam, Chennai",
+    "deity": null,
+    "coordinates": [
+      80.1960128,
+      13.0839814
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5229475001"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5229475001",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "jain-temple-tiruvallur-tn",
+    "name": {
+      "en": "Jain Temple",
+      "local": "Jain Temple"
+    },
+    "names": {
+      "en": "Jain Temple"
+    },
+    "searchText": "Jain Temple Jain Temple Jain Temple jain temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "jain_temple",
+      "jain",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "jain temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0800377,
+      13.1213367
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5229599131"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5229599131",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sri-satya-sai-seva-samithi-tiruvallur-tn",
+    "name": {
+      "en": "Sri Satya Sai Seva Samithi",
+      "local": "Sri Satya Sai Seva Samithi"
+    },
+    "names": {
+      "en": "Sri Satya Sai Seva Samithi"
+    },
+    "searchText": "Sri Satya Sai Seva Samithi Sri Satya Sai Seva Samithi Sri Satya Sai Seva Samithi shrine Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0687023,
+      13.1203143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5229677327"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5229677327",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "eci-church-tiruvallur-tn",
+    "name": {
+      "en": "ECI CHURCH",
+      "local": "ECI CHURCH"
+    },
+    "names": {
+      "en": "ECI CHURCH"
+    },
+    "searchText": "ECI CHURCH ECI CHURCH ECI CHURCH church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0679391,
+      13.1202458
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5229679321"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5229679321",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sri-nagavalliamman-temple-tiruvallur-tn",
+    "name": {
+      "en": "Sri Nagavalliamman Temple",
+      "local": "Sri Nagavalliamman Temple"
+    },
+    "names": {
+      "en": "Sri Nagavalliamman Temple"
+    },
+    "searchText": "Sri Nagavalliamman Temple Sri Nagavalliamman Temple Sri Nagavalliamman Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0657473,
+      13.120582
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5229683814"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5229683814",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "murugar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Murugar Temple",
+      "local": "Murugar Temple"
+    },
+    "names": {
+      "en": "Murugar Temple"
+    },
+    "searchText": "Murugar Temple Murugar Temple Murugar Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2404459,
+      13.3581261
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5229861283"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5229861283",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0600831,
+      13.1121629
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5230003106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5230003106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-5230003710",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0582076,
+      13.1031376
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5230003710"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5230003710",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sri-kamalvinayagar-aalayam-tiruvallur-tn",
+    "name": {
+      "en": "Sri Kamalvinayagar Aalayam",
+      "local": "Sri Kamalvinayagar Aalayam"
+    },
+    "names": {
+      "en": "Sri Kamalvinayagar Aalayam"
+    },
+    "searchText": "Sri Kamalvinayagar Aalayam Sri Kamalvinayagar Aalayam Sri Kamalvinayagar Aalayam hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2060102,
+      13.1076185
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5338512229"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5338512229",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "murugan-temple-tiruvallur-tn-node-5355929595",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      80.0983884,
+      13.1059371
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5355929595"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5355929595",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sri-angalaparameswari-aalayam-tiruvallur-tn",
+    "name": {
+      "en": "Sri Angalaparameswari Aalayam",
+      "local": "Sri Angalaparameswari Aalayam"
+    },
+    "names": {
+      "en": "Sri Angalaparameswari Aalayam"
+    },
+    "searchText": "Sri Angalaparameswari Aalayam Sri Angalaparameswari Aalayam Sri Angalaparameswari Aalayam hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1996913,
+      13.0851449
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5359072132"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5359072132",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "ambedkar-statue-tiruvallur-tn",
+    "name": {
+      "en": "Ambedkar Statue",
+      "local": "Ambedkar Statue"
+    },
+    "names": {
+      "en": "Ambedkar Statue"
+    },
+    "searchText": "Ambedkar Statue Ambedkar Statue Ambedkar Statue monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2079346,
+      13.1055919
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5625813433"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5625813433",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "arulmigu-vinaitheertha-vinayagar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Arulmigu Vinaitheertha Vinayagar Temple",
+      "local": "Arulmigu Vinaitheertha Vinayagar Temple"
+    },
+    "names": {
+      "en": "Arulmigu Vinaitheertha Vinayagar Temple"
+    },
+    "searchText": "Arulmigu Vinaitheertha Vinayagar Temple Arulmigu Vinaitheertha Vinayagar Temple Arulmigu Vinaitheertha Vinayagar Temple Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.1850278,
+      13.0877755
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5638772985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5638772985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "csi-holy-trinity-church-tiruvallur-tn",
+    "name": {
+      "en": "CSI Holy Trinity Church",
+      "local": "CSI Holy Trinity Church"
+    },
+    "names": {
+      "en": "CSI Holy Trinity Church"
+    },
+    "searchText": "CSI Holy Trinity Church CSI Holy Trinity Church CSI Holy Trinity Church Chennai church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:chennai",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Chennai",
+    "deity": null,
+    "coordinates": [
+      80.1285862,
+      13.1282888
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5701348252"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5701348252",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sri-shenbaga-vinayagar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Sri Shenbaga Vinayagar Temple",
+      "local": "Sri Shenbaga Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sri Shenbaga Vinayagar Temple"
+    },
+    "searchText": "Sri Shenbaga Vinayagar Temple Sri Shenbaga Vinayagar Temple Sri Shenbaga Vinayagar Temple Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.2084822,
+      13.1055508
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6036680399"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6036680399",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "holy-cross-sisters-convent-tiruvallur-tn",
+    "name": {
+      "en": "Holy Cross Sisters Convent",
+      "local": "Holy Cross Sisters Convent"
+    },
+    "names": {
+      "en": "Holy Cross Sisters Convent"
+    },
+    "searchText": "Holy Cross Sisters Convent Holy Cross Sisters Convent Holy Cross Sisters Convent church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1004159,
+      13.1022382
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6110456387"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6110456387",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "st-george-jacobite-syrian-orthodox-church-tiruvallur-tn",
+    "name": {
+      "en": "St.George Jacobite Syrian Orthodox Church",
+      "local": "St.George Jacobite Syrian Orthodox Church"
+    },
+    "names": {
+      "en": "St.George Jacobite Syrian Orthodox Church"
+    },
+    "searchText": "St.George Jacobite Syrian Orthodox Church St.George Jacobite Syrian Orthodox Church St.George Jacobite Syrian Orthodox Church church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0999586,
+      13.1031823
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6110492905"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6110492905",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sri-balamurugan-temple-tiruvallur-tn",
+    "name": {
+      "en": "Sri Balamurugan Temple",
+      "local": "Sri Balamurugan Temple"
+    },
+    "names": {
+      "en": "Sri Balamurugan Temple"
+    },
+    "searchText": "Sri Balamurugan Temple Sri Balamurugan Temple Sri Balamurugan Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.024427,
+      13.1248946
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6354578245"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6354578245",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "sri-lakshmi-vinayagar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Sri Lakshmi Vinayagar Temple",
+      "local": "Sri Lakshmi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sri Lakshmi Vinayagar Temple"
+    },
+    "searchText": "Sri Lakshmi Vinayagar Temple Sri Lakshmi Vinayagar Temple Sri Lakshmi Vinayagar Temple Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.0251738,
+      13.1246299
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6354578246"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6354578246",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "st-peters-syro-malabar-church-avadi-tiruvallur-tn",
+    "name": {
+      "en": "St. Peters Syro Malabar Church Avadi",
+      "local": "St. Peters Syro Malabar Church Avadi"
+    },
+    "names": {
+      "en": "St. Peters Syro Malabar Church Avadi"
+    },
+    "searchText": "St. Peters Syro Malabar Church Avadi St. Peters Syro Malabar Church Avadi St. Peters Syro Malabar Church Avadi church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0668252,
+      13.1496251
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "sunrise-sunset",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7017176678"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7017176678",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "unnamed-park-near-tiruvallur-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed park near Tiruvallur",
+      "local": "Unnamed park near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed park near Tiruvallur"
+    },
+    "searchText": "Unnamed park near Tiruvallur Unnamed park near Tiruvallur park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2588396,
+      13.1716669
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7130307898"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7130307898",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-7216601364",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "ta": "அருள்மிகு ஶ்ரீ பீலீக்கான் முனீஸ்வரர் அங்காள ஈஸ்வரி ஆலயம்",
+      "local": "அருள்மிகு ஶ்ரீ பீலீக்கான் முனீஸ்வரர் அங்காள ஈஸ்வரி ஆலயம்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ பீலீக்கான் முனீஸ்வரர் அங்காள ஈஸ்வரி ஆலயம்",
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur அருள்மிகு ஶ்ரீ பீலீக்கான் முனீஸ்வரர் அங்காள ஈஸ்வரி ஆலயம் அருள்மிகு ஶ்ரீ பீலீக்கான் முனீஸ்வரர் அங்காள ஈஸ்வரி ஆலயம் அருள்மிகு ஶ்ரீ பீலீக்கான் முனீஸ்வரர் அங்காள ஈஸ்வரி ஆலயம் Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.3152403,
+      13.1986833
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7216601364"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7216601364",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "vinayagar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ponneri Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "village:ponneri",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Ponneri",
+    "deity": "Ganesha",
+    "coordinates": [
+      80.1870038,
+      13.3384409
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7580525234"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7580525234",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "divine-mercy-church-tiruvallur-tn",
+    "name": {
+      "en": "Divine Mercy Church",
+      "local": "Divine Mercy Church"
+    },
+    "names": {
+      "en": "Divine Mercy Church"
+    },
+    "searchText": "Divine Mercy Church Divine Mercy Church Divine Mercy Church church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1521463,
+      13.1100235
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7845977931"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7845977931",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "padavattaman-kovil-tiruvallur-tn",
+    "name": {
+      "en": "Padavattaman Kovil",
+      "local": "Padavattaman Kovil"
+    },
+    "names": {
+      "en": "Padavattaman Kovil"
+    },
+    "searchText": "Padavattaman Kovil Padavattaman Kovil Padavattaman Kovil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1886142,
+      13.1004978
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8097674848"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8097674848",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "puthu-koil-tiruvallur-tn",
+    "name": {
+      "en": "Puthu Koil",
+      "local": "Puthu Koil"
+    },
+    "names": {
+      "en": "Puthu Koil"
+    },
+    "searchText": "Puthu Koil Puthu Koil Puthu Koil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1814464,
+      13.093331
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8983205801"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8983205801",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.774Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-8983205815",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1817301,
+      13.0895781
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8983205815"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8983205815",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-8983208928",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1787837,
+      13.0917334
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8983208928"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8983208928",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-9841615107",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2934818,
+      13.2585123
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9841615107"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9841615107",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-monument-near-tiruvallur-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed monument near Tiruvallur",
+      "local": "Unnamed monument near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed monument near Tiruvallur"
+    },
+    "searchText": "Unnamed monument near Tiruvallur Unnamed monument near Tiruvallur monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0045579,
+      13.1305555
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10235283023"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10235283023",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "vinayak-temple-tiruvallur-tn",
+    "name": {
+      "en": "Vinayak Temple",
+      "local": "Pillaiyar Kovil"
+    },
+    "names": {
+      "en": "Vinayak Temple"
+    },
+    "searchText": "Vinayak Temple Pillaiyar Kovil Vinayak Temple Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.2123729,
+      13.1182788
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10262126809"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10262126809",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "moogambigai-temple-tiruvallur-tn",
+    "name": {
+      "en": "Moogambigai Temple",
+      "local": "Moogambigai Amman Kovil"
+    },
+    "names": {
+      "en": "Moogambigai Temple"
+    },
+    "searchText": "Moogambigai Temple Moogambigai Amman Kovil Moogambigai Temple Local Goddess / Amman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.2110826,
+      13.1172532
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10262126909"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10262126909",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "meyyur-r-f-tiruvallur-tn",
+    "name": {
+      "en": "Meyyur R.F",
+      "local": "Meyyur R.F"
+    },
+    "names": {
+      "en": "Meyyur R.F"
+    },
+    "searchText": "Meyyur R.F Meyyur R.F Meyyur R.F nature reserve Tiruvallur TN",
+    "type": "wildlife",
+    "tags": [
+      "nature_reserve",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "nature reserve"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.9894685,
+      13.2551017
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10781388156"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10781388156",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-10792813776",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0074695,
+      13.1242698
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10792813776"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10792813776",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-tiruvallur-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed wayside shrine near Tiruvallur",
+      "local": "Unnamed wayside shrine near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Tiruvallur"
+    },
+    "searchText": "Unnamed wayside shrine near Tiruvallur Unnamed wayside shrine near Tiruvallur wayside shrine Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.74892,
+      13.112182
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10892539369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10892539369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-monument-near-tiruvallur-tiruvallur-tn-node-10892539371",
+    "name": {
+      "en": "Unnamed monument near Tiruvallur",
+      "local": "Unnamed monument near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed monument near Tiruvallur"
+    },
+    "searchText": "Unnamed monument near Tiruvallur Unnamed monument near Tiruvallur monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7495272,
+      13.1129905
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10892539371"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10892539371",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "muneeswarar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Muneeswarar Temple",
+      "local": "Muneeswarar Temple"
+    },
+    "names": {
+      "en": "Muneeswarar Temple"
+    },
+    "searchText": "Muneeswarar Temple Muneeswarar Temple Muneeswarar Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1534742,
+      13.2022111
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10970682057"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10970682057",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-11145703995",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2091264,
+      13.1653746
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11145703995"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11145703995",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-11162390409",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1770464,
+      13.0850658
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11162390409"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11162390409",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-church-near-tiruvallur-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed church near Tiruvallur",
+      "local": "Unnamed church near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed church near Tiruvallur"
+    },
+    "searchText": "Unnamed church near Tiruvallur Unnamed church near Tiruvallur church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1741807,
+      13.0840507
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11162390463"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11162390463",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "arulmigu-santana-srinivasa-perumal-temple-tiruvallur-tn",
+    "name": {
+      "en": "Arulmigu Santana Srinivasa Perumal Temple",
+      "ta": "அருள்மிகு சந்தான சீனிவாசப்பெருமாள் திருக்கோயில்",
+      "local": "Arulmigu Santana Srinivasa Perumal Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு சந்தான சீனிவாசப்பெருமாள் திருக்கோயில்",
+      "en": "Arulmigu Santana Srinivasa Perumal Temple"
+    },
+    "searchText": "Arulmigu Santana Srinivasa Perumal Temple அருள்மிகு சந்தான சீனிவாசப்பெருமாள் திருக்கோயில் Arulmigu Santana Srinivasa Perumal Temple அருள்மிகு சந்தான சீனிவாசப்பெருமாள் திருக்கோயில் Arulmigu Santana Srinivasa Perumal Temple Vishnu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      80.1718666,
+      13.0860491
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11162390465",
+      "wikidataId": "Q28172374"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11162390465",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-tiruvallur-tiruvallur-tn-node-11374800335",
+    "name": {
+      "en": "Unnamed wayside shrine near Tiruvallur",
+      "local": "Unnamed wayside shrine near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Tiruvallur"
+    },
+    "searchText": "Unnamed wayside shrine near Tiruvallur Unnamed wayside shrine near Tiruvallur wayside shrine Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8160445,
+      13.0614979
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11374800335"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11374800335",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "vinayagar-temple-tiruvallur-tn-node-11459150821",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.124603,
+      13.1271903
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11459150821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11459150821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-monument-near-tiruvallur-tiruvallur-tn-node-11477245163",
+    "name": {
+      "en": "Unnamed monument near Tiruvallur",
+      "local": "Unnamed monument near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed monument near Tiruvallur"
+    },
+    "searchText": "Unnamed monument near Tiruvallur Unnamed monument near Tiruvallur monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0684665,
+      13.0448153
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11477245163"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11477245163",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-monument-near-tiruvallur-tiruvallur-tn-node-11524374305",
+    "name": {
+      "en": "Unnamed monument near Tiruvallur",
+      "local": "Unnamed monument near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed monument near Tiruvallur"
+    },
+    "searchText": "Unnamed monument near Tiruvallur Unnamed monument near Tiruvallur monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.837886,
+      13.0361919
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11524374305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11524374305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "arulmigu-karikrishna-perumal-thirukkoyil-tiruvallur-tn",
+    "name": {
+      "en": "Arulmigu Karikrishna Perumal Thirukkoyil",
+      "ta": "அருள்மிகு கரிகிருஷ்ணப்பெருமாள் திருக்கோயில்",
+      "local": "Arulmigu Karikrishna Perumal Thirukkoyil"
+    },
+    "names": {
+      "ta": "அருள்மிகு கரிகிருஷ்ணப்பெருமாள் திருக்கோயில்",
+      "en": "Arulmigu Karikrishna Perumal Thirukkoyil"
+    },
+    "searchText": "Arulmigu Karikrishna Perumal Thirukkoyil அருள்மிகு கரிகிருஷ்ணப்பெருமாள் திருக்கோயில் Arulmigu Karikrishna Perumal Thirukkoyil அருள்மிகு கரிகிருஷ்ணப்பெருமாள் திருக்கோயில் Arulmigu Karikrishna Perumal Thirukkoyil Vishnu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      80.1952532,
+      13.3409199
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11799300844"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11799300844",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "murugan-koil-tiruvallur-tn",
+    "name": {
+      "en": "Murugan koil",
+      "local": "Murugan koil"
+    },
+    "names": {
+      "en": "Murugan koil"
+    },
+    "searchText": "Murugan koil Murugan koil Murugan koil Murugan hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      80.1994297,
+      13.1255895
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11901093580"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11901093580",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "koil-tiruvallur-tn",
+    "name": {
+      "en": "Koil",
+      "local": "Koil"
+    },
+    "names": {
+      "en": "Koil"
+    },
+    "searchText": "Koil Koil Koil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2057846,
+      13.1395818
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11922178744"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11922178744",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "new-koil-tiruvallur-tn",
+    "name": {
+      "en": "New koil",
+      "local": "New koil"
+    },
+    "names": {
+      "en": "New koil"
+    },
+    "searchText": "New koil New koil New koil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2058758,
+      13.1369959
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11922178745"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11922178745",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "pilayar-koil-tiruvallur-tn",
+    "name": {
+      "en": "Pilayar koil",
+      "local": "Pilayar koil"
+    },
+    "names": {
+      "en": "Pilayar koil"
+    },
+    "searchText": "Pilayar koil Pilayar koil Pilayar koil hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2015845,
+      13.1234364
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11922178750"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11922178750",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-11969062182",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2021413,
+      13.1582914
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11969062182"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11969062182",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-park-near-tiruvallur-tiruvallur-tn-node-12076683372",
+    "name": {
+      "en": "Unnamed park near Tiruvallur",
+      "local": "Unnamed park near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed park near Tiruvallur"
+    },
+    "searchText": "Unnamed park near Tiruvallur Unnamed park near Tiruvallur park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.074348,
+      13.0526325
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12076683372"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12076683372",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-park-near-tiruvallur-tiruvallur-tn-node-12076686890",
+    "name": {
+      "en": "Unnamed park near Tiruvallur",
+      "local": "Unnamed park near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed park near Tiruvallur"
+    },
+    "searchText": "Unnamed park near Tiruvallur Unnamed park near Tiruvallur park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0724764,
+      13.0537252
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12076686890"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12076686890",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-park-near-tiruvallur-tiruvallur-tn-node-12076686891",
+    "name": {
+      "en": "Unnamed park near Tiruvallur",
+      "local": "Unnamed park near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed park near Tiruvallur"
+    },
+    "searchText": "Unnamed park near Tiruvallur Unnamed park near Tiruvallur park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0739784,
+      13.0537356
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12076686891"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12076686891",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "perumal-temple-tiruvallur-tn",
+    "name": {
+      "en": "Perumal Temple",
+      "local": "Perumal Temple"
+    },
+    "names": {
+      "en": "Perumal Temple"
+    },
+    "searchText": "Perumal Temple Perumal Temple Perumal Temple Vishnu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.6028319,
+      13.2482059
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12184187389"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12184187389",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "shakti-vinayagar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Shakti Vinayagar Temple",
+      "ta": "சக்தி விநாயகர் கோவில்",
+      "local": "Shakti Vinayagar Temple"
+    },
+    "names": {
+      "ta": "சக்தி விநாயகர் கோவில்",
+      "en": "Shakti Vinayagar Temple"
+    },
+    "searchText": "Shakti Vinayagar Temple சக்தி விநாயகர் கோவில் Shakti Vinayagar Temple சக்தி விநாயகர் கோவில் Shakti Vinayagar Temple Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.1508959,
+      13.1273158
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12301045502"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12301045502",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "velu-tiruvallur-tn",
+    "name": {
+      "en": "velu",
+      "local": "velu"
+    },
+    "names": {
+      "en": "velu"
+    },
+    "searchText": "velu velu velu park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4862425,
+      13.2825282
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12395550516"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12395550516",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-park-near-tiruvallur-tiruvallur-tn-node-12397420640",
+    "name": {
+      "en": "Unnamed park near Tiruvallur",
+      "local": "Unnamed park near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed park near Tiruvallur"
+    },
+    "searchText": "Unnamed park near Tiruvallur Unnamed park near Tiruvallur park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4882417,
+      13.2822408
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12397420640"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12397420640",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-tiruvallur-tn",
+    "name": {
+      "en": "Unnamed",
+      "local": "Unnamed"
+    },
+    "names": {
+      "en": "Unnamed"
+    },
+    "searchText": "Unnamed Unnamed Unnamed park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.3147958,
+      13.1888639
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12458643766"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12458643766",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "sree-sakthi-vinayagar-alayam-tiruvallur-tn",
+    "name": {
+      "en": "Sree Sakthi Vinayagar Alayam",
+      "local": "Sree Sakthi Vinayagar Alayam"
+    },
+    "names": {
+      "en": "Sree Sakthi Vinayagar Alayam"
+    },
+    "searchText": "Sree Sakthi Vinayagar Alayam Sree Sakthi Vinayagar Alayam Sree Sakthi Vinayagar Alayam Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.3073729,
+      13.1857241
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12458688673"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12458688673",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "india-pentecostal-church-of-god-tiruvallur-tn",
+    "name": {
+      "en": "India Pentecostal Church Of God",
+      "local": "India Pentecostal Church Of God"
+    },
+    "names": {
+      "en": "India Pentecostal Church Of God"
+    },
+    "searchText": "India Pentecostal Church Of God India Pentecostal Church Of God India Pentecostal Church Of God church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.3071983,
+      13.1895237
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12458688676"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12458688676",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "goodway-ministries-tiruvallur-tn",
+    "name": {
+      "en": "Goodway Ministries",
+      "local": "Goodway Ministries"
+    },
+    "names": {
+      "en": "Goodway Ministries"
+    },
+    "searchText": "Goodway Ministries Goodway Ministries Goodway Ministries church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.3134393,
+      13.1903897
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12458738603"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12458738603",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "murugan-temple-tiruvallur-tn-node-12458738605",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      80.3133516,
+      13.1909155
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12458738605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12458738605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "arulmigu-thiruveethi-amman-temple-tiruvallur-tn",
+    "name": {
+      "en": "Arulmigu Thiruveethi Amman Temple",
+      "local": "Arulmigu Thiruveethi Amman Temple"
+    },
+    "names": {
+      "en": "Arulmigu Thiruveethi Amman Temple"
+    },
+    "searchText": "Arulmigu Thiruveethi Amman Temple Arulmigu Thiruveethi Amman Temple Arulmigu Thiruveethi Amman Temple Local Goddess / Amman hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.3061222,
+      13.190575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12459049803"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12459049803",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-12581525299",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2207146,
+      13.1437283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12581525299"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12581525299",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "holy-family-shrine-tiruvallur-tn",
+    "name": {
+      "en": "Holy Family Shrine",
+      "local": "Holy Family Shrine"
+    },
+    "names": {
+      "en": "Holy Family Shrine"
+    },
+    "searchText": "Holy Family Shrine Holy Family Shrine Holy Family Shrine church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2324526,
+      13.1344145
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12581554804"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12581554804",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "saint-sebastian-s-church-tiruvallur-tn",
+    "name": {
+      "en": "Saint Sebastian's Church",
+      "local": "Saint Sebastian's Church"
+    },
+    "names": {
+      "en": "Saint Sebastian's Church"
+    },
+    "searchText": "Saint Sebastian's Church Saint Sebastian's Church Saint Sebastian's Church church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2368359,
+      13.139952
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12581645340"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12581645340",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-monument-near-tiruvallur-tiruvallur-tn-node-12787618884",
+    "name": {
+      "en": "Unnamed monument near Tiruvallur",
+      "local": "Unnamed monument near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed monument near Tiruvallur"
+    },
+    "searchText": "Unnamed monument near Tiruvallur Unnamed monument near Tiruvallur monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8116352,
+      13.0950782
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12787618884"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12787618884",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-monument-near-tiruvallur-tiruvallur-tn-node-12787618889",
+    "name": {
+      "en": "Unnamed monument near Tiruvallur",
+      "local": "Unnamed monument near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed monument near Tiruvallur"
+    },
+    "searchText": "Unnamed monument near Tiruvallur Unnamed monument near Tiruvallur monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8117811,
+      13.0952633
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12787618889"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12787618889",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-monument-near-tiruvallur-tiruvallur-tn-node-12787619052",
+    "name": {
+      "en": "Unnamed monument near Tiruvallur",
+      "local": "Unnamed monument near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed monument near Tiruvallur"
+    },
+    "searchText": "Unnamed monument near Tiruvallur Unnamed monument near Tiruvallur monument Tiruvallur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8014326,
+      13.0938508
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12787619052"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12787619052",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "ongc-park-tiruvallur-tn",
+    "name": {
+      "en": "ONGC Park",
+      "local": "ONGC Park"
+    },
+    "names": {
+      "en": "ONGC Park"
+    },
+    "searchText": "ONGC Park ONGC Park ONGC Park park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1925477,
+      13.0916867
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12841106702"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12841106702",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "site-tiruvallur-tn",
+    "name": {
+      "en": "SITE",
+      "local": "SITE"
+    },
+    "names": {
+      "en": "SITE"
+    },
+    "searchText": "SITE SITE SITE park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1646291,
+      13.0659898
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13510114228"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13510114228",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "sri-navasakthi-vinayagar-tiruvallur-tn",
+    "name": {
+      "en": "Sri Navasakthi Vinayagar",
+      "local": "Sri Navasakthi Vinayagar"
+    },
+    "names": {
+      "en": "Sri Navasakthi Vinayagar"
+    },
+    "searchText": "Sri Navasakthi Vinayagar Sri Navasakthi Vinayagar Sri Navasakthi Vinayagar Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.1794567,
+      13.0871714
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13906558795"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13906558795",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "tiruvallur-tn-node-13919156393",
+    "name": {
+      "en": "செல்வ விநாயகர் ஆலயம்",
+      "local": "செல்வ விநாயகர் ஆலயம்"
+    },
+    "names": {
+      "en": "செல்வ விநாயகர் ஆலயம்"
+    },
+    "searchText": "செல்வ விநாயகர் ஆலயம் செல்வ விநாயகர் ஆலயம் செல்வ விநாயகர் ஆலயம் Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.1629519,
+      13.0854192
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13919156393"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13919156393",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "tiruvallur-tn-node-13919165128",
+    "name": {
+      "en": "சக்தி கணபதி ரேணுகா பரமேஸ்வரி ஆலயம்",
+      "local": "சக்தி கணபதி ரேணுகா பரமேஸ்வரி ஆலயம்"
+    },
+    "names": {
+      "en": "சக்தி கணபதி ரேணுகா பரமேஸ்வரி ஆலயம்"
+    },
+    "searchText": "சக்தி கணபதி ரேணுகா பரமேஸ்வரி ஆலயம் சக்தி கணபதி ரேணுகா பரமேஸ்வரி ஆலயம் சக்தி கணபதி ரேணுகா பரமேஸ்வரி ஆலயம் Ganesha hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.1667563,
+      13.0862178
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13919165128"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13919165128",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-13919234821",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1649238,
+      13.0857792
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13919234821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13919234821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "ramar-kovil-tiruvallur-tn",
+    "name": {
+      "en": "Ramar Kovil",
+      "local": "Ramar Kovil"
+    },
+    "names": {
+      "en": "Ramar Kovil"
+    },
+    "searchText": "Ramar Kovil Ramar Kovil Ramar Kovil Tiruttani Vishnu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "village:tiruttani",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Tiruttani",
+    "deity": "Vishnu",
+    "coordinates": [
+      79.5699382,
+      13.1343221
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13941682676"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13941682676",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "senthil-nagar-park-tiruvallur-tn",
+    "name": {
+      "en": "Senthil Nagar Park",
+      "local": "Senthil Nagar Park"
+    },
+    "names": {
+      "en": "Senthil Nagar Park"
+    },
+    "searchText": "Senthil Nagar Park Senthil Nagar Park Senthil Nagar Park park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1329403,
+      13.1167468
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14290625302"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14290625302",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "nediyam-hill-murugan-temple-tiruvallur-tn",
+    "name": {
+      "en": "Nediyam Hill Murugan Temple",
+      "local": "Nediyam Hill Murugan Temple"
+    },
+    "names": {
+      "en": "Nediyam Hill Murugan Temple"
+    },
+    "searchText": "Nediyam Hill Murugan Temple Nediyam Hill Murugan Temple Nediyam Hill Murugan Temple Murugan hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      79.4882811,
+      13.3263083
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14321069087"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14321069087",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-14323678503",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4485866,
+      13.3339048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14323678503"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14323678503",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-14323678504",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4484831,
+      13.3338645
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14323678504"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14323678504",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "arulmigu-tripurasundari-udanurai-thirumaleeswarar-temple-tiruvallur-tn",
+    "name": {
+      "en": "Arulmigu Tripurasundari Udanurai Thirumaleeswarar Temple",
+      "local": "Arulmigu Tripurasundari Udanurai Thirumaleeswarar Temple"
+    },
+    "names": {
+      "en": "Arulmigu Tripurasundari Udanurai Thirumaleeswarar Temple"
+    },
+    "searchText": "Arulmigu Tripurasundari Udanurai Thirumaleeswarar Temple Arulmigu Tripurasundari Udanurai Thirumaleeswarar Temple Arulmigu Tripurasundari Udanurai Thirumaleeswarar Temple hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4743122,
+      13.3248939
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14323678600"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14323678600",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "sri-vijayaragava-perumal-temple-tiruvallur-tn",
+    "name": {
+      "en": "Sri Vijayaragava Perumal Temple",
+      "local": "Sri Vijayaragava Perumal Temple"
+    },
+    "names": {
+      "en": "Sri Vijayaragava Perumal Temple"
+    },
+    "searchText": "Sri Vijayaragava Perumal Temple Sri Vijayaragava Perumal Temple Sri Vijayaragava Perumal Temple Vishnu hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.4734424,
+      13.3247827
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14323678605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14323678605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "vinayagar-temple-tiruvallur-tn-node-14385668576",
+    "name": {
+      "en": "Vinayagar temple",
+      "local": "Vinayagar temple"
+    },
+    "names": {
+      "en": "Vinayagar temple"
+    },
+    "searchText": "Vinayagar temple Vinayagar temple Vinayagar temple Ganesha shrine Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "shrine",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      80.0694961,
+      13.1251142
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14385668576"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14385668576",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvallur-tiruvallur-tn-node-14415172355",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvallur",
+      "local": "Unnamed hindu temple near Tiruvallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvallur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvallur Unnamed hindu temple near Tiruvallur hindu temple Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.2082419,
+      13.1194695
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14415172355"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14415172355",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "jesus-calls-prayer-tower-tiruvallur-tn",
+    "name": {
+      "en": "Jesus Calls Prayer Tower",
+      "local": "Jesus Calls Prayer Tower"
+    },
+    "names": {
+      "en": "Jesus Calls Prayer Tower"
+    },
+    "searchText": "Jesus Calls Prayer Tower Jesus Calls Prayer Tower Jesus Calls Prayer Tower church Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1592546,
+      13.0609694
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 08:00-20:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14485952201"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14485952201",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "reddy-kulam-park-tiruvallur-tn",
+    "name": {
+      "en": "Reddy Kulam Park",
+      "local": "Reddy Kulam Park"
+    },
+    "names": {
+      "en": "Reddy Kulam Park"
+    },
+    "searchText": "Reddy Kulam Park Reddy Kulam Park Reddy Kulam Park Chennai park Tiruvallur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:chennai",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": "Chennai",
+    "deity": null,
+    "coordinates": [
+      80.1560412,
+      13.0924478
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14515763977"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14515763977",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  },
+  {
+    "slug": "masjid-al-abid-tiruvallur-tn",
+    "name": {
+      "en": "Masjid Al Abid",
+      "local": "Masjid Al Abid"
+    },
+    "names": {
+      "en": "Masjid Al Abid"
+    },
+    "searchText": "Masjid Al Abid Masjid Al Abid Masjid Al Abid shrine Tiruvallur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvallur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvallur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1295289,
+      13.085668
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14522653701"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14522653701",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:44.775Z"
+  }
+]

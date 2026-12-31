@@ -1,0 +1,1905 @@
+[
+  {
+    "slug": "vaideeswaran-kovil-mayiladuthurai-tn",
+    "name": {
+      "en": "Vaideeswaran Kovil",
+      "local": "Vaideeswaran Kovil"
+    },
+    "names": {
+      "en": "Vaideeswaran Kovil"
+    },
+    "searchText": "Vaideeswaran Kovil Vaideeswaran Kovil Vaideeswaran Kovil hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7124686,
+      11.1970135
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1616159458"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1616159458",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "sri-uthvaganathasamy-temple-mayiladuthurai-tn",
+    "name": {
+      "en": "Sri Uthvaganathasamy Temple",
+      "ta": "அருள்மிகு உத்வாகநாத சுவாமி திருக்கோயில்",
+      "local": "Sri Uthvaganathasamy Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு உத்வாகநாத சுவாமி திருக்கோயில்",
+      "en": "Sri Uthvaganathasamy Temple"
+    },
+    "searchText": "Sri Uthvaganathasamy Temple அருள்மிகு உத்வாகநாத சுவாமி திருக்கோயில் Sri Uthvaganathasamy Temple அருள்மிகு உத்வாகநாத சுவாமி திருக்கோயில் Sri Uthvaganathasamy Temple Thirumanancheri hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:thirumanancheri",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": "Thirumanancheri",
+    "deity": null,
+    "coordinates": [
+      79.5700823,
+      11.1068659
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2350863277"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2350863277",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "masjid-e-khadariya-mayiladuthurai-tn",
+    "name": {
+      "en": "Masjid e Khadariya",
+      "local": "Masjid e Khadariya"
+    },
+    "names": {
+      "en": "Masjid e Khadariya"
+    },
+    "searchText": "Masjid e Khadariya Masjid e Khadariya Masjid e Khadariya mosque Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6506651,
+      11.1029355
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2804608332"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2804608332",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "temple-mayiladuthurai-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7770154,
+      11.1738172
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759849397"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759849397",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiru-thetriambalam-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiru Thetriambalam",
+      "local": "Thiru Thetriambalam"
+    },
+    "names": {
+      "en": "Thiru Thetriambalam"
+    },
+    "searchText": "Thiru Thetriambalam Thiru Thetriambalam Thiru Thetriambalam hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7773799,
+      11.1765152
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759849398"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759849398",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiru-van-purushottaman-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiru Van Purushottaman",
+      "local": "Thiru Van Purushottaman"
+    },
+    "names": {
+      "en": "Thiru Van Purushottaman"
+    },
+    "searchText": "Thiru Van Purushottaman Thiru Van Purushottaman Thiru Van Purushottaman hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.776907,
+      11.1786931
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759849399"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759849399",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "temple-mayiladuthurai-tn-node-3759852560",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7782248,
+      11.1756627
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759852560"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759852560",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "tiruarimeya-vinnagaram-mayiladuthurai-tn",
+    "name": {
+      "en": "Tiruarimeya Vinnagaram",
+      "local": "Tiruarimeya Vinnagaram"
+    },
+    "names": {
+      "en": "Tiruarimeya Vinnagaram"
+    },
+    "searchText": "Tiruarimeya Vinnagaram Tiruarimeya Vinnagaram Tiruarimeya Vinnagaram hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7790442,
+      11.1749534
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759852561"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759852561",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "temple-mayiladuthurai-tn-node-3759860950",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7813045,
+      11.1753862
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759860950"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759860950",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "temple-mayiladuthurai-tn-node-3759860951",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7788802,
+      11.178228
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759860951"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759860951",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiru-senpon-sei-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiru Senpon Sei",
+      "local": "Thiru Senpon Sei"
+    },
+    "names": {
+      "en": "Thiru Senpon Sei"
+    },
+    "searchText": "Thiru Senpon Sei Thiru Senpon Sei Thiru Senpon Sei hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7795287,
+      11.1784287
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759860952"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759860952",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiru-mani-koodam-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiru Mani Koodam",
+      "local": "Thiru Mani Koodam"
+    },
+    "names": {
+      "en": "Thiru Mani Koodam"
+    },
+    "searchText": "Thiru Mani Koodam Thiru Mani Koodam Thiru Mani Koodam hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7882418,
+      11.179798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3759880292"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3759880292",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "brahmapureeshwarar-temple-mayiladuthurai-tn",
+    "name": {
+      "en": "Brahmapureeshwarar Temple",
+      "local": "Brahmapureeshwarar Temple"
+    },
+    "names": {
+      "en": "Brahmapureeshwarar Temple"
+    },
+    "searchText": "Brahmapureeshwarar Temple Brahmapureeshwarar Temple Brahmapureeshwarar Temple hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.739157,
+      11.2380022
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3760034617",
+      "wikidataId": "Q7426508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3760034617",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sattainathar_temple_%2820%29.jpg/960px-Sattainathar_temple_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Sattainathar temple (20)",
+      "attribution": "Ssriram mt",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7426508"
+    }
+  },
+  {
+    "slug": "thadalaan-koil-mayiladuthurai-tn",
+    "name": {
+      "en": "Thadalaan Koil",
+      "local": "Thadalaan Koil"
+    },
+    "names": {
+      "en": "Thadalaan Koil"
+    },
+    "searchText": "Thadalaan Koil Thadalaan Koil Thadalaan Koil hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7315113,
+      11.2408049
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3760034618"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3760034618",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiruvaali-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiruvaali",
+      "local": "Thiruvaali"
+    },
+    "names": {
+      "en": "Thiruvaali"
+    },
+    "searchText": "Thiruvaali Thiruvaali Thiruvaali hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7744564,
+      11.203015
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3760063346"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3760063346",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiru-thevanaar-thogai-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiru Thevanaar Thogai",
+      "local": "Thiru Thevanaar Thogai"
+    },
+    "names": {
+      "en": "Thiru Thevanaar Thogai"
+    },
+    "searchText": "Thiru Thevanaar Thogai Thiru Thevanaar Thogai Thiru Thevanaar Thogai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7755596,
+      11.1968458
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3760088996"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3760088996",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "annan-perumal-mayiladuthurai-tn",
+    "name": {
+      "en": "Annan Perumal",
+      "local": "Annan Perumal"
+    },
+    "names": {
+      "en": "Annan Perumal"
+    },
+    "searchText": "Annan Perumal Annan Perumal Annan Perumal Vishnu hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.7648374,
+      11.1901324
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3760176134"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3760176134",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "denmark-bastion-mayiladuthurai-tn",
+    "name": {
+      "en": "Denmark Bastion",
+      "local": "Denmark Bastion"
+    },
+    "names": {
+      "en": "Denmark Bastion"
+    },
+    "searchText": "Denmark Bastion Denmark Bastion Denmark Bastion fort Mayiladuthurai TN",
+    "type": "fort_palace",
+    "tags": [
+      "fort",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "fort"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8518709,
+      11.0270198
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3819750016"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3819750016",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiru-nandipura-vinnnagaram-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiru Nandipura Vinnnagaram",
+      "local": "Thiru Nandipura Vinnnagaram"
+    },
+    "names": {
+      "en": "Thiru Nandipura Vinnnagaram"
+    },
+    "searchText": "Thiru Nandipura Vinnnagaram Thiru Nandipura Vinnnagaram Thiru Nandipura Vinnnagaram hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7782659,
+      11.1803012
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3824121263"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3824121263",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kavalamedu-mayiladuthurai-tn",
+    "name": {
+      "en": "Unnamed hindu temple near kavalamedu",
+      "local": "Unnamed hindu temple near kavalamedu"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near kavalamedu"
+    },
+    "searchText": "Unnamed hindu temple near kavalamedu Unnamed hindu temple near kavalamedu kavalamedu hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:kavalamedu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": "kavalamedu",
+    "deity": null,
+    "coordinates": [
+      79.6066943,
+      11.1719441
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4089495929"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4089495929",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "mari-amman-kovil-mayiladuthurai-tn",
+    "name": {
+      "en": "mari amman kovil",
+      "local": "mari amman kovil"
+    },
+    "names": {
+      "en": "mari amman kovil"
+    },
+    "searchText": "mari amman kovil mari amman kovil mari amman kovil Local Goddess / Amman hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6064055,
+      11.1722566
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4089523534"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4089523534",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-mayiladuthurai-mayiladuthurai-tn",
+    "name": {
+      "en": "Unnamed shrine near Mayiladuthurai",
+      "local": "Unnamed shrine near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed shrine near Mayiladuthurai"
+    },
+    "searchText": "Unnamed shrine near Mayiladuthurai Unnamed shrine near Mayiladuthurai shrine Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7134933,
+      11.3219012
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4681231490"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4681231490",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "thiruvidaikazhi-murugan-temple-thirupadam-mayiladuthurai-tn",
+    "name": {
+      "en": "Thiruvidaikazhi Murugan Temple - Thirupadam",
+      "local": "Thiruvidaikazhi Murugan Temple - Thirupadam"
+    },
+    "names": {
+      "en": "Thiruvidaikazhi Murugan Temple - Thirupadam"
+    },
+    "searchText": "Thiruvidaikazhi Murugan Temple - Thirupadam Thiruvidaikazhi Murugan Temple - Thirupadam Thiruvidaikazhi Murugan Temple - Thirupadam Murugan hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      79.7843094,
+      11.0484703
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4880198221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4880198221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "veerataneswarar-temple-vazhuvoor-mayiladuthurai-tn",
+    "name": {
+      "en": "Veerataneswarar Temple - Vazhuvoor",
+      "local": "Veerataneswarar Temple - Vazhuvoor"
+    },
+    "names": {
+      "en": "Veerataneswarar Temple - Vazhuvoor"
+    },
+    "searchText": "Veerataneswarar Temple - Vazhuvoor Veerataneswarar Temple - Vazhuvoor Veerataneswarar Temple - Vazhuvoor hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6377374,
+      11.0450156
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4970186228"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4970186228",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "veerataneswarar-temple-parasalur-mayiladuthurai-tn",
+    "name": {
+      "en": "Veerataneswarar Temple - Parasalur",
+      "local": "Veerataneswarar Temple - Parasalur"
+    },
+    "names": {
+      "en": "Veerataneswarar Temple - Parasalur"
+    },
+    "searchText": "Veerataneswarar Temple - Parasalur Veerataneswarar Temple - Parasalur Veerataneswarar Temple - Parasalur hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7257211,
+      11.0909296
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4970186524"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4970186524",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "veerataneswarar-temple-korukkal-mayiladuthurai-tn",
+    "name": {
+      "en": "Veerataneswarar Temple - Korukkal",
+      "local": "Veerataneswarar Temple - Korukkal"
+    },
+    "names": {
+      "en": "Veerataneswarar Temple - Korukkal"
+    },
+    "searchText": "Veerataneswarar Temple - Korukkal Veerataneswarar Temple - Korukkal Veerataneswarar Temple - Korukkal monastery Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6067013,
+      11.1488008
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4970195521"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4970195521",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8350667,
+      11.14691
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5658255976"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5658255976",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-mayiladuthurai-mayiladuthurai-tn",
+    "name": {
+      "en": "Unnamed mosque near Mayiladuthurai",
+      "local": "Unnamed mosque near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Mayiladuthurai"
+    },
+    "searchText": "Unnamed mosque near Mayiladuthurai Unnamed mosque near Mayiladuthurai mosque Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7137137,
+      11.3161165
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5658256008"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5658256008",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "pallavaneshwaram-excavations-mayiladuthurai-tn",
+    "name": {
+      "en": "Pallavaneshwaram Excavations",
+      "local": "Pallavaneshwaram Excavations"
+    },
+    "names": {
+      "en": "Pallavaneshwaram Excavations"
+    },
+    "searchText": "Pallavaneshwaram Excavations Pallavaneshwaram Excavations Pallavaneshwaram Excavations attraction Mayiladuthurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8304986,
+      11.1475102
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7400059685"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7400059685",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "church-mayiladuthurai-tn",
+    "name": {
+      "en": "Church",
+      "local": "Church"
+    },
+    "names": {
+      "en": "Church"
+    },
+    "searchText": "Church Church Church shrine Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7355023,
+      11.2359078
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10946074800"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10946074800",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174419922",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7613251,
+      11.1681341
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174419922"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174419922",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174419923",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7659237,
+      11.1587114
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174419923"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174419923",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174419925",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8000588,
+      11.0957185
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174419925"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174419925",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174419936",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7996653,
+      11.0979668
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174419936"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174419936",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174451813",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7152626,
+      11.3268007
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174451813"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174451813",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174451816",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7188673,
+      11.2755029
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174451816"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174451816",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174458737",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7972446,
+      11.1168471
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174458737"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174458737",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174458738",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7943227,
+      11.1242413
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174458738"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174458738",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174458739",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7935477,
+      11.126112
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174458739"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174458739",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-11174458740",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7775815,
+      11.1451009
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11174458740"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11174458740",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "sri-kasi-visalakshi-amman-samedha-kasi-vishvanathar-temple-mayiladuthurai-tn",
+    "name": {
+      "en": "Sri kasi visalakshi amman samedha kasi vishvanathar temple",
+      "local": "Sri kasi visalakshi amman samedha kasi vishvanathar temple"
+    },
+    "names": {
+      "en": "Sri kasi visalakshi amman samedha kasi vishvanathar temple"
+    },
+    "searchText": "Sri kasi visalakshi amman samedha kasi vishvanathar temple Sri kasi visalakshi amman samedha kasi vishvanathar temple Sri kasi visalakshi amman samedha kasi vishvanathar temple mayiladuthurai Local Goddess / Amman hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:mayiladuthurai",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": "mayiladuthurai",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6533241,
+      11.1043082
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11639169255"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11639169255",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.361Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-mayiladuthurai-mayiladuthurai-tn-node-12992102522",
+    "name": {
+      "en": "Unnamed shrine near Mayiladuthurai",
+      "local": "Unnamed shrine near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed shrine near Mayiladuthurai"
+    },
+    "searchText": "Unnamed shrine near Mayiladuthurai Unnamed shrine near Mayiladuthurai shrine Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8538005,
+      10.9964232
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12992102522"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12992102522",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.362Z"
+  },
+  {
+    "slug": "annal-abdullah-dargah-mayiladuthurai-tn",
+    "name": {
+      "en": "Annal Abdullah Dargah",
+      "local": "Annal Abdullah Dargah"
+    },
+    "names": {
+      "en": "Annal Abdullah Dargah"
+    },
+    "searchText": "Annal Abdullah Dargah Annal Abdullah Dargah Annal Abdullah Dargah shrine Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6441281,
+      11.1007653
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12993647844"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12993647844",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.362Z"
+  },
+  {
+    "slug": "jamia-masjid-puthur-mayiladuthurai-tn",
+    "name": {
+      "en": "Jamia Masjid Puthur",
+      "local": "Jamia Masjid Puthur"
+    },
+    "names": {
+      "en": "Jamia Masjid Puthur"
+    },
+    "searchText": "Jamia Masjid Puthur Jamia Masjid Puthur Jamia Masjid Puthur mosque Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7164358,
+      11.2880604
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13026069051"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13026069051",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.362Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-mayiladuthurai-mayiladuthurai-tn-node-13157479174",
+    "name": {
+      "en": "Unnamed hindu temple near Mayiladuthurai",
+      "local": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Mayiladuthurai"
+    },
+    "searchText": "Unnamed hindu temple near Mayiladuthurai Unnamed hindu temple near Mayiladuthurai hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5795683,
+      11.0464545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13157479174"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13157479174",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.362Z"
+  },
+  {
+    "slug": "sri-airavatheeswarar-temple-mayiladuthurai-tn",
+    "name": {
+      "en": "Sri Airavatheeswarar Temple",
+      "ta": "ஸ்ரீ ஐராவதேஸ்வரர் திருக்கோவில்",
+      "local": "Sri Airavatheeswarar Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ ஐராவதேஸ்வரர் திருக்கோவில்",
+      "en": "Sri Airavatheeswarar Temple"
+    },
+    "searchText": "Sri Airavatheeswarar Temple ஸ்ரீ ஐராவதேஸ்வரர் திருக்கோவில் Sri Airavatheeswarar Temple ஸ்ரீ ஐராவதேஸ்வரர் திருக்கோவில் Sri Airavatheeswarar Temple hindu temple Mayiladuthurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "mayiladuthurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "mayiladuthurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5664878,
+      11.1045141
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14283564694"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14283564694",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:22.362Z"
+  }
+]

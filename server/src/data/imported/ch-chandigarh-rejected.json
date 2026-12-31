@@ -1,0 +1,137 @@
+[
+  {
+    "osmId": "node/1323253937",
+    "name": "SOHANA GURUDWARA",
+    "coordinates": [
+      76.7105757,
+      30.690152
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/1323310197",
+    "name": "Hari Mandir",
+    "coordinates": [
+      76.7115478,
+      30.7139912
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/4368257492",
+    "name": null,
+    "coordinates": [
+      76.7148026,
+      30.7385677
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/6062495943",
+    "name": null,
+    "coordinates": [
+      76.8467138,
+      30.7098668
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/9306783890",
+    "name": "Dr. BR Ambedkar Park",
+    "coordinates": [
+      76.8124501,
+      30.7735682
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/9306783893",
+    "name": "Ashoka Buddha Vihar",
+    "coordinates": [
+      76.8105179,
+      30.7770732
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/10088672366",
+    "name": "Saketri Shiv Temple",
+    "coordinates": [
+      76.841043,
+      30.7518791
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/10595985392",
+    "name": "Shri Radhe Krishna Mandir",
+    "coordinates": [
+      76.7280963,
+      30.7244237
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/10596005747",
+    "name": "Kaali Mata Mandir",
+    "coordinates": [
+      76.7186937,
+      30.7332344
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/10596054039",
+    "name": "Narmadeshwar Mahadev Shiv Temple",
+    "coordinates": [
+      76.7599844,
+      30.7816717
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/10596128907",
+    "name": "Christ The King Church",
+    "coordinates": [
+      76.7896936,
+      30.7783667
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/10596145673",
+    "name": "Shani Dev Mandir",
+    "coordinates": [
+      76.7886378,
+      30.7799642
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/10596159425",
+    "name": "Panchmurti Shiv Mandir Kumaun Nagar",
+    "coordinates": [
+      76.7873817,
+      30.7792241
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/11189621840",
+    "name": null,
+    "coordinates": [
+      76.8450863,
+      30.6841875
+    ],
+    "reason": "outside_chandigarh_polygon"
+  },
+  {
+    "osmId": "node/12176608816",
+    "name": null,
+    "coordinates": [
+      76.837199,
+      30.658928
+    ],
+    "reason": "outside_chandigarh_polygon"
+  }
+]

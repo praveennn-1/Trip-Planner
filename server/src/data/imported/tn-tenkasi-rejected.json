@@ -1,0 +1,569 @@
+[
+  {
+    "osmId": "node/980053782",
+    "name": "Kumbavuruti Falls",
+    "coordinates": [
+      77.1730521,
+      9.0847179
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/1514571405",
+    "name": "Chokkampetty Mala",
+    "coordinates": [
+      77.2628896,
+      9.2814782
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/1514571496",
+    "name": "Sundaramala",
+    "coordinates": [
+      77.2305284,
+      9.32996
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/2026239768",
+    "name": "Devarmalai",
+    "coordinates": [
+      77.2458359,
+      9.1891889
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/4764533056",
+    "name": null,
+    "coordinates": [
+      77.7039396,
+      8.7511702
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/4819736141",
+    "name": null,
+    "coordinates": [
+      77.5045135,
+      8.83065
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/4951079119",
+    "name": null,
+    "coordinates": [
+      77.2919153,
+      8.8021195
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/4979186958",
+    "name": null,
+    "coordinates": [
+      77.3114562,
+      8.8049395
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/4979188758",
+    "name": "Arulmigu Anusuyaparameshwari Samedha Athri Parameshwara Swamy Arulmigu Gorakanathar Thirukovil",
+    "coordinates": [
+      77.2911257,
+      8.8015268
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/5301026325",
+    "name": "Naga Mala",
+    "coordinates": [
+      77.2432382,
+      9.3713662
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7016742692",
+    "name": "ആര്യങ്കാവ് ക്ഷേത്രം - ஆரியங்காவு கோயில்",
+    "coordinates": [
+      77.1515011,
+      8.976497
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7801540387",
+    "name": "Karimalai Kadakal",
+    "coordinates": [
+      77.2342777,
+      8.8067626
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748851",
+    "name": null,
+    "coordinates": [
+      77.2395515,
+      8.9032187
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748855",
+    "name": null,
+    "coordinates": [
+      77.2181796,
+      8.9188209
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748857",
+    "name": null,
+    "coordinates": [
+      77.169342,
+      8.8536941
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748861",
+    "name": null,
+    "coordinates": [
+      77.255516,
+      8.8782876
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748862",
+    "name": null,
+    "coordinates": [
+      77.2665023,
+      8.7680281
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748871",
+    "name": null,
+    "coordinates": [
+      77.2686481,
+      8.8452981
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748877",
+    "name": null,
+    "coordinates": [
+      77.171831,
+      8.9550257
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748881",
+    "name": null,
+    "coordinates": [
+      77.2208404,
+      8.9035578
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813748882",
+    "name": null,
+    "coordinates": [
+      77.2486495,
+      8.8161223
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787887",
+    "name": null,
+    "coordinates": [
+      77.2079658,
+      8.830456
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787891",
+    "name": null,
+    "coordinates": [
+      77.1912932,
+      8.9592225
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787892",
+    "name": null,
+    "coordinates": [
+      77.2380065,
+      8.8856654
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787893",
+    "name": null,
+    "coordinates": [
+      77.2899341,
+      8.7530133
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787898",
+    "name": "Perianurutti Malai",
+    "coordinates": [
+      77.1910571,
+      8.9274697
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787903",
+    "name": null,
+    "coordinates": [
+      77.2580909,
+      8.8644646
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787912",
+    "name": null,
+    "coordinates": [
+      77.2115707,
+      8.8963501
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787913",
+    "name": null,
+    "coordinates": [
+      77.2682189,
+      8.8520828
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787918",
+    "name": null,
+    "coordinates": [
+      77.15209,
+      8.9401033
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813787988",
+    "name": null,
+    "coordinates": [
+      77.2235011,
+      9.1944623
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/7813788388",
+    "name": null,
+    "coordinates": [
+      77.1550941,
+      9.2141609
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/8223978767",
+    "name": "Palaruvi Waterfalls",
+    "coordinates": [
+      77.165359,
+      8.9417725
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/9065330525",
+    "name": null,
+    "coordinates": [
+      77.5139093,
+      9.3979621
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/9065330526",
+    "name": null,
+    "coordinates": [
+      77.4773883,
+      9.3960145
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/9065330527",
+    "name": null,
+    "coordinates": [
+      77.4948549,
+      9.3959086
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/9743031918",
+    "name": null,
+    "coordinates": [
+      77.4794023,
+      8.7537411
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/9798539765",
+    "name": "Anathode Dam",
+    "coordinates": [
+      77.1500735,
+      9.3413264
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/9798539766",
+    "name": "Pampa Dam",
+    "coordinates": [
+      77.1598058,
+      9.3905836
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/10285973277",
+    "name": "Kalathi Vinayagar Temple",
+    "coordinates": [
+      77.4834841,
+      8.8525382
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/10285973278",
+    "name": "Mariyamman Temple",
+    "coordinates": [
+      77.4828934,
+      8.852172
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/10285973279",
+    "name": "Thalavai Sudalai Madan Koil",
+    "coordinates": [
+      77.4847602,
+      8.8517946
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/10285973280",
+    "name": "CSI Church",
+    "coordinates": [
+      77.4810029,
+      8.8524625
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/10285973281",
+    "name": "Vannathamman Koil",
+    "coordinates": [
+      77.4834277,
+      8.8534696
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/10285973282",
+    "name": "Nochadi Sudalai Madan Koil",
+    "coordinates": [
+      77.4875861,
+      8.849473
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/10285973287",
+    "name": "Ayya Koil",
+    "coordinates": [
+      77.4809686,
+      8.8517416
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11044630107",
+    "name": "Shendurney Wildlife Sanctuary",
+    "coordinates": [
+      77.2138095,
+      8.8605462
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11337271190",
+    "name": "Rajathottam view Point",
+    "coordinates": [
+      77.1978829,
+      8.9508026
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11809940539",
+    "name": "St. John's Church",
+    "coordinates": [
+      77.4972785,
+      8.8618096
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11812339177",
+    "name": null,
+    "coordinates": [
+      77.464034,
+      8.7519174
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11812339178",
+    "name": null,
+    "coordinates": [
+      77.4648452,
+      8.7556544
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11993606903",
+    "name": null,
+    "coordinates": [
+      77.1651917,
+      8.942322
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11994923755",
+    "name": "Padikattu Malai",
+    "coordinates": [
+      77.198106,
+      8.9507863
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/11994923785",
+    "name": "Rosemala View Point",
+    "coordinates": [
+      77.1700662,
+      8.9149654
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/12622196961",
+    "name": "St. Joseph Church",
+    "coordinates": [
+      77.7314726,
+      8.7965131
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/13313072644",
+    "name": "எம தர்மராஜா  கோட்டை (கோவில் )   Yama Dharmaraja Kottai/Temple  (எமன்,காலன் &தூதன்  கோவில் )   (Yaman, Kala & Thoothan temple)",
+    "coordinates": [
+      77.4399906,
+      9.379141
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/13607110901",
+    "name": null,
+    "coordinates": [
+      77.710788,
+      8.7655368
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/13607110903",
+    "name": null,
+    "coordinates": [
+      77.723854,
+      8.7848309
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/13767308610",
+    "name": "Kottavasal Karuppaswamy Temple",
+    "coordinates": [
+      77.1660648,
+      8.9927967
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/14458132107",
+    "name": null,
+    "coordinates": [
+      77.4648866,
+      8.7601811
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/14458133524",
+    "name": null,
+    "coordinates": [
+      77.4792049,
+      8.7540221
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/14458137014",
+    "name": null,
+    "coordinates": [
+      77.4872335,
+      8.7516295
+    ],
+    "reason": "outside_tenkasi_polygon"
+  },
+  {
+    "osmId": "node/14493545701",
+    "name": null,
+    "coordinates": [
+      77.4612537,
+      8.7459615
+    ],
+    "reason": "outside_tenkasi_polygon"
+  }
+]

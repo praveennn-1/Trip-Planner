@@ -1,0 +1,3356 @@
+[
+  {
+    "slug": "mariamman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Mariamman Temple",
+      "local": "Mariamman Temple"
+    },
+    "names": {
+      "en": "Mariamman Temple"
+    },
+    "searchText": "Mariamman Temple Mariamman Temple Mariamman Temple Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8181661,
+      9.6320544
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2189663457"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2189663457",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "muthunakshi-amman-temple-virudhunagar-tn",
+    "name": {
+      "en": "muthunakshi amman temple",
+      "local": "muthunakshi amman temple"
+    },
+    "names": {
+      "en": "muthunakshi amman temple"
+    },
+    "searchText": "muthunakshi amman temple muthunakshi amman temple muthunakshi amman temple Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8178266,
+      9.6322835
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2211307639"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2211307639",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "masaniamman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Masaniamman temple",
+      "local": "Masaniamman temple"
+    },
+    "names": {
+      "en": "Masaniamman temple"
+    },
+    "searchText": "Masaniamman temple Masaniamman temple Masaniamman temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8126959,
+      9.6289812
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2245090364"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2245090364",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "naninar-temple-virudhunagar-tn",
+    "name": {
+      "en": "naninar temple",
+      "local": "naninar temple"
+    },
+    "names": {
+      "en": "naninar temple"
+    },
+    "searchText": "naninar temple naninar temple naninar temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8172132,
+      9.6319646
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2264103235"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2264103235",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "vinayagar-temple-virudhunagar-tn",
+    "name": {
+      "en": "vinayagar temple",
+      "local": "vinayagar temple"
+    },
+    "names": {
+      "en": "vinayagar temple"
+    },
+    "searchText": "vinayagar temple vinayagar temple vinayagar temple Ganesha hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.8170589,
+      9.6311951
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2264103237"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2264103237",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "malai-arasan-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Malai Arasan Kovil",
+      "local": "Malai Arasan Kovil"
+    },
+    "names": {
+      "en": "Malai Arasan Kovil"
+    },
+    "searchText": "Malai Arasan Kovil Malai Arasan Kovil Malai Arasan Kovil hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0861204,
+      9.507409
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2445649577"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2445649577",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "ayirangan-mariamman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Ayirangan Mariamman Temple",
+      "local": "Ayirangan Mariamman Temple"
+    },
+    "names": {
+      "en": "Ayirangan Mariamman Temple"
+    },
+    "searchText": "Ayirangan Mariamman Temple Ayirangan Mariamman Temple Ayirangan Mariamman Temple Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0868232,
+      9.5116654
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2445656508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2445656508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "nadar-sivan-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Nadar Sivan kovil",
+      "ta": "நாடார்  சிவன் கோவில்",
+      "local": "Nadar Sivan kovil"
+    },
+    "names": {
+      "ta": "நாடார்  சிவன் கோவில்",
+      "en": "Nadar Sivan kovil"
+    },
+    "searchText": "Nadar Sivan kovil நாடார்  சிவன் கோவில் Nadar Sivan kovil நாடார்  சிவன் கோவில் Nadar Sivan kovil hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0939048,
+      9.5119838
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2445689761"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2445689761",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "kengammal-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Kengammal Kovil",
+      "local": "Kengammal Kovil"
+    },
+    "names": {
+      "en": "Kengammal Kovil"
+    },
+    "searchText": "Kengammal Kovil Kengammal Kovil Kengammal Kovil hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1444474,
+      9.4955682
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2445725443"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2445725443",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "chidambararajan-nadar-garden-virudhunagar-tn",
+    "name": {
+      "en": "Chidambararajan Nadar Garden",
+      "local": "Chidambararajan Nadar Garden"
+    },
+    "names": {
+      "en": "Chidambararajan Nadar Garden"
+    },
+    "searchText": "Chidambararajan Nadar Garden Chidambararajan Nadar Garden Chidambararajan Nadar Garden garden Virudhunagar TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1146338,
+      9.5218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2445742178"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2445742178",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "sri-ramar-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Sri Ramar Kovil",
+      "local": "Sri Ramar Kovil"
+    },
+    "names": {
+      "en": "Sri Ramar Kovil"
+    },
+    "searchText": "Sri Ramar Kovil Sri Ramar Kovil Sri Ramar Kovil Vishnu hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.9556316,
+      9.5910769
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2445781167"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2445781167",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "church-virudhunagar-tn",
+    "name": {
+      "en": "Church",
+      "local": "Church"
+    },
+    "names": {
+      "en": "Church"
+    },
+    "searchText": "Church Church Church church Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9714301,
+      9.5915557
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2445802231"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2445802231",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "sri-parasakthi-mariamman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Sri Parasakthi Mariamman Temple",
+      "ta": "ஸ்ரீ பராசக்தி மாரியம்மன் கோவில்",
+      "local": "Sri Parasakthi Mariamman Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ பராசக்தி மாரியம்மன் கோவில்",
+      "en": "Sri Parasakthi Mariamman Temple"
+    },
+    "searchText": "Sri Parasakthi Mariamman Temple ஸ்ரீ பராசக்தி மாரியம்மன் கோவில் Sri Parasakthi Mariamman Temple ஸ்ரீ பராசக்தி மாரியம்மன் கோவில் Sri Parasakthi Mariamman Temple Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9537346,
+      9.5875251
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4340226396"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4340226396",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-church-near-virudhunagar-virudhunagar-tn",
+    "name": {
+      "en": "Unnamed church near Virudhunagar",
+      "ta": "தூய யோவான் ஆலயம்",
+      "local": "தூய யோவான் ஆலயம்"
+    },
+    "names": {
+      "ta": "தூய யோவான் ஆலயம்",
+      "en": "Unnamed church near Virudhunagar"
+    },
+    "searchText": "Unnamed church near Virudhunagar தூய யோவான் ஆலயம் தூய யோவான் ஆலயம் தூய யோவான் ஆலயம் Unnamed church near Virudhunagar church Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9539555,
+      9.5929188
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4381036703"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4381036703",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "sri-renganathar-temple-virudhunagar-tn",
+    "name": {
+      "en": "Sri Renganathar Temple",
+      "local": "Sri Renganathar Temple"
+    },
+    "names": {
+      "en": "Sri Renganathar Temple"
+    },
+    "searchText": "Sri Renganathar Temple Sri Renganathar Temple Sri Renganathar Temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9572805,
+      9.5915026
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4381079702"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4381079702",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "sangili-karuppa-swamy-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Sangili Karuppa Swamy Kovil",
+      "local": "Sangili Karuppa Swamy Kovil"
+    },
+    "names": {
+      "en": "Sangili Karuppa Swamy Kovil"
+    },
+    "searchText": "Sangili Karuppa Swamy Kovil Sangili Karuppa Swamy Kovil Sangili Karuppa Swamy Kovil hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9523243,
+      9.5841026
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4382017464"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4382017464",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "farmers-market-virudhunagar-tn",
+    "name": {
+      "en": "Farmers' Market",
+      "local": "Farmers' Market"
+    },
+    "names": {
+      "en": "Farmers' Market"
+    },
+    "searchText": "Farmers' Market Farmers' Market Farmers' Market market Virudhunagar TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9510955,
+      9.5924203
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4382045737"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4382045737",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "kamarajar-s-house-virudhunagar-tn",
+    "name": {
+      "en": "Kamarajar's House",
+      "local": "Kamarajar's House"
+    },
+    "names": {
+      "en": "Kamarajar's House"
+    },
+    "searchText": "Kamarajar's House Kamarajar's House Kamarajar's House attraction Virudhunagar TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9529271,
+      9.5848586
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4387533961"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4387533961",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "sri-bala-subramaniya-swami-temple-virudhunagar-tn",
+    "name": {
+      "en": "Sri Bala Subramaniya Swami Temple",
+      "ta": "ஶ்ரீ பால சுப்பிரமணிய சுவாமி கோவில்",
+      "local": "Sri Bala Subramaniya Swami Temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ பால சுப்பிரமணிய சுவாமி கோவில்",
+      "en": "Sri Bala Subramaniya Swami Temple"
+    },
+    "searchText": "Sri Bala Subramaniya Swami Temple ஶ்ரீ பால சுப்பிரமணிய சுவாமி கோவில் Sri Bala Subramaniya Swami Temple ஶ்ரீ பால சுப்பிரமணிய சுவாமி கோவில் Sri Bala Subramaniya Swami Temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9531702,
+      9.5872639
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4568155203"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4568155203",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "st-paul-s-church-virudhunagar-tn",
+    "name": {
+      "en": "St. Paul's Church",
+      "local": "St. Paul's Church"
+    },
+    "names": {
+      "en": "St. Paul's Church"
+    },
+    "searchText": "St. Paul's Church St. Paul's Church St. Paul's Church church Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5575508,
+      9.4548034
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4674361999"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4674361999",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "sri-ujjani-maha-kali-amman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Sri Ujjani Maha Kali Amman Temple",
+      "local": "Sri Ujjani Maha Kali Amman Temple"
+    },
+    "names": {
+      "en": "Sri Ujjani Maha Kali Amman Temple"
+    },
+    "searchText": "Sri Ujjani Maha Kali Amman Temple Sri Ujjani Maha Kali Amman Temple Sri Ujjani Maha Kali Amman Temple Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0102851,
+      9.5711721
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4763418817"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4763418817",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-church-near-virudhunagar-virudhunagar-tn-node-4911019220",
+    "name": {
+      "en": "Unnamed church near Virudhunagar",
+      "local": "Unnamed church near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed church near Virudhunagar"
+    },
+    "searchText": "Unnamed church near Virudhunagar Unnamed church near Virudhunagar church Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9214808,
+      9.3541188
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4911019220"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4911019220",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9938991,
+      9.6210049
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4945820364"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4945820364",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-4945820365",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9901943,
+      9.6234993
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4945820365"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4945820365",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "jakkamal-temple-virudhunagar-tn",
+    "name": {
+      "en": "Jakkamal Temple",
+      "local": "Jakkamal Temple"
+    },
+    "names": {
+      "en": "Jakkamal Temple"
+    },
+    "searchText": "Jakkamal Temple Jakkamal Temple Jakkamal Temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.795485,
+      9.4441108
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4949292835"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4949292835",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "mariyamman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Mariyamman Temple",
+      "ta": "மாரியம்மன் கோவில்",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "ta": "மாரியம்மன் கோவில்",
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple மாரியம்மன் கோவில் Mariyamman Temple மாரியம்மன் கோவில் Mariyamman Temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7999702,
+      9.4508753
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4949377928"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4949377928",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "bathrakali-amman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Bathrakali Amman Temple",
+      "local": "Bathrakali Amman Temple"
+    },
+    "names": {
+      "en": "Bathrakali Amman Temple"
+    },
+    "searchText": "Bathrakali Amman Temple Bathrakali Amman Temple Bathrakali Amman Temple Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.7976848,
+      9.4563047
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4949377953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4949377953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-5226050972",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2158649,
+      9.3481806
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5226050972"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5226050972",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-5226051176",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1979907,
+      9.3713005
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5226051176"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5226051176",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-church-near-virudhunagar-virudhunagar-tn-node-5592166881",
+    "name": {
+      "en": "Unnamed church near Virudhunagar",
+      "local": "Unnamed church near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed church near Virudhunagar"
+    },
+    "searchText": "Unnamed church near Virudhunagar Unnamed church near Virudhunagar church Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5577253,
+      9.4484354
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5592166881"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5592166881",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "housing-board-srivilliputtur-temple-virudhunagar-tn",
+    "name": {
+      "en": "Housing Board Srivilliputtur Temple",
+      "local": "Housing Board Srivilliputtur Temple"
+    },
+    "names": {
+      "en": "Housing Board Srivilliputtur Temple"
+    },
+    "searchText": "Housing Board Srivilliputtur Temple Housing Board Srivilliputtur Temple Housing Board Srivilliputtur Temple shrine Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.613233,
+      9.489947
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5607844415"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5607844415",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "aruzhmigu-katavarayan-kamatchiamman-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Aruzhmigu Katavarayan Kamatchiamman Kovil",
+      "local": "Aruzhmigu Katavarayan Kamatchiamman Kovil"
+    },
+    "names": {
+      "en": "Aruzhmigu Katavarayan Kamatchiamman Kovil"
+    },
+    "searchText": "Aruzhmigu Katavarayan Kamatchiamman Kovil Aruzhmigu Katavarayan Kamatchiamman Kovil Aruzhmigu Katavarayan Kamatchiamman Kovil hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7410448,
+      9.4357621
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5809744854"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5809744854",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-5852687724",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7887358,
+      9.4546268
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5852687724"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5852687724",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "chinna-pallivasal-virudhunagar-tn",
+    "name": {
+      "en": "Chinna pallivasal",
+      "ta": "சின்ன பள்ளிவாசல்",
+      "local": "Chinna pallivasal"
+    },
+    "names": {
+      "ta": "சின்ன பள்ளிவாசல்",
+      "en": "Chinna pallivasal"
+    },
+    "searchText": "Chinna pallivasal சின்ன பள்ளிவாசல் Chinna pallivasal சின்ன பள்ளிவாசல் Chinna pallivasal mosque Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9547395,
+      9.5890531
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5893818097"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5893818097",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-6153121525",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "அருள்மிகு ஶ்ரீ சுந்தரராஜ பெருமாள் ஶ்ரீ தாமரையம்மன் கோவில்",
+      "local": "அருள்மிகு ஶ்ரீ சுந்தரராஜ பெருமாள் ஶ்ரீ தாமரையம்மன் கோவில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ சுந்தரராஜ பெருமாள் ஶ்ரீ தாமரையம்மன் கோவில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar அருள்மிகு ஶ்ரீ சுந்தரராஜ பெருமாள் ஶ்ரீ தாமரையம்மன் கோவில் அருள்மிகு ஶ்ரீ சுந்தரராஜ பெருமாள் ஶ்ரீ தாமரையம்மன் கோவில் அருள்மிகு ஶ்ரீ சுந்தரராஜ பெருமாள் ஶ்ரீ தாமரையம்மன் கோவில் Unnamed hindu temple near Virudhunagar Vishnu hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.9547183,
+      9.5818997
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153121525"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153121525",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.801Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-6153121534",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9537742,
+      9.5843766
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153121534"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153121534",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-museum-near-virudhunagar-virudhunagar-tn",
+    "name": {
+      "en": "Unnamed museum near Virudhunagar",
+      "local": "Unnamed museum near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed museum near Virudhunagar"
+    },
+    "searchText": "Unnamed museum near Virudhunagar Unnamed museum near Virudhunagar museum Virudhunagar TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9619181,
+      9.5832252
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6160955385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6160955385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "kethu-amsa-vinayagar-thirukovil-virudhunagar-tn",
+    "name": {
+      "en": "Kethu Amsa Vinayagar Thirukovil",
+      "ta": "கேது அம்ச விநாயகர் திருக்கோவில்",
+      "local": "Kethu Amsa Vinayagar Thirukovil"
+    },
+    "names": {
+      "ta": "கேது அம்ச விநாயகர் திருக்கோவில்",
+      "en": "Kethu Amsa Vinayagar Thirukovil"
+    },
+    "searchText": "Kethu Amsa Vinayagar Thirukovil கேது அம்ச விநாயகர் திருக்கோவில் Kethu Amsa Vinayagar Thirukovil கேது அம்ச விநாயகர் திருக்கோவில் Kethu Amsa Vinayagar Thirukovil aruppukottai Ganesha hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "village:aruppukottai",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": "aruppukottai",
+    "deity": "Ganesha",
+    "coordinates": [
+      78.0870066,
+      9.5101623
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7174222957"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7174222957",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-7944651630",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9536736,
+      9.5877123
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7944651630"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7944651630",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-8149429634",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9548627,
+      9.584569
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8149429634"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8149429634",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-8175806700",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7983804,
+      9.4545029
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8175806700"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8175806700",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "kottur-guruswamy-siddhar-temple-virudhunagar-tn",
+    "name": {
+      "en": "Kottur Guruswamy Siddhar Temple",
+      "local": "Kottur Guruswamy Siddhar Temple"
+    },
+    "names": {
+      "en": "Kottur Guruswamy Siddhar Temple"
+    },
+    "searchText": "Kottur Guruswamy Siddhar Temple Kottur Guruswamy Siddhar Temple Kottur Guruswamy Siddhar Temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9888445,
+      9.4418108
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8541103817"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8541103817",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-peak-near-virudhunagar-virudhunagar-tn",
+    "name": {
+      "en": "Unnamed peak near Virudhunagar",
+      "local": "Unnamed peak near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed peak near Virudhunagar"
+    },
+    "searchText": "Unnamed peak near Virudhunagar Unnamed peak near Virudhunagar peak Virudhunagar TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5139093,
+      9.3979621
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9065330525"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9065330525",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-peak-near-virudhunagar-virudhunagar-tn-node-9065330526",
+    "name": {
+      "en": "Unnamed peak near Virudhunagar",
+      "local": "Unnamed peak near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed peak near Virudhunagar"
+    },
+    "searchText": "Unnamed peak near Virudhunagar Unnamed peak near Virudhunagar peak Virudhunagar TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4773883,
+      9.3960145
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9065330526"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9065330526",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-peak-near-virudhunagar-virudhunagar-tn-node-9065330527",
+    "name": {
+      "en": "Unnamed peak near Virudhunagar",
+      "local": "Unnamed peak near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed peak near Virudhunagar"
+    },
+    "searchText": "Unnamed peak near Virudhunagar Unnamed peak near Virudhunagar peak Virudhunagar TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4948549,
+      9.3959086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9065330527"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9065330527",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "6th-mile-rajapalayam-dam-virudhunagar-tn",
+    "name": {
+      "en": "6th mile rajapalayam dam",
+      "local": "6th mile rajapalayam dam"
+    },
+    "names": {
+      "en": "6th mile rajapalayam dam"
+    },
+    "searchText": "6th mile rajapalayam dam 6th mile rajapalayam dam 6th mile rajapalayam dam dam Virudhunagar TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4760116,
+      9.4936438
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9363839784"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9363839784",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "senbagathoppu-kaattalagar-peak-virudhunagar-tn",
+    "name": {
+      "en": "Senbagathoppu Kaattalagar peak",
+      "ta": "சென்பகதோப்பு காட்டழகர் சிகரம்",
+      "local": "Senbagathoppu Kaattalagar peak"
+    },
+    "names": {
+      "ta": "சென்பகதோப்பு காட்டழகர் சிகரம்",
+      "en": "Senbagathoppu Kaattalagar peak"
+    },
+    "searchText": "Senbagathoppu Kaattalagar peak சென்பகதோப்பு காட்டழகர் சிகரம் Senbagathoppu Kaattalagar peak சென்பகதோப்பு காட்டழகர் சிகரம் Senbagathoppu Kaattalagar peak peak Virudhunagar TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5200157,
+      9.5532859
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10963749329"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10963749329",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-11342664949",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9201703,
+      9.2611122
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11342664949"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11342664949",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-11342665514",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0988148,
+      9.4190172
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11342665514"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11342665514",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "arulmigu-sri-renukadevi-amman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Arulmigu Sri Renukadevi Amman Temple",
+      "ta": "அருள்மிகு ஸ்ரீ ரேணுகாதேவி அம்மன் திருக்கோவில்",
+      "local": "Arulmigu Sri Renukadevi Amman Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஸ்ரீ ரேணுகாதேவி அம்மன் திருக்கோவில்",
+      "en": "Arulmigu Sri Renukadevi Amman Temple"
+    },
+    "searchText": "Arulmigu Sri Renukadevi Amman Temple அருள்மிகு ஸ்ரீ ரேணுகாதேவி அம்மன் திருக்கோவில் Arulmigu Sri Renukadevi Amman Temple அருள்மிகு ஸ்ரீ ரேணுகாதேவி அம்மன் திருக்கோவில் Arulmigu Sri Renukadevi Amman Temple Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.10687,
+      9.4946938
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11342671561"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11342671561",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-11342672369",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0967232,
+      9.7373305
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11342672369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11342672369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12046482928",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1121737,
+      9.5127645
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12046482928"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12046482928",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-church-near-virudhunagar-virudhunagar-tn-node-12280775247",
+    "name": {
+      "en": "Unnamed church near Virudhunagar",
+      "ta": "அற்புத குழந்தை இயேசு ஆலயம்",
+      "local": "அற்புத குழந்தை இயேசு ஆலயம்"
+    },
+    "names": {
+      "ta": "அற்புத குழந்தை இயேசு ஆலயம்",
+      "en": "Unnamed church near Virudhunagar"
+    },
+    "searchText": "Unnamed church near Virudhunagar அற்புத குழந்தை இயேசு ஆலயம் அற்புத குழந்தை இயேசு ஆலயம் அற்புத குழந்தை இயேசு ஆலயம் Unnamed church near Virudhunagar church Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6255442,
+      9.5255
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775247"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775247",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775249",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6217916,
+      9.5347569
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775249"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775249",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775250",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "அருள்மிகு ஶ்ரீ வீரசின்னம்மாள் திருக்கோவில்",
+      "local": "அருள்மிகு ஶ்ரீ வீரசின்னம்மாள் திருக்கோவில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ வீரசின்னம்மாள் திருக்கோவில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar அருள்மிகு ஶ்ரீ வீரசின்னம்மாள் திருக்கோவில் அருள்மிகு ஶ்ரீ வீரசின்னம்மாள் திருக்கோவில் அருள்மிகு ஶ்ரீ வீரசின்னம்மாள் திருக்கோவில் Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6220578,
+      9.534973
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775250"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775250",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775251",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6239364,
+      9.5324519
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775251"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775251",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775252",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "அருள்மிகு சொரிமுத்து அய்யனார் பிரம்மரட்ஷ்சதி அம்மன் திருக்கோவில்",
+      "local": "அருள்மிகு சொரிமுத்து அய்யனார் பிரம்மரட்ஷ்சதி அம்மன் திருக்கோவில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு சொரிமுத்து அய்யனார் பிரம்மரட்ஷ்சதி அம்மன் திருக்கோவில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar அருள்மிகு சொரிமுத்து அய்யனார் பிரம்மரட்ஷ்சதி அம்மன் திருக்கோவில் அருள்மிகு சொரிமுத்து அய்யனார் பிரம்மரட்ஷ்சதி அம்மன் திருக்கோவில் அருள்மிகு சொரிமுத்து அய்யனார் பிரம்மரட்ஷ்சதி அம்மன் திருக்கோவில் Unnamed hindu temple near Virudhunagar Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.6248706,
+      9.5296527
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775252"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775252",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775254",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6312131,
+      9.5215574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775254"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775254",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775257",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "ஶ்ரீ குளத்தூர் அரியநாச்சியம்மன் திருக்கோவில்",
+      "local": "ஶ்ரீ குளத்தூர் அரியநாச்சியம்மன் திருக்கோவில்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ குளத்தூர் அரியநாச்சியம்மன் திருக்கோவில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar ஶ்ரீ குளத்தூர் அரியநாச்சியம்மன் திருக்கோவில் ஶ்ரீ குளத்தூர் அரியநாச்சியம்மன் திருக்கோவில் ஶ்ரீ குளத்தூர் அரியநாச்சியம்மன் திருக்கோவில் Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6332978,
+      9.5232731
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775257"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775257",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-church-near-virudhunagar-virudhunagar-tn-node-12280775260",
+    "name": {
+      "en": "Unnamed church near Virudhunagar",
+      "local": "Unnamed church near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed church near Virudhunagar"
+    },
+    "searchText": "Unnamed church near Virudhunagar Unnamed church near Virudhunagar church Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6459461,
+      9.5295805
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775260"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775260",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775263",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "ஶ்ரீ பொன் இருளப்பசுவாமி திருக்கோவில்",
+      "local": "ஶ்ரீ பொன் இருளப்பசுவாமி திருக்கோவில்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ பொன் இருளப்பசுவாமி திருக்கோவில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar ஶ்ரீ பொன் இருளப்பசுவாமி திருக்கோவில் ஶ்ரீ பொன் இருளப்பசுவாமி திருக்கோவில் ஶ்ரீ பொன் இருளப்பசுவாமி திருக்கோவில் Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6232233,
+      9.5104774
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775263"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775263",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775264",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "அருள்மிகு ஶ்ரீ பார்வதி பரமேஸ்வரர் ஆலயம்",
+      "local": "அருள்மிகு ஶ்ரீ பார்வதி பரமேஸ்வரர் ஆலயம்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ பார்வதி பரமேஸ்வரர் ஆலயம்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar அருள்மிகு ஶ்ரீ பார்வதி பரமேஸ்வரர் ஆலயம் அருள்மிகு ஶ்ரீ பார்வதி பரமேஸ்வரர் ஆலயம் அருள்மிகு ஶ்ரீ பார்வதி பரமேஸ்வரர் ஆலயம் Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6230938,
+      9.5106974
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775264"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775264",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775265",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6238523,
+      9.5111469
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775265"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775265",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775266",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "அருள்மிகு இருளப்பசுவாமி பாதாளபேச்சியம்மன் திருக்கோவில்",
+      "local": "அருள்மிகு இருளப்பசுவாமி பாதாளபேச்சியம்மன் திருக்கோவில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு இருளப்பசுவாமி பாதாளபேச்சியம்மன் திருக்கோவில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar அருள்மிகு இருளப்பசுவாமி பாதாளபேச்சியம்மன் திருக்கோவில் அருள்மிகு இருளப்பசுவாமி பாதாளபேச்சியம்மன் திருக்கோவில் அருள்மிகு இருளப்பசுவாமி பாதாளபேச்சியம்மன் திருக்கோவில் Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6234678,
+      9.5111715
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775266"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775266",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775267",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "அருள்மிகு ஶ்ரீ சந்தனமாரியம்மன் திருக்கோவில்",
+      "local": "அருள்மிகு ஶ்ரீ சந்தனமாரியம்மன் திருக்கோவில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ சந்தனமாரியம்மன் திருக்கோவில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar அருள்மிகு ஶ்ரீ சந்தனமாரியம்மன் திருக்கோவில் அருள்மிகு ஶ்ரீ சந்தனமாரியம்மன் திருக்கோவில் அருள்மிகு ஶ்ரீ சந்தனமாரியம்மன் திருக்கோவில் Unnamed hindu temple near Virudhunagar Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.6236629,
+      9.5097726
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775267"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775267",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775270",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "அருள்மிகு ஶ்ரீ அன்னவிநாயகர் திருக்கோயில்",
+      "local": "அருள்மிகு ஶ்ரீ அன்னவிநாயகர் திருக்கோயில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ அன்னவிநாயகர் திருக்கோயில்",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar அருள்மிகு ஶ்ரீ அன்னவிநாயகர் திருக்கோயில் அருள்மிகு ஶ்ரீ அன்னவிநாயகர் திருக்கோயில் அருள்மிகு ஶ்ரீ அன்னவிநாயகர் திருக்கோயில் Unnamed hindu temple near Virudhunagar Ganesha hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.6328481,
+      9.5146194
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775270"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775270",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12280775272",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6344122,
+      9.5159239
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12280775272"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12280775272",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-virudhunagar-virudhunagar-tn",
+    "name": {
+      "en": "Unnamed mosque near Virudhunagar",
+      "ta": "பெரிய பள்ளிவாசல் ஜமாஅத்திற்கு பாத்தியப்பட்ட அல் மதரஸ்த்துல் இஸ்லாமியா அரபி பாடசாலை பெண்கள் தொழுகை பள்ளி",
+      "local": "பெரிய பள்ளிவாசல் ஜமாஅத்திற்கு பாத்தியப்பட்ட அல் மதரஸ்த்துல் இஸ்லாமியா அரபி பாடசாலை பெண்கள் தொழுகை பள்ளி"
+    },
+    "names": {
+      "ta": "பெரிய பள்ளிவாசல் ஜமாஅத்திற்கு பாத்தியப்பட்ட அல் மதரஸ்த்துல் இஸ்லாமியா அரபி பாடசாலை பெண்கள் தொழுகை பள்ளி",
+      "en": "Unnamed mosque near Virudhunagar"
+    },
+    "searchText": "Unnamed mosque near Virudhunagar பெரிய பள்ளிவாசல் ஜமாஅத்திற்கு பாத்தியப்பட்ட அல் மதரஸ்த்துல் இஸ்லாமியா அரபி பாடசாலை பெண்கள் தொழுகை பள்ளி பெரிய பள்ளிவாசல் ஜமாஅத்திற்கு பாத்தியப்பட்ட அல் மதரஸ்த்துல் இஸ்லாமியா அரபி பாடசாலை பெண்கள் தொழுகை பள்ளி பெரிய பள்ளிவாசல் ஜமாஅத்திற்கு பாத்தியப்பட்ட அல் மதரஸ்த்துல் இஸ்லாமியா அரபி பாடசாலை பெண்கள் தொழுகை பள்ளி Unnamed mosque near Virudhunagar mosque Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9492456,
+      9.5872475
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12281527581"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12281527581",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12281527586",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "ta": "ஶ்ரீ பத்மாவதி ஸமேத ஶ்ரீ ஶ்ரீநிவாஸப்பெருமாள் சன்னதி",
+      "local": "ஶ்ரீ பத்மாவதி ஸமேத ஶ்ரீ ஶ்ரீநிவாஸப்பெருமாள் சன்னதி"
+    },
+    "names": {
+      "ta": "ஶ்ரீ பத்மாவதி ஸமேத ஶ்ரீ ஶ்ரீநிவாஸப்பெருமாள் சன்னதி",
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar ஶ்ரீ பத்மாவதி ஸமேத ஶ்ரீ ஶ்ரீநிவாஸப்பெருமாள் சன்னதி ஶ்ரீ பத்மாவதி ஸமேத ஶ்ரீ ஶ்ரீநிவாஸப்பெருமாள் சன்னதி ஶ்ரீ பத்மாவதி ஸமேத ஶ்ரீ ஶ்ரீநிவாஸப்பெருமாள் சன்னதி Unnamed hindu temple near Virudhunagar Vishnu hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.9555358,
+      9.5911056
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12281527586"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12281527586",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12281527595",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9466313,
+      9.5924258
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12281527595"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12281527595",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12622173906",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9149401,
+      9.3457186
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12622173906"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12622173906",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12622178037",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9152651,
+      9.3931701
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12622178037"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12622178037",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-virudhunagar-virudhunagar-tn-node-12622194255",
+    "name": {
+      "en": "Unnamed hindu temple near Virudhunagar",
+      "local": "Unnamed hindu temple near Virudhunagar"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Virudhunagar"
+    },
+    "searchText": "Unnamed hindu temple near Virudhunagar Unnamed hindu temple near Virudhunagar hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1022352,
+      9.4071453
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12622194255"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12622194255",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "shree-muthu-irulayi-amman-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Shree Muthu Irulayi Amman kovil",
+      "local": "Shree Muthu Irulayi Amman kovil"
+    },
+    "names": {
+      "en": "Shree Muthu Irulayi Amman kovil"
+    },
+    "searchText": "Shree Muthu Irulayi Amman kovil Shree Muthu Irulayi Amman kovil Shree Muthu Irulayi Amman kovil Local Goddess / Amman shrine Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.087059,
+      9.5101741
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12828610401"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12828610401",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "yama-dharmaraja-kottai-temple-and-yaman-kala-and-thoothan-temple-virudhunagar-tn",
+    "name": {
+      "en": "எம தர்மராஜா  கோட்டை (கோவில் )   Yama Dharmaraja Kottai/Temple  (எமன்,காலன் &தூதன்  கோவில் )   (Yaman, Kala & Thoothan temple)",
+      "local": "எம தர்மராஜா  கோட்டை (கோவில் )   Yama Dharmaraja Kottai/Temple  (எமன்,காலன் &தூதன்  கோவில் )   (Yaman, Kala & Thoothan temple)"
+    },
+    "names": {
+      "en": "எம தர்மராஜா  கோட்டை (கோவில் )   Yama Dharmaraja Kottai/Temple  (எமன்,காலன் &தூதன்  கோவில் )   (Yaman, Kala & Thoothan temple)"
+    },
+    "searchText": "எம தர்மராஜா  கோட்டை (கோவில் )   Yama Dharmaraja Kottai/Temple  (எமன்,காலன் &தூதன்  கோவில் )   (Yaman, Kala & Thoothan temple) எம தர்மராஜா  கோட்டை (கோவில் )   Yama Dharmaraja Kottai/Temple  (எமன்,காலன் &தூதன்  கோவில் )   (Yaman, Kala & Thoothan temple) எம தர்மராஜா  கோட்டை (கோவில் )   Yama Dharmaraja Kottai/Temple  (எமன்,காலன் &தூதன்  கோவில் )   (Yaman, Kala & Thoothan temple) Terku Devadanam hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:terku devadanam",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": "Terku Devadanam",
+    "deity": null,
+    "coordinates": [
+      77.4399906,
+      9.379141
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13313072644"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13313072644",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "sri-selva-muthumaari-amman-kovil-periyar-nagar-virudhunagar-tn",
+    "name": {
+      "en": "Sri Selva Muthumaari Amman Kovil- Periyar Nagar",
+      "local": "Sri Selva Muthumaari Amman Kovil- Periyar Nagar"
+    },
+    "names": {
+      "en": "Sri Selva Muthumaari Amman Kovil- Periyar Nagar"
+    },
+    "searchText": "Sri Selva Muthumaari Amman Kovil- Periyar Nagar Sri Selva Muthumaari Amman Kovil- Periyar Nagar Sri Selva Muthumaari Amman Kovil- Periyar Nagar Aruppukottai Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:aruppukottai",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": "Aruppukottai",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0984966,
+      9.5213433
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14323135114"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14323135114",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "sri-selva-vinayagar-virudhunagar-tn",
+    "name": {
+      "en": "Sri Selva VINAYAGAR",
+      "local": "Sri Selva VINAYAGAR"
+    },
+    "names": {
+      "en": "Sri Selva VINAYAGAR"
+    },
+    "searchText": "Sri Selva VINAYAGAR Sri Selva VINAYAGAR Sri Selva VINAYAGAR Aruppukottai Ganesha hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "village:aruppukottai",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": "Aruppukottai",
+    "deity": "Ganesha",
+    "coordinates": [
+      78.0983851,
+      9.5212583
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14323135115"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14323135115",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "sri-mariyamman-temple-virudhunagar-tn",
+    "name": {
+      "en": "Sri Mariyamman Temple",
+      "local": "Sri Mariyamman Temple"
+    },
+    "names": {
+      "en": "Sri Mariyamman Temple"
+    },
+    "searchText": "Sri Mariyamman Temple Sri Mariyamman Temple Sri Mariyamman Temple Irukkankudi hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:irukkankudi",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": "Irukkankudi",
+    "deity": null,
+    "coordinates": [
+      77.9860123,
+      9.3315951
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14333399696"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14333399696",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "vadakku-theru-sri-sakthi-kaliamman-kovil-virudhunagar-tn",
+    "name": {
+      "en": "Vadakku Theru Sri Sakthi Kaliamman Kovil",
+      "local": "Vadakku Theru Sri Sakthi Kaliamman Kovil"
+    },
+    "names": {
+      "en": "Vadakku Theru Sri Sakthi Kaliamman Kovil"
+    },
+    "searchText": "Vadakku Theru Sri Sakthi Kaliamman Kovil Vadakku Theru Sri Sakthi Kaliamman Kovil Vadakku Theru Sri Sakthi Kaliamman Kovil Local Goddess / Amman hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8222229,
+      9.5159028
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14481075839"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14481075839",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  },
+  {
+    "slug": "north-street-vinayakar-temple-virudhunagar-tn",
+    "name": {
+      "en": "North Street Vinayakar Temple",
+      "local": "North Street Vinayakar Temple"
+    },
+    "names": {
+      "en": "North Street Vinayakar Temple"
+    },
+    "searchText": "North Street Vinayakar Temple North Street Vinayakar Temple North Street Vinayakar Temple hindu temple Virudhunagar TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "virudhunagar"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "virudhunagar",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8214475,
+      9.5158685
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14481075840"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14481075840",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:57.802Z"
+  }
+]

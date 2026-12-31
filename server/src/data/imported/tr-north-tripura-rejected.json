@@ -1,0 +1,20 @@
+[
+  {
+    "osmId": "node/6473957514",
+    "name": "মুড়াইছড়া ইকোপার্ক",
+    "coordinates": [
+      92.0844583,
+      24.4331228
+    ],
+    "reason": "outside_north-tripura_polygon"
+  },
+  {
+    "osmId": "node/6582753920",
+    "name": "কালা পাহাড়",
+    "coordinates": [
+      92.0795987,
+      24.4092071
+    ],
+    "reason": "outside_north-tripura_polygon"
+  }
+]

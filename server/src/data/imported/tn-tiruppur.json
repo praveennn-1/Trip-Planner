@@ -1,0 +1,2733 @@
+[
+  {
+    "slug": "unnamed-viewpoint-near-tiruppur-tiruppur-tn",
+    "name": {
+      "en": "Unnamed viewpoint near Tiruppur",
+      "local": "Unnamed viewpoint near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Tiruppur"
+    },
+    "searchText": "Unnamed viewpoint near Tiruppur Unnamed viewpoint near Tiruppur viewpoint Tiruppur TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2234251,
+      10.3508513
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354071136"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354071136",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "kondathu-kaliamman-temple-tiruppur-tn",
+    "name": {
+      "en": "Kondathu Kaliamman Temple",
+      "local": "Kondathu Kaliamman Temple"
+    },
+    "names": {
+      "en": "Kondathu Kaliamman Temple"
+    },
+    "searchText": "Kondathu Kaliamman Temple Kondathu Kaliamman Temple Kondathu Kaliamman Temple Local Goddess / Amman hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.3573205,
+      11.2078045
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1771339537"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1771339537",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "guruvayurappan-temple-tiruppur-tn",
+    "name": {
+      "en": "Guruvayurappan Temple",
+      "local": "Guruvayurappan Temple"
+    },
+    "names": {
+      "en": "Guruvayurappan Temple"
+    },
+    "searchText": "Guruvayurappan Temple Guruvayurappan Temple Guruvayurappan Temple hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3470533,
+      11.1100153
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1813680297"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1813680297",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "tiruppur-tirupathi-tiruppur-tn",
+    "name": {
+      "en": "Tiruppur Tirupathi",
+      "local": "Tiruppur Tirupathi"
+    },
+    "names": {
+      "en": "Tiruppur Tirupathi"
+    },
+    "searchText": "Tiruppur Tirupathi Tiruppur Tirupathi Tiruppur Tirupathi shrine Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3481583,
+      11.110347
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1813682053"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1813682053",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "chatherine-cherch-tiruppur-tn",
+    "name": {
+      "en": "Chatherine Cherch",
+      "local": "Chatherine Cherch"
+    },
+    "names": {
+      "en": "Chatherine Cherch"
+    },
+    "searchText": "Chatherine Cherch Chatherine Cherch Chatherine Cherch church Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3421609,
+      11.1052252
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1813686210"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1813686210",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "kunnangal-muniappan-temple-tiruppur-tn",
+    "name": {
+      "en": "Kunnangal Muniappan Temple",
+      "local": "Kunnangal Muniappan Temple"
+    },
+    "names": {
+      "en": "Kunnangal Muniappan Temple"
+    },
+    "searchText": "Kunnangal Muniappan Temple Kunnangal Muniappan Temple Kunnangal Muniappan Temple hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.479073,
+      11.2510476
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1824109483"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1824109483",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "akkamma-temple-tiruppur-tn",
+    "name": {
+      "en": "Akkamma Temple",
+      "local": "Akkamma Temple"
+    },
+    "names": {
+      "en": "Akkamma Temple"
+    },
+    "searchText": "Akkamma Temple Akkamma Temple Akkamma Temple hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4795907,
+      11.2482381
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1824109500"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1824109500",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "thirumoorthy-temple-tiruppur-tn",
+    "name": {
+      "en": "Thirumoorthy Temple",
+      "local": "Thirumoorthy Temple"
+    },
+    "names": {
+      "en": "Thirumoorthy Temple"
+    },
+    "searchText": "Thirumoorthy Temple Thirumoorthy Temple Thirumoorthy Temple hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1609137,
+      10.4572204
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2504759795"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2504759795",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "rasaathal-temple-tiruppur-tn",
+    "name": {
+      "en": "Rasaathal temple",
+      "local": "Rasaathal temple"
+    },
+    "names": {
+      "en": "Rasaathal temple"
+    },
+    "searchText": "Rasaathal temple Rasaathal temple Rasaathal temple shrine Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2419613,
+      10.7574452
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3957894218"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3957894218",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "vinayagar-temple-tiruppur-tn",
+    "name": {
+      "en": "Vinayagar temple",
+      "local": "Vinayagar temple"
+    },
+    "names": {
+      "en": "Vinayagar temple"
+    },
+    "searchText": "Vinayagar temple Vinayagar temple Vinayagar temple Ganesha hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.2433602,
+      10.7590961
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3957894236"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3957894236",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "easwaran-kovil-tiruppur-tn",
+    "name": {
+      "en": "EASWARAN KOVIL",
+      "local": "EASWARAN KOVIL"
+    },
+    "names": {
+      "en": "EASWARAN KOVIL"
+    },
+    "searchText": "EASWARAN KOVIL EASWARAN KOVIL EASWARAN KOVIL Uthukuli hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthukuli",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Uthukuli",
+    "deity": null,
+    "coordinates": [
+      77.4549091,
+      11.1706349
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4089482861"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4089482861",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "play-ground-tiruppur-tn",
+    "name": {
+      "en": "play ground",
+      "local": "play ground"
+    },
+    "names": {
+      "en": "play ground"
+    },
+    "searchText": "play ground play ground play ground park Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3403956,
+      11.1048175
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4292831711"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4292831711",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.490938,
+      11.062217
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4404751557"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4404751557",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "ganesh-home-tiruppur-tn",
+    "name": {
+      "en": "Ganesh Home",
+      "local": "Ganesh Home"
+    },
+    "names": {
+      "en": "Ganesh Home"
+    },
+    "searchText": "Ganesh Home Ganesh Home Ganesh Home attraction Tiruppur TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3448529,
+      11.1231871
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4466461305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4466461305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.757Z"
+  },
+  {
+    "slug": "kaithamali-murugan-kovil-tiruppur-tn",
+    "name": {
+      "en": "Kaithamali Murugan Kovil",
+      "local": "Kaithamali Murugan Kovil"
+    },
+    "names": {
+      "en": "Kaithamali Murugan Kovil"
+    },
+    "searchText": "Kaithamali Murugan Kovil Kaithamali Murugan Kovil Kaithamali Murugan Kovil Murugan hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      77.4461736,
+      11.1772944
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4804088122"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4804088122",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "naranapuram-vinayakar-koil-tiruppur-tn",
+    "name": {
+      "en": "Naranapuram Vinayakar Koil",
+      "local": "Naranapuram Vinayakar Koil"
+    },
+    "names": {
+      "en": "Naranapuram Vinayakar Koil"
+    },
+    "searchText": "Naranapuram Vinayakar Koil Naranapuram Vinayakar Koil Naranapuram Vinayakar Koil hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3830289,
+      10.7002861
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4870220254"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4870220254",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "perumal-temple-tiruppur-tn",
+    "name": {
+      "en": "Perumal temple",
+      "local": "Perumal temple"
+    },
+    "names": {
+      "en": "Perumal temple"
+    },
+    "searchText": "Perumal temple Perumal temple Perumal temple Vishnu hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.1560131,
+      10.4649868
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5338398361"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5338398361",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "kottai-mariyamman-kovil-tiruppur-tn",
+    "name": {
+      "en": "Kottai Mariyamman Kovil",
+      "local": "Kottai Mariyamman Kovil"
+    },
+    "names": {
+      "en": "Kottai Mariyamman Kovil"
+    },
+    "searchText": "Kottai Mariyamman Kovil Kottai Mariyamman Kovil Kottai Mariyamman Kovil hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.17785,
+      10.5021544
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5338398755"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5338398755",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "kariya-kaliamman-temple-tiruppur-tn",
+    "name": {
+      "en": "Kariya kaliamman temple",
+      "local": "Kariya kaliamman temple"
+    },
+    "names": {
+      "en": "Kariya kaliamman temple"
+    },
+    "searchText": "Kariya kaliamman temple Kariya kaliamman temple Kariya kaliamman temple wayside shrine Tiruppur TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2481394,
+      10.7444214
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6031379765"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6031379765",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "aayisha-masjid-tiruppur-tn",
+    "name": {
+      "en": "Aayisha Masjid",
+      "local": "Aayisha Masjid"
+    },
+    "names": {
+      "en": "Aayisha Masjid"
+    },
+    "searchText": "Aayisha Masjid Aayisha Masjid Aayisha Masjid Kangeyam mosque Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:kangeyam",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Kangeyam",
+    "deity": null,
+    "coordinates": [
+      77.5555846,
+      11.0101874
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6205449946"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6205449946",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "mariyamman-temple-tiruppur-tn",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2442753,
+      10.5884522
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6428048385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6428048385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "prasanna-vinayagar-temple-tiruppur-tn",
+    "name": {
+      "en": "Prasanna Vinayagar Temple",
+      "local": "Prasanna Vinayagar Temple"
+    },
+    "names": {
+      "en": "Prasanna Vinayagar Temple"
+    },
+    "searchText": "Prasanna Vinayagar Temple Prasanna Vinayagar Temple Prasanna Vinayagar Temple Ganesha hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.2429939,
+      10.5880379
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6428055785"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6428055785",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "srinivasa-anjaneya-temple-tiruppur-tn",
+    "name": {
+      "en": "Srinivasa anjaneya Temple",
+      "local": "Srinivasa anjaneya Temple"
+    },
+    "names": {
+      "en": "Srinivasa anjaneya Temple"
+    },
+    "searchText": "Srinivasa anjaneya Temple Srinivasa anjaneya Temple Srinivasa anjaneya Temple Hanuman hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      77.2483433,
+      10.5850122
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6435231285"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6435231285",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "aayira-vyshiyar-kovil-tiruppur-tn",
+    "name": {
+      "en": "Aayira vyshiyar Kovil",
+      "local": "Aayira vyshiyar Kovil"
+    },
+    "names": {
+      "en": "Aayira vyshiyar Kovil"
+    },
+    "searchText": "Aayira vyshiyar Kovil Aayira vyshiyar Kovil Aayira vyshiyar Kovil hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5327687,
+      10.7369329
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6461529787"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6461529787",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "utchi-maha-kaliyamman-tiruppur-tn",
+    "name": {
+      "en": "Utchi Maha Kaliyamman",
+      "local": "Utchi Maha Kaliyamman"
+    },
+    "names": {
+      "en": "Utchi Maha Kaliyamman"
+    },
+    "searchText": "Utchi Maha Kaliyamman Utchi Maha Kaliyamman Utchi Maha Kaliyamman hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3301536,
+      10.5560738
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6477934085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6477934085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "sivanmalai-tiruppur-tn",
+    "name": {
+      "en": "Sivanmalai",
+      "local": "Sivanmalai"
+    },
+    "names": {
+      "en": "Sivanmalai"
+    },
+    "searchText": "Sivanmalai Sivanmalai Sivanmalai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5373039,
+      11.0356583
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6480852543"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6480852543",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "udumalai-perumal-temple-tiruppur-tn",
+    "name": {
+      "en": "Udumalai Perumal Temple",
+      "local": "Udumalai Perumal Temple"
+    },
+    "names": {
+      "en": "Udumalai Perumal Temple"
+    },
+    "searchText": "Udumalai Perumal Temple Udumalai Perumal Temple Udumalai Perumal Temple Vishnu hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.2229171,
+      10.5392458
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6585688085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6585688085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "avinasilingeswar-tiruppur-tn",
+    "name": {
+      "en": "Avinasilingeswar",
+      "local": "Avinasilingeswar"
+    },
+    "names": {
+      "en": "Avinasilingeswar"
+    },
+    "searchText": "Avinasilingeswar Avinasilingeswar Avinasilingeswar hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2683827,
+      11.1882051
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9396126626"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9396126626",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "falls-18m-tiruppur-tn",
+    "name": {
+      "en": "Falls 18m",
+      "local": "Falls 18m"
+    },
+    "names": {
+      "en": "Falls 18m"
+    },
+    "searchText": "Falls 18m Falls 18m Falls 18m waterfall Tiruppur TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3089027,
+      10.2683664
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9873972706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9873972706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "katavetti-malai-tiruppur-tn",
+    "name": {
+      "en": "Katavetti Malai",
+      "local": "Katavetti Malai"
+    },
+    "names": {
+      "en": "Katavetti Malai"
+    },
+    "searchText": "Katavetti Malai Katavetti Malai Katavetti Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2938228,
+      10.2422581
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9919245830"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9919245830",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "falls-20m-tiruppur-tn",
+    "name": {
+      "en": "Falls 20m",
+      "local": "Falls 20m"
+    },
+    "names": {
+      "en": "Falls 20m"
+    },
+    "searchText": "Falls 20m Falls 20m Falls 20m waterfall Tiruppur TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2679654,
+      10.2934613
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9920352167"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9920352167",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "erumai-malai-tiruppur-tn",
+    "name": {
+      "en": "Erumai Malai",
+      "local": "Erumai Malai"
+    },
+    "names": {
+      "en": "Erumai Malai"
+    },
+    "searchText": "Erumai Malai Erumai Malai Erumai Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2494507,
+      10.375126
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9920370348"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9920370348",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "uthanda-velayudhasamy-temple-uthiyur-tiruppur-tn",
+    "name": {
+      "en": "Uthanda VelayudhaSamy Temple, Uthiyur",
+      "ta": "உத்தண்ட வேலாயுதசாமி திருக்கோயில், ஊதியூர்",
+      "local": "Uthanda VelayudhaSamy Temple, Uthiyur"
+    },
+    "names": {
+      "ml": "ഉത്തണ്ഡ വേലായുധസ്വാമി കോവിൽ, ഊതിയൂർ",
+      "ta": "உத்தண்ட வேலாயுதசாமி திருக்கோயில், ஊதியூர்",
+      "en": "Uthanda VelayudhaSamy Temple, Uthiyur"
+    },
+    "searchText": "Uthanda VelayudhaSamy Temple, Uthiyur உத்தண்ட வேலாயுதசாமி திருக்கோயில், ஊதியூர் Uthanda VelayudhaSamy Temple, Uthiyur ഉത്തണ്ഡ വേലായുധസ്വാമി കോവിൽ, ഊതിയൂർ உத்தண்ட வேலாயுதசாமி திருக்கோயில், ஊதியூர் Uthanda VelayudhaSamy Temple, Uthiyur Uthiyur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthiyur",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Uthiyur",
+    "deity": null,
+    "coordinates": [
+      77.5246937,
+      10.8920571
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9959440439",
+      "wikidataId": "Q113508537"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9959440439",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Uthanda-Velayudhasamy-Uthiyur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Uthanda-Velayudhasamy-Uthiyur",
+      "attribution": "Udhayanidhi7530",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q113508537"
+    }
+  },
+  {
+    "slug": "chetty-thambiram-siddhar-temple-uthiyur-tiruppur-tn",
+    "name": {
+      "en": "Chetty Thambiram Siddhar Temple, Uthiyur",
+      "local": "Chetty Thambiram Siddhar Temple, Uthiyur"
+    },
+    "names": {
+      "en": "Chetty Thambiram Siddhar Temple, Uthiyur"
+    },
+    "searchText": "Chetty Thambiram Siddhar Temple, Uthiyur Chetty Thambiram Siddhar Temple, Uthiyur Chetty Thambiram Siddhar Temple, Uthiyur Uthiyur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthiyur",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Uthiyur",
+    "deity": null,
+    "coordinates": [
+      77.5235623,
+      10.8916413
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9959472691"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9959472691",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "uchi-pillayar-temple-uthiyur-tiruppur-tn",
+    "name": {
+      "en": "Uchi Pillayar Temple, Uthiyur",
+      "local": "Uchi Pillayar Temple, Uthiyur"
+    },
+    "names": {
+      "en": "Uchi Pillayar Temple, Uthiyur"
+    },
+    "searchText": "Uchi Pillayar Temple, Uthiyur Uchi Pillayar Temple, Uthiyur Uchi Pillayar Temple, Uthiyur Uthiyur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthiyur",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Uthiyur",
+    "deity": null,
+    "coordinates": [
+      77.5226492,
+      10.8916345
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9959472692"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9959472692",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "konganar-siddhar-thavapeetam-and-temple-tiruppur-tn",
+    "name": {
+      "en": "Konganar Siddhar Thavapeetam and Temple",
+      "ta": "கொங்கணர் சித்தர் தவபீடம் மற்றும் கோவில்",
+      "local": "Konganar Siddhar Thavapeetam and Temple"
+    },
+    "names": {
+      "ta": "கொங்கணர் சித்தர் தவபீடம் மற்றும் கோவில்",
+      "en": "Konganar Siddhar Thavapeetam and Temple"
+    },
+    "searchText": "Konganar Siddhar Thavapeetam and Temple கொங்கணர் சித்தர் தவபீடம் மற்றும் கோவில் Konganar Siddhar Thavapeetam and Temple கொங்கணர் சித்தர் தவபீடம் மற்றும் கோவில் Konganar Siddhar Thavapeetam and Temple Uthiyur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthiyur",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Uthiyur",
+    "deity": null,
+    "coordinates": [
+      77.5146111,
+      10.885878
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9959472693"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9959472693",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "sri-vathiyar-thottathu-karuppasamy-temple-tiruppur-tn",
+    "name": {
+      "en": "Sri Vathiyar thottathu Karuppasamy Temple",
+      "local": "Sri Vathiyar thottathu Karuppasamy Temple"
+    },
+    "names": {
+      "en": "Sri Vathiyar thottathu Karuppasamy Temple"
+    },
+    "searchText": "Sri Vathiyar thottathu Karuppasamy Temple Sri Vathiyar thottathu Karuppasamy Temple Sri Vathiyar thottathu Karuppasamy Temple avinashi Guardian Deity hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "village:avinashi",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "avinashi",
+    "deity": "Guardian Deity",
+    "coordinates": [
+      77.1965225,
+      11.1679983
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11181043463"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11181043463",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "lord-vishnu-tiruppur-tn",
+    "name": {
+      "en": "Lord Vishnu",
+      "local": "Lord Vishnu"
+    },
+    "names": {
+      "en": "Lord Vishnu"
+    },
+    "searchText": "Lord Vishnu Lord Vishnu Lord Vishnu Vishnu hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.268754,
+      11.1890295
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11212585302"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11212585302",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "sukktipalayam-shree-karuppanaswamy-temple-tiruppur-tn",
+    "name": {
+      "en": "Sukktipalayam Shree Karuppanaswamy Temple",
+      "local": "Sukktipalayam Shree Karuppanaswamy Temple"
+    },
+    "names": {
+      "en": "Sukktipalayam Shree Karuppanaswamy Temple"
+    },
+    "searchText": "Sukktipalayam Shree Karuppanaswamy Temple Sukktipalayam Shree Karuppanaswamy Temple Sukktipalayam Shree Karuppanaswamy Temple hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6143133,
+      10.9583833
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12022357416"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12022357416",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-12622868531",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2128263,
+      11.1785416
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12622868531"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12622868531",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "sri-sivaselvi-amman-temple-tiruppur-tn",
+    "name": {
+      "en": "Sri Sivaselvi Amman Temple",
+      "ta": "ஸ்ரீ சிவசெல்வி அம்மன் கோவில்",
+      "local": "Sri Sivaselvi Amman Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ சிவசெல்வி அம்மன் கோவில்",
+      "en": "Sri Sivaselvi Amman Temple"
+    },
+    "searchText": "Sri Sivaselvi Amman Temple ஸ்ரீ சிவசெல்வி அம்மன் கோவில் Sri Sivaselvi Amman Temple ஸ்ரீ சிவசெல்வி அம்மன் கோவில் Sri Sivaselvi Amman Temple Manalur Local Goddess / Amman hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:manalur",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Manalur",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.7784096,
+      10.8700272
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12658198293"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12658198293",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "sri-perianayaki-amman-kovil-muthusamy-kovil-tiruppur-tn",
+    "name": {
+      "en": "Sri Perianayaki Amman Kovil ( Muthusamy Kovil )",
+      "local": "Sri Perianayaki Amman Kovil ( Muthusamy Kovil )"
+    },
+    "names": {
+      "en": "Sri Perianayaki Amman Kovil ( Muthusamy Kovil )"
+    },
+    "searchText": "Sri Perianayaki Amman Kovil ( Muthusamy Kovil ) Sri Perianayaki Amman Kovil ( Muthusamy Kovil ) Sri Perianayaki Amman Kovil ( Muthusamy Kovil ) Local Goddess / Amman hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.7391617,
+      10.8572717
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12658202807"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12658202807",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "soleeswar-temple-tiruppur-tn",
+    "name": {
+      "en": "Soleeswar Temple",
+      "local": "Soleeswar Temple"
+    },
+    "names": {
+      "en": "Soleeswar Temple"
+    },
+    "searchText": "Soleeswar Temple Soleeswar Temple Soleeswar Temple Vellakoil hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:vellakoil",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": "Vellakoil",
+    "deity": null,
+    "coordinates": [
+      77.7156556,
+      10.9448874
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13128278331"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13128278331",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "saint-joseph-s-church-tiruppur-tn",
+    "name": {
+      "en": "Saint Joseph's Church",
+      "local": "Saint Joseph's Church"
+    },
+    "names": {
+      "en": "Saint Joseph's Church"
+    },
+    "searchText": "Saint Joseph's Church Saint Joseph's Church Saint Joseph's Church shrine Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3325576,
+      11.1224569
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13621926515"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13621926515",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-peak-near-tiruppur-tiruppur-tn",
+    "name": {
+      "en": "Unnamed peak near Tiruppur",
+      "local": "Unnamed peak near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed peak near Tiruppur"
+    },
+    "searchText": "Unnamed peak near Tiruppur Unnamed peak near Tiruppur peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1238517,
+      10.3665946
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765345"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765345",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "pambu-malai-tiruppur-tn",
+    "name": {
+      "en": "Pambu Malai",
+      "local": "Pambu Malai"
+    },
+    "names": {
+      "en": "Pambu Malai"
+    },
+    "searchText": "Pambu Malai Pambu Malai Pambu Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1821307,
+      10.3942018
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765357"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765357",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "pichchi-malai-tiruppur-tn",
+    "name": {
+      "en": "Pichchi Malai",
+      "local": "Pichchi Malai"
+    },
+    "names": {
+      "en": "Pichchi Malai"
+    },
+    "searchText": "Pichchi Malai Pichchi Malai Pichchi Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1564674,
+      10.4041635
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765358"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765358",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "uppu-malai-tiruppur-tn",
+    "name": {
+      "en": "Uppu Malai",
+      "local": "Uppu Malai"
+    },
+    "names": {
+      "en": "Uppu Malai"
+    },
+    "searchText": "Uppu Malai Uppu Malai Uppu Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1766376,
+      10.3692963
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765360"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765360",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "pariyakulam-malai-tiruppur-tn",
+    "name": {
+      "en": "Pariyakulam Malai",
+      "local": "Pariyakulam Malai"
+    },
+    "names": {
+      "en": "Pariyakulam Malai"
+    },
+    "searchText": "Pariyakulam Malai Pariyakulam Malai Pariyakulam Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1261691,
+      10.3497926
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765361"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765361",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "samburavi-malai-tiruppur-tn",
+    "name": {
+      "en": "Samburavi Malai",
+      "local": "Samburavi Malai"
+    },
+    "names": {
+      "en": "Samburavi Malai"
+    },
+    "searchText": "Samburavi Malai Samburavi Malai Samburavi Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1078014,
+      10.3605156
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765362"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765362",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "kokkana-malai-tiruppur-tn",
+    "name": {
+      "en": "Kokkana Malai",
+      "local": "Kokkana Malai"
+    },
+    "names": {
+      "en": "Kokkana Malai"
+    },
+    "searchText": "Kokkana Malai Kokkana Malai Kokkana Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1008491,
+      10.3936953
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765363"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765363",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "kadatti-malai-tiruppur-tn",
+    "name": {
+      "en": "Kadatti Malai",
+      "local": "Kadatti Malai"
+    },
+    "names": {
+      "en": "Kadatti Malai"
+    },
+    "searchText": "Kadatti Malai Kadatti Malai Kadatti Malai peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1232509,
+      10.3833956
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13793765364"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13793765364",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-13796291469",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2216478,
+      10.433875
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13796291469"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13796291469",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-peak-near-tiruppur-tiruppur-tn-node-13796291474",
+    "name": {
+      "en": "Unnamed peak near Tiruppur",
+      "local": "Unnamed peak near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed peak near Tiruppur"
+    },
+    "searchText": "Unnamed peak near Tiruppur Unnamed peak near Tiruppur peak Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2047042,
+      10.4335401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13796291474"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13796291474",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-13805552966",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3085976,
+      11.1523283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13805552966"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13805552966",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-13805552979",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3324568,
+      11.1198487
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13805552979"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13805552979",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-13805552996",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3887079,
+      11.0625136
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13805552996"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13805552996",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-14315900896",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1958496,
+      11.1743845
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315900896"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315900896",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-14315904026",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1892428,
+      11.1637347
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-14315904412",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1964173,
+      11.1743986
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904412"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904412",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-14315904436",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.196158,
+      11.1746425
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904436"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904436",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-14315904445",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2129657,
+      11.1589933
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904445"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904445",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-14315904527",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2090253,
+      11.1756365
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904527"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904527",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-tiruppur-tiruppur-tn",
+    "name": {
+      "en": "Unnamed wayside shrine near Tiruppur",
+      "local": "Unnamed wayside shrine near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Tiruppur"
+    },
+    "searchText": "Unnamed wayside shrine near Tiruppur Unnamed wayside shrine near Tiruppur wayside shrine Tiruppur TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2158253,
+      11.1669619
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904703"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904703",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruppur-tiruppur-tn-node-14315904761",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruppur",
+      "local": "Unnamed hindu temple near Tiruppur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruppur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruppur Unnamed hindu temple near Tiruppur hindu temple Tiruppur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1910183,
+      11.1636012
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904761"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904761",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  },
+  {
+    "slug": "anugumadaigarden-tiruppur-tn",
+    "name": {
+      "en": "AnugumadaiGarden",
+      "local": "AnugumadaiGarden"
+    },
+    "names": {
+      "en": "AnugumadaiGarden"
+    },
+    "searchText": "AnugumadaiGarden AnugumadaiGarden AnugumadaiGarden garden Tiruppur TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "tiruppur"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruppur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2329167,
+      11.2734608
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14419938968"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14419938968",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:42.758Z"
+  }
+]

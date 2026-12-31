@@ -1,0 +1,164 @@
+[
+  {
+    "osmId": "node/2019363432",
+    "name": "Kappada Palli Mosque",
+    "coordinates": [
+      79.8365746,
+      10.9185632
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/3972810391",
+    "name": "St. Thyagaraja's birthplace",
+    "coordinates": [
+      79.6338998,
+      10.7786649
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/3972810520",
+    "name": "St. Muthuswami Dikshitar's birthplace",
+    "coordinates": [
+      79.6326682,
+      10.7786125
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/4292831230",
+    "name": "mohaiyadeen aandavar pallivasal",
+    "coordinates": [
+      79.6448013,
+      10.7831943
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/4586476191",
+    "name": "Sacred Heart Church",
+    "coordinates": [
+      79.7585611,
+      10.9283888
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/4947078325",
+    "name": "Minicipal Park",
+    "coordinates": [
+      79.8354697,
+      10.9182417
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/5926874085",
+    "name": null,
+    "coordinates": [
+      79.8213593,
+      10.9268715
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/6139552975",
+    "name": "vinayagar temple",
+    "coordinates": [
+      79.7895428,
+      10.9277572
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/8110527296",
+    "name": "Police Station",
+    "coordinates": [
+      79.8323533,
+      10.9258434
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/8117761488",
+    "name": "(Name) Palli Mosque",
+    "coordinates": [
+      79.8257881,
+      10.9174489
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/8117771401",
+    "name": "Periya Palli Mosque",
+    "coordinates": [
+      79.8311311,
+      10.9217417
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/8117781288",
+    "name": "Thwheed Palli Mosque",
+    "coordinates": [
+      79.8309674,
+      10.9198033
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/8117789908",
+    "name": "Puthuthurai Palli Mosque",
+    "coordinates": [
+      79.8172882,
+      10.9130717
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/8117800421",
+    "name": "Meera Palli Mosque",
+    "coordinates": [
+      79.8317802,
+      10.9140488
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/8226835471",
+    "name": "Coastal Guard Police Station",
+    "coordinates": [
+      79.8423591,
+      10.911478
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/9565761837",
+    "name": "Rahmania Mosque",
+    "coordinates": [
+      79.6327109,
+      10.4271446
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/9591574019",
+    "name": null,
+    "coordinates": [
+      79.8355488,
+      10.9214386
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  },
+  {
+    "osmId": "node/9725950317",
+    "name": "சித்தி விநாயகர் ஆலயம்",
+    "coordinates": [
+      79.8322873,
+      10.9249062
+    ],
+    "reason": "outside_nagapattinam_polygon"
+  }
+]

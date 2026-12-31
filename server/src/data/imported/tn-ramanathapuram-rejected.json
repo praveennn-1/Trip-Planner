@@ -1,0 +1,335 @@
+[
+  {
+    "osmId": "node/1825462628",
+    "name": "Sangaya Temple",
+    "coordinates": [
+      78.6246382,
+      9.6646121
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/2447116304",
+    "name": "Perumal Kovil",
+    "coordinates": [
+      78.4586477,
+      9.6947858
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/2447138556",
+    "name": "Sivaganga District Museum",
+    "coordinates": [
+      78.4870421,
+      9.8514691
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/3931934630",
+    "name": "Gandhamadhana Parvatham",
+    "coordinates": [
+      79.3053004,
+      9.3027848
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/4391380492",
+    "name": "Kalyana Ramar Kovil",
+    "coordinates": [
+      79.1423439,
+      9.9217796
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4391401195",
+    "name": "Anjaneyar Kovil",
+    "coordinates": [
+      79.1402968,
+      9.9227906
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4391413189",
+    "name": "Muthu Mariyamman Temple",
+    "coordinates": [
+      79.1406644,
+      9.9237126
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4391461190",
+    "name": "Muniyaya Kovil",
+    "coordinates": [
+      79.1397805,
+      9.9189105
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4439102110",
+    "name": "Asthagrisvara temple",
+    "coordinates": [
+      78.2518272,
+      9.9031979
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4439102113",
+    "name": "Ponoor Kavalan Swamy temple",
+    "coordinates": [
+      78.2530684,
+      9.9019729
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4439102114",
+    "name": "Subramaniam temple",
+    "coordinates": [
+      78.2535974,
+      9.9030661
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4439102115",
+    "name": "Udayagirisvarar Temple",
+    "coordinates": [
+      78.2541325,
+      9.9038237
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4697540755",
+    "name": "St. Anne's Church",
+    "coordinates": [
+      78.7581703,
+      9.7875886
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4850430398",
+    "name": null,
+    "coordinates": [
+      79.3312163,
+      9.3173731
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/4850445382",
+    "name": "anthoniar kebi",
+    "coordinates": [
+      79.3335223,
+      9.307809
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/5819680554",
+    "name": null,
+    "coordinates": [
+      79.3326184,
+      9.3159526
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/6813020321",
+    "name": null,
+    "coordinates": [
+      78.4166712,
+      9.7195475
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/6813020322",
+    "name": null,
+    "coordinates": [
+      78.4294546,
+      9.7049697
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/6816089469",
+    "name": null,
+    "coordinates": [
+      78.3307975,
+      9.7450689
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/6897907359",
+    "name": null,
+    "coordinates": [
+      78.6541057,
+      9.8454435
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/6937083036",
+    "name": null,
+    "coordinates": [
+      78.6599958,
+      9.8618464
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/6937083078",
+    "name": null,
+    "coordinates": [
+      78.6597142,
+      9.8725434
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/6937083150",
+    "name": null,
+    "coordinates": [
+      78.6611089,
+      9.8823601
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/7083115573",
+    "name": null,
+    "coordinates": [
+      78.64519,
+      9.736324
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/7597632853",
+    "name": "melapallivasal",
+    "coordinates": [
+      78.6230417,
+      9.626059
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/7603213866",
+    "name": "INPT mosque",
+    "coordinates": [
+      78.6272202,
+      9.6283393
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/7997514344",
+    "name": "Pamban Bridge",
+    "coordinates": [
+      79.2052784,
+      9.2833884
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/9577070883",
+    "name": "அரிச்சல் முனை",
+    "coordinates": [
+      79.4491322,
+      9.1503827
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/9602121218",
+    "name": "Veyilukatha Amman Kovil",
+    "coordinates": [
+      78.3652429,
+      9.552506
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/9717258207",
+    "name": "Marudhu Pandiyar Memorial Temple",
+    "coordinates": [
+      78.641227,
+      9.8453417
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/9717272704",
+    "name": "Sri Narayana Yogishwarar Koyil",
+    "coordinates": [
+      78.6371023,
+      9.84646
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/11292004022",
+    "name": "Danushkodi panorama",
+    "coordinates": [
+      79.4491703,
+      9.1502841
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/12077171833",
+    "name": "ஸ்ரீ உச்சயினிமாகாளி அம்மன் கோவில்",
+    "coordinates": [
+      78.5765134,
+      9.1332691
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/12077234199",
+    "name": "Sri Kayarkanneeswari Temple",
+    "coordinates": [
+      78.7169928,
+      9.1967552
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/12077234727",
+    "name": "Mariamman Nagar Sri Muthumariamman Temple",
+    "coordinates": [
+      78.7085275,
+      9.1949329
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/12080249294",
+    "name": "Sri Sarvatheertheswarar Temple",
+    "coordinates": [
+      79.0858613,
+      9.8268272
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  },
+  {
+    "osmId": "node/13478821913",
+    "name": "Agni Teertham",
+    "coordinates": [
+      79.3210047,
+      9.2894206
+    ],
+    "reason": "outside_ramanathapuram_polygon"
+  }
+]

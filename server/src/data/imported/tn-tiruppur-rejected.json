@@ -1,0 +1,1694 @@
+[
+  {
+    "osmId": "node/354071090",
+    "name": "Green Valley",
+    "coordinates": [
+      77.1899384,
+      10.3030381
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/725283769",
+    "name": null,
+    "coordinates": [
+      77.5814581,
+      11.2745028
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1167005784",
+    "name": "John Wesley Methodist Centre",
+    "coordinates": [
+      77.492135,
+      10.2356207
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1167079520",
+    "name": "Boat House",
+    "coordinates": [
+      77.4909166,
+      10.2322316
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1167080197",
+    "name": "TTDC Boat House",
+    "coordinates": [
+      77.4873363,
+      10.234632
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1168847290",
+    "name": null,
+    "coordinates": [
+      77.4912859,
+      10.2479379
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1168847548",
+    "name": "Sri Vardhaman Mahavir",
+    "coordinates": [
+      77.4939506,
+      10.249255
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1168848798",
+    "name": "Bear Shola Falls",
+    "coordinates": [
+      77.4786407,
+      10.2396171
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337489",
+    "name": "Bhajan Madam",
+    "coordinates": [
+      77.6278682,
+      10.2761841
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337495",
+    "name": "Mayazhagar Temple",
+    "coordinates": [
+      77.6284319,
+      10.2841603
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337500",
+    "name": "Mayana Kazhi Temple",
+    "coordinates": [
+      77.6318374,
+      10.2897141
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337505",
+    "name": "Venketesha Perumal Temple",
+    "coordinates": [
+      77.6279442,
+      10.2749317
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337538",
+    "name": "Murugan Temple",
+    "coordinates": [
+      77.627673,
+      10.2853113
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337542",
+    "name": "Ramar Temple",
+    "coordinates": [
+      77.6296519,
+      10.2824085
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337595",
+    "name": "Church",
+    "coordinates": [
+      77.6304342,
+      10.2810723
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337599",
+    "name": "Kal Azhagar Temple",
+    "coordinates": [
+      77.6247542,
+      10.2819973
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1191337609",
+    "name": "Venketesha Perumal Temple",
+    "coordinates": [
+      77.6252832,
+      10.2739971
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1440946046",
+    "name": "Chennimalai Eswaran Koil",
+    "coordinates": [
+      77.6030188,
+      11.1648303
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1607345594",
+    "name": "Ramalinga soudeswari Temple",
+    "coordinates": [
+      77.4864404,
+      11.2469684
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1634776277",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      77.4850827,
+      11.2481146
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1651467877",
+    "name": "Muniappan Temple",
+    "coordinates": [
+      77.4882601,
+      11.2437574
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1771169760",
+    "name": "Daily Market",
+    "coordinates": [
+      77.5134508,
+      10.4514131
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1771169770",
+    "name": "Arulmigu Sri Renakaliamman Temple",
+    "coordinates": [
+      77.5158702,
+      10.4547787
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1805871693",
+    "name": "Chandrapraba Jain Temple",
+    "coordinates": [
+      77.5029272,
+      11.2493235
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1805872966",
+    "name": "Amman Temple",
+    "coordinates": [
+      77.5056201,
+      11.2478608
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1824081550",
+    "name": "CSI Church",
+    "coordinates": [
+      77.5003778,
+      11.2459178
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1824081552",
+    "name": "Mariyamman Temple",
+    "coordinates": [
+      77.5007587,
+      11.2455653
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1824113174",
+    "name": "Eeswaran Temple",
+    "coordinates": [
+      77.5064664,
+      11.2425584
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/1831929688",
+    "name": "Palani Andavar Thirukovil",
+    "coordinates": [
+      77.8894966,
+      11.04242
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/2085526965",
+    "name": "Thindal Murugan temple",
+    "coordinates": [
+      77.6759378,
+      11.3197451
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/2152381812",
+    "name": "CSI Church",
+    "coordinates": [
+      77.4933367,
+      10.2326872
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/2690877207",
+    "name": "Maariamman Kovil Temple",
+    "coordinates": [
+      77.727191,
+      11.3153611
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/2852899288",
+    "name": "Thottikarapalayam Mariamman Temple",
+    "coordinates": [
+      77.8078424,
+      11.3207207
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158128890",
+    "name": "Podu Mala",
+    "coordinates": [
+      77.091512,
+      10.3142566
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158128891",
+    "name": "Katradi Mala",
+    "coordinates": [
+      77.0979589,
+      10.2542646
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158128892",
+    "name": "Kumarikal Mala",
+    "coordinates": [
+      77.1151202,
+      10.2835388
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158128895",
+    "name": "Perattu Mala",
+    "coordinates": [
+      77.0923619,
+      10.2966954
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158128896",
+    "name": "Perumal Mala",
+    "coordinates": [
+      77.1104391,
+      10.241068
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158128901",
+    "name": "Siluva Mala",
+    "coordinates": [
+      77.0848262,
+      10.2805127
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158129888",
+    "name": null,
+    "coordinates": [
+      77.1025228,
+      10.3109505
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158129890",
+    "name": null,
+    "coordinates": [
+      77.1023247,
+      10.3244448
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3158129891",
+    "name": "Kaludaisutti Malai",
+    "coordinates": [
+      77.0892642,
+      10.3270589
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/3514039593",
+    "name": "Coaker's Walk",
+    "coordinates": [
+      77.493739,
+      10.232375
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4161498789",
+    "name": "Murugan Temple",
+    "coordinates": [
+      77.847202,
+      10.8516794
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4331270453",
+    "name": "Thoovanam Falls",
+    "coordinates": [
+      77.1878027,
+      10.2870127
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4397681689",
+    "name": "Perumal Temple",
+    "coordinates": [
+      77.5016013,
+      11.2415394
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4398788557",
+    "name": "Sithi Vinayagar Temple",
+    "coordinates": [
+      77.5104638,
+      11.2443875
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4405908783",
+    "name": null,
+    "coordinates": [
+      77.5027494,
+      10.2376776
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4405908784",
+    "name": "Boathouse",
+    "coordinates": [
+      77.4877726,
+      10.2380291
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4405908786",
+    "name": null,
+    "coordinates": [
+      77.4986953,
+      10.2414389
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4405909412",
+    "name": null,
+    "coordinates": [
+      77.5426654,
+      10.266791
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4445028790",
+    "name": "Perumal Temple",
+    "coordinates": [
+      77.8822531,
+      10.8140103
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4445057989",
+    "name": "Ayyappan Temple",
+    "coordinates": [
+      77.8879703,
+      10.8148587
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4471154090",
+    "name": "Sri Mahalakshmi Temple",
+    "coordinates": [
+      77.4146472,
+      10.2498627
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4534818544",
+    "name": null,
+    "coordinates": [
+      77.7303948,
+      11.3310661
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4610811689",
+    "name": null,
+    "coordinates": [
+      77.1119484,
+      11.0607736
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4819830624",
+    "name": null,
+    "coordinates": [
+      77.4885299,
+      10.2517523
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4973472507",
+    "name": null,
+    "coordinates": [
+      77.3637646,
+      10.2959097
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4973472513",
+    "name": null,
+    "coordinates": [
+      77.3638612,
+      10.2956075
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/4973500900",
+    "name": "Kudiraiyar Waterfalls",
+    "coordinates": [
+      77.3677769,
+      10.3693624
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/5003295542",
+    "name": "Mount Zion Lutherian Church",
+    "coordinates": [
+      77.4905032,
+      10.2366135
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/5068708624",
+    "name": "Thoovanam waterfalls view",
+    "coordinates": [
+      77.1820424,
+      10.2978297
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/5167192862",
+    "name": null,
+    "coordinates": [
+      77.6489398,
+      10.4685134
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/5238962324",
+    "name": null,
+    "coordinates": [
+      77.7263138,
+      11.3392044
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/5238962823",
+    "name": null,
+    "coordinates": [
+      77.7251594,
+      11.3343473
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/5643928621",
+    "name": "Sri Rajagula Agamudaiyar Thevar Kulatharin Kulatheivam",
+    "coordinates": [
+      77.1189675,
+      11.0251692
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/5761097955",
+    "name": "Vinayaka Temple",
+    "coordinates": [
+      77.1216282,
+      10.6588178
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/6168244568",
+    "name": "Sri PonkaliammanTemple",
+    "coordinates": [
+      77.8077414,
+      11.1266562
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/6168244570",
+    "name": "Sangalikaruppan temple",
+    "coordinates": [
+      77.8033265,
+      11.1258916
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/6324419485",
+    "name": null,
+    "coordinates": [
+      77.522039,
+      10.3423482
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/6918631880",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      77.7412118,
+      11.3238819
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/6918645061",
+    "name": "kaatu vinayagar",
+    "coordinates": [
+      77.7429069,
+      11.3226655
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/6926233579",
+    "name": null,
+    "coordinates": [
+      77.776868,
+      11.242443
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7169959953",
+    "name": "Erode Corporation Park",
+    "coordinates": [
+      77.7322825,
+      11.3260313
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7170237367",
+    "name": "Madhuraiveeran Koil",
+    "coordinates": [
+      77.6316129,
+      11.264115
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7171213567",
+    "name": "Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம்",
+    "coordinates": [
+      77.731671,
+      11.3396468
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7299773947",
+    "name": "Central Church",
+    "coordinates": [
+      77.4894994,
+      10.2383689
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7299796913",
+    "name": "Jamia Masjid",
+    "coordinates": [
+      77.4957214,
+      10.2364098
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7308641004",
+    "name": "Temple",
+    "coordinates": [
+      77.5208918,
+      10.3094178
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7313003230",
+    "name": "St Thomas RC Church",
+    "coordinates": [
+      77.5445154,
+      10.2664122
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7322540513",
+    "name": "St. Thomas' Church",
+    "coordinates": [
+      77.5313193,
+      10.2836525
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7322676363",
+    "name": "Padua St. Anthony's",
+    "coordinates": [
+      77.5340627,
+      10.2719104
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7322901988",
+    "name": "Arul Sri Kaliamman Temple",
+    "coordinates": [
+      77.5246623,
+      10.2633042
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7322902518",
+    "name": "Vinayakar Koil",
+    "coordinates": [
+      77.5002248,
+      10.2685141
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7322902583",
+    "name": "Sri Sangili Karuppannan Swami Koil",
+    "coordinates": [
+      77.5022846,
+      10.270487
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7322902585",
+    "name": null,
+    "coordinates": [
+      77.5037143,
+      10.2695804
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7322902716",
+    "name": "Roadside Church",
+    "coordinates": [
+      77.5087354,
+      10.2890521
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7326229180",
+    "name": "Dolmen Peak",
+    "coordinates": [
+      77.5135888,
+      10.2984774
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7345520487",
+    "name": "Eswaran Koil",
+    "coordinates": [
+      77.5197579,
+      10.315707
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7345589817",
+    "name": "River Valley Viewpoint",
+    "coordinates": [
+      77.5237611,
+      10.3218726
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7345615404",
+    "name": "small fall",
+    "coordinates": [
+      77.5235572,
+      10.3185978
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7371622070",
+    "name": "Murugan temple",
+    "coordinates": [
+      77.5078422,
+      10.2787186
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7372276671",
+    "name": null,
+    "coordinates": [
+      77.5134762,
+      10.2983633
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7372276672",
+    "name": null,
+    "coordinates": [
+      77.5135539,
+      10.2983679
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7379470898",
+    "name": "Pandi Koil",
+    "coordinates": [
+      77.5003428,
+      10.3046592
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7379623431",
+    "name": "Pillayaar Koil",
+    "coordinates": [
+      77.5306912,
+      10.2835479
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7379623436",
+    "name": null,
+    "coordinates": [
+      77.5303084,
+      10.283675
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7379623437",
+    "name": null,
+    "coordinates": [
+      77.5303097,
+      10.2837079
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7410483940",
+    "name": null,
+    "coordinates": [
+      77.5062114,
+      10.2949662
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7412792836",
+    "name": "Vinayakar koil",
+    "coordinates": [
+      77.5210157,
+      10.3012728
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7440275220",
+    "name": "Theeran Chinnamalai Memorial",
+    "coordinates": [
+      77.6955787,
+      11.1178854
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7449385211",
+    "name": null,
+    "coordinates": [
+      77.5005506,
+      10.3045774
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7474836128",
+    "name": "New Jerusalem Church",
+    "coordinates": [
+      77.5541411,
+      10.3042746
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7474836141",
+    "name": "Selvaga Vinayakat Thirukkoil",
+    "coordinates": [
+      77.5532278,
+      10.3035766
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7474836142",
+    "name": "Muthumariamman Temple",
+    "coordinates": [
+      77.5531112,
+      10.3034895
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7474836635",
+    "name": "Mariamman Thirukoil",
+    "coordinates": [
+      77.5371882,
+      10.3122316
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7495663554",
+    "name": null,
+    "coordinates": [
+      77.5304264,
+      10.2831425
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7500963540",
+    "name": "Karuppusamy Koil",
+    "coordinates": [
+      77.5353502,
+      10.2815287
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7557996999",
+    "name": null,
+    "coordinates": [
+      77.5110528,
+      10.2791977
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7601131237",
+    "name": "Latchumana Perumal Tirukkoil",
+    "coordinates": [
+      77.5449304,
+      10.2654302
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7633164472",
+    "name": "Seruppadi Mattam",
+    "coordinates": [
+      77.5105727,
+      10.3208144
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7634654481",
+    "name": "Palani Viewpoint",
+    "coordinates": [
+      77.5142822,
+      10.3204298
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7648787699",
+    "name": "Avocado Hill",
+    "coordinates": [
+      77.5038147,
+      10.3155489
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7690389906",
+    "name": null,
+    "coordinates": [
+      77.8152019,
+      11.3325667
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7690502938",
+    "name": null,
+    "coordinates": [
+      77.7880525,
+      10.4930656
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7690502939",
+    "name": null,
+    "coordinates": [
+      77.8737974,
+      10.5886496
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7690502940",
+    "name": null,
+    "coordinates": [
+      77.585535,
+      11.1571822
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7846258757",
+    "name": "park 1",
+    "coordinates": [
+      77.8238302,
+      11.2403701
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/7859200049",
+    "name": null,
+    "coordinates": [
+      77.6857236,
+      10.437109
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/8325071899",
+    "name": "siddhi vinayagar",
+    "coordinates": [
+      77.7282942,
+      11.3272206
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/8382668884",
+    "name": null,
+    "coordinates": [
+      77.7492893,
+      11.2009883
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/8382668885",
+    "name": null,
+    "coordinates": [
+      77.7519956,
+      11.199428
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/8482049988",
+    "name": "St. Antony's Church",
+    "coordinates": [
+      77.5385535,
+      10.2765572
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/8487955439",
+    "name": null,
+    "coordinates": [
+      77.5402164,
+      10.2776234
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/8888374081",
+    "name": "Greencrest",
+    "coordinates": [
+      77.4797745,
+      10.2615786
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9102591650",
+    "name": null,
+    "coordinates": [
+      77.8433275,
+      10.4779584
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9102591651",
+    "name": null,
+    "coordinates": [
+      77.6897549,
+      10.391648
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9102624523",
+    "name": "Vellakai Malai",
+    "coordinates": [
+      77.6402521,
+      10.4075402
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9555529472",
+    "name": null,
+    "coordinates": [
+      77.6857266,
+      10.4423688
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9560774088",
+    "name": "Silver Cascade Falls",
+    "coordinates": [
+      77.510299,
+      10.2419935
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9591495621",
+    "name": "Kodai Observatory Museum",
+    "coordinates": [
+      77.4633504,
+      10.2322204
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9700687461",
+    "name": "Mandir",
+    "coordinates": [
+      77.4662346,
+      10.2397743
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9873984740",
+    "name": "Falls 60m",
+    "coordinates": [
+      77.314192,
+      10.2401146
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9873984933",
+    "name": "Para Tumbu",
+    "coordinates": [
+      77.2880029,
+      10.2317737
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9873984936",
+    "name": "Venki Kombu",
+    "coordinates": [
+      77.3494148,
+      10.2455836
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9919208619",
+    "name": "Falls 100m",
+    "coordinates": [
+      77.3501296,
+      10.3131084
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9919217276",
+    "name": "Falls 32m",
+    "coordinates": [
+      77.3678229,
+      10.2980893
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9919220012",
+    "name": "Chakkillliyan Kombu",
+    "coordinates": [
+      77.346425,
+      10.2320309
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9919233354",
+    "name": "Vellari Malai",
+    "coordinates": [
+      77.3489733,
+      10.2632229
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9919247059",
+    "name": "Pappalamman Malai",
+    "coordinates": [
+      77.3478826,
+      10.2900377
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9919247060",
+    "name": "Temple",
+    "coordinates": [
+      77.3462607,
+      10.2911852
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9919253064",
+    "name": "Falls 20m",
+    "coordinates": [
+      77.3374482,
+      10.2869381
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9920368712",
+    "name": "Gundar Falls 80m",
+    "coordinates": [
+      77.4326504,
+      10.2476913
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9920368734",
+    "name": "Falls 31m",
+    "coordinates": [
+      77.408045,
+      10.2393439
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9920378612",
+    "name": "Pachchal Kombu",
+    "coordinates": [
+      77.4134057,
+      10.2450375
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/9960812476",
+    "name": "Rajeev Gandhi Nature Park",
+    "coordinates": [
+      77.1596201,
+      10.2759061
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10216865007",
+    "name": null,
+    "coordinates": [
+      77.1571877,
+      11.0316226
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10586291987",
+    "name": "Kannimar Karupparayan Shrine",
+    "coordinates": [
+      77.0941166,
+      11.0035125
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10680226678",
+    "name": "Ganpathy Kovil",
+    "coordinates": [
+      77.5204271,
+      10.4425779
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10688816179",
+    "name": "Palani Viewpoint",
+    "coordinates": [
+      77.5203513,
+      10.4390738
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10688816228",
+    "name": "Palani Malai",
+    "coordinates": [
+      77.5199765,
+      10.4387656
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10688816229",
+    "name": "Idumban Malai",
+    "coordinates": [
+      77.5273311,
+      10.441348
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10757900692",
+    "name": "Jamba Malai",
+    "coordinates": [
+      77.2632728,
+      10.2634759
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10757906377",
+    "name": "Kolakkattu Malai",
+    "coordinates": [
+      77.2703143,
+      10.2353861
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10757980961",
+    "name": "Vellogiri Mala",
+    "coordinates": [
+      77.2360888,
+      10.2493843
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10959439215",
+    "name": "Vinayakar Temple",
+    "coordinates": [
+      77.09889,
+      10.9970589
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10996771143",
+    "name": "Palar Dam viewpoint",
+    "coordinates": [
+      77.5410402,
+      10.2934462
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/10996972311",
+    "name": "Palar Mariamman Kovil",
+    "coordinates": [
+      77.54049,
+      10.2933116
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11181169036",
+    "name": null,
+    "coordinates": [
+      77.5075578,
+      10.2561411
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11181480608",
+    "name": null,
+    "coordinates": [
+      77.4905956,
+      10.2887433
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11786163260",
+    "name": null,
+    "coordinates": [
+      77.364108,
+      10.2920537
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11786164531",
+    "name": "Sri Ayyappasamy Thirukkoil",
+    "coordinates": [
+      77.3653599,
+      10.2861179
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11786181592",
+    "name": null,
+    "coordinates": [
+      77.3637624,
+      10.295903
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11808712569",
+    "name": "Palani Temple Majestic Viewpoint",
+    "coordinates": [
+      77.4165819,
+      10.2485072
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11811086059",
+    "name": "Adiparashakti Temple",
+    "coordinates": [
+      77.5019014,
+      10.2399402
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11811111757",
+    "name": "Kodaikanal Township Daily Vegetable Market",
+    "coordinates": [
+      77.4947156,
+      10.2365618
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/11811120071",
+    "name": "Sri Varadaraja Perumal Aalayam",
+    "coordinates": [
+      77.4967489,
+      10.2383745
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/12078422761",
+    "name": null,
+    "coordinates": [
+      77.8741982,
+      10.4263816
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/12078422763",
+    "name": null,
+    "coordinates": [
+      77.8452258,
+      10.4399216
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/12078422766",
+    "name": null,
+    "coordinates": [
+      77.8162256,
+      10.4607516
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/12078448368",
+    "name": null,
+    "coordinates": [
+      77.5161967,
+      10.453656
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/12099945665",
+    "name": "Veggie market",
+    "coordinates": [
+      77.4912308,
+      10.2364358
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/12883451234",
+    "name": null,
+    "coordinates": [
+      77.6975487,
+      11.1706143
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/12883451369",
+    "name": null,
+    "coordinates": [
+      77.7378638,
+      11.1261218
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13015194703",
+    "name": "Sri Jothi Mouna Nirvana Swami Jeevasamadhi",
+    "coordinates": [
+      77.8692586,
+      10.3689514
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13015262358",
+    "name": "Kasavanà Mounaguru Swamigal Temple",
+    "coordinates": [
+      77.8688332,
+      10.3689002
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13245772770",
+    "name": null,
+    "coordinates": [
+      77.7369854,
+      10.3269186
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13434210508",
+    "name": "PSG GRD Museum of Science & Technology",
+    "coordinates": [
+      77.0935081,
+      11.0663812
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13793393701",
+    "name": "Arankanal Malai",
+    "coordinates": [
+      77.6188802,
+      10.315046
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13793393843",
+    "name": null,
+    "coordinates": [
+      77.6408717,
+      10.3023739
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13798383982",
+    "name": "Tangachi Malai",
+    "coordinates": [
+      77.0788764,
+      10.3730956
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13802867028",
+    "name": "Kottakkai Malai",
+    "coordinates": [
+      77.6387929,
+      10.3898118
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/13942275048",
+    "name": "Pallivasal",
+    "coordinates": [
+      77.8324104,
+      10.2690683
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/14306570151",
+    "name": "Palani Dhandayudhapani Temple",
+    "coordinates": [
+      77.520386,
+      10.4387504
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/14311897555",
+    "name": "Palani Viewpoint",
+    "coordinates": [
+      77.5196085,
+      10.4384817
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/14315904081",
+    "name": null,
+    "coordinates": [
+      77.2038175,
+      11.1417077
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/14315904387",
+    "name": null,
+    "coordinates": [
+      77.1581711,
+      11.0979426
+    ],
+    "reason": "outside_tiruppur_polygon"
+  },
+  {
+    "osmId": "node/14361779204",
+    "name": "Sri. Vancha Kalpalatha Maha Ganapathi Temple",
+    "coordinates": [
+      77.0937904,
+      10.924075
+    ],
+    "reason": "outside_tiruppur_polygon"
+  }
+]

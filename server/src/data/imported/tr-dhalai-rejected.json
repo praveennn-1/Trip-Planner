@@ -1,0 +1,38 @@
+[
+  {
+    "osmId": "node/9256452217",
+    "name": "Bhabatarini Mondir",
+    "coordinates": [
+      92.0428181,
+      24.1618136
+    ],
+    "reason": "outside_dhalai_polygon"
+  },
+  {
+    "osmId": "node/10313158135",
+    "name": "Hum Ham Waterfall",
+    "coordinates": [
+      91.9119568,
+      24.1677322
+    ],
+    "reason": "outside_dhalai_polygon"
+  },
+  {
+    "osmId": "node/11192480802",
+    "name": "কাসালং সংরক্ষিত বনাঞ্চল",
+    "coordinates": [
+      92.1483493,
+      23.5721974
+    ],
+    "reason": "outside_dhalai_polygon"
+  },
+  {
+    "osmId": "node/14014893477",
+    "name": "Kali Mondir",
+    "coordinates": [
+      92.007112,
+      24.1292994
+    ],
+    "reason": "outside_dhalai_polygon"
+  }
+]

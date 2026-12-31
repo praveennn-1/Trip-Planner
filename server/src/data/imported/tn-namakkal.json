@@ -1,0 +1,5060 @@
+[
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4014816,
+      11.2668338
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/370877929"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/370877929",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.564Z"
+  },
+  {
+    "slug": "weekly-market-namakkal-tn",
+    "name": {
+      "en": "Weekly Market",
+      "local": "Weekly Market"
+    },
+    "names": {
+      "en": "Weekly Market"
+    },
+    "searchText": "Weekly Market Weekly Market Weekly Market market Namakkal TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7488199,
+      11.3605669
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1668206696"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1668206696",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.564Z"
+  },
+  {
+    "slug": "temple-namakkal-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7472532,
+      11.3761443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1668208173"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1668208173",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.564Z"
+  },
+  {
+    "slug": "temple-namakkal-tn-node-1668208277",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7566088,
+      11.3747875
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1668208277"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1668208277",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.564Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-namakkal-namakkal-tn",
+    "name": {
+      "en": "Unnamed waterfall near Namakkal",
+      "local": "Unnamed waterfall near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Namakkal"
+    },
+    "searchText": "Unnamed waterfall near Namakkal Unnamed waterfall near Namakkal waterfall Namakkal TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3938198,
+      11.2674306
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1891147694"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1891147694",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.564Z"
+  },
+  {
+    "slug": "muneeswaran-koil-namakkal-tn",
+    "name": {
+      "en": "Muneeswaran Koil",
+      "local": "Muneeswaran Koil"
+    },
+    "names": {
+      "en": "Muneeswaran Koil"
+    },
+    "searchText": "Muneeswaran Koil Muneeswaran Koil Muneeswaran Koil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1321668,
+      11.4980772
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2272217633"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2272217633",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.564Z"
+  },
+  {
+    "slug": "thottikarapalayam-mariamman-temple-namakkal-tn",
+    "name": {
+      "en": "Thottikarapalayam Mariamman Temple",
+      "local": "Thottikarapalayam Mariamman Temple"
+    },
+    "names": {
+      "en": "Thottikarapalayam Mariamman Temple"
+    },
+    "searchText": "Thottikarapalayam Mariamman Temple Thottikarapalayam Mariamman Temple Thottikarapalayam Mariamman Temple Namakkal District Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:namakkal district",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Namakkal District",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8078424,
+      11.3207207
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2852899288"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2852899288",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.564Z"
+  },
+  {
+    "slug": "kakkuvamaari-amman-temple-namakkal-tn",
+    "name": {
+      "en": "Kakkuvamaari Amman Temple",
+      "local": "Kakkuvamaari Amman Temple"
+    },
+    "names": {
+      "en": "Kakkuvamaari Amman Temple"
+    },
+    "searchText": "Kakkuvamaari Amman Temple Kakkuvamaari Amman Temple Kakkuvamaari Amman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1396116,
+      11.1124929
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3122594835"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3122594835",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-namakkal-namakkal-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Namakkal",
+      "local": "Unnamed hindu temple near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Namakkal"
+    },
+    "searchText": "Unnamed hindu temple near Namakkal Unnamed hindu temple near Namakkal hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.145561,
+      11.1116681
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3122594837"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3122594837",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-namakkal-namakkal-tn-node-3122594838",
+    "name": {
+      "en": "Unnamed hindu temple near Namakkal",
+      "local": "Unnamed hindu temple near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Namakkal"
+    },
+    "searchText": "Unnamed hindu temple near Namakkal Unnamed hindu temple near Namakkal hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1524552,
+      11.118817
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3122594838"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3122594838",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "panangadeeswarar-temple-panankadu-namakkal-tn",
+    "name": {
+      "en": "Panangadeeswarar Temple - Panankadu",
+      "local": "Panangadeeswarar Temple - Panankadu"
+    },
+    "names": {
+      "en": "Panangadeeswarar Temple - Panankadu"
+    },
+    "searchText": "Panangadeeswarar Temple - Panankadu Panangadeeswarar Temple - Panankadu Panangadeeswarar Temple - Panankadu hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1311266,
+      11.1221992
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3122594839"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3122594839",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "temple-namakkal-tn-node-3124412999",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1121948,
+      11.2325998
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3124412999"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3124412999",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "kuthandavar-temple-namakkal-tn",
+    "name": {
+      "en": "Kuthandavar Temple",
+      "local": "Kuthandavar Temple"
+    },
+    "names": {
+      "en": "Kuthandavar Temple"
+    },
+    "searchText": "Kuthandavar Temple Kuthandavar Temple Kuthandavar Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1108296,
+      11.2314957
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3124413259"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3124413259",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "pongalayi-temple-namakkal-tn",
+    "name": {
+      "en": "Pongalayi Temple",
+      "local": "Pongalayi Temple"
+    },
+    "names": {
+      "en": "Pongalayi Temple"
+    },
+    "searchText": "Pongalayi Temple Pongalayi Temple Pongalayi Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1101912,
+      11.2323188
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3124413260"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3124413260",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "vinayagar-temple-namakkal-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1111602,
+      11.2318571
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3124413263"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3124413263",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "ariyur-muthusamy-temple-namakkal-tn",
+    "name": {
+      "en": "Ariyur Muthusamy Temple",
+      "ta": "ஆரியர் முத்துசாமி கோயில்",
+      "local": "Ariyur Muthusamy Temple"
+    },
+    "names": {
+      "ta": "ஆரியர் முத்துசாமி கோயில்",
+      "en": "Ariyur Muthusamy Temple"
+    },
+    "searchText": "Ariyur Muthusamy Temple ஆரியர் முத்துசாமி கோயில் Ariyur Muthusamy Temple ஆரியர் முத்துசாமி கோயில் Ariyur Muthusamy Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.13345,
+      11.0965072
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3125947561"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3125947561",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-3130166812",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9477291,
+      11.1443405
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3130166812"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3130166812",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "thursday-market-namakkal-tn",
+    "name": {
+      "en": "Thursday Market",
+      "ta": "வியாழன் சந்தை",
+      "local": "Thursday Market"
+    },
+    "names": {
+      "ta": "வியாழன் சந்தை",
+      "en": "Thursday Market"
+    },
+    "searchText": "Thursday Market வியாழன் சந்தை Thursday Market வியாழன் சந்தை Thursday Market market Namakkal TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1369653,
+      11.063138
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3484966125"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3484966125",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "murugan-temple-namakkal-tn",
+    "name": {
+      "en": "Murugan Temple",
+      "ta": "முருகன் கோவில்",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "ta": "முருகன் கோவில்",
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple முருகன் கோவில் Murugan Temple முருகன் கோவில் Murugan Temple Murugan hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.1432838,
+      11.0665415
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3485010302"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3485010302",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "kurukkara-karupannasany-temple-namakkal-tn",
+    "name": {
+      "en": "Kurukkara Karupannasany Temple",
+      "local": "Kurukkara Karupannasany Temple"
+    },
+    "names": {
+      "en": "Kurukkara Karupannasany Temple"
+    },
+    "searchText": "Kurukkara Karupannasany Temple Kurukkara Karupannasany Temple Kurukkara Karupannasany Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.138664,
+      11.063469
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3494666367"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3494666367",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "sellaandi-amman-temple-namakkal-tn",
+    "name": {
+      "en": "Sellaandi Amman Temple",
+      "local": "Sellaandi Amman Temple"
+    },
+    "names": {
+      "en": "Sellaandi Amman Temple"
+    },
+    "searchText": "Sellaandi Amman Temple Sellaandi Amman Temple Sellaandi Amman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.162512,
+      11.221568
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3513027965"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3513027965",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "tipu-sultan-mosque-namakkal-tn",
+    "name": {
+      "en": "Tipu Sultan Mosque",
+      "local": "Tipu Sultan Mosque"
+    },
+    "names": {
+      "en": "Tipu Sultan Mosque"
+    },
+    "searchText": "Tipu Sultan Mosque Tipu Sultan Mosque Tipu Sultan Mosque mosque Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1627499,
+      11.2234287
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3513027966"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3513027966",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "ayyapaswamy-temple-namakkal-tn",
+    "name": {
+      "en": "Ayyapaswamy Temple",
+      "local": "Ayyapaswamy Temple"
+    },
+    "names": {
+      "en": "Ayyapaswamy Temple"
+    },
+    "searchText": "Ayyapaswamy Temple Ayyapaswamy Temple Ayyapaswamy Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1677367,
+      11.2121141
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3536064109"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3536064109",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "vinayagar-temple-namakkal-tn-node-3541610545",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1478485,
+      11.1105332
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3541610545"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3541610545",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "maariamman-kovil-namakkal-tn",
+    "name": {
+      "en": "Maariamman Kovil",
+      "local": "Maariamman Kovil"
+    },
+    "names": {
+      "en": "Maariamman Kovil"
+    },
+    "searchText": "Maariamman Kovil Maariamman Kovil Maariamman Kovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.140084,
+      11.056892
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3544722162"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3544722162",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "eswaran-kovil-rasampalayam-namakkal-tn",
+    "name": {
+      "en": "Eswaran Kovil Rasampalayam",
+      "local": "Eswaran Kovil Rasampalayam"
+    },
+    "names": {
+      "en": "Eswaran Kovil Rasampalayam"
+    },
+    "searchText": "Eswaran Kovil Rasampalayam Eswaran Kovil Rasampalayam Eswaran Kovil Rasampalayam hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1263003,
+      11.1630271
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3592248729"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3592248729",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "sathambur-selliyamman-temple-namakkal-tn",
+    "name": {
+      "en": "Sathambur Selliyamman Temple",
+      "local": "Sathambur Selliyamman Temple"
+    },
+    "names": {
+      "en": "Sathambur Selliyamman Temple"
+    },
+    "searchText": "Sathambur Selliyamman Temple Sathambur Selliyamman Temple Sathambur Selliyamman Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0706319,
+      11.1563363
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3666011754"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3666011754",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "thalamalai-hills-namakkal-tn",
+    "name": {
+      "en": "Thalamalai hills",
+      "ta": "தலைமாலை",
+      "local": "Thalamalai hills"
+    },
+    "names": {
+      "ta": "தலைமாலை",
+      "en": "Thalamalai hills"
+    },
+    "searchText": "Thalamalai hills தலைமாலை Thalamalai hills தலைமாலை Thalamalai hills peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3217469,
+      11.0785387
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3681863682"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3681863682",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-4049848336",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1477103,
+      11.1688796
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4049848336"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4049848336",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "aaya-kovil-namakkal-tn",
+    "name": {
+      "en": "Aaya Kovil",
+      "local": "Aaya Kovil"
+    },
+    "names": {
+      "en": "Aaya Kovil"
+    },
+    "searchText": "Aaya Kovil Aaya Kovil Aaya Kovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1475616,
+      11.4563179
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305461796"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305461796",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "selliamman-temple-namakkal-tn",
+    "name": {
+      "en": "Selliamman Temple",
+      "local": "Selliamman Temple"
+    },
+    "names": {
+      "en": "Selliamman Temple"
+    },
+    "searchText": "Selliamman Temple Selliamman Temple Selliamman Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0268193,
+      11.3920875
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305472993"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305472993",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "old-selliamman-temple-namakkal-tn",
+    "name": {
+      "en": "Old Selliamman Temple",
+      "local": "Old Selliamman Temple"
+    },
+    "names": {
+      "en": "Old Selliamman Temple"
+    },
+    "searchText": "Old Selliamman Temple Old Selliamman Temple Old Selliamman Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0288565,
+      11.3984397
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305472994"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305472994",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "nallayee-kovil-namakkal-tn",
+    "name": {
+      "en": "Nallayee Kovil",
+      "local": "Nallayee Kovil"
+    },
+    "names": {
+      "en": "Nallayee Kovil"
+    },
+    "searchText": "Nallayee Kovil Nallayee Kovil Nallayee Kovil shrine Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1773421,
+      11.101388
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4416236894"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4416236894",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "bhagavathi-amman-temple-namakkal-tn",
+    "name": {
+      "en": "Bhagavathi Amman Temple",
+      "local": "Bhagavathi Amman Temple"
+    },
+    "names": {
+      "en": "Bhagavathi Amman Temple"
+    },
+    "searchText": "Bhagavathi Amman Temple Bhagavathi Amman Temple Bhagavathi Amman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1708311,
+      11.0934494
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4416267889"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4416267889",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "thalamalai-temple-namakkal-tn",
+    "name": {
+      "en": "Thalamalai Temple",
+      "ta": "தலைமாலை கோவில்",
+      "local": "Thalamalai Temple"
+    },
+    "names": {
+      "ta": "தலைமாலை கோவில்",
+      "en": "Thalamalai Temple"
+    },
+    "searchText": "Thalamalai Temple தலைமாலை கோவில் Thalamalai Temple தலைமாலை கோவில் Thalamalai Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.32545,
+      11.0764484
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4436428816"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4436428816",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "nainamalai-perumal-temple-namakkal-tn",
+    "name": {
+      "en": "Nainamalai Perumal Temple",
+      "ta": "நைனாமலை பெருமாள் கோவில்",
+      "local": "Nainamalai Perumal Temple"
+    },
+    "names": {
+      "ta": "நைனாமலை பெருமாள் கோவில்",
+      "en": "Nainamalai Perumal Temple"
+    },
+    "searchText": "Nainamalai Perumal Temple நைனாமலை பெருமாள் கோவில் Nainamalai Perumal Temple நைனாமலை பெருமாள் கோவில் Nainamalai Perumal Temple Vishnu hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.2032741,
+      11.3202734
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4436572248"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4436572248",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "nainamalai-perumal-temple-namakkal-tn-node-4436573587",
+    "name": {
+      "en": "Nainamalai Perumal Temple",
+      "ta": "நைனாமலை பெருமாள் கோவில்",
+      "local": "Nainamalai Perumal Temple"
+    },
+    "names": {
+      "ta": "நைனாமலை பெருமாள் கோவில்",
+      "en": "Nainamalai Perumal Temple"
+    },
+    "searchText": "Nainamalai Perumal Temple நைனாமலை பெருமாள் கோவில் Nainamalai Perumal Temple நைனாமலை பெருமாள் கோவில் Nainamalai Perumal Temple Vishnu hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.2030225,
+      11.3118212
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4436573587"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4436573587",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "sidhar-malai-sivan-temple-namakkal-tn",
+    "name": {
+      "en": "Sidhar Malai Sivan Temple",
+      "local": "Sidhar Malai Sivan Temple"
+    },
+    "names": {
+      "en": "Sidhar Malai Sivan Temple"
+    },
+    "searchText": "Sidhar Malai Sivan Temple Sidhar Malai Sivan Temple Sidhar Malai Sivan Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1618678,
+      11.1846735
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4442211157"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4442211157",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "kaveri-namakkal-tn",
+    "name": {
+      "en": "Kaveri",
+      "local": "Kaveri"
+    },
+    "names": {
+      "en": "Kaveri"
+    },
+    "searchText": "Kaveri Kaveri Kaveri viewpoint Namakkal TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0057672,
+      11.0915926
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4584826395"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4584826395",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "task-dream-house-hill-front-namakkal-tn",
+    "name": {
+      "en": "Task Dream house hill front",
+      "local": "Task Dream house hill front"
+    },
+    "names": {
+      "en": "Task Dream house hill front"
+    },
+    "searchText": "Task Dream house hill front Task Dream house hill front Task Dream house hill front attraction Namakkal TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2714961,
+      11.374739
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4796064421"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4796064421",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "valaukuparai-namakkal-tn",
+    "name": {
+      "en": "Valaukuparai",
+      "local": "Valaukuparai"
+    },
+    "names": {
+      "en": "Valaukuparai"
+    },
+    "searchText": "Valaukuparai Valaukuparai Valaukuparai viewpoint Namakkal TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3086958,
+      11.0799254
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5003291553"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5003291553",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "bathrakali-amman-kovil-namakkal-tn",
+    "name": {
+      "en": "Bathrakali Amman Kovil",
+      "ta": "பத்ரகாளி அம்மன் கோவில்",
+      "local": "Bathrakali Amman Kovil"
+    },
+    "names": {
+      "ta": "பத்ரகாளி அம்மன் கோவில்",
+      "en": "Bathrakali Amman Kovil"
+    },
+    "searchText": "Bathrakali Amman Kovil பத்ரகாளி அம்மன் கோவில் Bathrakali Amman Kovil பத்ரகாளி அம்மன் கோவில் Bathrakali Amman Kovil Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8969792,
+      11.3815081
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5209715721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5209715721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "farmer-market-namakkal-tn",
+    "name": {
+      "en": "Farmer Market",
+      "local": "Farmer Market"
+    },
+    "names": {
+      "en": "Farmer Market"
+    },
+    "searchText": "Farmer Market Farmer Market Farmer Market market Namakkal TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0805463,
+      11.4146849
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Fr 04:00-22:30",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5251591353"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5251591353",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "kannanoor-mariamman-temple-namakkal-tn",
+    "name": {
+      "en": "Kannanoor Mariamman Temple",
+      "local": "Kannanoor Mariamman Temple"
+    },
+    "names": {
+      "en": "Kannanoor Mariamman Temple"
+    },
+    "searchText": "Kannanoor Mariamman Temple Kannanoor Mariamman Temple Kannanoor Mariamman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0691949,
+      11.4474358
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5251615821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5251615821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "arulmigu-nallakumaraswamy-temple-namakkal-tn",
+    "name": {
+      "en": "Arulmigu Nallakumaraswamy Temple",
+      "local": "Arulmigu Nallakumaraswamy Temple"
+    },
+    "names": {
+      "en": "Arulmigu Nallakumaraswamy Temple"
+    },
+    "searchText": "Arulmigu Nallakumaraswamy Temple Arulmigu Nallakumaraswamy Temple Arulmigu Nallakumaraswamy Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0059623,
+      11.3196129
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5420189726"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5420189726",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "pillaiyar-kovil-namakkal-tn",
+    "name": {
+      "en": "Pillaiyar Kovil",
+      "local": "Pillaiyar Kovil"
+    },
+    "names": {
+      "en": "Pillaiyar Kovil"
+    },
+    "searchText": "Pillaiyar Kovil Pillaiyar Kovil Pillaiyar Kovil Kallipalayam, Namakkal Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "village:kallipalayam, namakkal",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Kallipalayam, Namakkal",
+    "deity": "Ganesha",
+    "coordinates": [
+      77.9526913,
+      11.0770081
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6140600025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6140600025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "selva-vinayakar-kovil-namakkal-tn",
+    "name": {
+      "en": "Selva Vinayakar Kovil",
+      "ta": "செல்வ விநாயகர் ஆலயம்",
+      "local": "Selva Vinayakar Kovil"
+    },
+    "names": {
+      "ta": "செல்வ விநாயகர் ஆலயம்",
+      "en": "Selva Vinayakar Kovil"
+    },
+    "searchText": "Selva Vinayakar Kovil செல்வ விநாயகர் ஆலயம் Selva Vinayakar Kovil செல்வ விநாயகர் ஆலயம் Selva Vinayakar Kovil Kallipalayam, Namakkal hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:kallipalayam, namakkal",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Kallipalayam, Namakkal",
+    "deity": null,
+    "coordinates": [
+      77.9521589,
+      11.078604
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6140600026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6140600026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "thangayi-amman-kovil-namakkal-tn",
+    "name": {
+      "en": "Thangayi amman kovil",
+      "ta": "தங்காயி அம்மன் கோவில்",
+      "local": "Thangayi amman kovil"
+    },
+    "names": {
+      "ta": "தங்காயி அம்மன் கோவில்",
+      "en": "Thangayi amman kovil"
+    },
+    "searchText": "Thangayi amman kovil தங்காயி அம்மன் கோவில் Thangayi amman kovil தங்காயி அம்மன் கோவில் Thangayi amman kovil Kallipalayam, Namakkal Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:kallipalayam, namakkal",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Kallipalayam, Namakkal",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9523722,
+      11.079599
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6140600028"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6140600028",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "om-shakthi-temple-namakkal-tn",
+    "name": {
+      "en": "Om shakthi Temple",
+      "ta": "ஓம் சக்தி ஆலயம்",
+      "local": "Om shakthi Temple"
+    },
+    "names": {
+      "ta": "ஓம் சக்தி ஆலயம்",
+      "en": "Om shakthi Temple"
+    },
+    "searchText": "Om shakthi Temple ஓம் சக்தி ஆலயம் Om shakthi Temple ஓம் சக்தி ஆலயம் Om shakthi Temple Kallipalayam, Namakkal hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:kallipalayam, namakkal",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Kallipalayam, Namakkal",
+    "deity": null,
+    "coordinates": [
+      77.9524164,
+      11.080794
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6140600031"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6140600031",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "puthu-venkarai-amman-temple-namakkal-tn",
+    "name": {
+      "en": "Puthu venkarai amman temple",
+      "ta": "புது வெங்கரை அம்மன் ஆலயம்",
+      "local": "Puthu venkarai amman temple"
+    },
+    "names": {
+      "ta": "புது வெங்கரை அம்மன் ஆலயம்",
+      "en": "Puthu venkarai amman temple"
+    },
+    "searchText": "Puthu venkarai amman temple புது வெங்கரை அம்மன் ஆலயம் Puthu venkarai amman temple புது வெங்கரை அம்மன் ஆலயம் Puthu venkarai amman temple Kallipalayam,namakkal Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:kallipalayam,namakkal",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Kallipalayam,namakkal",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9516064,
+      11.0927745
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6140600032"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6140600032",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "arasamara-pillaiyar-namakkal-tn",
+    "name": {
+      "en": "Arasamara pillaiyar",
+      "local": "Arasamara pillaiyar"
+    },
+    "names": {
+      "en": "Arasamara pillaiyar"
+    },
+    "searchText": "Arasamara pillaiyar Arasamara pillaiyar Arasamara pillaiyar Thitamedu Namakkal Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "village:thitamedu namakkal",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Thitamedu Namakkal",
+    "deity": "Ganesha",
+    "coordinates": [
+      77.9521204,
+      11.0740217
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6149635249"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6149635249",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "perumal-kovil-namakkal-tn",
+    "name": {
+      "en": "Perumal Kovil",
+      "local": "Perumal Kovil"
+    },
+    "names": {
+      "en": "Perumal Kovil"
+    },
+    "searchText": "Perumal Kovil Perumal Kovil Perumal Kovil pandamangalam Vishnu hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "village:pandamangalam",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "pandamangalam",
+    "deity": "Vishnu",
+    "coordinates": [
+      77.9700871,
+      11.1006174
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153188445"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153188445",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "shiva-temple-namakkal-tn",
+    "name": {
+      "en": "Shiva temple",
+      "local": "Shiva temple"
+    },
+    "names": {
+      "en": "Shiva temple"
+    },
+    "searchText": "Shiva temple Shiva temple Shiva temple pandamangalam Shiva hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "village:pandamangalam",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "pandamangalam",
+    "deity": "Shiva",
+    "coordinates": [
+      77.9692852,
+      11.1014307
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153188452"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153188452",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "mariyamman-temple-namakkal-tn",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9696768,
+      11.1017044
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153188453"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153188453",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "anjaneyar-temple-namakkal-tn",
+    "name": {
+      "en": "Anjaneyar Temple",
+      "local": "Anjaneyar Temple"
+    },
+    "names": {
+      "en": "Anjaneyar Temple"
+    },
+    "searchText": "Anjaneyar Temple Anjaneyar Temple Anjaneyar Temple Hanuman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      77.9689767,
+      11.101028
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153188454"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153188454",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "murugan-temple-namakkal-tn-node-6169597239",
+    "name": {
+      "en": "Murugan temple",
+      "ta": "முருகன் கோவில்",
+      "local": "Murugan temple"
+    },
+    "names": {
+      "ta": "முருகன் கோவில்",
+      "en": "Murugan temple"
+    },
+    "searchText": "Murugan temple முருகன் கோவில் Murugan temple முருகன் கோவில் Murugan temple Kabilar Malai Murugan hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "village:kabilar malai",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "Kabilar Malai",
+    "deity": "Murugan",
+    "coordinates": [
+      77.9481218,
+      11.1441052
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6169597239"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6169597239",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "vinayakar-temple-namakkal-tn",
+    "name": {
+      "en": "Vinayakar temple",
+      "local": "Vinayakar temple"
+    },
+    "names": {
+      "en": "Vinayakar temple"
+    },
+    "searchText": "Vinayakar temple Vinayakar temple Vinayakar temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9589782,
+      11.0974014
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6169771757"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6169771757",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "weekly-market-namakkal-tn-node-6174031291",
+    "name": {
+      "en": "Weekly market",
+      "ta": "வார சந்தை",
+      "local": "Weekly market"
+    },
+    "names": {
+      "ta": "வார சந்தை",
+      "en": "Weekly market"
+    },
+    "searchText": "Weekly market வார சந்தை Weekly market வார சந்தை Weekly market market Namakkal TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9613715,
+      11.0900519
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Sa 16:00-20:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6174031291"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6174031291",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "venkarai-amman-temple-namakkal-tn",
+    "name": {
+      "en": "venkarai amman temple",
+      "local": "venkarai amman temple"
+    },
+    "names": {
+      "en": "venkarai amman temple"
+    },
+    "searchText": "venkarai amman temple venkarai amman temple venkarai amman temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9613474,
+      11.0892497
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6174038305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6174038305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "pothi-ramadamy-kalyana-mandapam-namakkal-tn",
+    "name": {
+      "en": "Pothi Ramadamy kalyana mandapam",
+      "local": "Pothi Ramadamy kalyana mandapam"
+    },
+    "names": {
+      "en": "Pothi Ramadamy kalyana mandapam"
+    },
+    "searchText": "Pothi Ramadamy kalyana mandapam Pothi Ramadamy kalyana mandapam Pothi Ramadamy kalyana mandapam attraction Namakkal TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1371134,
+      11.1393311
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367812244"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367812244",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "manjula-house-namakkal-tn",
+    "name": {
+      "en": "Manjula House",
+      "local": "Manjula house"
+    },
+    "names": {
+      "en": "Manjula House"
+    },
+    "searchText": "Manjula House Manjula house Manjula House attraction Namakkal TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1943933,
+      11.4603995
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367892647"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367892647",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "kolli-hills-waterfalls-namakkal-tn",
+    "name": {
+      "en": "Kolli hills waterfalls",
+      "local": "கொல்லிமலை அருவி"
+    },
+    "names": {
+      "en": "Kolli hills waterfalls"
+    },
+    "searchText": "Kolli hills waterfalls கொல்லிமலை அருவி Kolli hills waterfalls waterfall Namakkal TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.389022,
+      11.264605
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6388837485"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6388837485",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "chruch-namakkal-tn",
+    "name": {
+      "en": "chruch",
+      "local": "chruch"
+    },
+    "names": {
+      "en": "chruch"
+    },
+    "searchText": "chruch chruch chruch church Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1896718,
+      11.457794
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7161554502"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7161554502",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "anjanaeyar-temple-namakkal-tn",
+    "name": {
+      "en": "anjanaeyar temple",
+      "local": "anjanaeyar temple"
+    },
+    "names": {
+      "en": "anjanaeyar temple"
+    },
+    "searchText": "anjanaeyar temple anjanaeyar temple anjanaeyar temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1851888,
+      11.4600355
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7161554506"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7161554506",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "temple-namakkal-tn-node-7161554507",
+    "name": {
+      "en": "temple",
+      "local": "temple"
+    },
+    "names": {
+      "en": "temple"
+    },
+    "searchText": "temple temple temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1855536,
+      11.4594677
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7161554507"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7161554507",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "shri-nithya-sumangali-maariyamman-temple-namakkal-tn",
+    "name": {
+      "en": "Shri nithya sumangali maariyamman temple",
+      "local": "Shri nithya sumangali maariyamman temple"
+    },
+    "names": {
+      "en": "Shri nithya sumangali maariyamman temple"
+    },
+    "searchText": "Shri nithya sumangali maariyamman temple Shri nithya sumangali maariyamman temple Shri nithya sumangali maariyamman temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1839872,
+      11.4594151
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7161554508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7161554508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "muniyappan-temple-namakkal-tn",
+    "name": {
+      "en": "muniyappan temple",
+      "local": "muniyappan temple"
+    },
+    "names": {
+      "en": "muniyappan temple"
+    },
+    "searchText": "muniyappan temple muniyappan temple muniyappan temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1742883,
+      11.4555772
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7161554512"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7161554512",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "jummah-masjid-namakkal-tn",
+    "name": {
+      "en": "jummah masjid",
+      "local": "jummah masjid"
+    },
+    "names": {
+      "en": "jummah masjid"
+    },
+    "searchText": "jummah masjid jummah masjid jummah masjid gurudwara Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1843012,
+      11.4623477
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7161554516"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7161554516",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "krishna-temple-namakkal-tn",
+    "name": {
+      "en": "krishna temple",
+      "local": "krishna temple"
+    },
+    "names": {
+      "en": "krishna temple"
+    },
+    "searchText": "krishna temple krishna temple krishna temple Vishnu hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.1928206,
+      11.4568642
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7161554520"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7161554520",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "kandhasamy-temple-namakkal-tn",
+    "name": {
+      "en": "kandhasamy temple",
+      "local": "kandhasamy temple"
+    },
+    "names": {
+      "en": "kandhasamy temple"
+    },
+    "searchText": "kandhasamy temple kandhasamy temple kandhasamy temple kandhankaadu hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:kandhankaadu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": "kandhankaadu",
+    "deity": null,
+    "coordinates": [
+      77.9961013,
+      11.4707645
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7166399899"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7166399899",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-7690389905",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1189084,
+      11.4690897
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7690389905"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7690389905",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-7690389906",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8152019,
+      11.3325667
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7690389906"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7690389906",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-7690389907",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8898048,
+      11.404733
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7690389907"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7690389907",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-7690389908",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9206824,
+      11.3519749
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7690389908"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7690389908",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-7690394754",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.903409,
+      11.3725597
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7690394754"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7690394754",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "unnamed-peak-near-namakkal-namakkal-tn-node-7690394755",
+    "name": {
+      "en": "Unnamed peak near Namakkal",
+      "local": "Unnamed peak near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed peak near Namakkal"
+    },
+    "searchText": "Unnamed peak near Namakkal Unnamed peak near Namakkal peak Namakkal TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9016924,
+      11.3741269
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7690394755"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7690394755",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "pillayar-temple-namakkal-tn",
+    "name": {
+      "en": "Pillayar temple",
+      "local": "Pillayar temple"
+    },
+    "names": {
+      "en": "Pillayar temple"
+    },
+    "searchText": "Pillayar temple Pillayar temple Pillayar temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1416299,
+      11.4097017
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8984791259"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8984791259",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "om-kaliyamman-temple-namakkal-tn",
+    "name": {
+      "en": "Om kaliyamman temple",
+      "local": "Om kaliyamman temple"
+    },
+    "names": {
+      "en": "Om kaliyamman temple"
+    },
+    "searchText": "Om kaliyamman temple Om kaliyamman temple Om kaliyamman temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1316778,
+      11.4313129
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8984803162"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8984803162",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "shri-subramaniar-temple-namakkal-tn",
+    "name": {
+      "en": "Shri Subramaniar temple",
+      "local": "Shri Subramaniar temple"
+    },
+    "names": {
+      "en": "Shri Subramaniar temple"
+    },
+    "searchText": "Shri Subramaniar temple Shri Subramaniar temple Shri Subramaniar temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1347011,
+      11.4286307
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8984806185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8984806185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "badrakali-amman-kovil-pillanallur-637403-namakkal-tn",
+    "name": {
+      "en": "Badrakali Amman Kovil Pillanallur 637403",
+      "local": "Badrakali Amman Kovil Pillanallur 637403"
+    },
+    "names": {
+      "en": "Badrakali Amman Kovil Pillanallur 637403"
+    },
+    "searchText": "Badrakali Amman Kovil Pillanallur 637403 Badrakali Amman Kovil Pillanallur 637403 Badrakali Amman Kovil Pillanallur 637403 Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1314598,
+      11.4325231
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8984808743"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8984808743",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "sri-karumalai-murugan-temple-namakkal-tn",
+    "name": {
+      "en": "Sri Karumalai Murugan Temple",
+      "local": "Sri Karumalai Murugan Temple"
+    },
+    "names": {
+      "en": "Sri Karumalai Murugan Temple"
+    },
+    "searchText": "Sri Karumalai Murugan Temple Sri Karumalai Murugan Temple Sri Karumalai Murugan Temple Murugan hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.1663608,
+      11.2828843
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9079477552"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9079477552",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "shri-karpaga-vinayagar-temple-namakkal-tn",
+    "name": {
+      "en": "Shri karpaga Vinayagar Temple",
+      "local": "Shri karpaga Vinayagar Temple"
+    },
+    "names": {
+      "en": "Shri karpaga Vinayagar Temple"
+    },
+    "searchText": "Shri karpaga Vinayagar Temple Shri karpaga Vinayagar Temple Shri karpaga Vinayagar Temple Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.16438,
+      11.3823679
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9081412771"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9081412771",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "shri-aavudaiyar-swamy-thirukovil-namakkal-tn",
+    "name": {
+      "en": "Shri Aavudaiyar Swamy Thirukovil",
+      "ta": "ஆவுடையார் சுவாமி திருக்கோயில்",
+      "local": "Shri Aavudaiyar Swamy Thirukovil"
+    },
+    "names": {
+      "ta": "ஆவுடையார் சுவாமி திருக்கோயில்",
+      "en": "Shri Aavudaiyar Swamy Thirukovil"
+    },
+    "searchText": "Shri Aavudaiyar Swamy Thirukovil ஆவுடையார் சுவாமி திருக்கோயில் Shri Aavudaiyar Swamy Thirukovil ஆவுடையார் சுவாமி திருக்கோயில் Shri Aavudaiyar Swamy Thirukovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1580734,
+      11.4129957
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9081428731"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9081428731",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.565Z"
+  },
+  {
+    "slug": "vellanallampalayam-mariamman-temple-namakkal-tn",
+    "name": {
+      "en": "Vellanallampalayam - Mariamman Temple",
+      "local": "வெள்ளநல்லாம்பாளையம் - மாரியம்மன் கோவில்"
+    },
+    "names": {
+      "en": "Vellanallampalayam - Mariamman Temple"
+    },
+    "searchText": "Vellanallampalayam - Mariamman Temple வெள்ளநல்லாம்பாளையம் - மாரியம்மன் கோவில் Vellanallampalayam - Mariamman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8442577,
+      11.4080062
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9425132633"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9425132633",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "vellanallampalayam-muniyappan-temple-namakkal-tn",
+    "name": {
+      "en": "Vellanallampalayam - Muniyappan Temple",
+      "local": "வெள்ளநல்லாம்பாளையம் - முனியப்பன் கோவில்"
+    },
+    "names": {
+      "en": "Vellanallampalayam - Muniyappan Temple"
+    },
+    "searchText": "Vellanallampalayam - Muniyappan Temple வெள்ளநல்லாம்பாளையம் - முனியப்பன் கோவில் Vellanallampalayam - Muniyappan Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8556387,
+      11.4099824
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9430679878"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9430679878",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "old-mariamman-temple-namakkal-tn",
+    "name": {
+      "en": "Old Mariamman temple",
+      "local": "Old Mariamman temple"
+    },
+    "names": {
+      "en": "Old Mariamman temple"
+    },
+    "searchText": "Old Mariamman temple Old Mariamman temple Old Mariamman temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9891527,
+      11.1061984
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9772767764"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9772767764",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "pannaiyamman-temple-namakkal-tn",
+    "name": {
+      "en": "Pannaiyamman Temple",
+      "local": "Pannaiyamman Temple"
+    },
+    "names": {
+      "en": "Pannaiyamman Temple"
+    },
+    "searchText": "Pannaiyamman Temple Pannaiyamman Temple Pannaiyamman Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1370778,
+      11.407123
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9864875544"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9864875544",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-namakkal-namakkal-tn-node-10931917434",
+    "name": {
+      "en": "Unnamed hindu temple near Namakkal",
+      "local": "Unnamed hindu temple near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Namakkal"
+    },
+    "searchText": "Unnamed hindu temple near Namakkal Unnamed hindu temple near Namakkal hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7543786,
+      11.3491691
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10931917434"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10931917434",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "sri-pannai-amman-temple-namakkal-tn",
+    "name": {
+      "en": "Sri Pannai Amman Temple",
+      "local": "Sri Pannai Amman Temple"
+    },
+    "names": {
+      "en": "Sri Pannai Amman Temple"
+    },
+    "searchText": "Sri Pannai Amman Temple Sri Pannai Amman Temple Sri Pannai Amman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1524853,
+      11.427972
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11013612382"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11013612382",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "thethukkadu-mariamman-temple-namakkal-tn",
+    "name": {
+      "en": "Thethukkadu Mariamman temple",
+      "local": "Thethukkadu Mariamman temple"
+    },
+    "names": {
+      "en": "Thethukkadu Mariamman temple"
+    },
+    "searchText": "Thethukkadu Mariamman temple Thethukkadu Mariamman temple Thethukkadu Mariamman temple Local Goddess / Amman shrine Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.247007,
+      11.3500213
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11264043964"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11264043964",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "sellandi-amman-namakkal-tn",
+    "name": {
+      "en": "Sellandi Amman",
+      "local": "Sellandi Amman"
+    },
+    "names": {
+      "en": "Sellandi Amman"
+    },
+    "searchText": "Sellandi Amman Sellandi Amman Sellandi Amman Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0308354,
+      11.4937759
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347240591"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347240591",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "masjidul-quba-namakkal-tn",
+    "name": {
+      "en": "Masjidul Quba",
+      "local": "Masjidul Quba"
+    },
+    "names": {
+      "en": "Masjidul Quba"
+    },
+    "searchText": "Masjidul Quba Masjidul Quba Masjidul Quba mosque Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0315823,
+      11.4933612
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347240592"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347240592",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "easwaran-temple-namakkal-tn",
+    "name": {
+      "en": "Easwaran Temple",
+      "local": "Easwaran Temple"
+    },
+    "names": {
+      "en": "Easwaran Temple"
+    },
+    "searchText": "Easwaran Temple Easwaran Temple Easwaran Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0320526,
+      11.4921026
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347240594"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347240594",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "periyamariyamman-temple-namakkal-tn",
+    "name": {
+      "en": "PeriyaMariyamman Temple",
+      "local": "PeriyaMariyamman Temple"
+    },
+    "names": {
+      "en": "PeriyaMariyamman Temple"
+    },
+    "searchText": "PeriyaMariyamman Temple PeriyaMariyamman Temple PeriyaMariyamman Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0321879,
+      11.4909999
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347240597"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347240597",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "arulmigu-tharmastha-aiyappan-temple-namakkal-tn",
+    "name": {
+      "en": "Arulmigu Tharmastha Aiyappan Temple",
+      "local": "Arulmigu Tharmastha Aiyappan Temple"
+    },
+    "names": {
+      "en": "Arulmigu Tharmastha Aiyappan Temple"
+    },
+    "searchText": "Arulmigu Tharmastha Aiyappan Temple Arulmigu Tharmastha Aiyappan Temple Arulmigu Tharmastha Aiyappan Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0355205,
+      11.4927837
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347240598"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347240598",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "karuppanar-swamy-temple-namakkal-tn",
+    "name": {
+      "en": "Karuppanar Swamy Temple",
+      "local": "Karuppanar Swamy Temple"
+    },
+    "names": {
+      "en": "Karuppanar Swamy Temple"
+    },
+    "searchText": "Karuppanar Swamy Temple Karuppanar Swamy Temple Karuppanar Swamy Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0357354,
+      11.492789
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347240599"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347240599",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "pattappan-swamy-temple-namakkal-tn",
+    "name": {
+      "en": "Pattappan Swamy Temple",
+      "local": "Pattappan Swamy Temple"
+    },
+    "names": {
+      "en": "Pattappan Swamy Temple"
+    },
+    "searchText": "Pattappan Swamy Temple Pattappan Swamy Temple Pattappan Swamy Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0378734,
+      11.5107285
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266602"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266602",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "sri-periyandichi-amman-thirukovil-namakkal-tn",
+    "name": {
+      "en": "Sri Periyandichi Amman Thirukovil",
+      "local": "Sri Periyandichi Amman Thirukovil"
+    },
+    "names": {
+      "en": "Sri Periyandichi Amman Thirukovil"
+    },
+    "searchText": "Sri Periyandichi Amman Thirukovil Sri Periyandichi Amman Thirukovil Sri Periyandichi Amman Thirukovil Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0388617,
+      11.512713
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266603"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266603",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "sri-mariyamman-thirukovil-namakkal-tn",
+    "name": {
+      "en": "Sri Mariyamman Thirukovil",
+      "local": "Sri Mariyamman Thirukovil"
+    },
+    "names": {
+      "en": "Sri Mariyamman Thirukovil"
+    },
+    "searchText": "Sri Mariyamman Thirukovil Sri Mariyamman Thirukovil Sri Mariyamman Thirukovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0394385,
+      11.5161145
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266604"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266604",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "kalipatti-kandhaswamy-thirukovil-namakkal-tn",
+    "name": {
+      "en": "Kalipatti Kandhaswamy Thirukovil",
+      "local": "Kalipatti Kandhaswamy Thirukovil"
+    },
+    "names": {
+      "en": "Kalipatti Kandhaswamy Thirukovil"
+    },
+    "searchText": "Kalipatti Kandhaswamy Thirukovil Kalipatti Kandhaswamy Thirukovil Kalipatti Kandhaswamy Thirukovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0387946,
+      11.5163554
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "azhaguraja-perumal-temple-namakkal-tn",
+    "name": {
+      "en": "Azhaguraja Perumal Temple",
+      "local": "Azhaguraja Perumal Temple"
+    },
+    "names": {
+      "en": "Azhaguraja Perumal Temple"
+    },
+    "searchText": "Azhaguraja Perumal Temple Azhaguraja Perumal Temple Azhaguraja Perumal Temple Vishnu hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.0323733,
+      11.4913218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266612"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266612",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "chinna-mariyamman-kovil-namakkal-tn",
+    "name": {
+      "en": "Chinna Mariyamman Kovil",
+      "local": "Chinna Mariyamman Kovil"
+    },
+    "names": {
+      "en": "Chinna Mariyamman Kovil"
+    },
+    "searchText": "Chinna Mariyamman Kovil Chinna Mariyamman Kovil Chinna Mariyamman Kovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0324361,
+      11.49281
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266614"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266614",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "sri-kottamedu-vinayakar-kovil-namakkal-tn",
+    "name": {
+      "en": "Sri Kottamedu Vinayakar Kovil",
+      "local": "Sri Kottamedu Vinayakar Kovil"
+    },
+    "names": {
+      "en": "Sri Kottamedu Vinayakar Kovil"
+    },
+    "searchText": "Sri Kottamedu Vinayakar Kovil Sri Kottamedu Vinayakar Kovil Sri Kottamedu Vinayakar Kovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0316391,
+      11.4896091
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266615"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266615",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "muniyappan-kovil-namakkal-tn",
+    "name": {
+      "en": "Muniyappan Kovil",
+      "local": "Muniyappan Kovil"
+    },
+    "names": {
+      "en": "Muniyappan Kovil"
+    },
+    "searchText": "Muniyappan Kovil Muniyappan Kovil Muniyappan Kovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0305314,
+      11.4897421
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266616"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266616",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-namakkal-namakkal-tn-node-12622173720",
+    "name": {
+      "en": "Unnamed hindu temple near Namakkal",
+      "local": "Unnamed hindu temple near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Namakkal"
+    },
+    "searchText": "Unnamed hindu temple near Namakkal Unnamed hindu temple near Namakkal hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0742418,
+      11.1856003
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12622173720"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12622173720",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "kadakadappan-kovil-namakkal-tn",
+    "name": {
+      "en": "Kadakadappan kovil",
+      "local": "Kadakadappan kovil"
+    },
+    "names": {
+      "en": "Kadakadappan kovil"
+    },
+    "searchText": "Kadakadappan kovil Kadakadappan kovil Kadakadappan kovil hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0321993,
+      11.4885318
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12754065378"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12754065378",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "boat-house-namakkal-tn",
+    "name": {
+      "en": "Boat house",
+      "local": "Boat house"
+    },
+    "names": {
+      "en": "Boat house"
+    },
+    "searchText": "Boat house Boat house Boat house water park Namakkal TN",
+    "type": "adventure",
+    "tags": [
+      "water_park",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "water park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3170049,
+      11.2637381
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13140655101"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13140655101",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "sri-pagavathi-amman-temple-namakkal-tn",
+    "name": {
+      "en": "Sri Pagavathi Amman Temple",
+      "local": "Sri Pagavathi Amman Temple"
+    },
+    "names": {
+      "en": "Sri Pagavathi Amman Temple"
+    },
+    "searchText": "Sri Pagavathi Amman Temple Sri Pagavathi Amman Temple Sri Pagavathi Amman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0828976,
+      11.0856295
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13528394436"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13528394436",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "iskcon-temple-namakkal-tn",
+    "name": {
+      "en": "ISKCON Temple",
+      "local": "ISKCON Temple"
+    },
+    "names": {
+      "en": "ISKCON Temple"
+    },
+    "searchText": "ISKCON Temple ISKCON Temple ISKCON Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1524148,
+      11.233923
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14160299259"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14160299259",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "laddivadi-mosque-namakkal-tn",
+    "name": {
+      "en": "Laddivadi Mosque",
+      "ta": "லத்துவாடி பள்ளிவாசல்",
+      "local": "Laddivadi Mosque"
+    },
+    "names": {
+      "ta": "லத்துவாடி பள்ளிவாசல்",
+      "en": "Laddivadi Mosque"
+    },
+    "searchText": "Laddivadi Mosque லத்துவாடி பள்ளிவாசல் Laddivadi Mosque லத்துவாடி பள்ளிவாசல் Laddivadi Mosque mosque Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1730549,
+      11.1627558
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530800856"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530800856",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "mariamman-temple-namakkal-tn",
+    "name": {
+      "en": "Mariamman Temple",
+      "ta": "மாரியம்மன் கோயில்",
+      "local": "Mariamman Temple"
+    },
+    "names": {
+      "ta": "மாரியம்மன் கோயில்",
+      "en": "Mariamman Temple"
+    },
+    "searchText": "Mariamman Temple மாரியம்மன் கோயில் Mariamman Temple மாரியம்மன் கோயில் Mariamman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1746833,
+      11.1641269
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530800859"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530800859",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "chelliamman-temple-namakkal-tn",
+    "name": {
+      "en": "Chelliamman Temple",
+      "local": "Chelliamman Temple"
+    },
+    "names": {
+      "en": "Chelliamman Temple"
+    },
+    "searchText": "Chelliamman Temple Chelliamman Temple Chelliamman Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1782885,
+      11.1646644
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530800860"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530800860",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "muneeswaran-temple-namakkal-tn",
+    "name": {
+      "en": "Muneeswaran Temple",
+      "local": "Muneeswaran Temple"
+    },
+    "names": {
+      "en": "Muneeswaran Temple"
+    },
+    "searchText": "Muneeswaran Temple Muneeswaran Temple Muneeswaran Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1751895,
+      11.1633829
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530800861"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530800861",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "vinayagar-temple-namakkal-tn-node-14530800862",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1750008,
+      11.1634367
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530800862"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530800862",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "maduraiveeran-temple-namakkal-tn",
+    "name": {
+      "en": "Maduraiveeran Temple",
+      "ta": "மதுரைவீரன் கோயில்++",
+      "local": "Maduraiveeran Temple"
+    },
+    "names": {
+      "ta": "மதுரைவீரன் கோயில்++",
+      "en": "Maduraiveeran Temple"
+    },
+    "searchText": "Maduraiveeran Temple மதுரைவீரன் கோயில்++ Maduraiveeran Temple மதுரைவீரன் கோயில்++ Maduraiveeran Temple hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1654177,
+      11.1654318
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530829048"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530829048",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "vinayagar-temple-namakkal-tn-node-14530829051",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1627265,
+      11.1664222
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530829051"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530829051",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "mariamman-temple-namakkal-tn-node-14530829052",
+    "name": {
+      "en": "Mariamman Temple",
+      "local": "Mariamman Temple"
+    },
+    "names": {
+      "en": "Mariamman Temple"
+    },
+    "searchText": "Mariamman Temple Mariamman Temple Mariamman Temple Local Goddess / Amman hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1749861,
+      11.1624194
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530829052"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530829052",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "murugan-temple-namakkal-tn-node-14530831405",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.1731196,
+      11.1668627
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530831405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530831405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "vinayagar-temple-namakkal-tn-node-14530831406",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1728058,
+      11.1671107
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14530831406"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14530831406",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-namakkal-namakkal-tn-node-14532563511",
+    "name": {
+      "en": "Unnamed hindu temple near Namakkal",
+      "local": "Unnamed hindu temple near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Namakkal"
+    },
+    "searchText": "Unnamed hindu temple near Namakkal Unnamed hindu temple near Namakkal hindu temple Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1651513,
+      11.2227186
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14532563511"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14532563511",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-namakkal-namakkal-tn",
+    "name": {
+      "en": "Unnamed mosque near Namakkal",
+      "local": "Unnamed mosque near Namakkal"
+    },
+    "names": {
+      "en": "Unnamed mosque near Namakkal"
+    },
+    "searchText": "Unnamed mosque near Namakkal Unnamed mosque near Namakkal mosque Namakkal TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "namakkal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "namakkal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1654016,
+      11.2228428
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14532563512"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14532563512",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:27.566Z"
+  }
+]

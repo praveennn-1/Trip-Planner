@@ -1,0 +1,5720 @@
+[
+  {
+    "slug": "shanti-viewpoint-gangtok-sk",
+    "name": {
+      "en": "Shanti Viewpoint",
+      "local": "Shanti Viewpoint"
+    },
+    "names": {
+      "en": "Shanti Viewpoint"
+    },
+    "searchText": "Shanti Viewpoint Shanti Viewpoint Shanti Viewpoint viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5743029,
+      27.2977828
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2110928511"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2110928511",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.130Z"
+  },
+  {
+    "slug": "tashi-viewpoint-gangtok-sk",
+    "name": {
+      "en": "Tashi Viewpoint",
+      "local": "Tashi Viewpoint"
+    },
+    "names": {
+      "en": "Tashi Viewpoint"
+    },
+    "searchText": "Tashi Viewpoint Tashi Viewpoint Tashi Viewpoint viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6159455,
+      27.3706717
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2114200040"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2114200040",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "golden-stupa-gangtok-sk",
+    "name": {
+      "en": "Golden stupa",
+      "local": "Golden stupa"
+    },
+    "names": {
+      "en": "Golden stupa"
+    },
+    "searchText": "Golden stupa Golden stupa Golden stupa monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5613237,
+      27.2888395
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2210253126"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2210253126",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "lingdum-monastery-gangtok-sk",
+    "name": {
+      "en": "Lingdum Monastery",
+      "local": "Lingdum Monastery"
+    },
+    "names": {
+      "en": "Lingdum Monastery"
+    },
+    "searchText": "Lingdum Monastery Lingdum Monastery Lingdum Monastery monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5793628,
+      27.3308234
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2210253134"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2210253134",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "rey-monastery-gangtok-sk",
+    "name": {
+      "en": "Rey Monastery",
+      "local": "Rey Monastery"
+    },
+    "names": {
+      "en": "Rey Monastery"
+    },
+    "searchText": "Rey Monastery Rey Monastery Rey Monastery monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5604294,
+      27.3199783
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2210253138"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2210253138",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "gupha-dara-gangtok-sk",
+    "name": {
+      "en": "Gupha Dara",
+      "local": "Gupha Dara"
+    },
+    "names": {
+      "en": "Gupha Dara"
+    },
+    "searchText": "Gupha Dara Gupha Dara Gupha Dara park Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6371261,
+      27.216455
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3289619508",
+      "wikidataId": "Q7677532"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3289619508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "barpipal-dara-gangtok-sk",
+    "name": {
+      "en": "Barpipal Dara",
+      "local": "Barpipal Dara"
+    },
+    "names": {
+      "en": "Barpipal Dara"
+    },
+    "searchText": "Barpipal Dara Barpipal Dara Barpipal Dara park Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6335641,
+      27.2139934
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3289620323",
+      "wikidataId": "Q7677532"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3289620323",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5216064,
+      27.3938827
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3550650441"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3550650441",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7276947,
+      27.3760657
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4003953104"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4003953104",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "namgyal-institute-of-tibetology-gangtok-sk",
+    "name": {
+      "en": "Namgyal Institute of Tibetology",
+      "local": "Namgyal Institute of Tibetology"
+    },
+    "names": {
+      "en": "Namgyal Institute of Tibetology"
+    },
+    "searchText": "Namgyal Institute of Tibetology Namgyal Institute of Tibetology Namgyal Institute of Tibetology museum Gangtok SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6048254,
+      27.3157356
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4279001217",
+      "wikidataId": "Q2710202"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4279001217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Namgyal_Institute_of_Tibetology_Front_Panorama.jpg/960px-Namgyal_Institute_of_Tibetology_Front_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Namgyal Institute of Tibetology Front Panorama",
+      "attribution": "Subhrajyoti07",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2710202"
+    }
+  },
+  {
+    "slug": "mg-marg-gangtok-sk",
+    "name": {
+      "en": "MG Marg",
+      "local": "MG Marg"
+    },
+    "names": {
+      "de": "MG Marg",
+      "en": "MG Marg"
+    },
+    "searchText": "MG Marg MG Marg MG Marg MG Marg attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6123851,
+      27.3284536
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4603773589"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4603773589",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "banjhakri-falls-gangtok-sk",
+    "name": {
+      "en": "Banjhakri falls",
+      "local": "Banjhakri falls"
+    },
+    "names": {
+      "en": "Banjhakri falls"
+    },
+    "searchText": "Banjhakri falls Banjhakri falls Banjhakri falls attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6036489,
+      27.3507896
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4724106791"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4724106791",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "hanuman-tok-gangtok-sk",
+    "name": {
+      "en": "Hanuman Tok",
+      "local": "Hanuman Tok"
+    },
+    "names": {
+      "en": "Hanuman Tok"
+    },
+    "searchText": "Hanuman Tok Hanuman Tok Hanuman Tok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6287151,
+      27.3480744
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4734759913"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4734759913",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.131Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-gangtok-gangtok-sk",
+    "name": {
+      "en": "Unnamed shrine near Gangtok",
+      "local": "Unnamed shrine near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed shrine near Gangtok"
+    },
+    "searchText": "Unnamed shrine near Gangtok Unnamed shrine near Gangtok shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6377231,
+      27.1802796
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4879853997"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4879853997",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "tingchin-gompa-gangtok-sk",
+    "name": {
+      "en": "tingchin gompa",
+      "local": "tingchin gompa"
+    },
+    "names": {
+      "en": "tingchin gompa"
+    },
+    "searchText": "tingchin gompa tingchin gompa tingchin gompa shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5289332,
+      27.4597006
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4883635025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4883635025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "bakthang-gangtok-sk",
+    "name": {
+      "en": "Bakthang",
+      "local": "Bakthang"
+    },
+    "names": {
+      "en": "Bakthang"
+    },
+    "searchText": "Bakthang Bakthang Bakthang waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6235873,
+      27.3579644
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4925330225"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4925330225",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-4925330226",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6237159,
+      27.3642042
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4925330226"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4925330226",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-5114343223",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6133701,
+      27.3231026
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5114343223"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5114343223",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-5117121721",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6194407,
+      27.3355942
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5117121721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5117121721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-5117122121",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6188952,
+      27.3356776
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5117122121"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5117122121",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "viewpoint-from-the-temple-gangtok-sk",
+    "name": {
+      "en": "Viewpoint from the temple",
+      "local": "Viewpoint from the temple"
+    },
+    "names": {
+      "en": "Viewpoint from the temple"
+    },
+    "searchText": "Viewpoint from the temple Viewpoint from the temple Viewpoint from the temple viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6211614,
+      27.3413742
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5117122123"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5117122123",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "heritage-post-office-stp-gangtok-sk",
+    "name": {
+      "en": "Heritage post office STP",
+      "local": "Heritage post office STP"
+    },
+    "names": {
+      "en": "Heritage post office STP"
+    },
+    "searchText": "Heritage post office STP Heritage post office STP Heritage post office STP monument Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4943934,
+      27.2316382
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139508422"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139508422",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "big-waterfall-gangtok-sk",
+    "name": {
+      "en": "Big waterfall",
+      "local": "Big waterfall"
+    },
+    "names": {
+      "en": "Big waterfall"
+    },
+    "searchText": "Big waterfall Big waterfall Big waterfall waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6083504,
+      27.4436631
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5704934992"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5704934992",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "seven-sisters-waterfalls-gangtok-sk",
+    "name": {
+      "en": "Seven sisters waterfalls",
+      "local": "Seven sisters waterfalls"
+    },
+    "names": {
+      "en": "Seven sisters waterfalls"
+    },
+    "searchText": "Seven sisters waterfalls Seven sisters waterfalls Seven sisters waterfalls attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6111778,
+      27.4419887
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5704935533"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5704935533",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-5779489653",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6241539,
+      27.3614918
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5779489653"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5779489653",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "black-cat-museum-indian-army-gangtok-sk",
+    "name": {
+      "en": "Black Cat Museum (Indian Army)",
+      "local": "Black Cat Museum (Indian Army)"
+    },
+    "names": {
+      "en": "Black Cat Museum (Indian Army)"
+    },
+    "searchText": "Black Cat Museum (Indian Army) Black Cat Museum (Indian Army) Black Cat Museum (Indian Army) museum Gangtok SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.602578,
+      27.3177214
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": "Mo-Su 09:00-19:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5781385953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5781385953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "hebron-house-of-worship-gangtok-sk",
+    "name": {
+      "en": "Hebron House of Worship",
+      "local": "Hebron House of Worship"
+    },
+    "names": {
+      "en": "Hebron House of Worship"
+    },
+    "searchText": "Hebron House of Worship Hebron House of Worship Hebron House of Worship church Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4770189,
+      27.3323845
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6427768940"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6427768940",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7050294,
+      27.3264064
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6534229634"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6534229634",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6534229635",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7143313,
+      27.2178461
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6534229635"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6534229635",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6534229641",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "zh": "日纳山",
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok 日纳山 Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6648177,
+      27.1898306
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6534229641"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6534229641",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6536850304",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.623619,
+      27.4786541
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6536850304"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6536850304",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6536850306",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7556266,
+      27.474999
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6536850306"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6536850306",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6536850394",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6945151,
+      27.4150526
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6536850394"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6536850394",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6536850395",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7199211,
+      27.3974509
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6536850395"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6536850395",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6536850396",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6344766,
+      27.2559649
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6536850396"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6536850396",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6614929607",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.680536,
+      27.1856107
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6614929607"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6614929607",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6614929610",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7357877,
+      27.2508619
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6614929610"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6614929610",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gangtok-gangtok-sk-node-6614929611",
+    "name": {
+      "en": "Unnamed peak near Gangtok",
+      "local": "Unnamed peak near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed peak near Gangtok"
+    },
+    "searchText": "Unnamed peak near Gangtok Unnamed peak near Gangtok peak Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7461172,
+      27.265244
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6614929611"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6614929611",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "mintogang-monastery-gangtok-sk",
+    "name": {
+      "en": "Mintogang Monastery",
+      "local": "Mintogang Monastery"
+    },
+    "names": {
+      "en": "Mintogang Monastery"
+    },
+    "searchText": "Mintogang Monastery Mintogang Monastery Mintogang Monastery Upper Samdong monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "village:upper samdong",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": "Upper Samdong",
+    "deity": null,
+    "coordinates": [
+      88.5033823,
+      27.3637439
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6938838877"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6938838877",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-gangtok-gangtok-sk",
+    "name": {
+      "en": "Unnamed hindu temple near Gangtok",
+      "local": "Unnamed hindu temple near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Gangtok"
+    },
+    "searchText": "Unnamed hindu temple near Gangtok Unnamed hindu temple near Gangtok hindu temple Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5908356,
+      27.2935962
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6946990599"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6946990599",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "hanuman-mandir-gangtok-sk",
+    "name": {
+      "en": "Hanuman mandir",
+      "local": "Hanuman mandir"
+    },
+    "names": {
+      "en": "Hanuman mandir"
+    },
+    "searchText": "Hanuman mandir Hanuman mandir Hanuman mandir Hanuman hindu temple Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      88.5960451,
+      27.3174619
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7210947208"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7210947208",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "dhamma-sineru-vipassana-meditation-center-gangtok-sk",
+    "name": {
+      "en": "Dhamma Sineru Vipassana Meditation Center",
+      "local": "Dhamma Sineru Vipassana Meditation Center"
+    },
+    "names": {
+      "en": "Dhamma Sineru Vipassana Meditation Center"
+    },
+    "searchText": "Dhamma Sineru Vipassana Meditation Center Dhamma Sineru Vipassana Meditation Center Dhamma Sineru Vipassana Meditation Center shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4931328,
+      27.3561297
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7213521585"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7213521585",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "gonjang-monastery-gangtok-sk",
+    "name": {
+      "en": "Gonjang Monastery",
+      "local": "Gonjang Monastery"
+    },
+    "names": {
+      "en": "Gonjang Monastery"
+    },
+    "searchText": "Gonjang Monastery Gonjang Monastery Gonjang Monastery shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6133377,
+      27.3690304
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7234575185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7234575185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "plant-conservatory-gangtok-sk",
+    "name": {
+      "en": "Plant Conservatory",
+      "local": "Plant Conservatory"
+    },
+    "names": {
+      "en": "Plant Conservatory"
+    },
+    "searchText": "Plant Conservatory Plant Conservatory Plant Conservatory attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6274046,
+      27.3601173
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9734159517"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9734159517",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "entrance-to-himalayan-zooogical-park-gangtok-sk",
+    "name": {
+      "en": "Entrance to Himalayan Zooogical Park",
+      "local": "Entrance to Himalayan Zooogical Park"
+    },
+    "names": {
+      "en": "Entrance to Himalayan Zooogical Park"
+    },
+    "searchText": "Entrance to Himalayan Zooogical Park Entrance to Himalayan Zooogical Park Entrance to Himalayan Zooogical Park attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6211862,
+      27.3417987
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9734272917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9734272917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "small-waterfall-gangtok-sk",
+    "name": {
+      "en": "Small waterfall",
+      "local": "Small waterfall"
+    },
+    "names": {
+      "en": "Small waterfall"
+    },
+    "searchText": "Small waterfall Small waterfall Small waterfall waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6284506,
+      27.355472
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845273805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845273805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10845710713",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7566281,
+      27.3748324
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845710713"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845710713",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10845711118",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6966081,
+      27.379421
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845711118"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845711118",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "end-of-lakeside-trail-foreigners-cannot-go-further-gangtok-sk",
+    "name": {
+      "en": "End of lakeside trail, foreigners cannot go further",
+      "local": "End of lakeside trail, foreigners cannot go further"
+    },
+    "names": {
+      "en": "End of lakeside trail, foreigners cannot go further"
+    },
+    "searchText": "End of lakeside trail, foreigners cannot go further End of lakeside trail, foreigners cannot go further End of lakeside trail, foreigners cannot go further viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7609384,
+      27.3735238
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845711119"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845711119",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "changu-shiv-mandir-gangtok-sk",
+    "name": {
+      "en": "Changu shiv mandir",
+      "local": "Changu shiv mandir"
+    },
+    "names": {
+      "en": "Changu shiv mandir"
+    },
+    "searchText": "Changu shiv mandir Changu shiv mandir Changu shiv mandir shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7607423,
+      27.3763523
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845711120"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845711120",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "mandakini-falls-gangtok-sk",
+    "name": {
+      "en": "Mandakini falls",
+      "local": "Mandakini falls"
+    },
+    "names": {
+      "en": "Mandakini falls"
+    },
+    "searchText": "Mandakini falls Mandakini falls Mandakini falls waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7087549,
+      27.3723004
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845711209"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845711209",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10845711424",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7069391,
+      27.3827301
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845711424"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845711424",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10845711606",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.692023,
+      27.3817142
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845711606"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845711606",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10845715205",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7178242,
+      27.3721939
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845715205"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845715205",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10845715305",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7252246,
+      27.3718048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845715305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845715305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "shiv-mandir-gangtok-sk",
+    "name": {
+      "en": "Shiv mandir",
+      "local": "Shiv mandir"
+    },
+    "names": {
+      "en": "Shiv mandir"
+    },
+    "searchText": "Shiv mandir Shiv mandir Shiv mandir shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6232009,
+      27.3387642
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845786506"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845786506",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "kagyuk-monastery-gangtok-sk",
+    "name": {
+      "en": "Kagyuk monastery",
+      "local": "Kagyuk monastery"
+    },
+    "names": {
+      "en": "Kagyuk monastery"
+    },
+    "searchText": "Kagyuk monastery Kagyuk monastery Kagyuk monastery shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6246035,
+      27.3388418
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845797508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845797508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "entrance-to-sera-jhe-dro-phenling-gompa-gangtok-sk",
+    "name": {
+      "en": "Entrance to sera jhe dro phenling gompa",
+      "local": "Entrance to sera jhe dro phenling gompa"
+    },
+    "names": {
+      "en": "Entrance to sera jhe dro phenling gompa"
+    },
+    "searchText": "Entrance to sera jhe dro phenling gompa Entrance to sera jhe dro phenling gompa Entrance to sera jhe dro phenling gompa shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6212458,
+      27.335251
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845818107"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845818107",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "sera-jhe-gompa-gangtok-sk",
+    "name": {
+      "en": "Sera jhe gompa",
+      "local": "Sera jhe gompa"
+    },
+    "names": {
+      "en": "Sera jhe gompa"
+    },
+    "searchText": "Sera jhe gompa Sera jhe gompa Sera jhe gompa shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6209832,
+      27.3354409
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845839405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845839405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "small-temple-gangtok-sk",
+    "name": {
+      "en": "Small temple",
+      "local": "Small temple"
+    },
+    "names": {
+      "en": "Small temple"
+    },
+    "searchText": "Small temple Small temple Small temple monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6142359,
+      27.327181
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10845907205"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10845907205",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "mani-wheel-and-small-waterfall-gangtok-sk",
+    "name": {
+      "en": "Mani wheel and small waterfall",
+      "local": "Mani wheel and small waterfall"
+    },
+    "names": {
+      "en": "Mani wheel and small waterfall"
+    },
+    "searchText": "Mani wheel and small waterfall Mani wheel and small waterfall Mani wheel and small waterfall attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5848211,
+      27.4165217
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10848739723"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10848739723",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "small-waterfall-gangtok-sk-node-10848739724",
+    "name": {
+      "en": "Small waterfall",
+      "local": "Small waterfall"
+    },
+    "names": {
+      "en": "Small waterfall"
+    },
+    "searchText": "Small waterfall Small waterfall Small waterfall waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5818482,
+      27.4262143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10848739724"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10848739724",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10852677108",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5312049,
+      27.4769813
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852677108"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852677108",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "view-of-waterfall-gangtok-sk",
+    "name": {
+      "en": "View of waterfall",
+      "local": "View of waterfall"
+    },
+    "names": {
+      "en": "View of waterfall"
+    },
+    "searchText": "View of waterfall View of waterfall View of waterfall viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5271441,
+      27.4776953
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707510"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707510",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10852707511",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5899823,
+      27.4315454
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707511"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707511",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10852707513",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6140599,
+      27.4375433
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707513"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707513",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10852710205",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6398862,
+      27.3804352
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852710205"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852710205",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10855968108",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.567228,
+      27.4093594
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10855968108"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10855968108",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10855968109",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5444007,
+      27.4099
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10855968109"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10855968109",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10855968110",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5457051,
+      27.4089696
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10855968110"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10855968110",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "creek-gangtok-sk",
+    "name": {
+      "en": "Creek",
+      "local": "Creek"
+    },
+    "names": {
+      "en": "Creek"
+    },
+    "searchText": "Creek Creek Creek waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5844757,
+      27.4159736
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10855968207"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10855968207",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "creek-gangtok-sk-node-10855968305",
+    "name": {
+      "en": "Creek",
+      "local": "Creek"
+    },
+    "names": {
+      "en": "Creek"
+    },
+    "searchText": "Creek Creek Creek waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5811706,
+      27.4112387
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10855968305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10855968305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "creek-gangtok-sk-node-10855968306",
+    "name": {
+      "en": "Creek",
+      "local": "Creek"
+    },
+    "names": {
+      "en": "Creek"
+    },
+    "searchText": "Creek Creek Creek waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5755451,
+      27.410016
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10855968306"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10855968306",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "creek-gangtok-sk-node-10855968405",
+    "name": {
+      "en": "Creek",
+      "local": "Creek"
+    },
+    "names": {
+      "en": "Creek"
+    },
+    "searchText": "Creek Creek Creek waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5614787,
+      27.412494
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10855968405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10855968405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "rock-with-buddha-art-gangtok-sk",
+    "name": {
+      "en": "Rock with Buddha art",
+      "local": "Rock with Buddha art"
+    },
+    "names": {
+      "en": "Rock with Buddha art"
+    },
+    "searchText": "Rock with Buddha art Rock with Buddha art Rock with Buddha art attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6269243,
+      27.4112675
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10857449005"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10857449005",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "lhasa-falls-gangtok-sk",
+    "name": {
+      "en": "Lhasa falls",
+      "local": "Lhasa falls"
+    },
+    "names": {
+      "en": "Lhasa falls"
+    },
+    "searchText": "Lhasa falls Lhasa falls Lhasa falls waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.62652,
+      27.3662677
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10857554005"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10857554005",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "watch-tower-gangtok-sk",
+    "name": {
+      "en": "Watch tower",
+      "local": "Watch tower"
+    },
+    "names": {
+      "en": "Watch tower"
+    },
+    "searchText": "Watch tower Watch tower Watch tower attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6282399,
+      27.3520185
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10857554207"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10857554207",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "prayer-hall-gangtok-sk",
+    "name": {
+      "en": "Prayer hall",
+      "local": "Prayer hall"
+    },
+    "names": {
+      "en": "Prayer hall"
+    },
+    "searchText": "Prayer hall Prayer hall Prayer hall shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5807653,
+      27.3308038
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859536406"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859536406",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10859536407",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5626928,
+      27.3330044
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859536407"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859536407",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10859536505",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5568582,
+      27.3121878
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859536505"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859536505",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "buddhist-gate-and-pagoda-gangtok-sk",
+    "name": {
+      "en": "Buddhist gate and pagoda",
+      "local": "Buddhist gate and pagoda"
+    },
+    "names": {
+      "en": "Buddhist gate and pagoda"
+    },
+    "searchText": "Buddhist gate and pagoda Buddhist gate and pagoda Buddhist gate and pagoda shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5637949,
+      27.2962238
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859536605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859536605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "chachhang-monastery-gangtok-sk",
+    "name": {
+      "en": "Chachhang monastery",
+      "local": "Chachhang monastery"
+    },
+    "names": {
+      "en": "Chachhang monastery"
+    },
+    "searchText": "Chachhang monastery Chachhang monastery Chachhang monastery shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5802555,
+      27.3331088
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859536606"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859536606",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "sikh-gurudwara-gangtok-sk",
+    "name": {
+      "en": "Sikh Gurudwara",
+      "local": "Sikh Gurudwara"
+    },
+    "names": {
+      "en": "Sikh Gurudwara"
+    },
+    "searchText": "Sikh Gurudwara Sikh Gurudwara Sikh Gurudwara gurudwara Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.604994,
+      27.31847
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859700607"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859700607",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "sikkim-high-court-museum-frequently-closed-gangtok-sk",
+    "name": {
+      "en": "Sikkim high court museum (frequently closed)",
+      "local": "Sikkim high court museum (frequently closed)"
+    },
+    "names": {
+      "en": "Sikkim high court museum (frequently closed)"
+    },
+    "searchText": "Sikkim high court museum (frequently closed) Sikkim high court museum (frequently closed) Sikkim high court museum (frequently closed) museum Gangtok SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6109407,
+      27.3417517
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859700609"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859700609",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "hindu-temple-gangtok-sk",
+    "name": {
+      "en": "Hindu temple",
+      "local": "Hindu temple"
+    },
+    "names": {
+      "en": "Hindu temple"
+    },
+    "searchText": "Hindu temple Hindu temple Hindu temple shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6007964,
+      27.3136973
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859713508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859713508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "small-buddhist-temple-gangtok-sk",
+    "name": {
+      "en": "Small Buddhist temple",
+      "local": "Small Buddhist temple"
+    },
+    "names": {
+      "en": "Small Buddhist temple"
+    },
+    "searchText": "Small Buddhist temple Small Buddhist temple Small Buddhist temple shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6288105,
+      27.3367288
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859713511"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859713511",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "sa-ngor-chotshog-center-gangtok-sk",
+    "name": {
+      "en": "Sa Ngor Chotshog Center",
+      "local": "Sa Ngor Chotshog Center"
+    },
+    "names": {
+      "en": "Sa Ngor Chotshog Center"
+    },
+    "searchText": "Sa Ngor Chotshog Center Sa Ngor Chotshog Center Sa Ngor Chotshog Center shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6442539,
+      27.3414271
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859718305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859718305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "shrine-inside-old-person-home-gangtok-sk",
+    "name": {
+      "en": "Shrine inside old person home",
+      "local": "Shrine inside old person home"
+    },
+    "names": {
+      "en": "Shrine inside old person home"
+    },
+    "searchText": "Shrine inside old person home Shrine inside old person home Shrine inside old person home shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6373667,
+      27.3423549
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859788706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859788706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10859788707",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6370861,
+      27.3426773
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859788707"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859788707",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "hindu-temple-gangtok-sk-node-10859798505",
+    "name": {
+      "en": "Hindu temple",
+      "local": "Hindu temple"
+    },
+    "names": {
+      "en": "Hindu temple"
+    },
+    "searchText": "Hindu temple Hindu temple Hindu temple shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6399361,
+      27.3430696
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10859798505"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10859798505",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "denjong-mindrolling-monastery-gangtok-sk",
+    "name": {
+      "en": "Denjong Mindrolling monastery",
+      "local": "Denjong Mindrolling monastery"
+    },
+    "names": {
+      "en": "Denjong Mindrolling monastery"
+    },
+    "searchText": "Denjong Mindrolling monastery Denjong Mindrolling monastery Denjong Mindrolling monastery shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5822326,
+      27.4179154
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105105"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105105",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "monastery-gate-gangtok-sk",
+    "name": {
+      "en": "Monastery gate",
+      "local": "Monastery gate"
+    },
+    "names": {
+      "en": "Monastery gate"
+    },
+    "searchText": "Monastery gate Monastery gate Monastery gate shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5791219,
+      27.4183761
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105107",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6111788,
+      27.4400786
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105107"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105107",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "larger-waterfall-you-can-hike-to-gangtok-sk",
+    "name": {
+      "en": "Larger waterfall you can hike to",
+      "local": "Larger waterfall you can hike to"
+    },
+    "names": {
+      "en": "Larger waterfall you can hike to"
+    },
+    "searchText": "Larger waterfall you can hike to Larger waterfall you can hike to Larger waterfall you can hike to waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6268724,
+      27.4106518
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105109"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105109",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105111",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6311988,
+      27.3767949
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105111"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105111",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "tumlong-palace-ruins-gangtok-sk",
+    "name": {
+      "en": "Tumlong Palace ruins",
+      "local": "Tumlong Palace ruins"
+    },
+    "names": {
+      "en": "Tumlong Palace ruins"
+    },
+    "searchText": "Tumlong Palace ruins Tumlong Palace ruins Tumlong Palace ruins attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5826446,
+      27.4201415
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105205"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105205",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105209",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6340495,
+      27.3929838
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105209"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105209",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105210",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6353311,
+      27.3416077
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105210"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105210",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "labrang-monastery-gangtok-sk",
+    "name": {
+      "en": "Labrang Monastery",
+      "local": "Labrang Monastery"
+    },
+    "names": {
+      "en": "Labrang Monastery"
+    },
+    "searchText": "Labrang Monastery Labrang Monastery Labrang Monastery shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5785538,
+      27.4184231
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105307",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6283095,
+      27.4122215
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105307"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105307",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "small-waterfall-under-the-bridge-gangtok-sk",
+    "name": {
+      "en": "Small waterfall under the bridge",
+      "local": "Small waterfall under the bridge"
+    },
+    "names": {
+      "en": "Small waterfall under the bridge"
+    },
+    "searchText": "Small waterfall under the bridge Small waterfall under the bridge Small waterfall under the bridge waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6267705,
+      27.4112647
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105308"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105308",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "entrance-to-kabi-lungchok-gangtok-sk",
+    "name": {
+      "en": "Entrance to Kabi Lungchok",
+      "local": "Entrance to Kabi Lungchok"
+    },
+    "names": {
+      "en": "Entrance to Kabi Lungchok"
+    },
+    "searchText": "Entrance to Kabi Lungchok Entrance to Kabi Lungchok Entrance to Kabi Lungchok shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6100219,
+      27.3984568
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105309"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105309",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105310",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6219423,
+      27.3739143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105310"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105310",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "pensang-monastery-gangtok-sk",
+    "name": {
+      "en": "Pensang monastery",
+      "local": "Pensang monastery"
+    },
+    "names": {
+      "en": "Pensang monastery"
+    },
+    "searchText": "Pensang monastery Pensang monastery Pensang monastery shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6104315,
+      27.4205784
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "shiva-linga-gangtok-sk",
+    "name": {
+      "en": "Shiva linga",
+      "local": "Shiva linga"
+    },
+    "names": {
+      "en": "Shiva linga"
+    },
+    "searchText": "Shiva linga Shiva linga Shiva linga Shiva shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:shiva",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine",
+      "Shiva Temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      88.6094893,
+      27.3987322
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105506"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105506",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "kabi-lungchok-statue-gangtok-sk",
+    "name": {
+      "en": "Kabi Lungchok statue",
+      "local": "Kabi Lungchok statue"
+    },
+    "names": {
+      "en": "Kabi Lungchok statue"
+    },
+    "searchText": "Kabi Lungchok statue Kabi Lungchok statue Kabi Lungchok statue attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6089159,
+      27.3988934
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105507"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105507",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105508",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6405377,
+      27.3825692
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-10860105509",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.640472,
+      27.3816419
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105509"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105509",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-gangtok-gangtok-sk-node-10860105705",
+    "name": {
+      "en": "Unnamed shrine near Gangtok",
+      "local": "Unnamed shrine near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed shrine near Gangtok"
+    },
+    "searchText": "Unnamed shrine near Gangtok Unnamed shrine near Gangtok shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.631966,
+      27.3388369
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10860105705"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10860105705",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "labrang-monastry-gangtok-sk",
+    "name": {
+      "en": "Labrang Monastry",
+      "local": "Labrang Monastry"
+    },
+    "names": {
+      "fr": "Monastère de Labrang",
+      "en": "Labrang Monastry"
+    },
+    "searchText": "Labrang Monastry Labrang Monastry Monastère de Labrang Labrang Monastry shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5798619,
+      27.4173419
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10917744705"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10917744705",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.132Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175761151",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6428407,
+      27.3936866
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761151"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761151",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175761465",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5298378,
+      27.4285281
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761465"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761465",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175761548",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.641328,
+      27.3953596
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761548"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761548",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175761550",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6424675,
+      27.3947446
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761550"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761550",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175761551",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6428061,
+      27.3941248
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761551"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761551",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-gangtok-gangtok-sk-node-11175762139",
+    "name": {
+      "en": "Unnamed shrine near Gangtok",
+      "local": "Unnamed shrine near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed shrine near Gangtok"
+    },
+    "searchText": "Unnamed shrine near Gangtok Unnamed shrine near Gangtok shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.592692,
+      27.2885161
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175762139"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175762139",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175762242",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6236884,
+      27.3955727
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175762242"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175762242",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175762243",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6393628,
+      27.3951439
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175762243"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175762243",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-11175762937",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.526601,
+      27.4658754
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175762937"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175762937",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-11175763037",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6423431,
+      27.394874
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175763037"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175763037",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "sri-siddheshwar-shiva-mandir-temple-gangtok-sk",
+    "name": {
+      "en": "Sri Siddheshwar Shiva Mandir (Temple)",
+      "local": "Sri Siddheshwar Shiva Mandir (Temple)"
+    },
+    "names": {
+      "en": "Sri Siddheshwar Shiva Mandir (Temple)"
+    },
+    "searchText": "Sri Siddheshwar Shiva Mandir (Temple) Sri Siddheshwar Shiva Mandir (Temple) Sri Siddheshwar Shiva Mandir (Temple) Shiva shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:shiva",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine",
+      "Shiva Temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      88.6101193,
+      27.3239386
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11383788076"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11383788076",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-11387330469",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.758902,
+      27.3680732
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11387330469"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11387330469",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-11387330470",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.681483,
+      27.3752887
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11387330470"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11387330470",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "temple-gangtok-sk",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6917496,
+      27.3816839
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11387330669"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11387330669",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-11387330670",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.688761,
+      27.3738733
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11387330670"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11387330670",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "bandey-viewpoint-gangtok-sk",
+    "name": {
+      "en": "Bandey viewpoint",
+      "local": "Bandey viewpoint"
+    },
+    "names": {
+      "en": "Bandey viewpoint"
+    },
+    "searchText": "Bandey viewpoint Bandey viewpoint Bandey viewpoint viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6366753,
+      27.2130193
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11697458890"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11697458890",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-monastery-near-gangtok-gangtok-sk",
+    "name": {
+      "en": "Unnamed monastery near Gangtok",
+      "local": "Unnamed monastery near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed monastery near Gangtok"
+    },
+    "searchText": "Unnamed monastery near Gangtok Unnamed monastery near Gangtok monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5699464,
+      27.2982049
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11963456161"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11963456161",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "twin-golden-chorten-gangtok-sk",
+    "name": {
+      "en": "Twin Golden Chorten",
+      "local": "Twin Golden Chorten"
+    },
+    "names": {
+      "en": "Twin Golden Chorten"
+    },
+    "searchText": "Twin Golden Chorten Twin Golden Chorten Twin Golden Chorten monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5784137,
+      27.3306723
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11963466215"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11963466215",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-12645065862",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5830024,
+      27.3534989
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12645065862"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12645065862",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-12856707408",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4878896,
+      27.3394132
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12856707408"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12856707408",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-12856707413",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4885419,
+      27.3393367
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12856707413"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12856707413",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-13190135161",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5652808,
+      27.3592475
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13190135161"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13190135161",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gangtok-gangtok-sk-node-13190396152",
+    "name": {
+      "en": "Unnamed waterfall near Gangtok",
+      "local": "Unnamed waterfall near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gangtok"
+    },
+    "searchText": "Unnamed waterfall near Gangtok Unnamed waterfall near Gangtok waterfall Gangtok SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6292593,
+      27.3608186
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13190396152"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13190396152",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "teen-jurey-gangtok-sk",
+    "name": {
+      "en": "Teen Jurey",
+      "local": "Teen Jurey"
+    },
+    "names": {
+      "en": "Teen Jurey"
+    },
+    "searchText": "Teen Jurey Teen Jurey Teen Jurey viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.540435,
+      27.3546048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13190504526"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13190504526",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "prayer-wheel-gangtok-sk",
+    "name": {
+      "en": "Prayer Wheel",
+      "local": "Prayer Wheel"
+    },
+    "names": {
+      "en": "Prayer Wheel"
+    },
+    "searchText": "Prayer Wheel Prayer Wheel Prayer Wheel shrine Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6115953,
+      27.3280839
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13190645617"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13190645617",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gangtok-gangtok-sk-node-13192057180",
+    "name": {
+      "en": "Unnamed viewpoint near Gangtok",
+      "local": "Unnamed viewpoint near Gangtok"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gangtok"
+    },
+    "searchText": "Unnamed viewpoint near Gangtok Unnamed viewpoint near Gangtok viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7583394,
+      27.3740454
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13192057180"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13192057180",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "mini-zipline-gangtok-sk",
+    "name": {
+      "en": "Mini Zipline",
+      "local": "Mini Zipline"
+    },
+    "names": {
+      "en": "Mini Zipline"
+    },
+    "searchText": "Mini Zipline Mini Zipline Mini Zipline attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.7087775,
+      27.3721852
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13192105518"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13192105518",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "himalayan-black-bear-view-point-gangtok-sk",
+    "name": {
+      "en": "Himalayan black bear view point",
+      "local": "Himalayan black bear view point"
+    },
+    "names": {
+      "en": "Himalayan black bear view point"
+    },
+    "searchText": "Himalayan black bear view point Himalayan black bear view point Himalayan black bear view point viewpoint Gangtok SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6223533,
+      27.3451279
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13197190565"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13197190565",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "chorten-gangtok-sk",
+    "name": {
+      "en": "Chorten",
+      "local": "Chorten"
+    },
+    "names": {
+      "en": "Chorten"
+    },
+    "searchText": "Chorten Chorten Chorten monastery Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6193434,
+      27.3364218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13199950096"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13199950096",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "do-drul-chorten-gangtok-sk",
+    "name": {
+      "en": "Do-drul Chorten",
+      "local": "Do-drul Chorten"
+    },
+    "names": {
+      "en": "Do-drul Chorten"
+    },
+    "searchText": "Do-drul Chorten Do-drul Chorten Do-drul Chorten Gangtok attraction Gangtok SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "buddhist",
+      "village:gangtok",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": "Gangtok",
+    "deity": null,
+    "coordinates": [
+      88.6048057,
+      27.3129196
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13202021303"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13202021303",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "gangtok-wellness-park-gangtok-sk",
+    "name": {
+      "en": "Gangtok Wellness Park",
+      "local": "Gangtok Wellness Park"
+    },
+    "names": {
+      "en": "Gangtok Wellness Park"
+    },
+    "searchText": "Gangtok Wellness Park Gangtok Wellness Park Gangtok Wellness Park park Gangtok SK",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6144895,
+      27.3306457
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13683876843"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13683876843",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  },
+  {
+    "slug": "ganesh-mandir-gangtok-sk",
+    "name": {
+      "en": "Ganesh Mandir",
+      "local": "Ganesh Mandir"
+    },
+    "names": {
+      "en": "Ganesh Mandir"
+    },
+    "searchText": "Ganesh Mandir Ganesh Mandir Ganesh Mandir Ganesha hindu temple Gangtok SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "gangtok"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gangtok",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      88.4681726,
+      27.2802575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14385459001"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14385459001",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:30.133Z"
+  }
+]

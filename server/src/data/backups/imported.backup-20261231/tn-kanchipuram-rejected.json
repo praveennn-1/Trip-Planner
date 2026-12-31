@@ -1,0 +1,641 @@
+[
+  {
+    "osmId": "node/312011839",
+    "name": "Rajaji Memorial",
+    "coordinates": [
+      80.2391664,
+      13.0064804
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/312011926",
+    "name": "Bakthavachalam Memorial",
+    "coordinates": [
+      80.2362341,
+      13.0067142
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/312011930",
+    "name": "Kamaraj Memorial",
+    "coordinates": [
+      80.2355846,
+      13.006922
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/325783921",
+    "name": "ECR Beach View point",
+    "coordinates": [
+      80.2317426,
+      12.7252768
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/325783950",
+    "name": "MGM Dizee World",
+    "coordinates": [
+      80.2420491,
+      12.8266559
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/330774684",
+    "name": "Peeliamman Temple",
+    "coordinates": [
+      80.2373556,
+      12.9933852
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/330774689",
+    "name": "Temple",
+    "coordinates": [
+      80.2342045,
+      12.9871921
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/332004889",
+    "name": "Kundrathur Murugan Temple",
+    "coordinates": [
+      80.0929198,
+      12.9850064
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/335983002",
+    "name": "Snake Park",
+    "coordinates": [
+      80.2384929,
+      13.0032701
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/343302374",
+    "name": null,
+    "coordinates": [
+      80.2421398,
+      12.7632671
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/347366616",
+    "name": "Nageswarar Temple",
+    "coordinates": [
+      80.0933359,
+      12.998064
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/369632221",
+    "name": "Infant Jesus Shrine",
+    "coordinates": [
+      80.2113106,
+      13.0151562
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/410705646",
+    "name": null,
+    "coordinates": [
+      80.2429432,
+      13.0199872
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/410718772",
+    "name": "Birla Planetarium",
+    "coordinates": [
+      80.2440161,
+      13.0119591
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/454196431",
+    "name": "SVCE Temple",
+    "coordinates": [
+      79.9719689,
+      12.9872633
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/978253520",
+    "name": "Perumal Koil",
+    "coordinates": [
+      80.0376539,
+      12.9162123
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1012073321",
+    "name": "Kanchi Kudil",
+    "coordinates": [
+      79.6960597,
+      12.8398352
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1152517547",
+    "name": null,
+    "coordinates": [
+      79.7033347,
+      12.8297761
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1157063806",
+    "name": "Ulagalantha Perumal Temple",
+    "coordinates": [
+      79.7051469,
+      12.8390957
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1157074215",
+    "name": "Kachapeswarar Temple",
+    "coordinates": [
+      79.700979,
+      12.8380849
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1209206373",
+    "name": "Sanjeevi Rayar",
+    "coordinates": [
+      79.6616866,
+      12.7838449
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1238717725",
+    "name": "Vilakoli Perumal Kovil",
+    "coordinates": [
+      79.7051702,
+      12.82446
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1241226490",
+    "name": null,
+    "coordinates": [
+      80.1722396,
+      13.0134072
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1294579346",
+    "name": "Sri Venugopalswami Bajanai Temple",
+    "coordinates": [
+      79.7069307,
+      12.8445921
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1359319087",
+    "name": "Jumma Masjid",
+    "coordinates": [
+      80.2012952,
+      13.0202517
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1423338726",
+    "name": null,
+    "coordinates": [
+      80.2518376,
+      12.7868586
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1453434170",
+    "name": "Vembuliamman Kovil",
+    "coordinates": [
+      80.2577086,
+      12.9700508
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1453437484",
+    "name": "Vinayakar Kovil",
+    "coordinates": [
+      80.2536488,
+      12.9754585
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1453447479",
+    "name": "Anjaneyar Kovil",
+    "coordinates": [
+      80.2556251,
+      12.97431
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1453559831",
+    "name": "Masjid e Noor",
+    "coordinates": [
+      80.2586208,
+      12.9753235
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1660079139",
+    "name": "Seashore St. Antony's shrine",
+    "coordinates": [
+      80.2572485,
+      12.9573918
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1750901890",
+    "name": "Manapakkam Church",
+    "coordinates": [
+      80.1722622,
+      13.0134057
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1926734878",
+    "name": "Abdul Razaak Market (Vegatables)",
+    "coordinates": [
+      80.2235173,
+      13.0211473
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1962285673",
+    "name": "Thiruvalluvar Statue",
+    "coordinates": [
+      80.2341705,
+      13.0090832
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1985533404",
+    "name": "School Church",
+    "coordinates": [
+      80.2206968,
+      13.020153
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1985538135",
+    "name": "Pillaiyar Koil",
+    "coordinates": [
+      80.2204763,
+      13.020091
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1993266475",
+    "name": "Church",
+    "coordinates": [
+      80.2270337,
+      12.9790968
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/1993266482",
+    "name": "Sachidanantha Ashram",
+    "coordinates": [
+      80.2309198,
+      12.9789947
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2127106129",
+    "name": "St.Pius Church",
+    "coordinates": [
+      80.2437737,
+      12.9642492
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2127109322",
+    "name": "Masjid",
+    "coordinates": [
+      80.2435484,
+      12.9629528
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2154131503",
+    "name": null,
+    "coordinates": [
+      80.2104405,
+      12.6591317
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2221603054",
+    "name": null,
+    "coordinates": [
+      80.1663708,
+      13.0207761
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2241062497",
+    "name": null,
+    "coordinates": [
+      80.223884,
+      13.0129452
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2334799038",
+    "name": "Shiva Temple",
+    "coordinates": [
+      80.2096209,
+      12.6578282
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2587520248",
+    "name": "Thirumudi Vinayagar Temple",
+    "coordinates": [
+      80.2590403,
+      12.9814033
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2647492293",
+    "name": "Temple in Manapakkam",
+    "coordinates": [
+      80.1685607,
+      13.0146359
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2943007001",
+    "name": "Ponniamman Koil",
+    "coordinates": [
+      80.1529719,
+      13.0191432
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/2943008203",
+    "name": "Karpaga Vinayagar Temple",
+    "coordinates": [
+      80.1480731,
+      13.0189339
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/3509696275",
+    "name": "chokhi Dhani",
+    "coordinates": [
+      80.008949,
+      13.011706
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/3979296937",
+    "name": "Veeramakaliamman Temple",
+    "coordinates": [
+      79.6889579,
+      12.8347423
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/3989521263",
+    "name": null,
+    "coordinates": [
+      79.7955101,
+      12.2941386
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4142984689",
+    "name": "Sri Jalakanteshwara swamy Temple",
+    "coordinates": [
+      80.2418569,
+      13.0019288
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4275486291",
+    "name": "Road to b",
+    "coordinates": [
+      80.2412218,
+      12.7954958
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4275498689",
+    "name": "Beach",
+    "coordinates": [
+      80.2493068,
+      12.7958641
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4384360595",
+    "name": "Arulmighu Shri Mahamari Bhavani Amman Aalayam",
+    "coordinates": [
+      80.2347321,
+      12.9827747
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4384370195",
+    "name": "Arulmigu Shri Valampuri Selva Vinayagar Aalayam",
+    "coordinates": [
+      80.2351107,
+      12.9823344
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4411841292",
+    "name": "ஶ்ரீ அங்காளபரமேஸ்வரி ஆலயம்",
+    "coordinates": [
+      80.1869068,
+      13.0180276
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4411855189",
+    "name": null,
+    "coordinates": [
+      80.1826984,
+      13.0212794
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4433895791",
+    "name": null,
+    "coordinates": [
+      80.2044083,
+      12.6411767
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4453036789",
+    "name": null,
+    "coordinates": [
+      80.1982112,
+      12.6197166
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4532060593",
+    "name": "Thirumeneeswarar Temple Kovur - Bhudhan Stalam",
+    "coordinates": [
+      80.1211467,
+      13.0125315
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4532136690",
+    "name": "Somanatheeswarar Temple - Chandra Stalam",
+    "coordinates": [
+      80.0377612,
+      12.9450327
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4532141590",
+    "name": "Neelakandeswarar Temple Gerugambakkam - Kethu Stalam",
+    "coordinates": [
+      80.1370181,
+      13.0121971
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4532181589",
+    "name": "Agatheeswarar Temple - Surian Stalam (Kolapakkam)",
+    "coordinates": [
+      80.1509733,
+      13.0116268
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4538820196",
+    "name": null,
+    "coordinates": [
+      80.1471332,
+      13.004245
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4605248428",
+    "name": "Sri Adhikesava Perumal temple",
+    "coordinates": [
+      79.6557244,
+      12.9073699
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/4666467042",
+    "name": "Kali Amman Temple",
+    "coordinates": [
+      79.9755818,
+      12.2470412
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/5048335546",
+    "name": "House of Prayer CSI Church",
+    "coordinates": [
+      80.2450524,
+      13.0060827
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/5109358621",
+    "name": null,
+    "coordinates": [
+      79.8052129,
+      12.2976049
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/5227500018",
+    "name": "Perummal Koil",
+    "coordinates": [
+      79.77677,
+      13.0107975
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  },
+  {
+    "osmId": "node/5246751622",
+    "name": "Maha Ananda Ruthiresar Temple",
+    "coordinates": [
+      79.6923612,
+      12.8325036
+    ],
+    "reason": "outside_kanchipuram_polygon"
+  }
+]

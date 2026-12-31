@@ -1,0 +1,2072 @@
+[
+  {
+    "osmId": "node/626906866",
+    "name": "Solitute Farm",
+    "coordinates": [
+      79.7978429,
+      12.0064095
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/626906874",
+    "name": "Stonehenge",
+    "coordinates": [
+      79.8002495,
+      12.0070529
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/733901519",
+    "name": "Mahakali Park",
+    "coordinates": [
+      79.8141881,
+      12.0125614
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/985508597",
+    "name": "Silappathikara Art Gallery",
+    "coordinates": [
+      79.8545509,
+      11.1437074
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/987447925",
+    "name": "Watch Tower",
+    "coordinates": [
+      79.7820988,
+      11.4319138
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/987448192",
+    "name": "Pichavaram Boathouse",
+    "coordinates": [
+      79.7808703,
+      11.4314962
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1472324639",
+    "name": "Campus Temple",
+    "coordinates": [
+      79.8485207,
+      12.0121015
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1616159458",
+    "name": "Vaideeswaran Kovil",
+    "coordinates": [
+      79.7124686,
+      11.1970135
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1669880989",
+    "name": "Portonovo Lighthouse",
+    "coordinates": [
+      79.7704816,
+      11.5042577
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1669890518",
+    "name": null,
+    "coordinates": [
+      79.8098082,
+      12.004451
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1690133301",
+    "name": "Kuilapalayam Temple",
+    "coordinates": [
+      79.83468,
+      11.9882745
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1690251796",
+    "name": "Edayanchavadi Temple",
+    "coordinates": [
+      79.8021789,
+      11.9941924
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1690251815",
+    "name": "Irumbai Maakaleshwar Temple",
+    "coordinates": [
+      79.7879845,
+      12.0097811
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1998113365",
+    "name": "Cuddalore Museum",
+    "coordinates": [
+      79.7612301,
+      11.7573412
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1998144140",
+    "name": "Cuddalore Community Market",
+    "coordinates": [
+      79.7641756,
+      11.7628413
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1998144166",
+    "name": "Vishnu Temple",
+    "coordinates": [
+      79.7576525,
+      11.763341
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1998144171",
+    "name": "Vinayagar temple",
+    "coordinates": [
+      79.7705532,
+      11.7519213
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/1998144200",
+    "name": null,
+    "coordinates": [
+      79.7670642,
+      11.7519993
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2019363432",
+    "name": "Kappada Palli Mosque",
+    "coordinates": [
+      79.8365746,
+      10.9185632
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2026208883",
+    "name": null,
+    "coordinates": [
+      79.7990827,
+      12.0117054
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2376643545",
+    "name": "Kaliamman Koil",
+    "coordinates": [
+      79.8436675,
+      11.9693555
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2376643556",
+    "name": null,
+    "coordinates": [
+      79.8422041,
+      11.9709746
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2630759708",
+    "name": null,
+    "coordinates": [
+      79.7474203,
+      11.7577446
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2633703565",
+    "name": "Sri Periya nagai (Brigan nayagi) Amman temple",
+    "coordinates": [
+      79.7480599,
+      11.7487719
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2634737676",
+    "name": "Pillayar temple",
+    "coordinates": [
+      79.7526704,
+      11.7466191
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2634746405",
+    "name": "Sri Sakthi Mariyamman temple",
+    "coordinates": [
+      79.746298,
+      11.7481621
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2634755539",
+    "name": "Sri Droupathi Amman Temple",
+    "coordinates": [
+      79.7639725,
+      11.7467338
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2652078517",
+    "name": "Marriaman temple",
+    "coordinates": [
+      79.6656883,
+      11.913217
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2804608332",
+    "name": "Masjid e Khadariya",
+    "coordinates": [
+      79.6506651,
+      11.1029355
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2889048471",
+    "name": "Sidhi Vinayagar Kovil",
+    "coordinates": [
+      79.6214918,
+      11.7254911
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2990583241",
+    "name": null,
+    "coordinates": [
+      79.8300701,
+      11.9896755
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/2990583242",
+    "name": null,
+    "coordinates": [
+      79.8313934,
+      11.9900367
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3103230730",
+    "name": "Meerapalli Mosque",
+    "coordinates": [
+      79.7595026,
+      11.4941534
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3103251629",
+    "name": null,
+    "coordinates": [
+      79.7559912,
+      11.4903143
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3151560418",
+    "name": null,
+    "coordinates": [
+      79.7568803,
+      11.4880775
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3151591342",
+    "name": null,
+    "coordinates": [
+      79.7564401,
+      11.4905547
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3158504454",
+    "name": null,
+    "coordinates": [
+      79.7572153,
+      11.4906621
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3158504457",
+    "name": null,
+    "coordinates": [
+      79.7569041,
+      11.4919527
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3158504458",
+    "name": "Ghouse Palli",
+    "coordinates": [
+      79.7567325,
+      11.4951225
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3161143730",
+    "name": "Pondicherry Harbour",
+    "coordinates": [
+      79.8357202,
+      11.9226308
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3197741257",
+    "name": null,
+    "coordinates": [
+      79.7158794,
+      11.4756488
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3197741765",
+    "name": null,
+    "coordinates": [
+      79.7442628,
+      11.4869067
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3199088202",
+    "name": "Marqus",
+    "coordinates": [
+      79.7614898,
+      11.4944208
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3199107795",
+    "name": "Thursday Farmer's Market",
+    "coordinates": [
+      79.755568,
+      11.4862407
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3205928477",
+    "name": "Sri Samundeeswari Temple",
+    "coordinates": [
+      79.6497903,
+      11.4423345
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759849397",
+    "name": "Temple",
+    "coordinates": [
+      79.7770154,
+      11.1738172
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759849398",
+    "name": "Thiru Thetriambalam",
+    "coordinates": [
+      79.7773799,
+      11.1765152
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759849399",
+    "name": "Thiru Van Purushottaman",
+    "coordinates": [
+      79.776907,
+      11.1786931
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759852560",
+    "name": "Temple",
+    "coordinates": [
+      79.7782248,
+      11.1756627
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759852561",
+    "name": "Tiruarimeya Vinnagaram",
+    "coordinates": [
+      79.7790442,
+      11.1749534
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759860950",
+    "name": "Temple",
+    "coordinates": [
+      79.7813045,
+      11.1753862
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759860951",
+    "name": "Temple",
+    "coordinates": [
+      79.7788802,
+      11.178228
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759860952",
+    "name": "Thiru Senpon Sei",
+    "coordinates": [
+      79.7795287,
+      11.1784287
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3759880292",
+    "name": "Thiru Mani Koodam",
+    "coordinates": [
+      79.7882418,
+      11.179798
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3760034617",
+    "name": "Brahmapureeshwarar Temple",
+    "coordinates": [
+      79.739157,
+      11.2380022
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3760034618",
+    "name": "Thadalaan Koil",
+    "coordinates": [
+      79.7315113,
+      11.2408049
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3760063346",
+    "name": "Thiruvaali",
+    "coordinates": [
+      79.7744564,
+      11.203015
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3760088996",
+    "name": "Thiru Thevanaar Thogai",
+    "coordinates": [
+      79.7755596,
+      11.1968458
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3760176134",
+    "name": "Annan Perumal",
+    "coordinates": [
+      79.7648374,
+      11.1901324
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3819750016",
+    "name": "Denmark Bastion",
+    "coordinates": [
+      79.8518709,
+      11.0270198
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3819750017",
+    "name": "Ziegenbalg Statue",
+    "coordinates": [
+      79.8549391,
+      11.0258141
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3824121263",
+    "name": "Thiru Nandipura Vinnnagaram",
+    "coordinates": [
+      79.7782659,
+      11.1803012
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3830709564",
+    "name": "200 years of mission",
+    "coordinates": [
+      79.8563281,
+      11.0254156
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3933719276",
+    "name": "Banyan Tree",
+    "coordinates": [
+      79.8081225,
+      12.0043176
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/3983756918",
+    "name": "varadharaja temple",
+    "coordinates": [
+      79.7454214,
+      11.7468902
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4089495929",
+    "name": null,
+    "coordinates": [
+      79.6066943,
+      11.1719441
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4089523534",
+    "name": "mari amman kovil",
+    "coordinates": [
+      79.6064055,
+      11.1722566
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4408095291",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      79.7621705,
+      11.4971832
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4408154292",
+    "name": "Ellai Amman Temple",
+    "coordinates": [
+      79.7621051,
+      11.4972014
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4636816665",
+    "name": "Varasithi Vinayagar",
+    "coordinates": [
+      79.8261061,
+      10.9847919
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4636819152",
+    "name": "Vinayagayar Kovil",
+    "coordinates": [
+      79.8209723,
+      10.9789728
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4636819880",
+    "name": null,
+    "coordinates": [
+      79.8394259,
+      10.9828487
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4663271178",
+    "name": "Sri Veera Anjaneyar Kovil",
+    "coordinates": [
+      79.7648138,
+      11.7290934
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4681231490",
+    "name": null,
+    "coordinates": [
+      79.7134933,
+      11.3219012
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4707058401",
+    "name": null,
+    "coordinates": [
+      79.7682248,
+      11.7147879
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4707069998",
+    "name": null,
+    "coordinates": [
+      79.7758528,
+      11.718009
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735226854",
+    "name": "Veerappan Temple",
+    "coordinates": [
+      79.7939929,
+      12.0203983
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735226855",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      79.7940919,
+      12.0211321
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735226856",
+    "name": "Nagathamman",
+    "coordinates": [
+      79.7948691,
+      12.0204805
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735226881",
+    "name": null,
+    "coordinates": [
+      79.7979463,
+      12.0182443
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735226882",
+    "name": "Angalamman temple",
+    "coordinates": [
+      79.797839,
+      12.0180921
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735226894",
+    "name": "Maryamman Temple",
+    "coordinates": [
+      79.7996683,
+      12.0216652
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735226898",
+    "name": "Perumal Temple",
+    "coordinates": [
+      79.7986115,
+      12.0220535
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4735245546",
+    "name": "Murugan Temple",
+    "coordinates": [
+      79.7956181,
+      12.0215314
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4851437262",
+    "name": "Temple6",
+    "coordinates": [
+      79.8253833,
+      10.9791842
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4880198221",
+    "name": "Thiruvidaikazhi Murugan Temple - Thirupadam",
+    "coordinates": [
+      79.7843094,
+      11.0484703
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4947078325",
+    "name": "Minicipal Park",
+    "coordinates": [
+      79.8354697,
+      10.9182417
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4970186228",
+    "name": "Veerataneswarar Temple - Vazhuvoor",
+    "coordinates": [
+      79.6377374,
+      11.0450156
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4970186524",
+    "name": "Veerataneswarar Temple - Parasalur",
+    "coordinates": [
+      79.7257211,
+      11.0909296
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4970195521",
+    "name": null,
+    "coordinates": [
+      79.6067013,
+      11.1488008
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/4987592462",
+    "name": "pavadairayan kovil",
+    "coordinates": [
+      79.8433695,
+      11.9678472
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5104952182",
+    "name": "Ayyinar Temple",
+    "coordinates": [
+      79.7628453,
+      11.7819949
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5131021305",
+    "name": "Mosque",
+    "coordinates": [
+      79.799692,
+      12.0255972
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5227759972",
+    "name": "Arcot Lutheran Church",
+    "coordinates": [
+      79.7620455,
+      11.7552712
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5227789746",
+    "name": "ALC Resurrection Church",
+    "coordinates": [
+      79.7628336,
+      11.7553477
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5227792530",
+    "name": "Subburayalu Reddiar Park",
+    "coordinates": [
+      79.7625893,
+      11.7542381
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5227889832",
+    "name": "Sri Selva Vinayagar Temple",
+    "coordinates": [
+      79.7637422,
+      11.7599453
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5228030004",
+    "name": "Anna Market",
+    "coordinates": [
+      79.7638334,
+      11.7629488
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5228033079",
+    "name": "Masjid",
+    "coordinates": [
+      79.7642959,
+      11.7634493
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5279044628",
+    "name": "Street Temple",
+    "coordinates": [
+      79.8328994,
+      11.9360108
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/5311867891",
+    "name": null,
+    "coordinates": [
+      79.7452789,
+      11.6636293
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5311867892",
+    "name": null,
+    "coordinates": [
+      79.7855907,
+      11.8387511
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5350131221",
+    "name": null,
+    "coordinates": [
+      79.7868285,
+      12.0068896
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5350131222",
+    "name": null,
+    "coordinates": [
+      79.7875264,
+      12.0073212
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5350131421",
+    "name": null,
+    "coordinates": [
+      79.7875104,
+      12.0068896
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5350854421",
+    "name": null,
+    "coordinates": [
+      79.8132644,
+      12.0126453
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5350875726",
+    "name": null,
+    "coordinates": [
+      79.8019675,
+      11.9949979
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5601009697",
+    "name": "Sri Siddi Vinayagar Alayam",
+    "coordinates": [
+      79.8492724,
+      11.9920134
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5658255972",
+    "name": null,
+    "coordinates": [
+      79.8489999,
+      11.1446864
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5658255976",
+    "name": null,
+    "coordinates": [
+      79.8350667,
+      11.14691
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5658256008",
+    "name": null,
+    "coordinates": [
+      79.7137137,
+      11.3161165
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/5926874085",
+    "name": null,
+    "coordinates": [
+      79.8213593,
+      10.9268715
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6007807530",
+    "name": "Kutti Aandavar Temple",
+    "coordinates": [
+      79.7838369,
+      11.4025628
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6008010070",
+    "name": "Hindu Temple",
+    "coordinates": [
+      79.7462976,
+      11.3804843
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6029622570",
+    "name": "Thillai Kaali Amman Kovil",
+    "coordinates": [
+      79.6947846,
+      11.4065106
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6032184890",
+    "name": "Kezha Theru Mariamman Kovil",
+    "coordinates": [
+      79.6986595,
+      11.396833
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6113204219",
+    "name": "Sokkai Amman Temple",
+    "coordinates": [
+      79.6274365,
+      11.3328089
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6218122485",
+    "name": null,
+    "coordinates": [
+      79.8273273,
+      12.001969
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6320821668",
+    "name": null,
+    "coordinates": [
+      79.6258358,
+      11.3208853
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6324274160",
+    "name": null,
+    "coordinates": [
+      79.6701238,
+      11.5006054
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6452000785",
+    "name": null,
+    "coordinates": [
+      79.7985252,
+      11.9995741
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6480703087",
+    "name": null,
+    "coordinates": [
+      79.7847313,
+      11.9886898
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/6516698123",
+    "name": "St. Xavier Church",
+    "coordinates": [
+      79.774487,
+      11.7192455
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/7202915724",
+    "name": "ஸ்ரீ லக்ஷ்மி நரசிம்ஹ கோயில்",
+    "coordinates": [
+      79.7811251,
+      11.8653836
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/7400059685",
+    "name": null,
+    "coordinates": [
+      79.8304986,
+      11.1475102
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/7686583885",
+    "name": "Sri Vakrakali Amma Temple",
+    "coordinates": [
+      79.6522797,
+      12.0277541
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/7686583985",
+    "name": "National Fossil Wood Park, Tiruvakkarai",
+    "coordinates": [
+      79.6556698,
+      12.0194274
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/8110527296",
+    "name": "Police Station",
+    "coordinates": [
+      79.8323533,
+      10.9258434
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/8117761488",
+    "name": "(Name) Palli Mosque",
+    "coordinates": [
+      79.8257881,
+      10.9174489
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/8117771401",
+    "name": "Periya Palli Mosque",
+    "coordinates": [
+      79.8311311,
+      10.9217417
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/8117781288",
+    "name": "Thwheed Palli Mosque",
+    "coordinates": [
+      79.8309674,
+      10.9198033
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/8117789908",
+    "name": "Puthuthurai Palli Mosque",
+    "coordinates": [
+      79.8172882,
+      10.9130717
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/8117800421",
+    "name": "Meera Palli Mosque",
+    "coordinates": [
+      79.8317802,
+      10.9140488
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/8226835471",
+    "name": "Coastal Guard Police Station",
+    "coordinates": [
+      79.8423591,
+      10.911478
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/9400481643",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      79.7124014,
+      11.4004644
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/9478501834",
+    "name": "Serenity",
+    "coordinates": [
+      79.8446243,
+      11.97058
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/9591574019",
+    "name": null,
+    "coordinates": [
+      79.8355488,
+      10.9214386
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/9725950317",
+    "name": "சித்தி விநாயகர் ஆலயம்",
+    "coordinates": [
+      79.8322873,
+      10.9249062
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/10304747322",
+    "name": "State Emblem of India",
+    "coordinates": [
+      79.8362255,
+      11.9356712
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/10703110753",
+    "name": null,
+    "coordinates": [
+      79.7647459,
+      11.777856
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/10712382474",
+    "name": "Anakuppam Mosque",
+    "coordinates": [
+      79.7709801,
+      11.7548345
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/10880380405",
+    "name": null,
+    "coordinates": [
+      79.7663097,
+      11.9652334
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/10880395505",
+    "name": null,
+    "coordinates": [
+      79.7755075,
+      11.9576975
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/10946074800",
+    "name": "Church",
+    "coordinates": [
+      79.7355023,
+      11.2359078
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174419922",
+    "name": null,
+    "coordinates": [
+      79.7613251,
+      11.1681341
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174419923",
+    "name": null,
+    "coordinates": [
+      79.7659237,
+      11.1587114
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174419925",
+    "name": null,
+    "coordinates": [
+      79.8000588,
+      11.0957185
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174419936",
+    "name": null,
+    "coordinates": [
+      79.7996653,
+      11.0979668
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174423120",
+    "name": null,
+    "coordinates": [
+      79.6443933,
+      11.4427292
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174423123",
+    "name": null,
+    "coordinates": [
+      79.6480431,
+      11.4369543
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174423132",
+    "name": null,
+    "coordinates": [
+      79.6480858,
+      11.4383741
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174423133",
+    "name": null,
+    "coordinates": [
+      79.6447548,
+      11.4418739
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174423135",
+    "name": null,
+    "coordinates": [
+      79.6400551,
+      11.4407095
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174423136",
+    "name": null,
+    "coordinates": [
+      79.6307287,
+      11.4410948
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174451813",
+    "name": null,
+    "coordinates": [
+      79.7152626,
+      11.3268007
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174451816",
+    "name": null,
+    "coordinates": [
+      79.7188673,
+      11.2755029
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174458737",
+    "name": null,
+    "coordinates": [
+      79.7972446,
+      11.1168471
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174458738",
+    "name": null,
+    "coordinates": [
+      79.7943227,
+      11.1242413
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174458739",
+    "name": null,
+    "coordinates": [
+      79.7935477,
+      11.126112
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11174458740",
+    "name": null,
+    "coordinates": [
+      79.7775815,
+      11.1451009
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11179790802",
+    "name": null,
+    "coordinates": [
+      79.7641844,
+      11.7316741
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11179790808",
+    "name": null,
+    "coordinates": [
+      79.76275,
+      11.7698735
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11330522923",
+    "name": "kumaran koil",
+    "coordinates": [
+      79.7700032,
+      11.7154632
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11639169255",
+    "name": "Sri kasi visalakshi amman samedha kasi vishvanathar temple",
+    "coordinates": [
+      79.6533241,
+      11.1043082
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11687545468",
+    "name": "Matrimandir Viewpoint",
+    "coordinates": [
+      79.8099105,
+      12.004461
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799299455",
+    "name": null,
+    "coordinates": [
+      79.6688498,
+      11.6279274
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799299777",
+    "name": null,
+    "coordinates": [
+      79.7033185,
+      11.6508248
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799299778",
+    "name": null,
+    "coordinates": [
+      79.7061921,
+      11.6528767
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799299780",
+    "name": "A.L.C. Good Shepherd Church",
+    "coordinates": [
+      79.7081098,
+      11.6534005
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799299783",
+    "name": null,
+    "coordinates": [
+      79.699716,
+      11.6474505
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799300849",
+    "name": null,
+    "coordinates": [
+      79.7511695,
+      11.7652853
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799300852",
+    "name": null,
+    "coordinates": [
+      79.766981,
+      11.7127466
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799300855",
+    "name": null,
+    "coordinates": [
+      79.7521951,
+      11.7737832
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799300859",
+    "name": null,
+    "coordinates": [
+      79.7680243,
+      11.7157285
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799300862",
+    "name": "Morning Star Church",
+    "coordinates": [
+      79.7687606,
+      11.7222857
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799300864",
+    "name": null,
+    "coordinates": [
+      79.7609382,
+      11.7490617
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799300866",
+    "name": null,
+    "coordinates": [
+      79.7594528,
+      11.70243
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/11799303267",
+    "name": null,
+    "coordinates": [
+      79.6119051,
+      11.6451099
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12052921949",
+    "name": "Kathib Noor Mohammed Mosque",
+    "coordinates": [
+      79.6721931,
+      11.7742497
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12052937865",
+    "name": "Masjid Al-Aqsa",
+    "coordinates": [
+      79.6740189,
+      11.7733847
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12053018248",
+    "name": "Ar Rahman Masjid Ahle Hadees",
+    "coordinates": [
+      79.6735209,
+      11.7747572
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12077962540",
+    "name": "sir renugambal alayam",
+    "coordinates": [
+      79.7817298,
+      11.8426979
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12078839286",
+    "name": null,
+    "coordinates": [
+      79.7832658,
+      11.8311411
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12085893005",
+    "name": "Sri Balamurugan Temple",
+    "coordinates": [
+      79.7788132,
+      11.4661506
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12086864416",
+    "name": "S̆rī Gangaimariyaman Temple",
+    "coordinates": [
+      79.7569309,
+      11.5985051
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12086903923",
+    "name": "Arulmigu Kuttiyandavar Temple",
+    "coordinates": [
+      79.7429126,
+      11.5649332
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12086914436",
+    "name": "Shri Periyanayagi Amman Temple",
+    "coordinates": [
+      79.7576918,
+      11.6039125
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12086927957",
+    "name": "Nayakkar Pettai Temple",
+    "coordinates": [
+      79.7551021,
+      11.6147245
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12086947007",
+    "name": "Chitrai Pettai Pacchivali Amman Temple",
+    "coordinates": [
+      79.7603791,
+      11.6360409
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187054143",
+    "name": null,
+    "coordinates": [
+      79.7886972,
+      11.9780769
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187054144",
+    "name": null,
+    "coordinates": [
+      79.7912438,
+      11.9702296
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070408",
+    "name": null,
+    "coordinates": [
+      79.7860102,
+      11.8382739
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070443",
+    "name": null,
+    "coordinates": [
+      79.6717767,
+      11.6299238
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070444",
+    "name": null,
+    "coordinates": [
+      79.6742003,
+      11.6306187
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070445",
+    "name": null,
+    "coordinates": [
+      79.6890387,
+      11.6398317
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070446",
+    "name": null,
+    "coordinates": [
+      79.6935964,
+      11.643272
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070452",
+    "name": null,
+    "coordinates": [
+      79.7335762,
+      11.6764586
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070453",
+    "name": null,
+    "coordinates": [
+      79.7433247,
+      11.6898007
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070456",
+    "name": null,
+    "coordinates": [
+      79.748019,
+      11.6944043
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070469",
+    "name": "TELC Pavanasar Aalayam",
+    "coordinates": [
+      79.7498826,
+      11.7646153
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070470",
+    "name": null,
+    "coordinates": [
+      79.7518216,
+      11.7709137
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070471",
+    "name": null,
+    "coordinates": [
+      79.7584538,
+      11.7733439
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070473",
+    "name": null,
+    "coordinates": [
+      79.7640566,
+      11.7745029
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12187070474",
+    "name": null,
+    "coordinates": [
+      79.7647158,
+      11.7765162
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12475362983",
+    "name": "Kizhur Independence Monument",
+    "coordinates": [
+      79.6749191,
+      11.8814726
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12543291951",
+    "name": "Mother's Flower Garden",
+    "coordinates": [
+      79.8116541,
+      12.0019585
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12546358813",
+    "name": "Peniel AG Church",
+    "coordinates": [
+      79.7651652,
+      11.7217251
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12992102522",
+    "name": null,
+    "coordinates": [
+      79.8538005,
+      10.9964232
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/12993647844",
+    "name": "Annal Abdullah Dargah",
+    "coordinates": [
+      79.6441281,
+      11.1007653
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13026069051",
+    "name": "Jamia Masjid Puthur",
+    "coordinates": [
+      79.7164358,
+      11.2880604
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589247",
+    "name": null,
+    "coordinates": [
+      79.812205,
+      12.0053817
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589296",
+    "name": "Garden of Bliss",
+    "coordinates": [
+      79.8107758,
+      12.0079268
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589297",
+    "name": "Garden of Consciousness",
+    "coordinates": [
+      79.8112738,
+      12.007723
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589298",
+    "name": "Garden of Existence",
+    "coordinates": [
+      79.8114928,
+      12.0073361
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589299",
+    "name": "Garden of Perfection",
+    "coordinates": [
+      79.8115705,
+      12.0068801
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589300",
+    "name": "Garden of Harmony",
+    "coordinates": [
+      79.8114257,
+      12.0064345
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589301",
+    "name": "Garden of Youth",
+    "coordinates": [
+      79.8110125,
+      12.0061581
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589302",
+    "name": "Garden of Progress",
+    "coordinates": [
+      79.810511,
+      12.006134
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589303",
+    "name": "Garden of Utility",
+    "coordinates": [
+      79.8101331,
+      12.0064656
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589304",
+    "name": "Garden of Wealth",
+    "coordinates": [
+      79.8099389,
+      12.0067868
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589305",
+    "name": "Garden of Power",
+    "coordinates": [
+      79.8100766,
+      12.0071495
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589306",
+    "name": "Garden of Life",
+    "coordinates": [
+      79.8102284,
+      12.0073948
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589307",
+    "name": "Garden of Light",
+    "coordinates": [
+      79.8104086,
+      12.0077644
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13660589308",
+    "name": "Garden of the Unexpected",
+    "coordinates": [
+      79.8089987,
+      12.0075616
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/13961884133",
+    "name": "Sri Santha Anjaneyar Aalayam",
+    "coordinates": [
+      79.7501275,
+      11.7638375
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/14162631771",
+    "name": "Chinna Kalapet Beach",
+    "coordinates": [
+      79.8630814,
+      12.0183477
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/14320455801",
+    "name": "Sri Pachai Vaazhi Amman Kovil",
+    "coordinates": [
+      79.6126128,
+      11.7743299
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/14344736925",
+    "name": null,
+    "coordinates": [
+      79.8056198,
+      12.0126938
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/14491556419",
+    "name": "Anandeeswaran Koil",
+    "coordinates": [
+      79.6837552,
+      11.3994984
+    ],
+    "reason": "outside_puducherry_polygon"
+  },
+  {
+    "osmId": "node/14525842568",
+    "name": "ஶ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம்",
+    "coordinates": [
+      79.8313983,
+      10.9348238
+    ],
+    "reason": "outside_puducherry_polygon"
+  }
+]

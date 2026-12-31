@@ -1,0 +1,1200 @@
+[
+  {
+    "slug": "buddha-mandir-west-tripura-tr",
+    "name": {
+      "en": "Buddha Mandir",
+      "local": "Buddha Mandir"
+    },
+    "names": {
+      "en": "Buddha Mandir"
+    },
+    "searchText": "Buddha Mandir Buddha Mandir Buddha Mandir monastery West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2826723,
+      23.8471351
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2681633111"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2681633111",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "radha-madhav-temple-west-tripura-tr",
+    "name": {
+      "en": "Radha Madhav Temple",
+      "local": "Radha Madhav Temple"
+    },
+    "names": {
+      "en": "Radha Madhav Temple"
+    },
+    "searchText": "Radha Madhav Temple Radha Madhav Temple Radha Madhav Temple hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2818086,
+      23.8443365
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2681633112"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2681633112",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "laxminarayanbari-west-tripura-tr",
+    "name": {
+      "en": "Laxminarayanbari",
+      "local": "Laxminarayanbari"
+    },
+    "names": {
+      "en": "Laxminarayanbari"
+    },
+    "searchText": "Laxminarayanbari Laxminarayanbari Laxminarayanbari hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2835296,
+      23.8343402
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2681636030"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2681636030",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "durgabari-west-tripura-tr",
+    "name": {
+      "en": "Durgabari",
+      "local": "Durgabari"
+    },
+    "names": {
+      "en": "Durgabari"
+    },
+    "searchText": "Durgabari Durgabari Durgabari hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2817136,
+      23.8343908
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2681636031"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2681636031",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "jagannathbari-west-tripura-tr",
+    "name": {
+      "en": "Jagannathbari",
+      "hi": "जगन्नाथ बारी",
+      "local": "Jagannathbari"
+    },
+    "names": {
+      "hi": "जगन्नाथ बारी",
+      "en": "Jagannathbari"
+    },
+    "searchText": "Jagannathbari जगन्नाथ बारी Jagannathbari जगन्नाथ बारी Jagannathbari Agartala, Tripura hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:agartala, tripura",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": "Agartala, Tripura",
+    "deity": null,
+    "coordinates": [
+      91.2805159,
+      23.8362125
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2681636033"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2681636033",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "kalibari-west-tripura-tr",
+    "name": {
+      "en": "Kalibari",
+      "local": "Kalibari"
+    },
+    "names": {
+      "en": "Kalibari"
+    },
+    "searchText": "Kalibari Kalibari Kalibari hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2846295,
+      23.8361625
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2681636034"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2681636034",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "shiva-temple-west-tripura-tr",
+    "name": {
+      "en": "Shiva Temple",
+      "local": "Shiva Temple"
+    },
+    "names": {
+      "en": "Shiva Temple"
+    },
+    "searchText": "Shiva Temple Shiva Temple Shiva Temple Shiva hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      91.2809548,
+      23.8484637
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2681670256"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2681670256",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "meher-kalibari-west-tripura-tr",
+    "name": {
+      "en": "Meher Kalibari",
+      "local": "Meher Kalibari"
+    },
+    "names": {
+      "en": "Meher Kalibari"
+    },
+    "searchText": "Meher Kalibari Meher Kalibari Meher Kalibari hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2767559,
+      23.8424553
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2683038547"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2683038547",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "plot-2160-west-tripura-tr",
+    "name": {
+      "en": "Plot 2160",
+      "local": "Plot 2160"
+    },
+    "names": {
+      "en": "Plot 2160"
+    },
+    "searchText": "Plot 2160 Plot 2160 Plot 2160 viewpoint West Tripura TR",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.3136328,
+      23.8095165
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4829044525"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4829044525",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "sri-sri-ramakrishna-saradeshwari-math-west-tripura-tr",
+    "name": {
+      "en": "Sri Sri Ramakrishna Saradeshwari Math",
+      "local": "Sri Sri Ramakrishna Saradeshwari Math"
+    },
+    "names": {
+      "en": "Sri Sri Ramakrishna Saradeshwari Math"
+    },
+    "searchText": "Sri Sri Ramakrishna Saradeshwari Math Sri Sri Ramakrishna Saradeshwari Math Sri Sri Ramakrishna Saradeshwari Math hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2632218,
+      23.8351914
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5311742526"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5311742526",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "shiv-shani-kali-mandir-west-tripura-tr",
+    "name": {
+      "en": "Shiv-Shani-Kali Mandir",
+      "local": "Shiv-Shani-Kali Mandir"
+    },
+    "names": {
+      "en": "Shiv-Shani-Kali Mandir"
+    },
+    "searchText": "Shiv-Shani-Kali Mandir Shiv-Shani-Kali Mandir Shiv-Shani-Kali Mandir Local Goddess / Amman hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      91.2626351,
+      23.8360996
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5311742587"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5311742587",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "mandir-west-tripura-tr",
+    "name": {
+      "en": "Mandir",
+      "local": "Mandir"
+    },
+    "names": {
+      "en": "Mandir"
+    },
+    "searchText": "Mandir Mandir Mandir hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2765856,
+      23.7799325
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5395583572"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5395583572",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "shiva-temple-west-tripura-tr-node-5403911643",
+    "name": {
+      "en": "Shiva Temple",
+      "local": "Shiva Temple"
+    },
+    "names": {
+      "en": "Shiva Temple"
+    },
+    "searchText": "Shiva Temple Shiva Temple Shiva Temple Shiva hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      91.269667,
+      23.8291653
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5403911643"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5403911643",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "modern-club-shiv-mandir-west-tripura-tr",
+    "name": {
+      "en": "Modern Club Shiv Mandir",
+      "local": "Modern Club Shiv Mandir"
+    },
+    "names": {
+      "en": "Modern Club Shiv Mandir"
+    },
+    "searchText": "Modern Club Shiv Mandir Modern Club Shiv Mandir Modern Club Shiv Mandir Agartala hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:agartala",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": "Agartala",
+    "deity": null,
+    "coordinates": [
+      91.2916157,
+      23.8272913
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5951169846"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5951169846",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "baladev-mandir-west-tripura-tr",
+    "name": {
+      "en": "baladev mandir",
+      "local": "baladev mandir"
+    },
+    "names": {
+      "en": "baladev mandir"
+    },
+    "searchText": "baladev mandir baladev mandir baladev mandir hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.3759152,
+      23.8283594
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6746975508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6746975508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "shani-mandir-west-tripura-tr",
+    "name": {
+      "en": "shani mandir",
+      "local": "shani mandir"
+    },
+    "names": {
+      "en": "shani mandir"
+    },
+    "searchText": "shani mandir shani mandir shani mandir hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2894615,
+      23.858215
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6754560843"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6754560843",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "mizo-synod-house-west-tripura-tr",
+    "name": {
+      "en": "mizo synod house",
+      "local": "mizo synod house"
+    },
+    "names": {
+      "en": "mizo synod house"
+    },
+    "searchText": "mizo synod house mizo synod house mizo synod house monastery West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2897566,
+      23.8578814
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6754560859"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6754560859",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "nalgaria-market-west-tripura-tr",
+    "name": {
+      "en": "nalgaria market",
+      "local": "nalgaria market"
+    },
+    "names": {
+      "en": "nalgaria market"
+    },
+    "searchText": "nalgaria market nalgaria market nalgaria market market West Tripura TR",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.3780484,
+      23.8276486
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6754606823"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6754606823",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "unnamed-park-near-west-tripura-west-tripura-tr",
+    "name": {
+      "en": "Unnamed park near West Tripura",
+      "local": "Unnamed park near West Tripura"
+    },
+    "names": {
+      "en": "Unnamed park near West Tripura"
+    },
+    "searchText": "Unnamed park near West Tripura Unnamed park near West Tripura park West Tripura TR",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.3660674,
+      23.8367436
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6757737510"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6757737510",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "chaturdash-devta-temple-west-tripura-tr",
+    "name": {
+      "en": "Chaturdash Devta Temple",
+      "local": "Chaturdash Devta Temple"
+    },
+    "names": {
+      "en": "Chaturdash Devta Temple"
+    },
+    "searchText": "Chaturdash Devta Temple Chaturdash Devta Temple Chaturdash Devta Temple hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.345141,
+      23.8413065
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6759130491"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6759130491",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "haveli-museum-west-tripura-tr",
+    "name": {
+      "en": "Haveli Museum",
+      "local": "Haveli Museum"
+    },
+    "names": {
+      "en": "Haveli Museum"
+    },
+    "searchText": "Haveli Museum Haveli Museum Haveli Museum museum West Tripura TR",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.3449801,
+      23.8427491
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6759130492"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6759130492",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "trinath-temple-west-tripura-tr",
+    "name": {
+      "en": "trinath temple",
+      "local": "trinath temple"
+    },
+    "names": {
+      "en": "trinath temple"
+    },
+    "searchText": "trinath temple trinath temple trinath temple hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.3642437,
+      23.8339044
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6949007784"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6949007784",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "sai-baba-temple-west-tripura-tr",
+    "name": {
+      "en": "Sai Baba temple",
+      "local": "Sai Baba"
+    },
+    "names": {
+      "en": "Sai Baba temple"
+    },
+    "searchText": "Sai Baba temple Sai Baba Sai Baba temple shrine West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2708817,
+      23.7853591
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9232454318"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9232454318",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "loknath-ashram-west-tripura-tr",
+    "name": {
+      "en": "Loknath Ashram",
+      "local": "Loknath Ashram"
+    },
+    "names": {
+      "en": "Loknath Ashram"
+    },
+    "searchText": "Loknath Ashram Loknath Ashram Loknath Ashram shrine West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2851913,
+      23.8338058
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9232980017"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9232980017",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "bholagiri-ashram-west-tripura-tr",
+    "name": {
+      "en": "Bholagiri Ashram",
+      "local": "Bholagiri Ashram"
+    },
+    "names": {
+      "en": "Bholagiri Ashram"
+    },
+    "searchText": "Bholagiri Ashram Bholagiri Ashram Bholagiri Ashram shrine West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2818063,
+      23.8598686
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9234896217"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9234896217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "radha-krishna-mandir-west-tripura-tr",
+    "name": {
+      "en": "RADHA KRISHNA MANDIR",
+      "local": "RADHA KRISHNA MANDIR"
+    },
+    "names": {
+      "en": "RADHA KRISHNA MANDIR"
+    },
+    "searchText": "RADHA KRISHNA MANDIR RADHA KRISHNA MANDIR RADHA KRISHNA MANDIR Vishnu shrine West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:vishnu",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "shrine",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      91.4922228,
+      23.8042993
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9255277226"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9255277226",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "ummaheshwar-temple-west-tripura-tr",
+    "name": {
+      "en": "Ummaheshwar Temple",
+      "hi": "उम्महेश्वर मंदिर",
+      "local": "Ummaheshwar Temple"
+    },
+    "names": {
+      "hi": "उम्महेश्वर मंदिर",
+      "en": "Ummaheshwar Temple"
+    },
+    "searchText": "Ummaheshwar Temple उम्महेश्वर मंदिर Ummaheshwar Temple उम्महेश्वर मंदिर Ummaheshwar Temple Agartala, Tripura hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:agartala, tripura",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": "Agartala, Tripura",
+    "deity": null,
+    "coordinates": [
+      91.281897,
+      23.8376185
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9901033681"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9901033681",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "shiva-temple-west-tripura-tr-node-10290990631",
+    "name": {
+      "en": "Shiva Temple",
+      "local": "Shiva Temple"
+    },
+    "names": {
+      "en": "Shiva Temple"
+    },
+    "searchText": "Shiva Temple Shiva Temple Shiva Temple Shiva hindu temple West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      91.2768078,
+      23.8440509
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10290990631"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10290990631",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-west-tripura-west-tripura-tr",
+    "name": {
+      "en": "Unnamed mosque near West Tripura",
+      "local": "Unnamed mosque near West Tripura"
+    },
+    "names": {
+      "en": "Unnamed mosque near West Tripura"
+    },
+    "searchText": "Unnamed mosque near West Tripura Unnamed mosque near West Tripura mosque West Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "west-tripura"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "west-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2875787,
+      23.8300161
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10884293171"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10884293171",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:30.039Z"
+  }
+]

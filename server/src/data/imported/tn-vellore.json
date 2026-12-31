@@ -1,0 +1,2622 @@
+[
+  {
+    "slug": "college-chapel-vellore-tn",
+    "name": {
+      "en": "College Chapel",
+      "local": "College Chapel"
+    },
+    "names": {
+      "en": "College Chapel"
+    },
+    "searchText": "College Chapel College Chapel College Chapel church Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1283847,
+      12.8776229
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1754879011"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1754879011",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "double-road-masjid-vellore-tn",
+    "name": {
+      "en": "Double Road Masjid",
+      "local": "Double Road Masjid"
+    },
+    "names": {
+      "en": "Double Road Masjid"
+    },
+    "searchText": "Double Road Masjid Double Road Masjid Double Road Masjid mosque Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1653347,
+      12.9390711
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4023814675"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4023814675",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "sri-valampuri-vinayagar-temple-vellore-tn",
+    "name": {
+      "en": "Sri Valampuri Vinayagar Temple",
+      "local": "Sri Valampuri Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sri Valampuri Vinayagar Temple"
+    },
+    "searchText": "Sri Valampuri Vinayagar Temple Sri Valampuri Vinayagar Temple Sri Valampuri Vinayagar Temple Ganesha hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.1650546,
+      12.9420686
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4023814677"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4023814677",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "anna-bazaar-vellore-tn",
+    "name": {
+      "en": "Anna Bazaar",
+      "local": "Anna Bazaar"
+    },
+    "names": {
+      "en": "Anna Bazaar"
+    },
+    "searchText": "Anna Bazaar Anna Bazaar Anna Bazaar market Vellore TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.132397,
+      12.9189104
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4693433971"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4693433971",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "organic-market-tn-gov-vellore-tn",
+    "name": {
+      "en": "Organic market, TN gov.",
+      "local": "Organic market, TN gov."
+    },
+    "names": {
+      "en": "Organic market, TN gov."
+    },
+    "searchText": "Organic market, TN gov. Organic market, TN gov. Organic market, TN gov. market Vellore TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1414177,
+      12.9497078
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4693434797"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4693434797",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "vellore-tn",
+    "name": {
+      "en": "உழவர் சந்தை - வேலூர்",
+      "local": "உழவர் சந்தை - வேலூர்"
+    },
+    "names": {
+      "en": "உழவர் சந்தை - வேலூர்"
+    },
+    "searchText": "உழவர் சந்தை - வேலூர் உழவர் சந்தை - வேலூர் உழவர் சந்தை - வேலூர் market Vellore TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1308183,
+      12.8981312
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4693434990"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4693434990",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "karpagam-co-op-stores-vellore-tn",
+    "name": {
+      "en": "Karpagam co-op stores",
+      "local": "Karpagam co-op stores"
+    },
+    "names": {
+      "en": "Karpagam co-op stores"
+    },
+    "searchText": "Karpagam co-op stores Karpagam co-op stores Karpagam co-op stores market Vellore TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1317904,
+      12.9080014
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4693434993"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4693434993",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "singri-temple-vellore-tn",
+    "name": {
+      "en": "Singri temple",
+      "local": "Singri temple"
+    },
+    "names": {
+      "en": "Singri temple"
+    },
+    "searchText": "Singri temple Singri temple Singri temple shrine Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.121996,
+      12.7671691
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4699264140"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4699264140",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-vellore-vellore-tn",
+    "name": {
+      "en": "Unnamed waterfall near Vellore",
+      "local": "Unnamed waterfall near Vellore"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Vellore"
+    },
+    "searchText": "Unnamed waterfall near Vellore Unnamed waterfall near Vellore waterfall Vellore TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0482938,
+      12.7310134
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5077728778"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5077728778",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "mola-p-rai-vellore-tn",
+    "name": {
+      "en": "Mola Pārai",
+      "local": "Mola Pārai"
+    },
+    "names": {
+      "en": "Mola Pārai"
+    },
+    "searchText": "Mola Pārai Mola Pārai Mola Pārai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9422392,
+      12.7323844
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5140834600"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5140834600",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "kusakat-malai-vellore-tn",
+    "name": {
+      "en": "Kusakat Malai",
+      "local": "Kusakat Malai"
+    },
+    "names": {
+      "en": "Kusakat Malai"
+    },
+    "searchText": "Kusakat Malai Kusakat Malai Kusakat Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0554714,
+      12.7489394
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5143107727"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5143107727",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "s-mi-malai-vellore-tn",
+    "name": {
+      "en": "Sāmi Malai",
+      "local": "Sāmi Malai"
+    },
+    "names": {
+      "en": "Sāmi Malai"
+    },
+    "searchText": "Sāmi Malai Sāmi Malai Sāmi Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9586114,
+      12.7034365
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5143179467"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5143179467",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "mugamkal-malai-vellore-tn",
+    "name": {
+      "en": "Mugamkal Malai",
+      "local": "Mugamkal Malai"
+    },
+    "names": {
+      "en": "Mugamkal Malai"
+    },
+    "searchText": "Mugamkal Malai Mugamkal Malai Mugamkal Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0729594,
+      12.7379307
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145594486"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145594486",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "tenkal-malai-vellore-tn",
+    "name": {
+      "en": "Tenkal Malai",
+      "local": "Tenkal Malai"
+    },
+    "names": {
+      "en": "Tenkal Malai"
+    },
+    "searchText": "Tenkal Malai Tenkal Malai Tenkal Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9134645,
+      12.6857689
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5146093055"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5146093055",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "nelli-malai-vellore-tn",
+    "name": {
+      "en": "Nelli Malai",
+      "local": "Nelli Malai"
+    },
+    "names": {
+      "en": "Nelli Malai"
+    },
+    "searchText": "Nelli Malai Nelli Malai Nelli Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9685678,
+      12.8407577
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5150008153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5150008153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "parava-malai-vellore-tn",
+    "name": {
+      "en": "Parava Malai",
+      "local": "Parava Malai"
+    },
+    "names": {
+      "en": "Parava Malai"
+    },
+    "searchText": "Parava Malai Parava Malai Parava Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9899396,
+      12.8202962
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5150008187"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5150008187",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "issa-malai-vellore-tn",
+    "name": {
+      "en": "Issa Malai",
+      "local": "Issa Malai"
+    },
+    "names": {
+      "en": "Issa Malai"
+    },
+    "searchText": "Issa Malai Issa Malai Issa Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9612936,
+      12.7949784
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5150008188"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5150008188",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "palli-konda-vellore-tn",
+    "name": {
+      "en": "Palli Konda",
+      "local": "Palli Konda"
+    },
+    "names": {
+      "en": "Palli Konda"
+    },
+    "searchText": "Palli Konda Palli Konda Palli Konda peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9629459,
+      12.8965271
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5150035800"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5150035800",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "uchchka-malai-vellore-tn",
+    "name": {
+      "en": "Uchchka Malai",
+      "local": "Uchchka Malai"
+    },
+    "names": {
+      "en": "Uchchka Malai"
+    },
+    "searchText": "Uchchka Malai Uchchka Malai Uchchka Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9451146,
+      12.8734134
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5150035801"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5150035801",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "karutha-malai-vellore-tn",
+    "name": {
+      "en": "Karutha Malai",
+      "local": "Karutha Malai"
+    },
+    "names": {
+      "en": "Karutha Malai"
+    },
+    "searchText": "Karutha Malai Karutha Malai Karutha Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8316679,
+      12.6714497
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5154142116"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5154142116",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "vettuvanam-temple-vellore-tn",
+    "name": {
+      "en": "Vettuvanam Temple",
+      "local": "Vettuvanam Temple"
+    },
+    "names": {
+      "en": "Vettuvanam Temple"
+    },
+    "searchText": "Vettuvanam Temple Vettuvanam Temple Vettuvanam Temple hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9215755,
+      12.9030895
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5178870072"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5178870072",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "mandaikollal-p-rai-vellore-tn",
+    "name": {
+      "en": "Mandaikollal Pārai",
+      "local": "Mandaikollal Pārai"
+    },
+    "names": {
+      "en": "Mandaikollal Pārai"
+    },
+    "searchText": "Mandaikollal Pārai Mandaikollal Pārai Mandaikollal Pārai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0235424,
+      12.7000872
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5184311987"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5184311987",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.975Z"
+  },
+  {
+    "slug": "valampuri-vinayagar-temple-vellore-tn",
+    "name": {
+      "en": "Valampuri Vinayagar Temple",
+      "local": "Valampuri Vinayagar Temple"
+    },
+    "names": {
+      "en": "Valampuri Vinayagar Temple"
+    },
+    "searchText": "Valampuri Vinayagar Temple Valampuri Vinayagar Temple Valampuri Vinayagar Temple Ganesha hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.136013,
+      12.9019432
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5367427631"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5367427631",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "vellore-sepoy-mutiny-memorial-pillar-vellore-tn",
+    "name": {
+      "en": "Vellore Sepoy Mutiny Memorial Pillar",
+      "local": "Vellore Sepoy Mutiny Memorial Pillar"
+    },
+    "names": {
+      "en": "Vellore Sepoy Mutiny Memorial Pillar"
+    },
+    "searchText": "Vellore Sepoy Mutiny Memorial Pillar Vellore Sepoy Mutiny Memorial Pillar Vellore Sepoy Mutiny Memorial Pillar memorial Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1309733,
+      12.9237905
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5367637543"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5367637543",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "sri-vara-siddhi-vinayagar-temple-vellore-tn",
+    "name": {
+      "en": "Sri Vara Siddhi Vinayagar Temple",
+      "local": "Sri Vara Siddhi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sri Vara Siddhi Vinayagar Temple"
+    },
+    "searchText": "Sri Vara Siddhi Vinayagar Temple Sri Vara Siddhi Vinayagar Temple Sri Vara Siddhi Vinayagar Temple Ganesha hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.1357441,
+      12.9040275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5367652690"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5367652690",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "perumal-koil-fair-grounds-vellore-tn",
+    "name": {
+      "en": "Perumal Koil Fair Grounds",
+      "local": "Perumal Koil Fair Grounds"
+    },
+    "names": {
+      "en": "Perumal Koil Fair Grounds"
+    },
+    "searchText": "Perumal Koil Fair Grounds Perumal Koil Fair Grounds Perumal Koil Fair Grounds Vishnu hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.1362466,
+      12.9031839
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5367652691"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5367652691",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "shree-varasakthi-vinayakar-kovil-vellore-tn",
+    "name": {
+      "en": "Shree Varasakthi Vinayakar Kovil",
+      "local": "Shree Varasakthi Vinayakar Kovil"
+    },
+    "names": {
+      "en": "Shree Varasakthi Vinayakar Kovil"
+    },
+    "searchText": "Shree Varasakthi Vinayakar Kovil Shree Varasakthi Vinayakar Kovil Shree Varasakthi Vinayakar Kovil hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1316977,
+      12.9031976
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5367653371"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5367653371",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "vinayagar-temple-vellore-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "ta": "வினை தீர்க்கும் விநாயகர் கோயில்",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "ta": "வினை தீர்க்கும் விநாயகர் கோயில்",
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple வினை தீர்க்கும் விநாயகர் கோயில் Vinayagar Temple வினை தீர்க்கும் விநாயகர் கோயில் Vinayagar Temple Ganesha hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.144482,
+      12.946706
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5802035254"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5802035254",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "nethajimarket-vellore-tn",
+    "name": {
+      "en": "Nethajimarket",
+      "local": "Nethajimarket"
+    },
+    "names": {
+      "en": "Nethajimarket"
+    },
+    "searchText": "Nethajimarket Nethajimarket Nethajimarket market Vellore TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1327613,
+      12.9199344
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5836443755"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5836443755",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "selliyamman-kovil-vellore-tn",
+    "name": {
+      "en": "Selliyamman Kovil",
+      "local": "Selliyamman Kovil"
+    },
+    "names": {
+      "en": "Selliyamman Kovil"
+    },
+    "searchText": "Selliyamman Kovil Selliyamman Kovil Selliyamman Kovil shrine Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1385393,
+      12.934756
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367812246"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367812246",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "patchayappa-silks-vellore-tn",
+    "name": {
+      "en": "Patchayappa Silks",
+      "local": "Patchayappa Silks"
+    },
+    "names": {
+      "en": "Patchayappa Silks"
+    },
+    "searchText": "Patchayappa Silks Patchayappa Silks Patchayappa Silks attraction Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1337011,
+      12.9285851
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367893406"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367893406",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "maya-bazaar-vellore-tn",
+    "name": {
+      "en": "Maya Bazaar",
+      "local": "Maya Bazaar"
+    },
+    "names": {
+      "en": "Maya Bazaar"
+    },
+    "searchText": "Maya Bazaar Maya Bazaar Maya Bazaar attraction Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1335784,
+      12.9276741
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367916071"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367916071",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "dharumaraja-kovil-vellore-tn",
+    "name": {
+      "en": "Dharumaraja Kovil",
+      "local": "Dharumaraja Kovil"
+    },
+    "names": {
+      "en": "Dharumaraja Kovil"
+    },
+    "searchText": "Dharumaraja Kovil Dharumaraja Kovil Dharumaraja Kovil shrine Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1332298,
+      12.9268575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367916073"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367916073",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "thirupathi-devathanam-vellore-tn",
+    "name": {
+      "en": "Thirupathi Devathanam",
+      "local": "Thirupathi Devathanam"
+    },
+    "names": {
+      "en": "Thirupathi Devathanam"
+    },
+    "searchText": "Thirupathi Devathanam Thirupathi Devathanam Thirupathi Devathanam shrine Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1323005,
+      12.9135476
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7114562685"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7114562685",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "gengaiyamman-kovil-vellore-tn",
+    "name": {
+      "en": "Gengaiyamman Kovil",
+      "local": "Gengaiyamman Kovil"
+    },
+    "names": {
+      "en": "Gengaiyamman Kovil"
+    },
+    "searchText": "Gengaiyamman Kovil Gengaiyamman Kovil Gengaiyamman Kovil hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9916708,
+      12.9563154
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7174047785"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7174047785",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "br-bungalow-vellore-tn",
+    "name": {
+      "en": "BR bungalow",
+      "local": "BR bungalow"
+    },
+    "names": {
+      "en": "BR bungalow"
+    },
+    "searchText": "BR bungalow BR bungalow BR bungalow attraction Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8888202,
+      12.9521471
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7174066885"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7174066885",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "kamarajar-bridge-vellore-tn",
+    "name": {
+      "en": "Kamarajar bridge",
+      "local": "Kamarajar bridge"
+    },
+    "names": {
+      "en": "Kamarajar bridge"
+    },
+    "searchText": "Kamarajar bridge Kamarajar bridge Kamarajar bridge attraction Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8676046,
+      12.941996
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7174218085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7174218085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "margabandeeswarar-vellore-tn",
+    "name": {
+      "en": "Margabandeeswarar",
+      "ta": "மார்கபந்தீஸ்வரர்",
+      "local": "Margabandeeswarar"
+    },
+    "names": {
+      "ta": "மார்கபந்தீஸ்வரர்",
+      "en": "Margabandeeswarar"
+    },
+    "searchText": "Margabandeeswarar மார்கபந்தீஸ்வரர் Margabandeeswarar மார்கபந்தீஸ்வரர் Margabandeeswarar hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0226775,
+      12.9221144
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7526741427"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7526741427",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "vellore-tn-node-9091390720",
+    "name": {
+      "en": "தமிழ்நேரம்",
+      "local": "தமிழ்நேரம்"
+    },
+    "names": {
+      "en": "தமிழ்நேரம்"
+    },
+    "searchText": "தமிழ்நேரம் தமிழ்நேரம் தமிழ்நேரம் வேலூர் shrine Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "தமிழ்",
+      "village:வேலூர்",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": "வேலூர்",
+    "deity": null,
+    "coordinates": [
+      79.1359509,
+      12.9527159
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9091390720"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9091390720",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-peak-near-vellore-vellore-tn",
+    "name": {
+      "en": "Unnamed peak near Vellore",
+      "local": "Unnamed peak near Vellore"
+    },
+    "names": {
+      "en": "Unnamed peak near Vellore"
+    },
+    "searchText": "Unnamed peak near Vellore Unnamed peak near Vellore peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8839627,
+      12.942701
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9313453396"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9313453396",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-vellore-vellore-tn",
+    "name": {
+      "en": "Unnamed mosque near Vellore",
+      "local": "Unnamed mosque near Vellore"
+    },
+    "names": {
+      "en": "Unnamed mosque near Vellore"
+    },
+    "searchText": "Unnamed mosque near Vellore Unnamed mosque near Vellore mosque Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1535279,
+      12.9353506
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10833427383"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10833427383",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "victoria-jubilee-memorial-pillar-vellore-tn",
+    "name": {
+      "en": "Victoria Jubilee Memorial Pillar",
+      "local": "Victoria Jubilee Memorial Pillar"
+    },
+    "names": {
+      "en": "Victoria Jubilee Memorial Pillar"
+    },
+    "searchText": "Victoria Jubilee Memorial Pillar Victoria Jubilee Memorial Pillar Victoria Jubilee Memorial Pillar monument Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1323862,
+      12.9165172
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10913695286"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10913695286",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-vellore-vellore-tn",
+    "name": {
+      "en": "Unnamed memorial near Vellore",
+      "local": "Unnamed memorial near Vellore"
+    },
+    "names": {
+      "en": "Unnamed memorial near Vellore"
+    },
+    "searchText": "Unnamed memorial near Vellore Unnamed memorial near Vellore memorial Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1374203,
+      12.9661147
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10926091572"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10926091572",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "arulmigu-sree-bakthi-anjineyar-thirukoyil-vellore-tn",
+    "name": {
+      "en": "Arulmigu Sree Bakthi Anjineyar Thirukoyil",
+      "local": "Arulmigu Sree Bakthi Anjineyar Thirukoyil"
+    },
+    "names": {
+      "en": "Arulmigu Sree Bakthi Anjineyar Thirukoyil"
+    },
+    "searchText": "Arulmigu Sree Bakthi Anjineyar Thirukoyil Arulmigu Sree Bakthi Anjineyar Thirukoyil Arulmigu Sree Bakthi Anjineyar Thirukoyil hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1326709,
+      12.9936321
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10980410771"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10980410771",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-vellore-vellore-tn",
+    "name": {
+      "en": "Unnamed wayside shrine near Vellore",
+      "local": "Unnamed wayside shrine near Vellore"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Vellore"
+    },
+    "searchText": "Unnamed wayside shrine near Vellore Unnamed wayside shrine near Vellore wayside shrine Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7208829,
+      12.9429674
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11195337027"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11195337027",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "dongu-malai-vellore-tn",
+    "name": {
+      "en": "Dongu Malai",
+      "local": "Dongu Malai"
+    },
+    "names": {
+      "en": "Dongu Malai"
+    },
+    "searchText": "Dongu Malai Dongu Malai Dongu Malai peak Vellore TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9222463,
+      12.7027715
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11409381103"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11409381103",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "krishna-bajan-temple-vellore-tn",
+    "name": {
+      "en": "Krishna Bajan Temple",
+      "local": "Krishna Bajan Temple"
+    },
+    "names": {
+      "en": "Krishna Bajan Temple"
+    },
+    "searchText": "Krishna Bajan Temple Krishna Bajan Temple Krishna Bajan Temple Vishnu hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.8744996,
+      12.9461558
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12064380806"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12064380806",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-vellore-vellore-tn-node-12369327484",
+    "name": {
+      "en": "Unnamed memorial near Vellore",
+      "local": "Unnamed memorial near Vellore"
+    },
+    "names": {
+      "en": "Unnamed memorial near Vellore"
+    },
+    "searchText": "Unnamed memorial near Vellore Unnamed memorial near Vellore memorial Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1317494,
+      12.9225191
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12369327484"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12369327484",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-vellore-vellore-tn-node-12369335275",
+    "name": {
+      "en": "Unnamed memorial near Vellore",
+      "local": "Unnamed memorial near Vellore"
+    },
+    "names": {
+      "en": "Unnamed memorial near Vellore"
+    },
+    "searchText": "Unnamed memorial near Vellore Unnamed memorial near Vellore memorial Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1316569,
+      12.9211481
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12369335275"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12369335275",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-vellore-vellore-tn-node-12369362217",
+    "name": {
+      "en": "Unnamed memorial near Vellore",
+      "local": "Unnamed memorial near Vellore"
+    },
+    "names": {
+      "en": "Unnamed memorial near Vellore"
+    },
+    "searchText": "Unnamed memorial near Vellore Unnamed memorial near Vellore memorial Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1327206,
+      12.915236
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12369362217"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12369362217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-vellore-vellore-tn-node-12369362218",
+    "name": {
+      "en": "Unnamed memorial near Vellore",
+      "local": "Unnamed memorial near Vellore"
+    },
+    "names": {
+      "en": "Unnamed memorial near Vellore"
+    },
+    "searchText": "Unnamed memorial near Vellore Unnamed memorial near Vellore memorial Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1327114,
+      12.915184
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12369362218"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12369362218",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "ttd-centre-vellore-tn",
+    "name": {
+      "en": "TTD Centre",
+      "local": "TTD Centre"
+    },
+    "names": {
+      "en": "TTD Centre"
+    },
+    "searchText": "TTD Centre TTD Centre TTD Centre shrine Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1321741,
+      12.9136023
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12369362219"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12369362219",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-vellore-vellore-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Vellore",
+      "local": "Unnamed hindu temple near Vellore"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Vellore"
+    },
+    "searchText": "Unnamed hindu temple near Vellore Unnamed hindu temple near Vellore hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1335767,
+      12.9239916
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12369363920"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12369363920",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "uthara-ranganathar-vellore-tn",
+    "name": {
+      "en": "Uthara Ranganathar",
+      "ta": "உத்திர ரங்கநாத சுவாமி, பல்லிகொண்ட உத்திர ரங்க",
+      "local": "Uthara Ranganathar"
+    },
+    "names": {
+      "ta": "உத்திர ரங்கநாத சுவாமி, பல்லிகொண்ட உத்திர ரங்க",
+      "en": "Uthara Ranganathar"
+    },
+    "searchText": "Uthara Ranganathar உத்திர ரங்கநாத சுவாமி, பல்லிகொண்ட உத்திர ரங்க Uthara Ranganathar உத்திர ரங்கநாத சுவாமி, பல்லிகொண்ட உத்திர ரங்க Uthara Ranganathar hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9364334,
+      12.9123082
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12699169463"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12699169463",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-vellore-vellore-tn-node-13607107951",
+    "name": {
+      "en": "Unnamed hindu temple near Vellore",
+      "local": "Unnamed hindu temple near Vellore"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Vellore"
+    },
+    "searchText": "Unnamed hindu temple near Vellore Unnamed hindu temple near Vellore hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1469393,
+      12.9719475
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13607107951"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13607107951",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "csi-rottschaefer-memorial-church-vellore-tn",
+    "name": {
+      "en": "CSI Rottschaefer Memorial Church",
+      "local": "CSI Rottschaefer Memorial Church"
+    },
+    "names": {
+      "en": "CSI Rottschaefer Memorial Church"
+    },
+    "searchText": "CSI Rottschaefer Memorial Church CSI Rottschaefer Memorial Church CSI Rottschaefer Memorial Church Katpadi church Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:katpadi",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": "Katpadi",
+    "deity": null,
+    "coordinates": [
+      79.1359654,
+      12.9846846
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13930811494"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13930811494",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "c-s-i-henriette-devalois-memorial-church-vellore-tn",
+    "name": {
+      "en": "C.S.I Henriette Devalois Memorial Church",
+      "local": "C.S.I Henriette Devalois Memorial Church"
+    },
+    "names": {
+      "en": "C.S.I Henriette Devalois Memorial Church"
+    },
+    "searchText": "C.S.I Henriette Devalois Memorial Church C.S.I Henriette Devalois Memorial Church C.S.I Henriette Devalois Memorial Church Katpadi church Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:katpadi",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": "Katpadi",
+    "deity": null,
+    "coordinates": [
+      79.1680318,
+      13.0050134
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13930857501"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13930857501",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "armamalai-caves-vellore-tn",
+    "name": {
+      "en": "Armamalai Caves",
+      "local": "Armamalai Caves"
+    },
+    "names": {
+      "en": "Armamalai Caves"
+    },
+    "searchText": "Armamalai Caves Armamalai Caves Armamalai Caves archaeological site Vellore TN",
+    "type": "heritage",
+    "tags": [
+      "archaeological_site",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "archaeological site"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6405444,
+      12.760157
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14020771394"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14020771394",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "muthu-mariamman-temple-vellore-tn",
+    "name": {
+      "en": "Muthu Mariamman Temple",
+      "ta": "முத்து மரியம்மன் கோயில்",
+      "local": "Muthu Mariamman Temple"
+    },
+    "names": {
+      "ta": "முத்து மரியம்மன் கோயில்",
+      "en": "Muthu Mariamman Temple"
+    },
+    "searchText": "Muthu Mariamman Temple முத்து மரியம்மன் கோயில் Muthu Mariamman Temple முத்து மரியம்மன் கோயில் Muthu Mariamman Temple Local Goddess / Amman hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.135058,
+      12.985649
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14050722469"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14050722469",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "draupadi-amman-temple-vellore-tn",
+    "name": {
+      "en": "Draupadi Amman Temple",
+      "ta": "திரௌபதி அம்மன் கோயில்",
+      "local": "Draupadi Amman Temple"
+    },
+    "names": {
+      "ta": "திரௌபதி அம்மன் கோயில்",
+      "en": "Draupadi Amman Temple"
+    },
+    "searchText": "Draupadi Amman Temple திரௌபதி அம்மன் கோயில் Draupadi Amman Temple திரௌபதி அம்மன் கோயில் Draupadi Amman Temple Local Goddess / Amman hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.136081,
+      12.980666
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14050722482"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14050722482",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "velleriyamman-temple-vellore-tn",
+    "name": {
+      "en": "Velleriyamman Temple",
+      "ta": "வெள்ளேரியம்மன் கோவில்",
+      "local": "Velleriyamman Temple"
+    },
+    "names": {
+      "ta": "வெள்ளேரியம்மன் கோவில்",
+      "en": "Velleriyamman Temple"
+    },
+    "searchText": "Velleriyamman Temple வெள்ளேரியம்மன் கோவில் Velleriyamman Temple வெள்ளேரியம்மன் கோவில் Velleriyamman Temple hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1346286,
+      12.978614
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14050722483"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14050722483",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "sacred-heart-chapel-vellore-tn",
+    "name": {
+      "en": "Sacred Heart Chapel",
+      "ta": "தூய இருதய சிற்றாலயம்",
+      "local": "Sacred Heart Chapel"
+    },
+    "names": {
+      "ta": "தூய இருதய சிற்றாலயம்",
+      "en": "Sacred Heart Chapel"
+    },
+    "searchText": "Sacred Heart Chapel தூய இருதய சிற்றாலயம் Sacred Heart Chapel தூய இருதய சிற்றாலயம் Sacred Heart Chapel church Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1298398,
+      13.0006423
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14065934694"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14065934694",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "queen-of-angels-church-vellore-tn",
+    "name": {
+      "en": "Queen of Angels Church",
+      "local": "Queen of Angels Church"
+    },
+    "names": {
+      "en": "Queen of Angels Church"
+    },
+    "searchText": "Queen of Angels Church Queen of Angels Church Queen of Angels Church church Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1304826,
+      13.0082542
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14067836108"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14067836108",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  },
+  {
+    "slug": "tristhalam-shri-varahi-kshethram-vellore-tn",
+    "name": {
+      "en": "TriSthalam Shri Varahi Kshethram",
+      "local": "TriSthalam Shri Varahi Kshethram"
+    },
+    "names": {
+      "en": "TriSthalam Shri Varahi Kshethram"
+    },
+    "searchText": "TriSthalam Shri Varahi Kshethram TriSthalam Shri Varahi Kshethram TriSthalam Shri Varahi Kshethram Pallikonda hindu temple Vellore TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:pallikonda",
+      "osm_import",
+      "vellore"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "vellore",
+    "village": "Pallikonda",
+    "deity": null,
+    "coordinates": [
+      78.9542984,
+      12.9110587
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 06:00-21:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14389907028"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14389907028",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:52.976Z"
+  }
+]

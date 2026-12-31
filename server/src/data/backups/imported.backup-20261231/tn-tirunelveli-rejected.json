@@ -1,0 +1,4610 @@
+[
+  {
+    "osmId": "node/353032403",
+    "name": "Mathur Hanging Aqueduct",
+    "coordinates": [
+      77.2944591,
+      8.3361688
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/353064222",
+    "name": "Five Falls",
+    "coordinates": [
+      77.2382226,
+      8.9310935
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/353064223",
+    "name": "Courtallam Falls",
+    "coordinates": [
+      77.2692338,
+      8.9296643
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/1304203246",
+    "name": "St Antony's",
+    "coordinates": [
+      77.2091463,
+      8.3126953
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/1354563414",
+    "name": null,
+    "coordinates": [
+      77.2741682,
+      8.9328165
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/1688765519",
+    "name": "st.Anthony's chruch",
+    "coordinates": [
+      77.8906195,
+      8.2756793
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/1985527619",
+    "name": "St. Antony's Church",
+    "coordinates": [
+      77.3814884,
+      8.9154563
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/1985527620",
+    "name": null,
+    "coordinates": [
+      77.3799622,
+      8.9165321
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/1985527704",
+    "name": "C.S.I. Christ Church",
+    "coordinates": [
+      77.381247,
+      8.9162671
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2080775454",
+    "name": "Murugan Templa",
+    "coordinates": [
+      77.3487929,
+      8.9219986
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2085410255",
+    "name": "Arulmigu Valli Thevasena Sameda Sri Subramaniya Swamy Temple",
+    "coordinates": [
+      77.3852453,
+      8.9147945
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2303344381",
+    "name": null,
+    "coordinates": [
+      77.633812,
+      8.1624467
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2363078237",
+    "name": "Vettali Amman Temple",
+    "coordinates": [
+      77.4268127,
+      8.1773539
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2364874915",
+    "name": "I.E.L.C. Bethel Lutheran Church",
+    "coordinates": [
+      77.4339786,
+      8.1790619
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2365347209",
+    "name": "MGR Statue",
+    "coordinates": [
+      77.4011068,
+      8.1895051
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2365395914",
+    "name": "Calvary Lutheran Church",
+    "coordinates": [
+      77.4169326,
+      8.1811432
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2388381074",
+    "name": "CSI Church - Ramanpudur",
+    "coordinates": [
+      77.4218995,
+      8.1741212
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2391813513",
+    "name": "ISKCON",
+    "coordinates": [
+      77.4296412,
+      8.1756739
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2591630382",
+    "name": "Dr MGR Statue",
+    "coordinates": [
+      77.4318965,
+      8.1917769
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2592758453",
+    "name": "Assisi Church",
+    "coordinates": [
+      77.4313531,
+      8.181571
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2592822413",
+    "name": "Clock Tower",
+    "coordinates": [
+      77.4315935,
+      8.1839512
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2592852381",
+    "name": "Fish Market",
+    "coordinates": [
+      77.4321378,
+      8.1680729
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2594120277",
+    "name": "Anandha Vinayagar Temple",
+    "coordinates": [
+      77.4028498,
+      8.1737581
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2594120302",
+    "name": "East Peruvilai CSI Church",
+    "coordinates": [
+      77.3968341,
+      8.1840381
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2594120305",
+    "name": "IPC Church",
+    "coordinates": [
+      77.3938975,
+      8.1792365
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2594120317",
+    "name": "Nesamony Nagar CSI Church",
+    "coordinates": [
+      77.4075371,
+      8.1760131
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2594120322",
+    "name": "Peruvilai Mosque",
+    "coordinates": [
+      77.3981834,
+      8.1863324
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2594120340",
+    "name": null,
+    "coordinates": [
+      77.4191306,
+      8.1725033
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2602930278",
+    "name": "Ganesapuram Fish Market",
+    "coordinates": [
+      77.433439,
+      8.1789
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2680102133",
+    "name": "sudalaimada swamy kovil",
+    "coordinates": [
+      77.4295085,
+      8.192806
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2957704610",
+    "name": "St. Antonys Church",
+    "coordinates": [
+      77.3096908,
+      8.2858996
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2960281270",
+    "name": null,
+    "coordinates": [
+      77.3000213,
+      8.2833206
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/2960287390",
+    "name": null,
+    "coordinates": [
+      77.2993674,
+      8.2829581
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/3150221226",
+    "name": "Palakuzhi Sri Dharma Sastha Temple",
+    "coordinates": [
+      77.3418432,
+      8.2186864
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/3150225729",
+    "name": "Sri Shakthi Vinayakar Temple",
+    "coordinates": [
+      77.3368657,
+      8.2197964
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/3653660079",
+    "name": "Kattathurai C.S.I Church",
+    "coordinates": [
+      77.2730433,
+      8.282766
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/3653665625",
+    "name": "Varuvilai C.S.I Church",
+    "coordinates": [
+      77.2792995,
+      8.2868283
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/3655109590",
+    "name": "Kannanoor C.S.I Church",
+    "coordinates": [
+      77.2861826,
+      8.2900973
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4289988689",
+    "name": "Jesus Leads You Ministries",
+    "coordinates": [
+      77.4126786,
+      8.1887969
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4396988273",
+    "name": "Catholic Church",
+    "coordinates": [
+      77.8943283,
+      8.2793823
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4406406526",
+    "name": null,
+    "coordinates": [
+      77.4395288,
+      8.3069336
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4406406533",
+    "name": null,
+    "coordinates": [
+      77.4383955,
+      8.3108974
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4406406561",
+    "name": null,
+    "coordinates": [
+      77.4181328,
+      8.3251165
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4406406572",
+    "name": null,
+    "coordinates": [
+      77.3989034,
+      8.3357834
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4447848645",
+    "name": "Arulmighu Issakiamman Thirukovil",
+    "coordinates": [
+      77.5489051,
+      8.2605385
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4462682990",
+    "name": null,
+    "coordinates": [
+      77.3119762,
+      8.2292311
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4535214208",
+    "name": null,
+    "coordinates": [
+      77.5139367,
+      8.2495867
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4832179568",
+    "name": "திருபரப்பு அருவி",
+    "coordinates": [
+      77.2593978,
+      8.391332
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4839037803",
+    "name": "Scret Heart Mary Church,Thumpaly",
+    "coordinates": [
+      77.1932576,
+      8.2820548
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4878937192",
+    "name": "Holy Family Church",
+    "coordinates": [
+      77.4215678,
+      8.169746
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/4878937318",
+    "name": "Punitha Lurth Annai Aalayam",
+    "coordinates": [
+      77.4185658,
+      8.167125
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5004861737",
+    "name": "Zion Lutheran Church",
+    "coordinates": [
+      77.3506027,
+      8.2245775
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5045937522",
+    "name": null,
+    "coordinates": [
+      77.269271,
+      8.2201192
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5289456025",
+    "name": null,
+    "coordinates": [
+      77.3817113,
+      8.1957078
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5289927354",
+    "name": null,
+    "coordinates": [
+      77.2429043,
+      8.2808465
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293437659",
+    "name": null,
+    "coordinates": [
+      77.5287158,
+      8.2116952
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293437660",
+    "name": null,
+    "coordinates": [
+      77.4663376,
+      8.2839467
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293437661",
+    "name": null,
+    "coordinates": [
+      77.4497079,
+      8.2996647
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293437662",
+    "name": null,
+    "coordinates": [
+      77.4594712,
+      8.3029717
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293593588",
+    "name": null,
+    "coordinates": [
+      77.3900127,
+      8.2169537
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293593589",
+    "name": null,
+    "coordinates": [
+      77.4007899,
+      8.2524185
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293593590",
+    "name": null,
+    "coordinates": [
+      77.2347933,
+      8.3373938
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5293593591",
+    "name": null,
+    "coordinates": [
+      77.3539209,
+      8.2685094
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5294348543",
+    "name": null,
+    "coordinates": [
+      77.5136197,
+      8.2494615
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5297270042",
+    "name": null,
+    "coordinates": [
+      77.3492378,
+      8.2454771
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5298436467",
+    "name": null,
+    "coordinates": [
+      77.5202393,
+      8.297897
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5298436468",
+    "name": null,
+    "coordinates": [
+      77.4829727,
+      8.2715566
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5302565787",
+    "name": null,
+    "coordinates": [
+      77.890234,
+      8.681112
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5302565788",
+    "name": null,
+    "coordinates": [
+      77.8848266,
+      8.7146253
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5312416738",
+    "name": null,
+    "coordinates": [
+      77.320109,
+      8.3879572
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5312448106",
+    "name": "കൊണ്ടകെട്ടി മല",
+    "coordinates": [
+      77.2153795,
+      8.4719797
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5328803065",
+    "name": null,
+    "coordinates": [
+      77.2521257,
+      8.4781026
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5329213908",
+    "name": "The Colachel Pillar",
+    "coordinates": [
+      77.2488762,
+      8.1738327
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5329239846",
+    "name": "Udayagiri",
+    "coordinates": [
+      77.3389203,
+      8.2421537
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5330545394",
+    "name": null,
+    "coordinates": [
+      77.4321932,
+      8.3086222
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5809644654",
+    "name": null,
+    "coordinates": [
+      77.246844,
+      8.9326218
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5809646455",
+    "name": null,
+    "coordinates": [
+      77.2679871,
+      8.9320527
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5809646554",
+    "name": null,
+    "coordinates": [
+      77.2682051,
+      8.9330404
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5809646653",
+    "name": "Jamia Masjid and Islamic Center",
+    "coordinates": [
+      77.2679537,
+      8.9332022
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5809646754",
+    "name": null,
+    "coordinates": [
+      77.2389939,
+      8.9315167
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5810124757",
+    "name": "Arulmigu Thiruvilanji Kumarar Temple",
+    "coordinates": [
+      77.27488,
+      8.9482552
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5877920268",
+    "name": "C.S.I. Good Shepherd Church",
+    "coordinates": [
+      77.4942695,
+      8.8678728
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/5877920282",
+    "name": "Arulmigu Sri Mariyamman Kovil",
+    "coordinates": [
+      77.4967723,
+      8.8676844
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/6105562630",
+    "name": "kamarajar market",
+    "coordinates": [
+      77.3937227,
+      8.9080746
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/6518168347",
+    "name": "Badrakali Amman Temple",
+    "coordinates": [
+      77.3151468,
+      8.2045998
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/6518168366",
+    "name": "Sastha Temple -Viswakarma",
+    "coordinates": [
+      77.3124785,
+      8.2062787
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/6887861765",
+    "name": "ramanouthoor fish market",
+    "coordinates": [
+      77.4240758,
+      8.1716044
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/6887861766",
+    "name": "Thoothoor College Road",
+    "coordinates": [
+      77.4214442,
+      8.1752949
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/6985067747",
+    "name": "CST Christ Church",
+    "coordinates": [
+      77.2996894,
+      8.2628104
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7016828785",
+    "name": "Pechiparai Dam",
+    "coordinates": [
+      77.3078214,
+      8.4513653
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7060404843",
+    "name": "Old Falls, Courtallam",
+    "coordinates": [
+      77.2956778,
+      8.8998491
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7111531234",
+    "name": "Philipspuram pastorate church",
+    "coordinates": [
+      77.4339113,
+      8.1809146
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7148133783",
+    "name": "CSI Church Vattakottai",
+    "coordinates": [
+      77.2249712,
+      8.2496603
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7160393612",
+    "name": null,
+    "coordinates": [
+      77.3823609,
+      8.1994121
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7374661485",
+    "name": "கன்னியாகுமரி காட்டுயிர் உய்விடம் - കന്യാകുമാരി വന്യജീവിസങ്കേതം",
+    "coordinates": [
+      77.3950698,
+      8.296072
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7433563785",
+    "name": null,
+    "coordinates": [
+      77.3940066,
+      8.1781183
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7475312232",
+    "name": null,
+    "coordinates": [
+      77.625396,
+      8.1626294
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7491606573",
+    "name": "Our lady of Velankanni Chapel",
+    "coordinates": [
+      77.3010725,
+      8.1910494
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7636135468",
+    "name": null,
+    "coordinates": [
+      77.1962341,
+      8.440312
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7640384556",
+    "name": "Major Sree Bhagavathi Temple",
+    "coordinates": [
+      77.200176,
+      8.4467458
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7765646198",
+    "name": "New India Church Of God",
+    "coordinates": [
+      77.1984665,
+      8.4727278
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7772242918",
+    "name": null,
+    "coordinates": [
+      77.3066899,
+      8.2116058
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748850",
+    "name": null,
+    "coordinates": [
+      77.2641849,
+      8.5098088
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748851",
+    "name": null,
+    "coordinates": [
+      77.2395515,
+      8.9032187
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748855",
+    "name": null,
+    "coordinates": [
+      77.2181796,
+      8.9188209
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748856",
+    "name": null,
+    "coordinates": [
+      77.2083949,
+      8.5543712
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748859",
+    "name": null,
+    "coordinates": [
+      77.3642634,
+      8.4999619
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748860",
+    "name": null,
+    "coordinates": [
+      77.2114848,
+      8.5153263
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748861",
+    "name": null,
+    "coordinates": [
+      77.255516,
+      8.8782876
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748867",
+    "name": null,
+    "coordinates": [
+      77.2672748,
+      8.5854345
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748869",
+    "name": null,
+    "coordinates": [
+      77.4380778,
+      8.4761077
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748870",
+    "name": null,
+    "coordinates": [
+      77.205305,
+      8.5844161
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748880",
+    "name": null,
+    "coordinates": [
+      77.2460746,
+      8.4836631
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748881",
+    "name": null,
+    "coordinates": [
+      77.2208404,
+      8.9035578
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813748884",
+    "name": null,
+    "coordinates": [
+      77.2295951,
+      8.4121778
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787887",
+    "name": null,
+    "coordinates": [
+      77.2079658,
+      8.830456
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787889",
+    "name": null,
+    "coordinates": [
+      77.324438,
+      8.5581057
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787892",
+    "name": null,
+    "coordinates": [
+      77.2380065,
+      8.8856654
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787898",
+    "name": "Perianurutti Malai",
+    "coordinates": [
+      77.1910571,
+      8.9274697
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787899",
+    "name": null,
+    "coordinates": [
+      77.252941,
+      8.5983344
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787903",
+    "name": null,
+    "coordinates": [
+      77.2580909,
+      8.8644646
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787909",
+    "name": null,
+    "coordinates": [
+      77.2856855,
+      8.5676965
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787911",
+    "name": null,
+    "coordinates": [
+      77.3861503,
+      8.484512
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787912",
+    "name": null,
+    "coordinates": [
+      77.2115707,
+      8.8963501
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787913",
+    "name": null,
+    "coordinates": [
+      77.2682189,
+      8.8520828
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787915",
+    "name": null,
+    "coordinates": [
+      77.2212695,
+      8.6162407
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7813787919",
+    "name": null,
+    "coordinates": [
+      77.3164558,
+      8.5612461
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7880470636",
+    "name": null,
+    "coordinates": [
+      77.4489716,
+      8.9373455
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7880503848",
+    "name": "Utchimahali Amman Temple",
+    "coordinates": [
+      77.4513877,
+      8.9355812
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7880507120",
+    "name": "Utchimahali Amman Temple",
+    "coordinates": [
+      77.4489892,
+      8.9379847
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7880510478",
+    "name": "Esaki Amman Temple",
+    "coordinates": [
+      77.4501277,
+      8.9286546
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7880522403",
+    "name": "R C Church",
+    "coordinates": [
+      77.4474866,
+      8.9367926
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7880528525",
+    "name": "Sivan temple",
+    "coordinates": [
+      77.4484004,
+      8.9312943
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/7965991782",
+    "name": "CSI Church Malaicode",
+    "coordinates": [
+      77.2001858,
+      8.3778656
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/8074130187",
+    "name": "CSI Anappara",
+    "coordinates": [
+      77.1951804,
+      8.4539739
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/8554701429",
+    "name": null,
+    "coordinates": [
+      77.3918469,
+      8.2509266
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/8907391771",
+    "name": "Themanoor CSI church",
+    "coordinates": [
+      77.25196,
+      8.3353514
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/8907399636",
+    "name": "Our Lady of Assumption Church",
+    "coordinates": [
+      77.2562107,
+      8.3394465
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9252786293",
+    "name": "Ammanadumtheri Pagavathi Amman Temple",
+    "coordinates": [
+      77.2019025,
+      8.217568
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9339677762",
+    "name": "C.S.I Church Chekkittavilai சி.எஸ்.ஐ சர்ச் செக்கிட்டவிலை",
+    "coordinates": [
+      77.2537438,
+      8.2741355
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9342794115",
+    "name": "Sacred Heart Church சேக்ரெட் ஹார்ட் சர்ச்",
+    "coordinates": [
+      77.2499338,
+      8.2719742
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9503071819",
+    "name": "விநாயகர் கோவில்",
+    "coordinates": [
+      77.3919402,
+      8.8802981
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9503108617",
+    "name": "ராமர் கோவில்",
+    "coordinates": [
+      77.3924243,
+      8.8797757
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9517210257",
+    "name": null,
+    "coordinates": [
+      77.4705648,
+      8.4566242
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9517210260",
+    "name": null,
+    "coordinates": [
+      77.4890613,
+      8.3824591
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743027923",
+    "name": null,
+    "coordinates": [
+      77.3825622,
+      8.8043323
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743030924",
+    "name": null,
+    "coordinates": [
+      77.425391,
+      8.7833056
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743031322",
+    "name": "Arulmigu Sri Muppidathi Amman temple",
+    "coordinates": [
+      77.4288054,
+      8.780684
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743031323",
+    "name": "Arulmigu Sri Thiru Karuththeeswarar Sametha Alagammal temple",
+    "coordinates": [
+      77.4218773,
+      8.7860119
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743031324",
+    "name": null,
+    "coordinates": [
+      77.3919354,
+      8.7979489
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743031325",
+    "name": null,
+    "coordinates": [
+      77.3907787,
+      8.7983762
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743031326",
+    "name": "St. Xavier's Church",
+    "coordinates": [
+      77.3899083,
+      8.7984614
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9743031327",
+    "name": null,
+    "coordinates": [
+      77.3870371,
+      8.798926
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9808966937",
+    "name": null,
+    "coordinates": [
+      77.442274,
+      8.1686258
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9983809253",
+    "name": "Tiger falls",
+    "coordinates": [
+      77.2778441,
+      8.9270403
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/9983809298",
+    "name": null,
+    "coordinates": [
+      77.2780922,
+      8.9270469
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10033772068",
+    "name": "Temple",
+    "coordinates": [
+      77.4286533,
+      8.1915953
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10033772076",
+    "name": "Temple",
+    "coordinates": [
+      77.4229452,
+      8.174319
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10033832493",
+    "name": "St Antony Church",
+    "coordinates": [
+      77.3797787,
+      8.2010231
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10131893990",
+    "name": null,
+    "coordinates": [
+      77.8509274,
+      8.3948035
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10564214468",
+    "name": null,
+    "coordinates": [
+      77.2958378,
+      8.2625373
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10564214470",
+    "name": null,
+    "coordinates": [
+      77.3220769,
+      8.2407391
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10564214471",
+    "name": "Salvation Army Church",
+    "coordinates": [
+      77.3492933,
+      8.2252664
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10564221162",
+    "name": "Namma Nagerkoil",
+    "coordinates": [
+      77.4318362,
+      8.1914556
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10564867111",
+    "name": null,
+    "coordinates": [
+      77.4176042,
+      8.1890507
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10591167706",
+    "name": "Periyandavar Temple",
+    "coordinates": [
+      77.397268,
+      8.9210276
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10689029063",
+    "name": "Thalakulam Valiyaveedu",
+    "coordinates": [
+      77.3168484,
+      8.1847658
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10713139417",
+    "name": null,
+    "coordinates": [
+      77.4757523,
+      8.419997
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10713139418",
+    "name": null,
+    "coordinates": [
+      77.4677292,
+      8.4180204
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10713139419",
+    "name": null,
+    "coordinates": [
+      77.4633026,
+      8.437968
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10713139420",
+    "name": null,
+    "coordinates": [
+      77.4724017,
+      8.4510733
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715793558",
+    "name": null,
+    "coordinates": [
+      77.4674577,
+      8.4658798
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715793563",
+    "name": null,
+    "coordinates": [
+      77.408775,
+      8.4819991
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715793564",
+    "name": null,
+    "coordinates": [
+      77.4472125,
+      8.4730961
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715980642",
+    "name": null,
+    "coordinates": [
+      77.4662125,
+      8.2616182
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715980643",
+    "name": null,
+    "coordinates": [
+      77.4735305,
+      8.2713122
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990694",
+    "name": null,
+    "coordinates": [
+      77.5069082,
+      8.3344494
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990695",
+    "name": null,
+    "coordinates": [
+      77.4903501,
+      8.3639776
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990696",
+    "name": null,
+    "coordinates": [
+      77.4911513,
+      8.3507001
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990697",
+    "name": null,
+    "coordinates": [
+      77.4914184,
+      8.3294288
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990698",
+    "name": null,
+    "coordinates": [
+      77.4852759,
+      8.3419803
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990699",
+    "name": null,
+    "coordinates": [
+      77.4565331,
+      8.3652657
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990700",
+    "name": null,
+    "coordinates": [
+      77.4650458,
+      8.3643079
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990701",
+    "name": null,
+    "coordinates": [
+      77.4425122,
+      8.3491807
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10715990702",
+    "name": null,
+    "coordinates": [
+      77.4439143,
+      8.3759335
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10862036328",
+    "name": "St. Devasahayam Mount Shrine",
+    "coordinates": [
+      77.5250402,
+      8.2401562
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10862036350",
+    "name": "Kattadimalai/St. Devasahayam Mount",
+    "coordinates": [
+      77.5255203,
+      8.2401934
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/10862036351",
+    "name": "St. Devasahayam Adoration Chapel",
+    "coordinates": [
+      77.5253674,
+      8.2400394
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11044630107",
+    "name": "Shendurney Wildlife Sanctuary",
+    "coordinates": [
+      77.2138095,
+      8.8605462
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11070564360",
+    "name": "Folk Arts Site Museum, Courtallam",
+    "coordinates": [
+      77.2720131,
+      8.9324821
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11115773634",
+    "name": "Kalavara Margin Free Market",
+    "coordinates": [
+      77.1893232,
+      8.4117132
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11115773635",
+    "name": "Panachamoodu Public Market",
+    "coordinates": [
+      77.1942894,
+      8.4284175
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11345335206",
+    "name": "Anakulam Waterfalls",
+    "coordinates": [
+      77.2013593,
+      8.5059491
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11351138783",
+    "name": null,
+    "coordinates": [
+      77.4352928,
+      8.1846587
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11351138788",
+    "name": null,
+    "coordinates": [
+      77.425158,
+      8.1629079
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11351138789",
+    "name": null,
+    "coordinates": [
+      77.4249504,
+      8.163001
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535344935",
+    "name": null,
+    "coordinates": [
+      77.8545407,
+      8.6454221
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535344937",
+    "name": null,
+    "coordinates": [
+      77.8653042,
+      8.6491741
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535344938",
+    "name": null,
+    "coordinates": [
+      77.8536923,
+      8.6439606
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535349507",
+    "name": null,
+    "coordinates": [
+      77.897666,
+      8.6326354
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535349508",
+    "name": null,
+    "coordinates": [
+      77.8913404,
+      8.6334179
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535349512",
+    "name": null,
+    "coordinates": [
+      77.9191866,
+      8.6347154
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535638633",
+    "name": null,
+    "coordinates": [
+      77.8829669,
+      8.9168919
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535646411",
+    "name": null,
+    "coordinates": [
+      77.8489211,
+      8.3947959
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11535646412",
+    "name": null,
+    "coordinates": [
+      77.8491556,
+      8.7143149
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809938681",
+    "name": "Sri Siddheshwari Peetham",
+    "coordinates": [
+      77.2701952,
+      8.9366362
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809938682",
+    "name": "Arulmigu Sri Veerapandi Amman temple",
+    "coordinates": [
+      77.2857508,
+      8.939944
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809940539",
+    "name": "St. John's Church",
+    "coordinates": [
+      77.4972785,
+      8.8618096
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809940540",
+    "name": null,
+    "coordinates": [
+      77.5017413,
+      8.8688891
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809940541",
+    "name": "Arulmigu Sri Pathirakali Amman temple",
+    "coordinates": [
+      77.5027764,
+      8.8701471
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809948975",
+    "name": null,
+    "coordinates": [
+      77.4219931,
+      8.7790408
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809948977",
+    "name": null,
+    "coordinates": [
+      77.3998875,
+      8.7813596
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809948978",
+    "name": null,
+    "coordinates": [
+      77.3992315,
+      8.7810558
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809948982",
+    "name": null,
+    "coordinates": [
+      77.3854683,
+      8.7987147
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809950178",
+    "name": "Arulmigu Sri Muppudathi Amman temple",
+    "coordinates": [
+      77.3972174,
+      8.9207052
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11809950180",
+    "name": null,
+    "coordinates": [
+      77.3962103,
+      8.9214904
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11812301333",
+    "name": null,
+    "coordinates": [
+      77.3999664,
+      8.763115
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11812301334",
+    "name": "Aruldarum Vishalakshi Sametha Arulmigu Kashi Viswanathar Temple",
+    "coordinates": [
+      77.3982282,
+      8.7633512
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11812301336",
+    "name": "Arulmigu Sri Uikkaattu Sudalai Thirukovil",
+    "coordinates": [
+      77.395151,
+      8.7541984
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11812301337",
+    "name": null,
+    "coordinates": [
+      77.3969912,
+      8.7591795
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11812301338",
+    "name": "Shree Bhumi Neela Sametha Arulmigu Shree Venkatesh Perumal Shrine",
+    "coordinates": [
+      77.3974764,
+      8.7600132
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11998644603",
+    "name": null,
+    "coordinates": [
+      77.1906387,
+      8.5758548
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/11998792373",
+    "name": null,
+    "coordinates": [
+      77.2833252,
+      8.5475811
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/12076832257",
+    "name": "Panjal's St. Ignatius Church",
+    "coordinates": [
+      77.6594259,
+      8.1605884
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/12246190731",
+    "name": "C.S.I District Church, Aralvaimozhi",
+    "coordinates": [
+      77.5189253,
+      8.2534862
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/12492871435",
+    "name": "Isaiki Amman Temple",
+    "coordinates": [
+      77.501284,
+      8.1729061
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/12536360850",
+    "name": null,
+    "coordinates": [
+      77.9085169,
+      8.44394
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/12536360851",
+    "name": null,
+    "coordinates": [
+      77.9122396,
+      8.4443096
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/13059732862",
+    "name": null,
+    "coordinates": [
+      77.5778663,
+      8.1622963
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/13621219202",
+    "name": "Agasthyakoodam",
+    "coordinates": [
+      77.2333,
+      8.6167
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/13715907301",
+    "name": "കൂനിച്ചി മല",
+    "coordinates": [
+      77.2096685,
+      8.4700687
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/13754377482",
+    "name": null,
+    "coordinates": [
+      77.2378627,
+      8.1792325
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/13901461705",
+    "name": "Ganesan PCM Land",
+    "coordinates": [
+      77.3314975,
+      8.8339237
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/14103467360",
+    "name": "Kaalimala",
+    "coordinates": [
+      77.2248048,
+      8.4680283
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "node/14515402948",
+    "name": null,
+    "coordinates": [
+      77.4213547,
+      8.171414
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/84168572",
+    "name": "Pechiparai Dam",
+    "coordinates": [
+      77.3081313,
+      8.4514347
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/84168575",
+    "name": "Poigai Dam",
+    "coordinates": [
+      77.5085926,
+      8.2680229
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/93420252",
+    "name": "Canal",
+    "coordinates": [
+      77.6354885,
+      8.1612145
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/93422191",
+    "name": "Sri Vaikundam Perumal Temple",
+    "coordinates": [
+      77.9096029,
+      8.631156
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/96097167",
+    "name": "Chitra Sabai",
+    "coordinates": [
+      77.2686166,
+      8.9338712
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/96097190",
+    "name": "Arulmigu Thirukuttralanathar Swamy Temple",
+    "coordinates": [
+      77.269537,
+      8.9310009
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/96235937",
+    "name": "Arulmigu Azhagamman Sameda Sundreshwarar Thirukovil",
+    "coordinates": [
+      77.4395383,
+      8.1822564
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/96235967",
+    "name": "palayaru",
+    "coordinates": [
+      77.4666476,
+      8.1551321
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/96236085",
+    "name": "Kuthankulam",
+    "coordinates": [
+      77.4525885,
+      8.158693
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/96357086",
+    "name": "Subbiah Lake",
+    "coordinates": [
+      77.426344,
+      8.1920962
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/104710227",
+    "name": "Perunchani Dam",
+    "coordinates": [
+      77.3576618,
+      8.3643997
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/104711627",
+    "name": "Mukkadal Reservoir",
+    "coordinates": [
+      77.4075089,
+      8.2824608
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/104711652",
+    "name": "Mukkadal Dam",
+    "coordinates": [
+      77.413793,
+      8.2810775
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/104712969",
+    "name": null,
+    "coordinates": [
+      77.4439546,
+      8.2867431
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/170026590",
+    "name": null,
+    "coordinates": [
+      77.7446324,
+      8.1784035
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197806146",
+    "name": "Nagalkulam",
+    "coordinates": [
+      77.4120549,
+      8.9002616
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197806525",
+    "name": "Kellapavoor Lake",
+    "coordinates": [
+      77.4041653,
+      8.9155416
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197880156",
+    "name": "Melapavoor Kulam",
+    "coordinates": [
+      77.393037,
+      8.9382162
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197880236",
+    "name": "Pattipathhu Kulam",
+    "coordinates": [
+      77.3774372,
+      8.936139
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197880300",
+    "name": "Kallorani oorani",
+    "coordinates": [
+      77.3683848,
+      8.9143116
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197880360",
+    "name": "Chennaltha puthu kulam",
+    "coordinates": [
+      77.3626336,
+      8.8917371
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197880361",
+    "name": "Sivanadanoor kulam",
+    "coordinates": [
+      77.3622576,
+      8.9004713
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197881523",
+    "name": "Oorani",
+    "coordinates": [
+      77.3608384,
+      8.9041593
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197881702",
+    "name": "tirumalapuram kulam",
+    "coordinates": [
+      77.3519376,
+      8.9140858
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/197881895",
+    "name": "Oorani",
+    "coordinates": [
+      77.3495935,
+      8.9211393
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/198408738",
+    "name": null,
+    "coordinates": [
+      77.3858471,
+      8.9146256
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204083019",
+    "name": "kuripankulam",
+    "coordinates": [
+      77.5136384,
+      8.8966892
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204084692",
+    "name": "kadanganeri",
+    "coordinates": [
+      77.5534556,
+      8.920867
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204106628",
+    "name": "Murugan Temple",
+    "coordinates": [
+      77.3272219,
+      8.8645982
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204638267",
+    "name": "Tiger falls",
+    "coordinates": [
+      77.2783377,
+      8.9275544
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204638392",
+    "name": "Main Falls",
+    "coordinates": [
+      77.269143,
+      8.9292661
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204957245",
+    "name": null,
+    "coordinates": [
+      77.3391249,
+      8.5254543
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204957247",
+    "name": "Kodayar - I Dam",
+    "coordinates": [
+      77.3596497,
+      8.5220894
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204957248",
+    "name": null,
+    "coordinates": [
+      77.363942,
+      8.5160156
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/204957249",
+    "name": "Chinna Kuttiyar Dam",
+    "coordinates": [
+      77.3548134,
+      8.5245599
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/217853202",
+    "name": "Arulmigu Mupputadhi Amman Sudalaimaadaswamy Temple",
+    "coordinates": [
+      77.379563,
+      8.9165929
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/227944498",
+    "name": "Home Church",
+    "coordinates": [
+      77.4281515,
+      8.1841091
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/227944500",
+    "name": "WCC",
+    "coordinates": [
+      77.4281735,
+      8.1840174
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/236291941",
+    "name": "Althadi Lake",
+    "coordinates": [
+      77.4942765,
+      8.1865254
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253174996",
+    "name": "Nagaraja Temple",
+    "coordinates": [
+      77.4332476,
+      8.1872202
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253175783",
+    "name": "Vadasery Mosque",
+    "coordinates": [
+      77.4305127,
+      8.1924215
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253200671",
+    "name": null,
+    "coordinates": [
+      77.4308125,
+      8.1931594
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253330901",
+    "name": "Siva Temple",
+    "coordinates": [
+      77.4202008,
+      8.1749442
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253336522",
+    "name": "Town Park",
+    "coordinates": [
+      77.4326535,
+      8.1816519
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253336525",
+    "name": null,
+    "coordinates": [
+      77.4313432,
+      8.1815332
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253337900",
+    "name": "Arultharum Devi Sri Muttharamman Thirukoyil",
+    "coordinates": [
+      77.4302416,
+      8.1792498
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253350926",
+    "name": "Lakshmi Narayana Perumal temple",
+    "coordinates": [
+      77.4380636,
+      8.1813375
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253350927",
+    "name": null,
+    "coordinates": [
+      77.4380279,
+      8.1777057
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/253350928",
+    "name": "St. Francis Xavier's Cathedral",
+    "coordinates": [
+      77.43866,
+      8.1748261
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/255993333",
+    "name": null,
+    "coordinates": [
+      77.2568146,
+      8.2386398
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256000174",
+    "name": null,
+    "coordinates": [
+      77.2076554,
+      8.315101
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256000911",
+    "name": "Cathedral Of The Holy Trinity",
+    "coordinates": [
+      77.1950427,
+      8.3219239
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256013063",
+    "name": null,
+    "coordinates": [
+      77.2147372,
+      8.2857886
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256019461",
+    "name": null,
+    "coordinates": [
+      77.2492901,
+      8.1738312
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256019462",
+    "name": null,
+    "coordinates": [
+      77.2485366,
+      8.1741913
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256020630",
+    "name": "Padmanabhapuram Palace",
+    "coordinates": [
+      77.327085,
+      8.2507084
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256020641",
+    "name": "Keela Kulam",
+    "coordinates": [
+      77.3302445,
+      8.2498339
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256020642",
+    "name": null,
+    "coordinates": [
+      77.331587,
+      8.2493325
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256020643",
+    "name": null,
+    "coordinates": [
+      77.3294381,
+      8.2496053
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256025609",
+    "name": null,
+    "coordinates": [
+      77.3340867,
+      8.2440091
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256025615",
+    "name": "CSI Hacker memorial Church, Moolachal",
+    "coordinates": [
+      77.3107055,
+      8.2615028
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256025617",
+    "name": "Peer Mohammed Appa Dargha",
+    "coordinates": [
+      77.3159862,
+      8.2470484
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256025814",
+    "name": null,
+    "coordinates": [
+      77.3235973,
+      8.2533422
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256067538",
+    "name": "Muda Kulam",
+    "coordinates": [
+      77.3273733,
+      8.2468984
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256067542",
+    "name": null,
+    "coordinates": [
+      77.3263667,
+      8.2482582
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256067544",
+    "name": "Kalkulam",
+    "coordinates": [
+      77.3271731,
+      8.2507009
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256067546",
+    "name": null,
+    "coordinates": [
+      77.3272965,
+      8.2507582
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256072161",
+    "name": null,
+    "coordinates": [
+      77.3276157,
+      8.2487433
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256077880",
+    "name": "Perumal Kulam",
+    "coordinates": [
+      77.3313616,
+      8.2537812
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256080324",
+    "name": null,
+    "coordinates": [
+      77.2997213,
+      8.248273
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256084087",
+    "name": "Periyakulam",
+    "coordinates": [
+      77.3099108,
+      8.1740644
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256084091",
+    "name": null,
+    "coordinates": [
+      77.3020671,
+      8.1670235
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256084092",
+    "name": "St. Antony's church, vadivilai",
+    "coordinates": [
+      77.301351,
+      8.1872984
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256084093",
+    "name": null,
+    "coordinates": [
+      77.2977987,
+      8.1786591
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256084095",
+    "name": null,
+    "coordinates": [
+      77.3144808,
+      8.1824293
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/256085041",
+    "name": "St. Roch's church, Arokiyapuram",
+    "coordinates": [
+      77.3056425,
+      8.1939122
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/259103534",
+    "name": null,
+    "coordinates": [
+      77.2086157,
+      8.2062544
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/259103535",
+    "name": "St. Helen's Church",
+    "coordinates": [
+      77.1883848,
+      8.2177378
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/259103536",
+    "name": "Holy Trinity Church",
+    "coordinates": [
+      77.211319,
+      8.2071215
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/309745131",
+    "name": "pallathan kulam",
+    "coordinates": [
+      77.3373558,
+      8.2182736
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/309746148",
+    "name": "Thamarai kulam,",
+    "coordinates": [
+      77.3403241,
+      8.2152159
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/309746791",
+    "name": "Sasthankulam",
+    "coordinates": [
+      77.3419363,
+      8.2190757
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/313523495",
+    "name": "PAMBATI KULAM",
+    "coordinates": [
+      77.3354068,
+      8.2155021
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/313523496",
+    "name": "NANGANAN KULAM",
+    "coordinates": [
+      77.3428987,
+      8.2177127
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259816",
+    "name": null,
+    "coordinates": [
+      77.3353035,
+      8.2226941
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259817",
+    "name": null,
+    "coordinates": [
+      77.3469078,
+      8.2194018
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259818",
+    "name": "Ponmalai Kurusadi",
+    "coordinates": [
+      77.3819784,
+      8.1952784
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259819",
+    "name": null,
+    "coordinates": [
+      77.3634337,
+      8.1919672
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259820",
+    "name": null,
+    "coordinates": [
+      77.3630961,
+      8.1940848
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259821",
+    "name": null,
+    "coordinates": [
+      77.3637658,
+      8.1930562
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259822",
+    "name": null,
+    "coordinates": [
+      77.330868,
+      8.2070961
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259823",
+    "name": null,
+    "coordinates": [
+      77.3645737,
+      8.1952815
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259824",
+    "name": null,
+    "coordinates": [
+      77.346603,
+      8.2013407
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259825",
+    "name": null,
+    "coordinates": [
+      77.3272815,
+      8.2129578
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259826",
+    "name": null,
+    "coordinates": [
+      77.3371423,
+      8.2237444
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315259827",
+    "name": null,
+    "coordinates": [
+      77.352122,
+      8.2066635
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315261009",
+    "name": "CSI Home Church",
+    "coordinates": [
+      77.3037106,
+      8.2073
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315261010",
+    "name": "Singrachaga Vinayagar Temple",
+    "coordinates": [
+      77.3160383,
+      8.2054714
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/315261011",
+    "name": null,
+    "coordinates": [
+      77.3568734,
+      8.2107086
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/353396285",
+    "name": "Adichanallur Archaeological Site",
+    "coordinates": [
+      77.8680732,
+      8.6261454
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/453814634",
+    "name": "Petukulam",
+    "coordinates": [
+      77.3534419,
+      8.225712
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/453814638",
+    "name": "Kurandiyan kulam",
+    "coordinates": [
+      77.3493274,
+      8.2276605
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/479692192",
+    "name": "Police quaters",
+    "coordinates": [
+      77.4218063,
+      8.1956323
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/491055532",
+    "name": "Thirparappu Dam",
+    "coordinates": [
+      77.2580466,
+      8.392765
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/491055909",
+    "name": "Thirparappu Temple",
+    "coordinates": [
+      77.2596823,
+      8.3919927
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/546923786",
+    "name": null,
+    "coordinates": [
+      77.5105401,
+      8.1693278
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547060837",
+    "name": "Thittuvilai Jumua Masjid",
+    "coordinates": [
+      77.4404572,
+      8.2734665
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547109621",
+    "name": null,
+    "coordinates": [
+      77.3498894,
+      8.3575061
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547118242",
+    "name": null,
+    "coordinates": [
+      77.2654319,
+      8.4018765
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547305984",
+    "name": "Bethel Mission Church",
+    "coordinates": [
+      77.2760524,
+      8.2815796
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547306061",
+    "name": "Perunkulam",
+    "coordinates": [
+      77.278691,
+      8.2859413
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547310140",
+    "name": "Paloor",
+    "coordinates": [
+      77.2278651,
+      8.2474295
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547318153",
+    "name": "Kumara Koil Murugan Temple",
+    "coordinates": [
+      77.350066,
+      8.2433559
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547318169",
+    "name": "Mambazhathuraiyar Reservoir",
+    "coordinates": [
+      77.3816604,
+      8.2332291
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547352806",
+    "name": "Chitharal Jain Temple",
+    "coordinates": [
+      77.2385633,
+      8.3324554
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547352807",
+    "name": "Chitharal Jain Temple",
+    "coordinates": [
+      77.2384716,
+      8.3323748
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547434746",
+    "name": "Marthandam CSI Church",
+    "coordinates": [
+      77.2229617,
+      8.3071803
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547442735",
+    "name": null,
+    "coordinates": [
+      77.2193639,
+      8.2141164
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547464759",
+    "name": "Periyakulam",
+    "coordinates": [
+      77.2588634,
+      8.2717383
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547464762",
+    "name": "Aalangkulam",
+    "coordinates": [
+      77.2563878,
+      8.2755592
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/547881917",
+    "name": null,
+    "coordinates": [
+      77.4334283,
+      8.2302786
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548162751",
+    "name": null,
+    "coordinates": [
+      77.3583955,
+      8.1927105
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548162773",
+    "name": null,
+    "coordinates": [
+      77.3799258,
+      8.1728867
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548172424",
+    "name": null,
+    "coordinates": [
+      77.3117955,
+      8.5299898
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548322545",
+    "name": null,
+    "coordinates": [
+      77.3501396,
+      8.2433594
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548332604",
+    "name": null,
+    "coordinates": [
+      77.2910413,
+      8.2118958
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548332609",
+    "name": "Murasancode pond",
+    "coordinates": [
+      77.3006169,
+      8.2113278
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548332622",
+    "name": "CSI Home Church",
+    "coordinates": [
+      77.3036302,
+      8.207249
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548335621",
+    "name": null,
+    "coordinates": [
+      77.2588681,
+      8.2567485
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548344987",
+    "name": "Tambaraparani",
+    "coordinates": [
+      77.2140773,
+      8.3157396
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548456709",
+    "name": null,
+    "coordinates": [
+      77.5055469,
+      8.2321588
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548701090",
+    "name": "Arultharum Paramakalyani Ambal Utanaya Arulmigu Sivasailanatha Swami Temple",
+    "coordinates": [
+      77.3466982,
+      8.787939
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548703710",
+    "name": "Ramanathi Reservoir",
+    "coordinates": [
+      77.3177027,
+      8.8505106
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548835205",
+    "name": "Subramaniya Swamy Temple",
+    "coordinates": [
+      77.5065151,
+      8.1779333
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/548853282",
+    "name": null,
+    "coordinates": [
+      77.90822,
+      8.2909038
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549023511",
+    "name": null,
+    "coordinates": [
+      77.9278281,
+      8.3000075
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549294875",
+    "name": "St. Peter's Church",
+    "coordinates": [
+      77.5018792,
+      8.8663716
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549294894",
+    "name": "C.S.I. Christ Church",
+    "coordinates": [
+      77.4966666,
+      8.8667842
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549298130",
+    "name": "Bhoothalingaswamy Temple",
+    "coordinates": [
+      77.4490528,
+      8.2632687
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549334625",
+    "name": "Arulmigu Navaneetha Krishna Swamy Temple",
+    "coordinates": [
+      77.4486867,
+      8.9345409
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549725678",
+    "name": "St. James Church, Vaniyakudi",
+    "coordinates": [
+      77.2345362,
+      8.183298
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735312",
+    "name": null,
+    "coordinates": [
+      77.233344,
+      8.1974073
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735317",
+    "name": null,
+    "coordinates": [
+      77.2335856,
+      8.2074132
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735319",
+    "name": null,
+    "coordinates": [
+      77.2392547,
+      8.2103535
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735321",
+    "name": null,
+    "coordinates": [
+      77.2444984,
+      8.2327455
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735329",
+    "name": "St. Joseph's Church",
+    "coordinates": [
+      77.2168789,
+      8.2015546
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735334",
+    "name": null,
+    "coordinates": [
+      77.2313858,
+      8.1892286
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735335",
+    "name": null,
+    "coordinates": [
+      77.2481605,
+      8.1826555
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549735344",
+    "name": null,
+    "coordinates": [
+      77.2484856,
+      8.174144
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549746852",
+    "name": null,
+    "coordinates": [
+      77.2798374,
+      8.1633099
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549746859",
+    "name": null,
+    "coordinates": [
+      77.2817763,
+      8.1594364
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549780878",
+    "name": null,
+    "coordinates": [
+      77.3476919,
+      8.1640224
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549889732",
+    "name": "Christ the King Church",
+    "coordinates": [
+      77.2118565,
+      8.2138451
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549893285",
+    "name": null,
+    "coordinates": [
+      77.231071,
+      8.2640735
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549893294",
+    "name": null,
+    "coordinates": [
+      77.1899701,
+      8.2612496
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549918486",
+    "name": null,
+    "coordinates": [
+      77.3353718,
+      8.2227086
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549918488",
+    "name": null,
+    "coordinates": [
+      77.3370882,
+      8.2237954
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549918499",
+    "name": null,
+    "coordinates": [
+      77.346804,
+      8.2194535
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549918508",
+    "name": null,
+    "coordinates": [
+      77.3159835,
+      8.2284128
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549928925",
+    "name": null,
+    "coordinates": [
+      77.3465665,
+      8.2014382
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549928928",
+    "name": null,
+    "coordinates": [
+      77.3431706,
+      8.1969701
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549928935",
+    "name": null,
+    "coordinates": [
+      77.3272319,
+      8.2129964
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549928971",
+    "name": null,
+    "coordinates": [
+      77.3568628,
+      8.2107682
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549928972",
+    "name": null,
+    "coordinates": [
+      77.3607699,
+      8.2098232
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549962045",
+    "name": null,
+    "coordinates": [
+      77.2971576,
+      8.3764971
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549962046",
+    "name": null,
+    "coordinates": [
+      77.296985,
+      8.3756523
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549962055",
+    "name": null,
+    "coordinates": [
+      77.2980026,
+      8.3686636
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/549962072",
+    "name": null,
+    "coordinates": [
+      77.2973129,
+      8.3978911
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551822483",
+    "name": "Chittar Dam-1",
+    "coordinates": [
+      77.285927,
+      8.4353514
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551822484",
+    "name": "Chittar Dam-2",
+    "coordinates": [
+      77.2525442,
+      8.4335791
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551852714",
+    "name": "Thiruvithamkode Church",
+    "coordinates": [
+      77.3022576,
+      8.2375308
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551852715",
+    "name": null,
+    "coordinates": [
+      77.2992562,
+      8.2426434
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551852717",
+    "name": null,
+    "coordinates": [
+      77.3019511,
+      8.2437577
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551852730",
+    "name": null,
+    "coordinates": [
+      77.2980693,
+      8.2387464
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551890529",
+    "name": "Udayagiri Fort",
+    "coordinates": [
+      77.3382032,
+      8.2420634
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/551890530",
+    "name": "Tomb of De Lannoy",
+    "coordinates": [
+      77.3382947,
+      8.2401199
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/613274756",
+    "name": "Gundar Dam Reservoir",
+    "coordinates": [
+      77.2145199,
+      8.9435724
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/665789538",
+    "name": null,
+    "coordinates": [
+      77.3316841,
+      8.3544273
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/694264725",
+    "name": "Marthandeswaram Mahadevar Temple",
+    "coordinates": [
+      77.3188335,
+      8.2085824
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/694264727",
+    "name": "Pillayar Temple Pond ॐ",
+    "coordinates": [
+      77.3159778,
+      8.2056521
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/694264733",
+    "name": "Sithi Vinayagar Temple",
+    "coordinates": [
+      77.3137305,
+      8.2042672
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/694264734",
+    "name": "Mutharamman Temple - Viswakarma",
+    "coordinates": [
+      77.3130661,
+      8.205099
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/718103092",
+    "name": "Thiruvithamcode Arappally",
+    "coordinates": [
+      77.3019352,
+      8.2417631
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/755079404",
+    "name": "Sri Vijayasana Perumal Temple",
+    "coordinates": [
+      77.924156,
+      8.63702
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/762177169",
+    "name": "Lokanada Temple",
+    "coordinates": [
+      77.1949758,
+      8.4423583
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/793602155",
+    "name": "St. Francis Xavier's church",
+    "coordinates": [
+      77.3014146,
+      8.191035
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/793604199",
+    "name": "Marshal Nesamony park",
+    "coordinates": [
+      77.3038429,
+      8.1994672
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/793856883",
+    "name": "Sastha kovil pond",
+    "coordinates": [
+      77.2992976,
+      8.1934519
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/793856884",
+    "name": "Sri Dharma Sastha temple",
+    "coordinates": [
+      77.2991866,
+      8.1932393
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/793856885",
+    "name": "Nadar's pond",
+    "coordinates": [
+      77.3023973,
+      8.1913072
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/793856886",
+    "name": "Vadivilai Pond",
+    "coordinates": [
+      77.3019723,
+      8.1890412
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/793860089",
+    "name": "Radhakrishnan temple",
+    "coordinates": [
+      77.30371,
+      8.2013685
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/796440714",
+    "name": "Kodayar",
+    "coordinates": [
+      77.2582818,
+      8.3984744
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/796606526",
+    "name": "Pottanchirakulam",
+    "coordinates": [
+      77.2025077,
+      8.4431241
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/798425547",
+    "name": "Shri Rajarajeshwari Amman Temple",
+    "coordinates": [
+      77.6340601,
+      8.1626778
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/798710044",
+    "name": "Angel Park",
+    "coordinates": [
+      77.6343654,
+      8.1612301
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/798852264",
+    "name": "Children's Park",
+    "coordinates": [
+      77.6291474,
+      8.1630856
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/798852270",
+    "name": "Our Lady of Visitation Church",
+    "coordinates": [
+      77.6465762,
+      8.1594076
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/798852278",
+    "name": "Chettikulam Otrai Kodai Murthy Swamy Temple",
+    "coordinates": [
+      77.6163567,
+      8.16043
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/799286030",
+    "name": "Children's Park",
+    "coordinates": [
+      77.6286394,
+      8.1609666
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/799286032",
+    "name": "Arulmigu Sri Sakthi Temple",
+    "coordinates": [
+      77.6250379,
+      8.1624837
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/800950057",
+    "name": null,
+    "coordinates": [
+      77.3110483,
+      8.2647571
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/801023821",
+    "name": null,
+    "coordinates": [
+      77.3012983,
+      8.1907083
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/802170952",
+    "name": "Yaman pond",
+    "coordinates": [
+      77.303598,
+      8.1930216
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/802170953",
+    "name": "Melkulam",
+    "coordinates": [
+      77.3007494,
+      8.1953352
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808516667",
+    "name": "Tambaraparani",
+    "coordinates": [
+      77.2325589,
+      8.315974
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808517888",
+    "name": "Tambaraparani",
+    "coordinates": [
+      77.2483633,
+      8.3279198
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808519696",
+    "name": "Tambaraparani",
+    "coordinates": [
+      77.251626,
+      8.3501355
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808628814",
+    "name": "Kodayar river",
+    "coordinates": [
+      77.2577889,
+      8.3632129
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808630522",
+    "name": "Kodayar river",
+    "coordinates": [
+      77.2598134,
+      8.3793679
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808630954",
+    "name": "Kodayar",
+    "coordinates": [
+      77.2666239,
+      8.3992809
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808633444",
+    "name": "Kodayar",
+    "coordinates": [
+      77.2826951,
+      8.4132998
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808673606",
+    "name": "Kaalikesam",
+    "coordinates": [
+      77.3918808,
+      8.4114055
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/808676696",
+    "name": "Kaalikesam",
+    "coordinates": [
+      77.3909335,
+      8.437212
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/810562996",
+    "name": "Jummah",
+    "coordinates": [
+      77.3025436,
+      8.1995719
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/813391527",
+    "name": "Children's Park",
+    "coordinates": [
+      77.4212513,
+      8.1832224
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/823720525",
+    "name": "Chirathavilakamkulam",
+    "coordinates": [
+      77.2057983,
+      8.4499106
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/823720807",
+    "name": "Mooliyamkulam",
+    "coordinates": [
+      77.2013113,
+      8.4474846
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/823721173",
+    "name": "Vazhavilakamkulam",
+    "coordinates": [
+      77.1920936,
+      8.4231204
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/823721230",
+    "name": "Pothukulam",
+    "coordinates": [
+      77.1894494,
+      8.4247401
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/823721841",
+    "name": "erizhinampallykulam",
+    "coordinates": [
+      77.1859178,
+      8.4362057
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/831923085",
+    "name": "Theppakulam",
+    "coordinates": [
+      77.2023542,
+      8.9129023
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/883094585",
+    "name": "Narayanaperi kulam",
+    "coordinates": [
+      77.3428771,
+      8.8793373
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/895419898",
+    "name": null,
+    "coordinates": [
+      77.1955897,
+      8.4909544
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/903251110",
+    "name": "CSI Church",
+    "coordinates": [
+      77.1912193,
+      8.4981997
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/903445676",
+    "name": "St George Forane Church",
+    "coordinates": [
+      77.1914851,
+      8.5046633
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/903540376",
+    "name": "St Antony's Church",
+    "coordinates": [
+      77.1964111,
+      8.4919996
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/904173411",
+    "name": "Amboori Panchayath Pond",
+    "coordinates": [
+      77.1910507,
+      8.502358
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/904197175",
+    "name": "Rajagiri Christhuraja Church",
+    "coordinates": [
+      77.1878046,
+      8.4911137
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/904202785",
+    "name": null,
+    "coordinates": [
+      77.1999824,
+      8.4802285
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/904202786",
+    "name": "St Antony's shrine",
+    "coordinates": [
+      77.1963648,
+      8.4921095
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/904203269",
+    "name": "Church Of God",
+    "coordinates": [
+      77.1982788,
+      8.4916544
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/905797764",
+    "name": "JPC CHEMMANNUVILA",
+    "coordinates": [
+      77.1869546,
+      8.434513
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/906145713",
+    "name": "Holy Cross Church Anappara",
+    "coordinates": [
+      77.1964007,
+      8.4521523
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/932008948",
+    "name": "Ramanathi Dam",
+    "coordinates": [
+      77.3183882,
+      8.8480077
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/969594838",
+    "name": null,
+    "coordinates": [
+      77.557453,
+      8.299281
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1012354990",
+    "name": null,
+    "coordinates": [
+      77.2537385,
+      8.2741106
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1032774976",
+    "name": null,
+    "coordinates": [
+      77.8348974,
+      8.7174355
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1032969703",
+    "name": null,
+    "coordinates": [
+      77.3601947,
+      8.5258465
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1032969704",
+    "name": null,
+    "coordinates": [
+      77.3603073,
+      8.5244671
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1041842482",
+    "name": "Mambazhathuraiyar Dam",
+    "coordinates": [
+      77.3788736,
+      8.2335053
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1055845504",
+    "name": null,
+    "coordinates": [
+      77.504206,
+      8.2311743
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1066629110",
+    "name": "Valliyanaparambil Aquarium",
+    "coordinates": [
+      77.1903314,
+      8.5067839
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1078659975",
+    "name": null,
+    "coordinates": [
+      77.4194443,
+      8.7768989
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1078659976",
+    "name": "Arulmigu Vada Kalayanaiki Sametha Thiruvenkadar temple",
+    "coordinates": [
+      77.4221717,
+      8.7767295
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1078659977",
+    "name": "Arulmigu Sri Sivagami Ambal Sametha Sri Vanneeswarar Temple",
+    "coordinates": [
+      77.4030006,
+      8.7853573
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1078659978",
+    "name": "Arulmigu Narasinganathar Sametha Avudaimpal temple",
+    "coordinates": [
+      77.4013417,
+      8.7816731
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1078659980",
+    "name": null,
+    "coordinates": [
+      77.3959101,
+      8.7805588
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1078659995",
+    "name": "Sri Venkatasalapati Temple",
+    "coordinates": [
+      77.4004614,
+      8.7633013
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1085527289",
+    "name": "salvation army church",
+    "coordinates": [
+      77.1938199,
+      8.4473107
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1130790462",
+    "name": null,
+    "coordinates": [
+      77.2641715,
+      8.3343381
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1130828302",
+    "name": null,
+    "coordinates": [
+      77.235833,
+      8.2980016
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1130831154",
+    "name": null,
+    "coordinates": [
+      77.2384421,
+      8.3158662
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1135684893",
+    "name": "Sri Kailasanathar Temple",
+    "coordinates": [
+      77.91397,
+      8.6359637
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1176233288",
+    "name": null,
+    "coordinates": [
+      77.2102283,
+      8.3111807
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1176233291",
+    "name": null,
+    "coordinates": [
+      77.2083703,
+      8.3154577
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1177241545",
+    "name": "Basilica of Our Lady of Nativity",
+    "coordinates": [
+      77.2882291,
+      8.2634753
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1177314352",
+    "name": null,
+    "coordinates": [
+      77.3165997,
+      8.2081007
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1187911090",
+    "name": null,
+    "coordinates": [
+      77.8790474,
+      8.6281553
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1187911092",
+    "name": null,
+    "coordinates": [
+      77.8888415,
+      8.6141504
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1187911093",
+    "name": null,
+    "coordinates": [
+      77.9015172,
+      8.5987975
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1187911094",
+    "name": null,
+    "coordinates": [
+      77.9260397,
+      8.5832048
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1187911122",
+    "name": null,
+    "coordinates": [
+      77.9068078,
+      8.5965645
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1221811496",
+    "name": "Erachakulam - Amritagiri pond",
+    "coordinates": [
+      77.4162046,
+      8.2282173
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1280154503",
+    "name": "St. Bernadette's Church",
+    "coordinates": [
+      77.2269761,
+      8.2228881
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1293985006",
+    "name": "Gundar Dam",
+    "coordinates": [
+      77.2141403,
+      8.9454965
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1332818292",
+    "name": "Chinna Kuttiyar Reservoir",
+    "coordinates": [
+      77.3539178,
+      8.5232102
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1350426865",
+    "name": null,
+    "coordinates": [
+      77.4975393,
+      8.1705657
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1451398328",
+    "name": "Suchindram Theroor Wetland Complex",
+    "coordinates": [
+      77.4536009,
+      8.1514866
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1525160136",
+    "name": "Ganesan Land",
+    "coordinates": [
+      77.3314685,
+      8.8339124
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1537965260",
+    "name": "Nagalkulam",
+    "coordinates": [
+      77.4133191,
+      8.8907939
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1537965261",
+    "name": "Nagalkulam",
+    "coordinates": [
+      77.4119699,
+      8.8943872
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1537965262",
+    "name": "Nagalkulam",
+    "coordinates": [
+      77.4134605,
+      8.8936527
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1591115383",
+    "name": "Periya palli",
+    "coordinates": [
+      77.2564111,
+      8.1738043
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1596885208",
+    "name": null,
+    "coordinates": [
+      77.1917726,
+      8.2718042
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1596885209",
+    "name": null,
+    "coordinates": [
+      77.2105413,
+      8.2649726
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  },
+  {
+    "osmId": "way/1596885210",
+    "name": null,
+    "coordinates": [
+      77.2146434,
+      8.2652318
+    ],
+    "reason": "outside_tirunelveli_polygon"
+  }
+]

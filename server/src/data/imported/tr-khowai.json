@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "montang-valley-view-point-khowai-tr",
+    "name": {
+      "en": "Montang Valley View Point",
+      "local": "Montang Valley View Point"
+    },
+    "names": {
+      "en": "Montang Valley View Point"
+    },
+    "searchText": "Montang Valley View Point Montang Valley View Point Montang Valley View Point attraction Khowai TR",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "khowai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "khowai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.7379307,
+      23.7693737
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10299849275"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10299849275",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:55.374Z"
+  }
+]

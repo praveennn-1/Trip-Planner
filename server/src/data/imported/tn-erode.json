@@ -1,0 +1,2371 @@
+[
+  {
+    "slug": "unnamed-hindu-temple-near-erode-erode-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Erode",
+      "local": "Unnamed hindu temple near Erode"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Erode"
+    },
+    "searchText": "Unnamed hindu temple near Erode Unnamed hindu temple near Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5814581,
+      11.2745028
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/725283769"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/725283769",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.402Z"
+  },
+  {
+    "slug": "chennimalai-eswaran-koil-erode-tn",
+    "name": {
+      "en": "Chennimalai Eswaran Koil",
+      "local": "Chennimalai Eswaran Koil"
+    },
+    "names": {
+      "en": "Chennimalai Eswaran Koil"
+    },
+    "searchText": "Chennimalai Eswaran Koil Chennimalai Eswaran Koil Chennimalai Eswaran Koil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6030188,
+      11.1648303
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1440946046"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1440946046",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.405Z"
+  },
+  {
+    "slug": "ramalinga-soudeswari-temple-erode-tn",
+    "name": {
+      "en": "Ramalinga soudeswari Temple",
+      "local": "Ramalinga soudeswari Temple"
+    },
+    "names": {
+      "en": "Ramalinga soudeswari Temple"
+    },
+    "searchText": "Ramalinga soudeswari Temple Ramalinga soudeswari Temple Ramalinga soudeswari Temple shrine Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4864404,
+      11.2469684
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1607345594"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1607345594",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.406Z"
+  },
+  {
+    "slug": "mariamman-temple-erode-tn",
+    "name": {
+      "en": "Mariamman Temple",
+      "local": "Mariamman Temple"
+    },
+    "names": {
+      "en": "Mariamman Temple"
+    },
+    "searchText": "Mariamman Temple Mariamman Temple Mariamman Temple Local Goddess / Amman hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.4850827,
+      11.2481146
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1634776277"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1634776277",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.406Z"
+  },
+  {
+    "slug": "muniappan-temple-erode-tn",
+    "name": {
+      "en": "Muniappan Temple",
+      "local": "Muniappan Temple"
+    },
+    "names": {
+      "en": "Muniappan Temple"
+    },
+    "searchText": "Muniappan Temple Muniappan Temple Muniappan Temple hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4882601,
+      11.2437574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1651467877"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1651467877",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.406Z"
+  },
+  {
+    "slug": "chandrapraba-jain-temple-erode-tn",
+    "name": {
+      "en": "Chandrapraba Jain Temple",
+      "local": "Chandrapraba Jain Temple"
+    },
+    "names": {
+      "en": "Chandrapraba Jain Temple"
+    },
+    "searchText": "Chandrapraba Jain Temple Chandrapraba Jain Temple Chandrapraba Jain Temple jain temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "jain_temple",
+      "jain",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "jain temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5029272,
+      11.2493235
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1805871693"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1805871693",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.406Z"
+  },
+  {
+    "slug": "amman-temple-erode-tn",
+    "name": {
+      "en": "Amman Temple",
+      "local": "Amman Temple"
+    },
+    "names": {
+      "en": "Amman Temple"
+    },
+    "searchText": "Amman Temple Amman Temple Amman Temple Local Goddess / Amman hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.5056201,
+      11.2478608
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1805872966"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1805872966",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "csi-church-erode-tn",
+    "name": {
+      "en": "CSI Church",
+      "local": "CSI Church"
+    },
+    "names": {
+      "en": "CSI Church"
+    },
+    "searchText": "CSI Church CSI Church CSI Church church Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5003778,
+      11.2459178
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1824081550"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1824081550",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "mariyamman-temple-erode-tn",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5007587,
+      11.2455653
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1824081552"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1824081552",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "kunnangal-muniappan-temple-erode-tn",
+    "name": {
+      "en": "Kunnangal Muniappan Temple",
+      "local": "Kunnangal Muniappan Temple"
+    },
+    "names": {
+      "en": "Kunnangal Muniappan Temple"
+    },
+    "searchText": "Kunnangal Muniappan Temple Kunnangal Muniappan Temple Kunnangal Muniappan Temple hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.479073,
+      11.2510476
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1824109483"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1824109483",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "eeswaran-temple-erode-tn",
+    "name": {
+      "en": "Eeswaran Temple",
+      "local": "Eeswaran Temple"
+    },
+    "names": {
+      "en": "Eeswaran Temple"
+    },
+    "searchText": "Eeswaran Temple Eeswaran Temple Eeswaran Temple hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5064664,
+      11.2425584
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1824113174"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1824113174",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "palani-andavar-thirukovil-erode-tn",
+    "name": {
+      "en": "Palani Andavar Thirukovil",
+      "local": "Palani Andavar Thirukovil"
+    },
+    "names": {
+      "en": "Palani Andavar Thirukovil"
+    },
+    "searchText": "Palani Andavar Thirukovil Palani Andavar Thirukovil Palani Andavar Thirukovil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8894966,
+      11.04242
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1831929688"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1831929688",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "arulmigu-sri-sangameswarar-kovil-erode-tn",
+    "name": {
+      "en": "Arulmigu Sri Sangameswarar Kovil",
+      "local": "Arulmigu Sri Sangameswarar Kovil"
+    },
+    "names": {
+      "en": "Arulmigu Sri Sangameswarar Kovil"
+    },
+    "searchText": "Arulmigu Sri Sangameswarar Kovil Arulmigu Sri Sangameswarar Kovil Arulmigu Sri Sangameswarar Kovil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6825865,
+      11.4341844
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1974082126"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1974082126",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-erode-erode-tn",
+    "name": {
+      "en": "Unnamed shrine near Erode",
+      "local": "Unnamed shrine near Erode"
+    },
+    "names": {
+      "en": "Unnamed shrine near Erode"
+    },
+    "searchText": "Unnamed shrine near Erode Unnamed shrine near Erode shrine Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6913734,
+      11.4410617
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1974108678"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1974108678",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "soundamman-temple-erode-tn",
+    "name": {
+      "en": "Soundamman Temple",
+      "local": "Soundamman Temple"
+    },
+    "names": {
+      "en": "Soundamman Temple"
+    },
+    "searchText": "Soundamman Temple Soundamman Temple Soundamman Temple hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6916416,
+      11.4410407
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1974108876"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1974108876",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "sri-kaaliamman-kovil-erode-tn",
+    "name": {
+      "en": "Sri Kaaliamman Kovil",
+      "local": "Sri Kaaliamman Kovil"
+    },
+    "names": {
+      "en": "Sri Kaaliamman Kovil"
+    },
+    "searchText": "Sri Kaaliamman Kovil Sri Kaaliamman Kovil Sri Kaaliamman Kovil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6916309,
+      11.4438799
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1974114966"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1974114966",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "sri-siddhi-vinayakar-kovil-erode-tn",
+    "name": {
+      "en": "Sri Siddhi Vinayakar Kovil",
+      "local": "Sri Siddhi Vinayakar Kovil"
+    },
+    "names": {
+      "en": "Sri Siddhi Vinayakar Kovil"
+    },
+    "searchText": "Sri Siddhi Vinayakar Kovil Sri Siddhi Vinayakar Kovil Sri Siddhi Vinayakar Kovil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6956767,
+      11.438129
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1974128859"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1974128859",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "sri-lakshmi-narayanan-kovil-erode-tn",
+    "name": {
+      "en": "Sri Lakshmi Narayanan Kovil",
+      "local": "Sri Lakshmi Narayanan Kovil"
+    },
+    "names": {
+      "en": "Sri Lakshmi Narayanan Kovil"
+    },
+    "searchText": "Sri Lakshmi Narayanan Kovil Sri Lakshmi Narayanan Kovil Sri Lakshmi Narayanan Kovil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6884445,
+      11.4380437
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1974137352"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1974137352",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "thindal-murugan-temple-erode-tn",
+    "name": {
+      "en": "Thindal Murugan temple",
+      "local": "Thindal Murugan temple"
+    },
+    "names": {
+      "en": "Thindal Murugan temple"
+    },
+    "searchText": "Thindal Murugan temple Thindal Murugan temple Thindal Murugan temple Murugan hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      77.6759378,
+      11.3197451
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2085526965",
+      "wikidataId": "Q12983957"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2085526965",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Thindal_Temple_Gopuram.jpg/960px-Thindal_Temple_Gopuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Thindal Temple Gopuram",
+      "attribution": "Vijay Kumar",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q12983957"
+    }
+  },
+  {
+    "slug": "maariamman-kovil-temple-erode-tn",
+    "name": {
+      "en": "Maariamman Kovil Temple",
+      "local": "Maariamman Kovil Temple"
+    },
+    "names": {
+      "en": "Maariamman Kovil Temple"
+    },
+    "searchText": "Maariamman Kovil Temple Maariamman Kovil Temple Maariamman Kovil Temple Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:erode",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": "Erode",
+    "deity": null,
+    "coordinates": [
+      77.727191,
+      11.3153611
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2690877207"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2690877207",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "bannariamman-temple-erode-tn",
+    "name": {
+      "en": "Bannariamman Temple",
+      "local": "Bannariamman Temple"
+    },
+    "names": {
+      "en": "Bannariamman Temple"
+    },
+    "searchText": "Bannariamman Temple Bannariamman Temple Bannariamman Temple hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1393888,
+      11.5529001
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2778777264"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2778777264",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "sakthi-vinayagar-temple-erode-tn",
+    "name": {
+      "en": "Sakthi Vinayagar Temple",
+      "local": "Sakthi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sakthi Vinayagar Temple"
+    },
+    "searchText": "Sakthi Vinayagar Temple Sakthi Vinayagar Temple Sakthi Vinayagar Temple Ganesha hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.7173236,
+      11.3441721
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3582960993"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3582960993",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "kamachi-temple-keelvani-erode-tn",
+    "name": {
+      "en": "Kamachi Temple, Keelvani",
+      "local": "Kamachi Temple, Keelvani"
+    },
+    "names": {
+      "en": "Kamachi Temple, Keelvani"
+    },
+    "searchText": "Kamachi Temple, Keelvani Kamachi Temple, Keelvani Kamachi Temple, Keelvani hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5328108,
+      11.5064014
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4255699997"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4255699997",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "perumal-temple-erode-tn",
+    "name": {
+      "en": "Perumal Temple",
+      "ta": "பெருமாள் கோயில்",
+      "local": "Perumal Temple"
+    },
+    "names": {
+      "en": "Perumal Temple",
+      "ta": "பெருமாள் கோயில்"
+    },
+    "searchText": "Perumal Temple பெருமாள் கோயில் Perumal Temple Perumal Temple பெருமாள் கோயில் Vishnu hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.5016013,
+      11.2415394
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4397681689"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4397681689",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "sithi-vinayagar-temple-erode-tn",
+    "name": {
+      "en": "Sithi Vinayagar Temple",
+      "local": "Sithi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sithi Vinayagar Temple"
+    },
+    "searchText": "Sithi Vinayagar Temple Sithi Vinayagar Temple Sithi Vinayagar Temple Ganesha hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.5104638,
+      11.2443875
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4398788557"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4398788557",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "uratchikottai-erode-tn",
+    "name": {
+      "en": "Uratchikottai",
+      "local": "Uratchikottai"
+    },
+    "names": {
+      "en": "Uratchikottai"
+    },
+    "searchText": "Uratchikottai Uratchikottai Uratchikottai peak Erode TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6905995,
+      11.4765555
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4404250093"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4404250093",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "mudhaliyar-mariyamman-temple-erode-tn",
+    "name": {
+      "en": "Mudhaliyar Mariyamman Temple",
+      "local": "Mudhaliyar Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mudhaliyar Mariyamman Temple"
+    },
+    "searchText": "Mudhaliyar Mariyamman Temple Mudhaliyar Mariyamman Temple Mudhaliyar Mariyamman Temple hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6909125,
+      11.4387362
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4526751191"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4526751191",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "raja-vinayagar-temple-erode-tn",
+    "name": {
+      "en": "Raja Vinayagar Temple",
+      "local": "Raja Vinayagar Temple"
+    },
+    "names": {
+      "en": "Raja Vinayagar Temple"
+    },
+    "searchText": "Raja Vinayagar Temple Raja Vinayagar Temple Raja Vinayagar Temple Ganesha hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.6926863,
+      11.4406139
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4526763989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4526763989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "unnamed-park-near-erode-erode-tn",
+    "name": {
+      "en": "Unnamed park near Erode",
+      "local": "Unnamed park near Erode"
+    },
+    "names": {
+      "en": "Unnamed park near Erode"
+    },
+    "searchText": "Unnamed park near Erode Unnamed park near Erode park Erode TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7303948,
+      11.3310661
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4534818544"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4534818544",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.407Z"
+  },
+  {
+    "slug": "arulmighu-masan-badrakaliamman-thirukovil-erode-tn",
+    "name": {
+      "en": "Arulmighu Masan Badrakaliamman Thirukovil",
+      "local": "Arulmighu Masan Badrakaliamman Thirukovil"
+    },
+    "names": {
+      "en": "Arulmighu Masan Badrakaliamman Thirukovil"
+    },
+    "searchText": "Arulmighu Masan Badrakaliamman Thirukovil Arulmighu Masan Badrakaliamman Thirukovil Arulmighu Masan Badrakaliamman Thirukovil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2341242,
+      11.5059729
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4878919825"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4878919825",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "paneer-selvam-park-erode-tn",
+    "name": {
+      "en": "paneer Selvam Park",
+      "local": "paneer Selvam Park"
+    },
+    "names": {
+      "en": "paneer Selvam Park"
+    },
+    "searchText": "paneer Selvam Park paneer Selvam Park paneer Selvam Park attraction Erode TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7263138,
+      11.3392044
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5238962324"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5238962324",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "manikoondu-erode-tn",
+    "name": {
+      "en": "Manikoondu",
+      "local": "Manikoondu"
+    },
+    "names": {
+      "en": "Manikoondu"
+    },
+    "searchText": "Manikoondu Manikoondu Manikoondu attraction Erode TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7281501,
+      11.3417666
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5238962325"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5238962325",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "periyar-nagar-park-erode-tn",
+    "name": {
+      "en": "Periyar Nagar Park",
+      "local": "Periyar Nagar Park"
+    },
+    "names": {
+      "en": "Periyar Nagar Park"
+    },
+    "searchText": "Periyar Nagar Park Periyar Nagar Park Periyar Nagar Park attraction Erode TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7251594,
+      11.3343473
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5238962823"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5238962823",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "sri-ponkaliammantemple-erode-tn",
+    "name": {
+      "en": "Sri PonkaliammanTemple",
+      "ta": "ஸ்ரீ பொன்காளியம்மன்  கோவில்",
+      "local": "Sri PonkaliammanTemple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ பொன்காளியம்மன்  கோவில்",
+      "en": "Sri PonkaliammanTemple"
+    },
+    "searchText": "Sri PonkaliammanTemple ஸ்ரீ பொன்காளியம்மன்  கோவில் Sri PonkaliammanTemple ஸ்ரீ பொன்காளியம்மன்  கோவில் Sri PonkaliammanTemple Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:erode",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": "Erode",
+    "deity": null,
+    "coordinates": [
+      77.8077414,
+      11.1266562
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6168244568"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6168244568",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "sangalikaruppan-temple-erode-tn",
+    "name": {
+      "en": "Sangalikaruppan temple",
+      "ta": "சங்கலிகருப்பன் கோவில்",
+      "local": "Sangalikaruppan temple"
+    },
+    "names": {
+      "ta": "சங்கலிகருப்பன் கோவில்",
+      "en": "Sangalikaruppan temple"
+    },
+    "searchText": "Sangalikaruppan temple சங்கலிகருப்பன் கோவில் Sangalikaruppan temple சங்கலிகருப்பன் கோவில் Sangalikaruppan temple Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:erode",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": "Erode",
+    "deity": null,
+    "coordinates": [
+      77.8033265,
+      11.1258916
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6168244570"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6168244570",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "vinayagar-temple-erode-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.7412118,
+      11.3238819
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6918631880"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6918631880",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "kaatu-vinayagar-erode-tn",
+    "name": {
+      "en": "kaatu vinayagar",
+      "local": "kaatu vinayagar"
+    },
+    "names": {
+      "en": "kaatu vinayagar"
+    },
+    "searchText": "kaatu vinayagar kaatu vinayagar kaatu vinayagar Ganesha hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.7429069,
+      11.3226655
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6918645061"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6918645061",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-erode-erode-tn-node-6926233579",
+    "name": {
+      "en": "Unnamed hindu temple near Erode",
+      "local": "Unnamed hindu temple near Erode"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Erode"
+    },
+    "searchText": "Unnamed hindu temple near Erode Unnamed hindu temple near Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.776868,
+      11.242443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6926233579"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6926233579",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "erode-corporation-park-erode-tn",
+    "name": {
+      "en": "Erode Corporation Park",
+      "local": "Erode Corporation Park"
+    },
+    "names": {
+      "en": "Erode Corporation Park"
+    },
+    "searchText": "Erode Corporation Park Erode Corporation Park Erode Corporation Park park Erode TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7322825,
+      11.3260313
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7169959953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7169959953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "madhuraiveeran-koil-erode-tn",
+    "name": {
+      "en": "Madhuraiveeran Koil",
+      "ta": "மதுரைவீரன் கோயில்",
+      "local": "Madhuraiveeran Koil"
+    },
+    "names": {
+      "ta": "மதுரைவீரன் கோயில்",
+      "en": "Madhuraiveeran Koil"
+    },
+    "searchText": "Madhuraiveeran Koil மதுரைவீரன் கோயில் Madhuraiveeran Koil மதுரைவீரன் கோயில் Madhuraiveeran Koil hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6316129,
+      11.264115
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7170237367"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7170237367",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "thanthai-periyar-memorial-house-erode-tn",
+    "name": {
+      "en": "Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம்",
+      "local": "Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம்"
+    },
+    "names": {
+      "en": "Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம்"
+    },
+    "searchText": "Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம் Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம் Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம் memorial Erode TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.731671,
+      11.3396468
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 09:00-13:00, 14:00-18:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7171213567"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7171213567",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "theeran-chinnamalai-memorial-erode-tn",
+    "name": {
+      "en": "Theeran Chinnamalai Memorial",
+      "local": "Theeran Chinnamalai Memorial"
+    },
+    "names": {
+      "en": "Theeran Chinnamalai Memorial"
+    },
+    "searchText": "Theeran Chinnamalai Memorial Theeran Chinnamalai Memorial Theeran Chinnamalai Memorial memorial Erode TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6955787,
+      11.1178854
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7440275220"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7440275220",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "unnamed-peak-near-erode-erode-tn",
+    "name": {
+      "en": "Unnamed peak near Erode",
+      "local": "Unnamed peak near Erode"
+    },
+    "names": {
+      "en": "Unnamed peak near Erode"
+    },
+    "searchText": "Unnamed peak near Erode Unnamed peak near Erode peak Erode TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.585535,
+      11.1571822
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7690502940"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7690502940",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-erode-erode-tn",
+    "name": {
+      "en": "Unnamed memorial near Erode",
+      "local": "Unnamed memorial near Erode"
+    },
+    "names": {
+      "en": "Unnamed memorial near Erode"
+    },
+    "searchText": "Unnamed memorial near Erode Unnamed memorial near Erode memorial Erode TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7190194,
+      11.3480753
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8106055317"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8106055317",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.408Z"
+  },
+  {
+    "slug": "siddhi-vinayagar-erode-tn",
+    "name": {
+      "en": "siddhi vinayagar",
+      "local": "siddhi vinayagar"
+    },
+    "names": {
+      "en": "siddhi vinayagar"
+    },
+    "searchText": "siddhi vinayagar siddhi vinayagar siddhi vinayagar Ganesha hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.7282942,
+      11.3272206
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8325071899"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8325071899",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-erode-erode-tn-node-8382668884",
+    "name": {
+      "en": "Unnamed hindu temple near Erode",
+      "local": "Unnamed hindu temple near Erode"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Erode"
+    },
+    "searchText": "Unnamed hindu temple near Erode Unnamed hindu temple near Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7492893,
+      11.2009883
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8382668884"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8382668884",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-erode-erode-tn-node-8382668885",
+    "name": {
+      "en": "Unnamed hindu temple near Erode",
+      "local": "Unnamed hindu temple near Erode"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Erode"
+    },
+    "searchText": "Unnamed hindu temple near Erode Unnamed hindu temple near Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7519956,
+      11.199428
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8382668885"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8382668885",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "karuppasamy-temple-erode-tn",
+    "name": {
+      "en": "Karuppasamy Temple",
+      "local": "Karuppasamy Temple"
+    },
+    "names": {
+      "en": "Karuppasamy Temple"
+    },
+    "searchText": "Karuppasamy Temple Karuppasamy Temple Karuppasamy Temple Guardian Deity hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      77.4530932,
+      11.5342835
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10573708462"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10573708462",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "bagavathi-amman-temple-erode-tn",
+    "name": {
+      "en": "Bagavathi Amman Temple",
+      "local": "Bagavathi Amman Temple"
+    },
+    "names": {
+      "en": "Bagavathi Amman Temple"
+    },
+    "searchText": "Bagavathi Amman Temple Bagavathi Amman Temple Bagavathi Amman Temple Local Goddess / Amman hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.445848,
+      11.5452034
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10573708463"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10573708463",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "sanjeevirayan-lake-perumugai-erode-tn",
+    "name": {
+      "en": "Sanjeevirayan Lake, Perumugai",
+      "local": "Sanjeevirayan Lake, Perumugai"
+    },
+    "names": {
+      "en": "Sanjeevirayan Lake, Perumugai"
+    },
+    "searchText": "Sanjeevirayan Lake, Perumugai Sanjeevirayan Lake, Perumugai Sanjeevirayan Lake, Perumugai dam Erode TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4657918,
+      11.5453326
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10573816684"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10573816684",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "sanjeevirayan-lake-perumugai-erode-tn-node-10573837161",
+    "name": {
+      "en": "Sanjeevirayan Lake, Perumugai",
+      "local": "Sanjeevirayan Lake, Perumugai"
+    },
+    "names": {
+      "en": "Sanjeevirayan Lake, Perumugai"
+    },
+    "searchText": "Sanjeevirayan Lake, Perumugai Sanjeevirayan Lake, Perumugai Sanjeevirayan Lake, Perumugai dam Erode TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4642109,
+      11.5473613
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10573837161"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10573837161",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "annamar-temple-valayapalayam-erode-tn",
+    "name": {
+      "en": "Annamar Temple, Valayapalayam",
+      "local": "Annamar Temple, Valayapalayam"
+    },
+    "names": {
+      "en": "Annamar Temple, Valayapalayam"
+    },
+    "searchText": "Annamar Temple, Valayapalayam Annamar Temple, Valayapalayam Annamar Temple, Valayapalayam hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.453726,
+      11.5318113
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10573845146"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10573845146",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "pudhu-mariamman-temple-erode-tn",
+    "name": {
+      "en": "Pudhu Mariamman Temple",
+      "local": "Pudhu Mariamman Temple"
+    },
+    "names": {
+      "en": "Pudhu Mariamman Temple"
+    },
+    "searchText": "Pudhu Mariamman Temple Pudhu Mariamman Temple Pudhu Mariamman Temple Local Goddess / Amman hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.4522789,
+      11.5166457
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10573845150"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10573845150",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "mahalakshmi-nagar-ganapathi-temple-erode-tn",
+    "name": {
+      "en": "Mahalakshmi Nagar Ganapathi Temple",
+      "local": "Mahalakshmi Nagar Ganapathi Temple"
+    },
+    "names": {
+      "en": "Mahalakshmi Nagar Ganapathi Temple"
+    },
+    "searchText": "Mahalakshmi Nagar Ganapathi Temple Mahalakshmi Nagar Ganapathi Temple Mahalakshmi Nagar Ganapathi Temple Ganesha hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.5774091,
+      11.42931
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12492861254"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12492861254",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-erode-erode-tn-node-12883451234",
+    "name": {
+      "en": "Unnamed hindu temple near Erode",
+      "local": "Unnamed hindu temple near Erode"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Erode"
+    },
+    "searchText": "Unnamed hindu temple near Erode Unnamed hindu temple near Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6975487,
+      11.1706143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12883451234"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12883451234",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-erode-erode-tn-node-12883451369",
+    "name": {
+      "en": "Unnamed hindu temple near Erode",
+      "local": "Unnamed hindu temple near Erode"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Erode"
+    },
+    "searchText": "Unnamed hindu temple near Erode Unnamed hindu temple near Erode hindu temple Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7378638,
+      11.1261218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12883451369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12883451369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  },
+  {
+    "slug": "ondimuniappan-temple-erode-tn",
+    "name": {
+      "en": "Ondimuniappan temple",
+      "local": "Ondimuniappan temple"
+    },
+    "names": {
+      "en": "Ondimuniappan temple"
+    },
+    "searchText": "Ondimuniappan temple Ondimuniappan temple Ondimuniappan temple shrine Erode TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "erode"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "erode",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4092245,
+      11.5019814
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13895096201"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13895096201",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:12.409Z"
+  }
+]

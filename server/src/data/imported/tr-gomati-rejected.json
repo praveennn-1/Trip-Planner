@@ -1,0 +1,137 @@
+[
+  {
+    "osmId": "node/5160148706",
+    "name": "Dudhukchara Bazar",
+    "coordinates": [
+      91.8831743,
+      23.3879505
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/6970769072",
+    "name": "Dhudukchara Adarsha Buddha Vihar",
+    "coordinates": [
+      91.8793734,
+      23.3867611
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/8200893870",
+    "name": "Minjiri",
+    "coordinates": [
+      91.8483794,
+      23.2466549
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440101",
+    "name": "Purba Para Loknath Temple",
+    "coordinates": [
+      91.5694468,
+      23.3095171
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440102",
+    "name": "Uttar Para Kali Mandir",
+    "coordinates": [
+      91.5651644,
+      23.3126861
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440103",
+    "name": "RAMTHAKUR ASHRAM",
+    "coordinates": [
+      91.5638062,
+      23.3051409
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440104",
+    "name": "Anukulthakur Ashram",
+    "coordinates": [
+      91.5644751,
+      23.3036067
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440105",
+    "name": "Hanuman temple",
+    "coordinates": [
+      91.5662193,
+      23.3022931
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440106",
+    "name": "RADHA GOVINDA MANDIR",
+    "coordinates": [
+      91.5664103,
+      23.3015575
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440107",
+    "name": "Purba Para Kali Mandir",
+    "coordinates": [
+      91.5669331,
+      23.3088727
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440108",
+    "name": "Radha Madhav Mandir",
+    "coordinates": [
+      91.5605014,
+      23.3105256
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440109",
+    "name": "Ramkrishna Temple",
+    "coordinates": [
+      91.5619817,
+      23.3121983
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14403440110",
+    "name": "Bhadraswari kali mandir",
+    "coordinates": [
+      91.5617306,
+      23.3141286
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14404886979",
+    "name": "Ashram Tilla Shiva Temple",
+    "coordinates": [
+      91.5779869,
+      23.3116248
+    ],
+    "reason": "outside_gomati_polygon"
+  },
+  {
+    "osmId": "node/14404942077",
+    "name": "Ashram Tila Kali Bari",
+    "coordinates": [
+      91.579189,
+      23.3102972
+    ],
+    "reason": "outside_gomati_polygon"
+  }
+]

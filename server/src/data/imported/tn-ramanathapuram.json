@@ -1,0 +1,2778 @@
+[
+  {
+    "slug": "kothandaramaswamy-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Kothandaramaswamy Temple",
+      "local": "Kothandaramaswamy Temple"
+    },
+    "names": {
+      "en": "Kothandaramaswamy Temple"
+    },
+    "searchText": "Kothandaramaswamy Temple Kothandaramaswamy Temple Kothandaramaswamy Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3476224,
+      9.232943
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/849508030",
+      "wikidataId": "Q15239986"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/849508030",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "sri-vazhividu-murugn-kovil-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Vazhividu Murugn Kovil",
+      "local": "Sri Vazhividu Murugn Kovil"
+    },
+    "names": {
+      "en": "Sri Vazhividu Murugn Kovil"
+    },
+    "searchText": "Sri Vazhividu Murugn Kovil Sri Vazhividu Murugn Kovil Sri Vazhividu Murugn Kovil Ramanathapuram hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:ramanathapuram",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": "Ramanathapuram",
+    "deity": null,
+    "coordinates": [
+      78.8351228,
+      9.3661147
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2912652626"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2912652626",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "gandhamadhana-parvatham-ramanathapuram-tn",
+    "name": {
+      "en": "Gandhamadhana Parvatham",
+      "local": "Gandhamadhana Parvatham"
+    },
+    "names": {
+      "ru": "Гандхамадхана парватам",
+      "en": "Gandhamadhana Parvatham"
+    },
+    "searchText": "Gandhamadhana Parvatham Gandhamadhana Parvatham Гандхамадхана парватам Gandhamadhana Parvatham viewpoint Ramanathapuram TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3053324,
+      9.3028028
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3931930713"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3931930713",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "chapel-abandoned-ramanathapuram-tn",
+    "name": {
+      "en": "Chapel (abandoned)",
+      "local": "Chapel (abandoned)"
+    },
+    "names": {
+      "en": "Chapel (abandoned)"
+    },
+    "searchText": "Chapel (abandoned) Chapel (abandoned) Chapel (abandoned) church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4158625,
+      9.1782242
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4015584676"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4015584676",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "pretty-old-house-nice-woodwork-ramanathapuram-tn",
+    "name": {
+      "en": "Pretty Old House Nice Woodwork",
+      "local": "Pretty Old House Nice Woodwork"
+    },
+    "names": {
+      "en": "Pretty Old House Nice Woodwork"
+    },
+    "searchText": "Pretty Old House Nice Woodwork Pretty Old House Nice Woodwork Pretty Old House Nice Woodwork attraction Ramanathapuram TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3198759,
+      9.2900156
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4551688690"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4551688690",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "dhanushkodi-ramanathapuram-tn",
+    "name": {
+      "en": "Dhanushkodi",
+      "local": "Dhanushkodi"
+    },
+    "names": {
+      "en": "Dhanushkodi"
+    },
+    "searchText": "Dhanushkodi Dhanushkodi Dhanushkodi ruins Ramanathapuram TN",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.415667,
+      9.1793795
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4692047333",
+      "wikidataId": "Q24088770"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4692047333",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dhanushkodi_railway_station.jpg/960px-Dhanushkodi_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Dhanushkodi railway station",
+      "attribution": "Shajinss",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q24088770"
+    }
+  },
+  {
+    "slug": "unnamed-mosque-near-ramanathapuram-ramanathapuram-tn",
+    "name": {
+      "en": "Unnamed mosque near Ramanathapuram",
+      "local": "Unnamed mosque near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed mosque near Ramanathapuram"
+    },
+    "searchText": "Unnamed mosque near Ramanathapuram Unnamed mosque near Ramanathapuram mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8964525,
+      9.472139
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4702321243"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4702321243",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "unnamed-church-near-ramanathapuram-ramanathapuram-tn",
+    "name": {
+      "en": "Unnamed church near Ramanathapuram",
+      "local": "Unnamed church near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed church near Ramanathapuram"
+    },
+    "searchText": "Unnamed church near Ramanathapuram Unnamed church near Ramanathapuram church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6348062,
+      9.4922246
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4708912462"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4708912462",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "unnamed-church-near-ramanathapuram-ramanathapuram-tn-node-4708913018",
+    "name": {
+      "en": "Unnamed church near Ramanathapuram",
+      "local": "Unnamed church near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed church near Ramanathapuram"
+    },
+    "searchText": "Unnamed church near Ramanathapuram Unnamed church near Ramanathapuram church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6522366,
+      9.4014063
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4708913018"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4708913018",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-ramanathapuram-ramanathapuram-tn",
+    "name": {
+      "en": "Unnamed shrine near Ramanathapuram",
+      "local": "Unnamed shrine near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed shrine near Ramanathapuram"
+    },
+    "searchText": "Unnamed shrine near Ramanathapuram Unnamed shrine near Ramanathapuram shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6946392,
+      9.5447821
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5293672833"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5293672833",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "sarvaroga-nivaran-teertham-ramanathapuram-tn",
+    "name": {
+      "en": "Sarvaroga Nivaran Teertham",
+      "local": "Sarvaroga Nivaran Teertham"
+    },
+    "names": {
+      "en": "Sarvaroga Nivaran Teertham"
+    },
+    "searchText": "Sarvaroga Nivaran Teertham Sarvaroga Nivaran Teertham Sarvaroga Nivaran Teertham hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3131385,
+      9.253937
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5300269166"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5300269166",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "unnamed-church-near-ramanathapuram-ramanathapuram-tn-node-6710770213",
+    "name": {
+      "en": "Unnamed church near Ramanathapuram",
+      "local": "Unnamed church near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed church near Ramanathapuram"
+    },
+    "searchText": "Unnamed church near Ramanathapuram Unnamed church near Ramanathapuram church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5495183,
+      9.2707249
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6710770213"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6710770213",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "unnamed-church-near-ramanathapuram-ramanathapuram-tn-node-6779794606",
+    "name": {
+      "en": "Unnamed church near Ramanathapuram",
+      "local": "Unnamed church near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed church near Ramanathapuram"
+    },
+    "searchText": "Unnamed church near Ramanathapuram Unnamed church near Ramanathapuram church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8133216,
+      9.6343987
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6779794606"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6779794606",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-ramanathapuram-ramanathapuram-tn-node-6833211912",
+    "name": {
+      "en": "Unnamed mosque near Ramanathapuram",
+      "local": "Unnamed mosque near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed mosque near Ramanathapuram"
+    },
+    "searchText": "Unnamed mosque near Ramanathapuram Unnamed mosque near Ramanathapuram mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7584436,
+      9.4083668
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6833211912"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6833211912",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-ramanathapuram-ramanathapuram-tn-node-6985902216",
+    "name": {
+      "en": "Unnamed mosque near Ramanathapuram",
+      "local": "Unnamed mosque near Ramanathapuram"
+    },
+    "names": {
+      "en": "Unnamed mosque near Ramanathapuram"
+    },
+    "searchText": "Unnamed mosque near Ramanathapuram Unnamed mosque near Ramanathapuram mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7753214,
+      9.7313501
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6985902216"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6985902216",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "kodumalur-sree-kumara-kadavul-ramanathapuram-tn",
+    "name": {
+      "en": "Kodumalur Sree Kumara Kadavul",
+      "local": "Kodumalur Sree Kumara Kadavul"
+    },
+    "names": {
+      "en": "Kodumalur Sree Kumara Kadavul"
+    },
+    "searchText": "Kodumalur Sree Kumara Kadavul Kodumalur Sree Kumara Kadavul Kodumalur Sree Kumara Kadavul shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4714384,
+      9.4829755
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7243852486"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7243852486",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "sree-karumbaludaya-ayyanar-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Sree Karumbaludaya Ayyanar Temple",
+      "local": "Sree Karumbaludaya Ayyanar Temple"
+    },
+    "names": {
+      "en": "Sree Karumbaludaya Ayyanar Temple"
+    },
+    "searchText": "Sree Karumbaludaya Ayyanar Temple Sree Karumbaludaya Ayyanar Temple Sree Karumbaludaya Ayyanar Temple Guardian Deity hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      78.5247295,
+      9.3448718
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7243852588"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7243852588",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "kottai-karuppasamy-ramanathapuram-tn",
+    "name": {
+      "en": "Kottai Karuppasamy",
+      "local": "Kottai Karuppasamy"
+    },
+    "names": {
+      "en": "Kottai Karuppasamy"
+    },
+    "searchText": "Kottai Karuppasamy Kottai Karuppasamy Kottai Karuppasamy Guardian Deity hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      78.4696807,
+      9.4840578
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7243852589"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7243852589",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "roman-church-ramanathapuram-tn",
+    "name": {
+      "en": "Roman Church",
+      "local": "Roman Church"
+    },
+    "names": {
+      "en": "Roman Church"
+    },
+    "searchText": "Roman Church Roman Church Roman Church church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8290418,
+      9.3661468
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7599688854"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7599688854",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "akal-farm-ramanathapuram-tn",
+    "name": {
+      "en": "Akal Farm",
+      "local": "Akal Farm"
+    },
+    "names": {
+      "en": "Akal Farm"
+    },
+    "searchText": "Akal Farm Akal Farm Akal Farm attraction Ramanathapuram TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3780955,
+      9.4843975
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8513147217"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8513147217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "uppoorani-masjid-ramanathapuram-tn",
+    "name": {
+      "en": "Uppoorani Masjid",
+      "ta": "உப்பூரணி மசூதி",
+      "local": "Uppoorani Masjid"
+    },
+    "names": {
+      "ta": "உப்பூரணி மசூதி",
+      "en": "Uppoorani Masjid"
+    },
+    "searchText": "Uppoorani Masjid உப்பூரணி மசூதி Uppoorani Masjid உப்பூரணி மசூதி Uppoorani Masjid mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4421276,
+      9.4429975
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8829015791"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8829015791",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "abiramam-periya-pallivasal-ramanathapuram-tn",
+    "name": {
+      "en": "Abiramam Periya Pallivasal",
+      "ta": "அபிராமம் பெரிய பள்ளிவாசல்",
+      "local": "Abiramam Periya Pallivasal"
+    },
+    "names": {
+      "ta": "அபிராமம் பெரிய பள்ளிவாசல்",
+      "en": "Abiramam Periya Pallivasal"
+    },
+    "searchText": "Abiramam Periya Pallivasal அபிராமம் பெரிய பள்ளிவாசல் Abiramam Periya Pallivasal அபிராமம் பெரிய பள்ளிவாசல் Abiramam Periya Pallivasal mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4390986,
+      9.4416574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8829022104"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8829022104",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "sri-chinnammal-siva-kali-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Chinnammal Siva Kali",
+      "local": "Sri Chinnammal Siva Kali"
+    },
+    "names": {
+      "en": "Sri Chinnammal Siva Kali"
+    },
+    "searchText": "Sri Chinnammal Siva Kali Sri Chinnammal Siva Kali Sri Chinnammal Siva Kali Shiva hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      78.8228828,
+      9.366587
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9028370819"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9028370819",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "arasadivandal-ramanathapuram-tn",
+    "name": {
+      "en": "arasadivandal",
+      "local": "arasadivandal"
+    },
+    "names": {
+      "en": "arasadivandal"
+    },
+    "searchText": "arasadivandal arasadivandal arasadivandal paramakudi park Ramanathapuram TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:paramakudi",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": "paramakudi",
+    "deity": null,
+    "coordinates": [
+      78.7207927,
+      9.4895296
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9213691760"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9213691760",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "seyumanavar-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Seyumanavar Temple",
+      "ta": "சேயுமானவர் உடனுறை மட்டுவார் குழலி அம்மை திருக்கோவில்",
+      "local": "Seyumanavar Temple"
+    },
+    "names": {
+      "ta": "சேயுமானவர் உடனுறை மட்டுவார் குழலி அம்மை திருக்கோவில்",
+      "en": "Seyumanavar Temple"
+    },
+    "searchText": "Seyumanavar Temple சேயுமானவர் உடனுறை மட்டுவார் குழலி அம்மை திருக்கோவில் Seyumanavar Temple சேயுமானவர் உடனுறை மட்டுவார் குழலி அம்மை திருக்கோவில் Seyumanavar Temple oriyur hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:oriyur",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": "oriyur",
+    "deity": null,
+    "coordinates": [
+      79.0471294,
+      9.8479121
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9708994526"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9708994526",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "nalla-ibrahim-bava-dargah-ramanathapuram-tn",
+    "name": {
+      "en": "Nalla Ibrahim Bava Dargah",
+      "local": "Nalla Ibrahim Bava Dargah"
+    },
+    "names": {
+      "en": "Nalla Ibrahim Bava Dargah"
+    },
+    "searchText": "Nalla Ibrahim Bava Dargah Nalla Ibrahim Bava Dargah Nalla Ibrahim Bava Dargah mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7101857,
+      9.2080545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9861131541"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9861131541",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "ervadi-dargah-ramanathapuram-tn",
+    "name": {
+      "en": "Ervadi Dargah",
+      "local": "Ervadi Dargah"
+    },
+    "names": {
+      "en": "Ervadi Dargah"
+    },
+    "searchText": "Ervadi Dargah Ervadi Dargah Ervadi Dargah mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.710024,
+      9.2084414
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9861131542"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9861131542",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "kothandaramaswamy-ramanathapuram-tn",
+    "name": {
+      "en": "Kothandaramaswamy",
+      "local": "Kothandaramaswamy"
+    },
+    "names": {
+      "en": "Kothandaramaswamy"
+    },
+    "searchText": "Kothandaramaswamy Kothandaramaswamy Kothandaramaswamy viewpoint Ramanathapuram TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3482776,
+      9.2331119
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11292003985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11292003985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "runa-vimochana-theertham-ramanathapuram-tn",
+    "name": {
+      "en": "Runa Vimochana Theertham",
+      "ta": "ருண விமோச்சன தீர்த்தம்",
+      "local": "Runa Vimochana Theertham"
+    },
+    "names": {
+      "ta": "ருண விமோச்சன தீர்த்தம்",
+      "en": "Runa Vimochana Theertham"
+    },
+    "searchText": "Runa Vimochana Theertham ருண விமோச்சன தீர்த்தம் Runa Vimochana Theertham ருண விமோச்சன தீர்த்தம் Runa Vimochana Theertham hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2627661,
+      9.2851955
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11806680476"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11806680476",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "lakshmana-theertham-ramanathapuram-tn",
+    "name": {
+      "en": "Lakshmana Theertham",
+      "local": "Lakshmana Theertham"
+    },
+    "names": {
+      "en": "Lakshmana Theertham"
+    },
+    "searchText": "Lakshmana Theertham Lakshmana Theertham Lakshmana Theertham shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3062937,
+      9.2854508
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11806680479"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11806680479",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.690Z"
+  },
+  {
+    "slug": "rama-theertham-ramanathapuram-tn",
+    "name": {
+      "en": "Rama Theertham",
+      "local": "Rama Theertham"
+    },
+    "names": {
+      "en": "Rama Theertham"
+    },
+    "searchText": "Rama Theertham Rama Theertham Rama Theertham Vishnu shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:vishnu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.3091945,
+      9.2863456
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11806680480"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11806680480",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "mangala-theertham-ramanathapuram-tn",
+    "name": {
+      "en": "Mangala Theertham",
+      "local": "Mangala Theertham"
+    },
+    "names": {
+      "en": "Mangala Theertham"
+    },
+    "searchText": "Mangala Theertham Mangala Theertham Mangala Theertham shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2594662,
+      9.2843468
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11806680481"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11806680481",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ramanathapuram-ramanathapuram-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Ramanathapuram",
+      "ta": "அருள்மிகு பால சுப்பிரமணிய சுவாமி திருக்கோயில்",
+      "local": "அருள்மிகு பால சுப்பிரமணிய சுவாமி திருக்கோயில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு பால சுப்பிரமணிய சுவாமி திருக்கோயில்",
+      "en": "Unnamed hindu temple near Ramanathapuram"
+    },
+    "searchText": "Unnamed hindu temple near Ramanathapuram அருள்மிகு பால சுப்பிரமணிய சுவாமி திருக்கோயில் அருள்மிகு பால சுப்பிரமணிய சுவாமி திருக்கோயில் அருள்மிகு பால சுப்பிரமணிய சுவாமி திருக்கோயில் Unnamed hindu temple near Ramanathapuram Murugan hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      79.216928,
+      9.2853491
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11806680483"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11806680483",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "oppilan-pallivasal-mosque-ramanathapuram-tn",
+    "name": {
+      "en": "Oppilan Pallivasal Mosque",
+      "local": "Oppilan Pallivasal Mosque"
+    },
+    "names": {
+      "en": "Oppilan Pallivasal Mosque"
+    },
+    "searchText": "Oppilan Pallivasal Mosque Oppilan Pallivasal Mosque Oppilan Pallivasal Mosque mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5046686,
+      9.1434363
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077176666"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077176666",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "kalpar-muni-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Kalpar Muni Temple",
+      "local": "Kalpar Muni Temple"
+    },
+    "names": {
+      "en": "Kalpar Muni Temple"
+    },
+    "searchText": "Kalpar Muni Temple Kalpar Muni Temple Kalpar Muni Temple Guardian Deity hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      78.7001222,
+      9.2036997
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077248148"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077248148",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "kalbar-kuniyamman-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Kalbar Kuniyamman Temple",
+      "ta": "கல்பார் கூனியம்மன் கோவில்",
+      "local": "Kalbar Kuniyamman Temple"
+    },
+    "names": {
+      "ta": "கல்பார் கூனியம்மன் கோவில்",
+      "en": "Kalbar Kuniyamman Temple"
+    },
+    "searchText": "Kalbar Kuniyamman Temple கல்பார் கூனியம்மன் கோவில் Kalbar Kuniyamman Temple கல்பார் கூனியம்மன் கோவில் Kalbar Kuniyamman Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6964752,
+      9.2030215
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077248149"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077248149",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "adancheri-sri-pathirakali-amman-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Adancheri Sri Pathirakali Amman Temple",
+      "ta": "அடஞ்சேரி ஶ்ரீ பத்திரகாளி அம்மன் டெம்பிள்",
+      "local": "Adancheri Sri Pathirakali Amman Temple"
+    },
+    "names": {
+      "ta": "அடஞ்சேரி ஶ்ரீ பத்திரகாளி அம்மன் டெம்பிள்",
+      "en": "Adancheri Sri Pathirakali Amman Temple"
+    },
+    "searchText": "Adancheri Sri Pathirakali Amman Temple அடஞ்சேரி ஶ்ரீ பத்திரகாளி அம்மன் டெம்பிள் Adancheri Sri Pathirakali Amman Temple அடஞ்சேரி ஶ்ரீ பத்திரகாளி அம்மன் டெம்பிள் Adancheri Sri Pathirakali Amman Temple Local Goddess / Amman hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.6776641,
+      9.198585
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077257868"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077257868",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "msec-boys-mosque-ramanathapuram-tn",
+    "name": {
+      "en": "MSEC Boys Mosque",
+      "local": "MSEC Boys Mosque"
+    },
+    "names": {
+      "en": "MSEC Boys Mosque"
+    },
+    "searchText": "MSEC Boys Mosque MSEC Boys Mosque MSEC Boys Mosque mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7605771,
+      9.2407854
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077265128"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077265128",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "sri-kantariamman-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Kantariamman Temple",
+      "local": "Sri Kantariamman Temple"
+    },
+    "names": {
+      "en": "Sri Kantariamman Temple"
+    },
+    "searchText": "Sri Kantariamman Temple Sri Kantariamman Temple Sri Kantariamman Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8573769,
+      9.2595232
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077328784"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077328784",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "kannan-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Kannan Temple",
+      "local": "Kannan Temple"
+    },
+    "names": {
+      "en": "Kannan Temple"
+    },
+    "searchText": "Kannan Temple Kannan Temple Kannan Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8097474,
+      9.2567293
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077330286"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077330286",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "kaanjirankudi-jumma-mosque-ramanathapuram-tn",
+    "name": {
+      "en": "Kaanjirankudi Jumma Mosque",
+      "local": "Kaanjirankudi Jumma Mosque"
+    },
+    "names": {
+      "en": "Kaanjirankudi Jumma Mosque"
+    },
+    "searchText": "Kaanjirankudi Jumma Mosque Kaanjirankudi Jumma Mosque Kaanjirankudi Jumma Mosque mosque Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8120482,
+      9.2531499
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12077330287"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12077330287",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "muthuregunathapuram-sri-seven-flower-king-muneeswarar-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Muthuregunathapuram Sri Seven Flower King Muneeswarar Temple",
+      "ta": "முத்துரெகுநாதபுரம் அருள்மிகு ஏழு பூவரசு தர்ம முனீஸ்வரர் ஆலயம்",
+      "local": "Muthuregunathapuram Sri Seven Flower King Muneeswarar Temple"
+    },
+    "names": {
+      "ta": "முத்துரெகுநாதபுரம் அருள்மிகு ஏழு பூவரசு தர்ம முனீஸ்வரர் ஆலயம்",
+      "en": "Muthuregunathapuram Sri Seven Flower King Muneeswarar Temple"
+    },
+    "searchText": "Muthuregunathapuram Sri Seven Flower King Muneeswarar Temple முத்துரெகுநாதபுரம் அருள்மிகு ஏழு பூவரசு தர்ம முனீஸ்வரர் ஆலயம் Muthuregunathapuram Sri Seven Flower King Muneeswarar Temple முத்துரெகுநாதபுரம் அருள்மிகு ஏழு பூவரசு தர்ம முனீஸ்வரர் ஆலயம் Muthuregunathapuram Sri Seven Flower King Muneeswarar Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9032901,
+      9.5055477
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078297077"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078297077",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "palkulam-shri-selvamuthu-mariyamma-kovil-ramanathapuram-tn",
+    "name": {
+      "en": "Palkulam Shri Selvamuthu Mariyamma Kovil",
+      "ta": "பால்குளம் ஶ்ரீ செல்வமுத்து மாரியம்மா கோவில்",
+      "local": "Palkulam Shri Selvamuthu Mariyamma Kovil"
+    },
+    "names": {
+      "ta": "பால்குளம் ஶ்ரீ செல்வமுத்து மாரியம்மா கோவில்",
+      "en": "Palkulam Shri Selvamuthu Mariyamma Kovil"
+    },
+    "searchText": "Palkulam Shri Selvamuthu Mariyamma Kovil பால்குளம் ஶ்ரீ செல்வமுத்து மாரியம்மா கோவில் Palkulam Shri Selvamuthu Mariyamma Kovil பால்குளம் ஶ்ரீ செல்வமுத்து மாரியம்மா கோவில் Palkulam Shri Selvamuthu Mariyamma Kovil hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8945651,
+      9.5681873
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078306332"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078306332",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "muthumari-amman-kovil-ramanathapuram-tn",
+    "name": {
+      "en": "Muthumari Amman Kovil",
+      "ta": "முத்துமாரி அம்மன் கோவில்",
+      "local": "Muthumari Amman Kovil"
+    },
+    "names": {
+      "ta": "முத்துமாரி அம்மன் கோவில்",
+      "en": "Muthumari Amman Kovil"
+    },
+    "searchText": "Muthumari Amman Kovil முத்துமாரி அம்மன் கோவில் Muthumari Amman Kovil முத்துமாரி அம்மன் கோவில் Muthumari Amman Kovil Local Goddess / Amman hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.9064054,
+      9.5244774
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078321493"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078321493",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "om-sakthi-mariyamnan-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Om Sakthi Mariyamnan Temple",
+      "ta": "ஓம் சக்தி மாரியம்மன் கோவில்",
+      "local": "Om Sakthi Mariyamnan Temple"
+    },
+    "names": {
+      "ta": "ஓம் சக்தி மாரியம்மன் கோவில்",
+      "en": "Om Sakthi Mariyamnan Temple"
+    },
+    "searchText": "Om Sakthi Mariyamnan Temple ஓம் சக்தி மாரியம்மன் கோவில் Om Sakthi Mariyamnan Temple ஓம் சக்தி மாரியம்மன் கோவில் Om Sakthi Mariyamnan Temple Local Goddess / Amman hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.900118,
+      9.5185964
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078327675"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078327675",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "arokya-annai-church-sambai-ramanathapuram-tn",
+    "name": {
+      "en": "Arokya Annai Church, Sambai",
+      "local": "Arokya Annai Church, Sambai"
+    },
+    "names": {
+      "en": "Arokya Annai Church, Sambai"
+    },
+    "searchText": "Arokya Annai Church, Sambai Arokya Annai Church, Sambai Arokya Annai Church, Sambai church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.897398,
+      9.5188413
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078327692"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078327692",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "vinayagar-kovil-ramanathapuram-tn",
+    "name": {
+      "en": "Vinayagar Kovil",
+      "ta": "விநாயகர் கோவில்",
+      "local": "Vinayagar Kovil"
+    },
+    "names": {
+      "ta": "விநாயகர் கோவில்",
+      "en": "Vinayagar Kovil"
+    },
+    "searchText": "Vinayagar Kovil விநாயகர் கோவில் Vinayagar Kovil விநாயகர் கோவில் Vinayagar Kovil Ganesha hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.9034386,
+      9.5235654
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078327694"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078327694",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "karuppan-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Karuppan Temple",
+      "ta": "கருப்பன் கோயில்",
+      "local": "Karuppan Temple"
+    },
+    "names": {
+      "ta": "கருப்பன் கோயில்",
+      "en": "Karuppan Temple"
+    },
+    "searchText": "Karuppan Temple கருப்பன் கோயில் Karuppan Temple கருப்பன் கோயில் Karuppan Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8954035,
+      9.5261614
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078334888"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078334888",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "sri-vinayagar-hut-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Vinayagar Hut Temple",
+      "ta": "ஸ்ரீ விநாயகர் கோயில்",
+      "local": "Sri Vinayagar Hut Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ விநாயகர் கோயில்",
+      "en": "Sri Vinayagar Hut Temple"
+    },
+    "searchText": "Sri Vinayagar Hut Temple ஸ்ரீ விநாயகர் கோயில் Sri Vinayagar Hut Temple ஸ்ரீ விநாயகர் கோயில் Sri Vinayagar Hut Temple Ganesha hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.8942133,
+      9.5284958
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078334927"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078334927",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "sri-pama-rukumani-samaetha-krishnar-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Pama Rukumani Samaetha Krishnar Temple",
+      "ta": "ஶ்ரீ பம ருக்குமணி சமேத கிருஷ்ணர் டெம்பிள்",
+      "local": "Sri Pama Rukumani Samaetha Krishnar Temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ பம ருக்குமணி சமேத கிருஷ்ணர் டெம்பிள்",
+      "en": "Sri Pama Rukumani Samaetha Krishnar Temple"
+    },
+    "searchText": "Sri Pama Rukumani Samaetha Krishnar Temple ஶ்ரீ பம ருக்குமணி சமேத கிருஷ்ணர் டெம்பிள் Sri Pama Rukumani Samaetha Krishnar Temple ஶ்ரீ பம ருக்குமணி சமேத கிருஷ்ணர் டெம்பிள் Sri Pama Rukumani Samaetha Krishnar Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.892571,
+      9.5382093
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078336843"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078336843",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "sri-sakthi-mariyamman-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Sakthi Mariyamman Temple",
+      "ta": "ஸ்ரீ சக்தி மாரியம்மன் கோவில்",
+      "local": "Sri Sakthi Mariyamman Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ சக்தி மாரியம்மன் கோவில்",
+      "en": "Sri Sakthi Mariyamman Temple"
+    },
+    "searchText": "Sri Sakthi Mariyamman Temple ஸ்ரீ சக்தி மாரியம்மன் கோவில் Sri Sakthi Mariyamman Temple ஸ்ரீ சக்தி மாரியம்மன் கோவில் Sri Sakthi Mariyamman Temple Local Goddess / Amman hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.9158895,
+      9.6008963
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078377434"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078377434",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "sri-kaaliamman-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Kaaliamman Temple",
+      "ta": "ஶ்ரீ காளியம்மன் கோவில்",
+      "local": "Sri Kaaliamman Temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ காளியம்மன் கோவில்",
+      "en": "Sri Kaaliamman Temple"
+    },
+    "searchText": "Sri Kaaliamman Temple ஶ்ரீ காளியம்மன் கோவில் Sri Kaaliamman Temple ஶ்ரீ காளியம்மன் கோவில் Sri Kaaliamman Temple hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9163038,
+      9.5897194
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078382163"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078382163",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "st-michael-s-church-ramanathapuram-tn",
+    "name": {
+      "en": "St. Michael's Church",
+      "local": "St. Michael's Church"
+    },
+    "names": {
+      "en": "St. Michael's Church"
+    },
+    "searchText": "St. Michael's Church St. Michael's Church St. Michael's Church church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.944461,
+      9.6541432
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078395293"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078395293",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "madha-kebi-puthu-oranankudi-ramanathapuram-tn",
+    "name": {
+      "en": "Madha Kebi Puthu Oranankudi",
+      "local": "Madha Kebi Puthu Oranankudi"
+    },
+    "names": {
+      "en": "Madha Kebi Puthu Oranankudi"
+    },
+    "searchText": "Madha Kebi Puthu Oranankudi Madha Kebi Puthu Oranankudi Madha Kebi Puthu Oranankudi church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9184375,
+      9.6238049
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078409071"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078409071",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "karudaiya-ayyanar-kovil-kadalur-ramanathapuram-tn",
+    "name": {
+      "en": "Karudaiya Ayyanar Kovil Kadalur",
+      "local": "Karudaiya Ayyanar Kovil Kadalur"
+    },
+    "names": {
+      "en": "Karudaiya Ayyanar Kovil Kadalur"
+    },
+    "searchText": "Karudaiya Ayyanar Kovil Kadalur Karudaiya Ayyanar Kovil Kadalur Karudaiya Ayyanar Kovil Kadalur Guardian Deity hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      78.9360364,
+      9.6291861
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078409417"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078409417",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "st-sebastian-s-church-sambai-ramanathapuram-tn",
+    "name": {
+      "en": "St. Sebastian's Church, Sambai",
+      "local": "St. Sebastian's Church, Sambai"
+    },
+    "names": {
+      "en": "St. Sebastian's Church, Sambai"
+    },
+    "searchText": "St. Sebastian's Church, Sambai St. Sebastian's Church, Sambai St. Sebastian's Church, Sambai church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9806826,
+      9.6992465
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078449991"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078449991",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "ramanathapuram-tn",
+    "name": {
+      "en": "ஜெகமாரியம்மன் ஆலயம்",
+      "local": "ஜெகமாரியம்மன் ஆலயம்"
+    },
+    "names": {
+      "en": "ஜெகமாரியம்மன் ஆலயம்"
+    },
+    "searchText": "ஜெகமாரியம்மன் ஆலயம் ஜெகமாரியம்மன் ஆலயம் ஜெகமாரியம்மன் ஆலயம் Local Goddess / Amman hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.9415542,
+      9.693171
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078460066"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078460066",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "narenthal-mariamman-kovil-ramanathapuram-tn",
+    "name": {
+      "en": "Narenthal Mariamman Kovil",
+      "local": "Narenthal Mariamman Kovil"
+    },
+    "names": {
+      "en": "Narenthal Mariamman Kovil"
+    },
+    "searchText": "Narenthal Mariamman Kovil Narenthal Mariamman Kovil Narenthal Mariamman Kovil Local Goddess / Amman hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.045491,
+      9.7751986
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12080208847"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12080208847",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "sri-dharma-sathaiya-ayyanar-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Dharma Sathaiya Ayyanar Temple",
+      "local": "Sri Dharma Sathaiya Ayyanar Temple"
+    },
+    "names": {
+      "en": "Sri Dharma Sathaiya Ayyanar Temple"
+    },
+    "searchText": "Sri Dharma Sathaiya Ayyanar Temple Sri Dharma Sathaiya Ayyanar Temple Sri Dharma Sathaiya Ayyanar Temple Guardian Deity hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      79.0814296,
+      9.8374983
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12080220279"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12080220279",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "st-sebastian-s-church-of-ettuseri-ramanathapuram-tn",
+    "name": {
+      "en": "St. Sebastian's Church of Ettuseri",
+      "local": "St. Sebastian's Church of Ettuseri"
+    },
+    "names": {
+      "en": "St. Sebastian's Church of Ettuseri"
+    },
+    "searchText": "St. Sebastian's Church of Ettuseri St. Sebastian's Church of Ettuseri St. Sebastian's Church of Ettuseri church Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0786241,
+      9.835558
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12080224808"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12080224808",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "kamudi-kottai-ramanathapuram-tn",
+    "name": {
+      "en": "Kamudi Kottai",
+      "local": "Kamudi Kottai"
+    },
+    "names": {
+      "en": "Kamudi Kottai"
+    },
+    "searchText": "Kamudi Kottai Kamudi Kottai Kamudi Kottai monument Ramanathapuram TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3752504,
+      9.4153122
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12121948117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12121948117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "mangai-makali-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Mangai Makali Temple",
+      "local": "மங்கை மாகாளி கோயில்"
+    },
+    "names": {
+      "en": "Mangai Makali Temple"
+    },
+    "searchText": "Mangai Makali Temple மங்கை மாகாளி கோயில் Mangai Makali Temple Local Goddess / Amman shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.7403455,
+      9.3182845
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13046162302"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13046162302",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "shri-suyambu-varahi-amman-temple-ramanathapuram-tn",
+    "name": {
+      "en": "Shri Suyambu Varahi Amman Temple",
+      "local": "Shri Suyambu Varahi Amman Temple"
+    },
+    "names": {
+      "en": "Shri Suyambu Varahi Amman Temple"
+    },
+    "searchText": "Shri Suyambu Varahi Amman Temple Shri Suyambu Varahi Amman Temple Shri Suyambu Varahi Amman Temple Local Goddess / Amman shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.7404273,
+      9.3186622
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 06:00-13:30, Mo-Su 16:00-20:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13046171403"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13046171403",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "sri-panchmukhi-hanuman-temple-and-floating-stones-ramanathapuram-tn",
+    "name": {
+      "en": "Sri Panchmukhi Hanuman Temple and Floating Stones",
+      "local": "Sri Panchmukhi Hanuman Temple and Floating Stones"
+    },
+    "names": {
+      "en": "Sri Panchmukhi Hanuman Temple and Floating Stones"
+    },
+    "searchText": "Sri Panchmukhi Hanuman Temple and Floating Stones Sri Panchmukhi Hanuman Temple and Floating Stones Sri Panchmukhi Hanuman Temple and Floating Stones Hanuman shrine Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:hanuman",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "shrine",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.3067138,
+      9.2864529
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13983689401"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13983689401",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "villoondi-theertham-ramanathapuram-tn",
+    "name": {
+      "en": "Villoondi Theertham",
+      "local": "Villoondi Theertham"
+    },
+    "names": {
+      "en": "Villoondi Theertham"
+    },
+    "searchText": "Villoondi Theertham Villoondi Theertham Villoondi Theertham hindu temple Ramanathapuram TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2622908,
+      9.292839
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13985009101"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13985009101",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  },
+  {
+    "slug": "house-of-kalam-apj-abdul-kalam-house-museum-ramanathapuram-tn",
+    "name": {
+      "en": "House of Kalam (APJ Abdul Kalam House/Museum)",
+      "local": "House of Kalam (APJ Abdul Kalam House/Museum)"
+    },
+    "names": {
+      "en": "House of Kalam (APJ Abdul Kalam House/Museum)"
+    },
+    "searchText": "House of Kalam (APJ Abdul Kalam House/Museum) House of Kalam (APJ Abdul Kalam House/Museum) House of Kalam (APJ Abdul Kalam House/Museum) museum Ramanathapuram TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "ramanathapuram"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ramanathapuram",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.312316,
+      9.284696
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13985755002"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13985755002",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:17.691Z"
+  }
+]

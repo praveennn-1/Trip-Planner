@@ -1,0 +1,1235 @@
+[
+  {
+    "osmId": "node/1167005784",
+    "name": "John Wesley Methodist Centre",
+    "coordinates": [
+      77.492135,
+      10.2356207
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1167052391",
+    "name": "Dolphin's Nose",
+    "coordinates": [
+      77.487211,
+      10.2090447
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1167052848",
+    "name": "Village Temple",
+    "coordinates": [
+      77.5000821,
+      10.1975733
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1167079520",
+    "name": "Boat House",
+    "coordinates": [
+      77.4909166,
+      10.2322316
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1167080197",
+    "name": "TTDC Boat House",
+    "coordinates": [
+      77.4873363,
+      10.234632
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1168847290",
+    "name": null,
+    "coordinates": [
+      77.4912859,
+      10.2479379
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1168847548",
+    "name": "Sri Vardhaman Mahavir",
+    "coordinates": [
+      77.4939506,
+      10.249255
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337489",
+    "name": "Bhajan Madam",
+    "coordinates": [
+      77.6278682,
+      10.2761841
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337495",
+    "name": "Mayazhagar Temple",
+    "coordinates": [
+      77.6284319,
+      10.2841603
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337500",
+    "name": "Mayana Kazhi Temple",
+    "coordinates": [
+      77.6318374,
+      10.2897141
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337505",
+    "name": "Venketesha Perumal Temple",
+    "coordinates": [
+      77.6279442,
+      10.2749317
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337538",
+    "name": "Murugan Temple",
+    "coordinates": [
+      77.627673,
+      10.2853113
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337542",
+    "name": "Ramar Temple",
+    "coordinates": [
+      77.6296519,
+      10.2824085
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337595",
+    "name": "Church",
+    "coordinates": [
+      77.6304342,
+      10.2810723
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337599",
+    "name": "Kal Azhagar Temple",
+    "coordinates": [
+      77.6247542,
+      10.2819973
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/1191337609",
+    "name": "Venketesha Perumal Temple",
+    "coordinates": [
+      77.6252832,
+      10.2739971
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2152139503",
+    "name": "Temple Holy Car Shelter",
+    "coordinates": [
+      78.1232384,
+      9.9202673
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/2152354373",
+    "name": "Rat Tail Falls View",
+    "coordinates": [
+      77.6290306,
+      10.2139423
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2152354374",
+    "name": "Or Lady Of La Saleth Shrine",
+    "coordinates": [
+      77.485235,
+      10.2233134
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2152381812",
+    "name": "CSI Church",
+    "coordinates": [
+      77.4933367,
+      10.2326872
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2189663457",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      77.8181661,
+      9.6320544
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2211307639",
+    "name": "muthunakshi amman temple",
+    "coordinates": [
+      77.8178266,
+      9.6322835
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2245090364",
+    "name": "Masaniamman temple",
+    "coordinates": [
+      77.8126959,
+      9.6289812
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2264103235",
+    "name": "naninar temple",
+    "coordinates": [
+      77.8172132,
+      9.6319646
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2264103237",
+    "name": "vinayagar temple",
+    "coordinates": [
+      77.8170589,
+      9.6311951
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2376412391",
+    "name": "Shrine",
+    "coordinates": [
+      77.500947,
+      10.197328
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2376412396",
+    "name": "Shrine",
+    "coordinates": [
+      77.4862625,
+      10.2116207
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2376412490",
+    "name": null,
+    "coordinates": [
+      77.4868523,
+      10.2082047
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2445781167",
+    "name": "Sri Ramar Kovil",
+    "coordinates": [
+      77.9556316,
+      9.5910769
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2445802231",
+    "name": "Church",
+    "coordinates": [
+      77.9714301,
+      9.5915557
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/2447116304",
+    "name": "Perumal Kovil",
+    "coordinates": [
+      78.4586477,
+      9.6947858
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/3447500693",
+    "name": "Ashoka Pillar",
+    "coordinates": [
+      77.4917867,
+      10.2299031
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/3514039593",
+    "name": "Coaker's Walk",
+    "coordinates": [
+      77.493739,
+      10.232375
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/3720959173",
+    "name": "Keezhadi",
+    "coordinates": [
+      78.1883333,
+      9.8638889
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4340226396",
+    "name": "Sri Parasakthi Mariamman Temple",
+    "coordinates": [
+      77.9537346,
+      9.5875251
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4381036703",
+    "name": null,
+    "coordinates": [
+      77.9539555,
+      9.5929188
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4381079702",
+    "name": "Sri Renganathar Temple",
+    "coordinates": [
+      77.9572805,
+      9.5915026
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4382017464",
+    "name": "Sangili Karuppa Swamy Kovil",
+    "coordinates": [
+      77.9523243,
+      9.5841026
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4382045737",
+    "name": "Farmers' Market",
+    "coordinates": [
+      77.9510955,
+      9.5924203
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4387533961",
+    "name": "Kamarajar's House",
+    "coordinates": [
+      77.9529271,
+      9.5848586
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4398734692",
+    "name": null,
+    "coordinates": [
+      77.4837251,
+      9.9822519
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4405908783",
+    "name": null,
+    "coordinates": [
+      77.5027494,
+      10.2376776
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4405908784",
+    "name": "Boathouse",
+    "coordinates": [
+      77.4877726,
+      10.2380291
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4405908786",
+    "name": null,
+    "coordinates": [
+      77.4986953,
+      10.2414389
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4405909412",
+    "name": null,
+    "coordinates": [
+      77.5426654,
+      10.266791
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4568155203",
+    "name": "Sri Bala Subramaniya Swami Temple",
+    "coordinates": [
+      77.9531702,
+      9.5872639
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4595774599",
+    "name": null,
+    "coordinates": [
+      77.7634114,
+      10.2136101
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4601384125",
+    "name": "Anjanayer Temple",
+    "coordinates": [
+      77.9211985,
+      10.2745164
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4601441170",
+    "name": "RC Church",
+    "coordinates": [
+      77.9220134,
+      10.2795091
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4601453393",
+    "name": "Vinayagar temple",
+    "coordinates": [
+      77.93202,
+      10.2857946
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4607421891",
+    "name": null,
+    "coordinates": [
+      77.4927837,
+      10.2281122
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4613464592",
+    "name": null,
+    "coordinates": [
+      77.4873513,
+      10.2122938
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4613475089",
+    "name": null,
+    "coordinates": [
+      77.4873914,
+      10.216465
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4763418817",
+    "name": "Sri Ujjani Maha Kali Amman Temple",
+    "coordinates": [
+      78.0102851,
+      9.5711721
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4819830624",
+    "name": null,
+    "coordinates": [
+      77.4885299,
+      10.2517523
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4945820364",
+    "name": null,
+    "coordinates": [
+      77.9938991,
+      9.6210049
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/4945820365",
+    "name": null,
+    "coordinates": [
+      77.9901943,
+      9.6234993
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/5003295542",
+    "name": "Mount Zion Lutherian Church",
+    "coordinates": [
+      77.4905032,
+      10.2366135
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/5645202043",
+    "name": "Sivan Kovil",
+    "coordinates": [
+      77.6296089,
+      9.9442993
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/5893818097",
+    "name": "Chinna pallivasal",
+    "coordinates": [
+      77.9547395,
+      9.5890531
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/5933576387",
+    "name": null,
+    "coordinates": [
+      77.4873499,
+      10.2197715
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/6153121525",
+    "name": null,
+    "coordinates": [
+      77.9547183,
+      9.5818997
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/6153121534",
+    "name": null,
+    "coordinates": [
+      77.9537742,
+      9.5843766
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/6160955385",
+    "name": null,
+    "coordinates": [
+      77.9619181,
+      9.5832252
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/6813020321",
+    "name": null,
+    "coordinates": [
+      78.4166712,
+      9.7195475
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/6813020322",
+    "name": null,
+    "coordinates": [
+      78.4294546,
+      9.7049697
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/6816089469",
+    "name": null,
+    "coordinates": [
+      78.3307975,
+      9.7450689
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7299773947",
+    "name": "Central Church",
+    "coordinates": [
+      77.4894994,
+      10.2383689
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7299796913",
+    "name": "Jamia Masjid",
+    "coordinates": [
+      77.4957214,
+      10.2364098
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7313003230",
+    "name": "St Thomas RC Church",
+    "coordinates": [
+      77.5445154,
+      10.2664122
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7322540513",
+    "name": "St. Thomas' Church",
+    "coordinates": [
+      77.5313193,
+      10.2836525
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7322676363",
+    "name": "Padua St. Anthony's",
+    "coordinates": [
+      77.5340627,
+      10.2719104
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7322901988",
+    "name": "Arul Sri Kaliamman Temple",
+    "coordinates": [
+      77.5246623,
+      10.2633042
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7322902518",
+    "name": "Vinayakar Koil",
+    "coordinates": [
+      77.5002248,
+      10.2685141
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7322902583",
+    "name": "Sri Sangili Karuppannan Swami Koil",
+    "coordinates": [
+      77.5022846,
+      10.270487
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7322902585",
+    "name": null,
+    "coordinates": [
+      77.5037143,
+      10.2695804
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7322902716",
+    "name": "Roadside Church",
+    "coordinates": [
+      77.5087354,
+      10.2890521
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7371622070",
+    "name": "Murugan temple",
+    "coordinates": [
+      77.5078422,
+      10.2787186
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7379623431",
+    "name": "Pillayaar Koil",
+    "coordinates": [
+      77.5306912,
+      10.2835479
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7379623436",
+    "name": null,
+    "coordinates": [
+      77.5303084,
+      10.283675
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7379623437",
+    "name": null,
+    "coordinates": [
+      77.5303097,
+      10.2837079
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7495663554",
+    "name": null,
+    "coordinates": [
+      77.5304264,
+      10.2831425
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7500963540",
+    "name": "Karuppusamy Koil",
+    "coordinates": [
+      77.5353502,
+      10.2815287
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7557996999",
+    "name": null,
+    "coordinates": [
+      77.5110528,
+      10.2791977
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7601131237",
+    "name": "Latchumana Perumal Tirukkoil",
+    "coordinates": [
+      77.5449304,
+      10.2654302
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/7944651630",
+    "name": null,
+    "coordinates": [
+      77.9536736,
+      9.5877123
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/8149429634",
+    "name": null,
+    "coordinates": [
+      77.9548627,
+      9.584569
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/8482049988",
+    "name": "St. Antony's Church",
+    "coordinates": [
+      77.5385535,
+      10.2765572
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/8487955439",
+    "name": null,
+    "coordinates": [
+      77.5402164,
+      10.2776234
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/9381220273",
+    "name": "Kakana Muthaiya Kovil,  Pudhupatty",
+    "coordinates": [
+      78.4459656,
+      10.0086434
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/9381281247",
+    "name": "மந்தை கருப்பு கோவில், புதுப்பட்டி",
+    "coordinates": [
+      78.4515191,
+      10.0076193
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/9381295218",
+    "name": "பாலவிநாயகர் கோவில், புதுப்பட்டி",
+    "coordinates": [
+      78.4515744,
+      10.0079724
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/9381351231",
+    "name": "வீரம் விளைந்த வெள்ளலூர் நாடு",
+    "coordinates": [
+      78.4511214,
+      10.0081531
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/9560774088",
+    "name": "Silver Cascade Falls",
+    "coordinates": [
+      77.510299,
+      10.2419935
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/10028004709",
+    "name": null,
+    "coordinates": [
+      77.4947047,
+      10.0249558
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/10028004710",
+    "name": null,
+    "coordinates": [
+      77.4912822,
+      10.0086746
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/10169257131",
+    "name": null,
+    "coordinates": [
+      77.9171386,
+      10.1681099
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/10996771143",
+    "name": "Palar Dam viewpoint",
+    "coordinates": [
+      77.5410402,
+      10.2934462
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/10996972311",
+    "name": "Palar Mariamman Kovil",
+    "coordinates": [
+      77.54049,
+      10.2933116
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11181169036",
+    "name": null,
+    "coordinates": [
+      77.5075578,
+      10.2561411
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11181480608",
+    "name": null,
+    "coordinates": [
+      77.4905956,
+      10.2887433
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11342672369",
+    "name": null,
+    "coordinates": [
+      78.0967232,
+      9.7373305
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11383451470",
+    "name": null,
+    "coordinates": [
+      77.4831614,
+      10.2246004
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11516606570",
+    "name": null,
+    "coordinates": [
+      78.1850556,
+      9.8640085
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11518547470",
+    "name": null,
+    "coordinates": [
+      78.1936024,
+      9.8557579
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11519966841",
+    "name": null,
+    "coordinates": [
+      77.4894609,
+      10.2243605
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11811086059",
+    "name": "Adiparashakti Temple",
+    "coordinates": [
+      77.5019014,
+      10.2399402
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11811111757",
+    "name": "Kodaikanal Township Daily Vegetable Market",
+    "coordinates": [
+      77.4947156,
+      10.2365618
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11811120071",
+    "name": "Sri Varadaraja Perumal Aalayam",
+    "coordinates": [
+      77.4967489,
+      10.2383745
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816626554",
+    "name": "Temple",
+    "coordinates": [
+      77.6343494,
+      10.192368
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816636686",
+    "name": "Perumal temple",
+    "coordinates": [
+      77.6209424,
+      10.1673678
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816651681",
+    "name": "Temple",
+    "coordinates": [
+      77.6886076,
+      10.1640012
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816660802",
+    "name": "Temple",
+    "coordinates": [
+      77.6491289,
+      10.1697256
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816661997",
+    "name": "Temple",
+    "coordinates": [
+      77.54514,
+      10.134335
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816661998",
+    "name": "Temple",
+    "coordinates": [
+      77.5105613,
+      10.1888666
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816672440",
+    "name": "Temple",
+    "coordinates": [
+      77.6893092,
+      10.1696106
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816672441",
+    "name": "Temple",
+    "coordinates": [
+      77.5311933,
+      10.1801357
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816677574",
+    "name": "Temple",
+    "coordinates": [
+      77.6511647,
+      10.1747712
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816677875",
+    "name": "Temple",
+    "coordinates": [
+      77.6919108,
+      10.164382
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816682069",
+    "name": "Temple",
+    "coordinates": [
+      77.6533809,
+      10.1691551
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816684979",
+    "name": "Temple",
+    "coordinates": [
+      77.7294382,
+      10.1695749
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/11816686076",
+    "name": "Temple",
+    "coordinates": [
+      77.6892804,
+      10.1694842
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12078445535",
+    "name": null,
+    "coordinates": [
+      77.9199389,
+      10.2897162
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12078445536",
+    "name": null,
+    "coordinates": [
+      77.9264803,
+      10.2883117
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12078445544",
+    "name": "Constructive Program Museum",
+    "coordinates": [
+      77.9342101,
+      10.2784859
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12099945665",
+    "name": "Veggie market",
+    "coordinates": [
+      77.4912308,
+      10.2364358
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12144414344",
+    "name": null,
+    "coordinates": [
+      77.9244962,
+      10.2802262
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12144442406",
+    "name": null,
+    "coordinates": [
+      77.9052346,
+      10.228495
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12281527581",
+    "name": null,
+    "coordinates": [
+      77.9492456,
+      9.5872475
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12281527586",
+    "name": null,
+    "coordinates": [
+      77.9555358,
+      9.5911056
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12281527595",
+    "name": null,
+    "coordinates": [
+      77.9466313,
+      9.5924258
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12542081838",
+    "name": "Sri Puthadi Kaliamman Temple",
+    "coordinates": [
+      78.457566,
+      10.0476791
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/12843471253",
+    "name": "Parvatamalai temple",
+    "coordinates": [
+      78.2335837,
+      10.0985657
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/13942275048",
+    "name": "Pallivasal",
+    "coordinates": [
+      77.8324104,
+      10.2690683
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/14422860468",
+    "name": "Anjukal Mottai",
+    "coordinates": [
+      77.5522327,
+      9.856992
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/14422860469",
+    "name": "Konakka Mottai",
+    "coordinates": [
+      77.585535,
+      9.8304379
+    ],
+    "reason": "outside_madurai_polygon"
+  },
+  {
+    "osmId": "node/14422860470",
+    "name": "Manjakkal Mottai",
+    "coordinates": [
+      77.5582838,
+      9.8318333
+    ],
+    "reason": "outside_madurai_polygon"
+  }
+]

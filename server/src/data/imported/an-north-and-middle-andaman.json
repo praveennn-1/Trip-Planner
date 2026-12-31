@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "parangara-north-and-middle-andaman-an",
+    "name": {
+      "en": "Parangara",
+      "local": "Parangara"
+    },
+    "names": {
+      "en": "Parangara"
+    },
+    "searchText": "Parangara Parangara Parangara attraction North and Middle Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9,
+      13.05
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674049"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674049",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.381Z"
+  },
+  {
+    "slug": "kinserley-point-north-and-middle-andaman-an",
+    "name": {
+      "en": "Kinserley Point",
+      "local": "Kinserley Point"
+    },
+    "names": {
+      "en": "Kinserley Point"
+    },
+    "searchText": "Kinserley Point Kinserley Point Kinserley Point peak North and Middle Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9667,
+      12.93333
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674054"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674054",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.382Z"
+  },
+  {
+    "slug": "phoenix-point-north-and-middle-andaman-an",
+    "name": {
+      "en": "Phoenix Point",
+      "local": "Phoenix Point"
+    },
+    "names": {
+      "en": "Phoenix Point"
+    },
+    "searchText": "Phoenix Point Phoenix Point Phoenix Point peak North and Middle Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.95,
+      12.83334
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674056"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674056",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.382Z"
+  },
+  {
+    "slug": "roper-point-north-and-middle-andaman-an",
+    "name": {
+      "en": "Roper Point",
+      "local": "Roper Point"
+    },
+    "names": {
+      "en": "Roper Point"
+    },
+    "searchText": "Roper Point Roper Point Roper Point peak North and Middle Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.96489,
+      12.93771
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674057"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674057",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.382Z"
+  },
+  {
+    "slug": "cape-vestal-north-and-middle-andaman-an",
+    "name": {
+      "en": "Cape Vestal",
+      "local": "Cape Vestal"
+    },
+    "names": {
+      "en": "Cape Vestal"
+    },
+    "searchText": "Cape Vestal Cape Vestal Cape Vestal peak North and Middle Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.96562,
+      12.92726
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674058"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674058",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.382Z"
+  },
+  {
+    "slug": "cadell-point-north-and-middle-andaman-an",
+    "name": {
+      "en": "Cadell Point",
+      "local": "Cadell Point"
+    },
+    "names": {
+      "en": "Cadell Point"
+    },
+    "searchText": "Cadell Point Cadell Point Cadell Point peak North and Middle Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.0044417,
+      13.0335423
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674112"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674112",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.382Z"
+  },
+  {
+    "slug": "kalara-north-and-middle-andaman-an",
+    "name": {
+      "en": "Kalara",
+      "local": "Kalara"
+    },
+    "names": {
+      "en": "Kalara"
+    },
+    "searchText": "Kalara Kalara Kalara attraction North and Middle Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.91668,
+      13.05
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674115"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674115",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.382Z"
+  },
+  {
+    "slug": "koh-hee-north-and-middle-andaman-an",
+    "name": {
+      "en": "Koh Hee",
+      "local": "Koh Hee"
+    },
+    "names": {
+      "en": "Koh Hee"
+    },
+    "searchText": "Koh Hee Koh Hee Koh Hee attraction North and Middle Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "north-and-middle-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "north-and-middle-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.8767087,
+      12.8535313
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11682190771"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11682190771",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:26.382Z"
+  }
+]

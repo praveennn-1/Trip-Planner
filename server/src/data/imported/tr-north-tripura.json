@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "jampui-hills-north-tripura-tr",
+    "name": {
+      "en": "Jampui Hills",
+      "local": "Jampui Hills"
+    },
+    "names": {
+      "en": "Jampui Hills"
+    },
+    "searchText": "Jampui Hills Jampui Hills Jampui Hills attraction North Tripura TR",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.277453,
+      24.0534967
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5243827925"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5243827925",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.915Z"
+  },
+  {
+    "slug": "vapual-li-north-tripura-tr",
+    "name": {
+      "en": "Vapual li",
+      "local": "Vapual li"
+    },
+    "names": {
+      "en": "Vapual li"
+    },
+    "searchText": "Vapual li Vapual li Vapual li waterfall North Tripura TR",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.2980176,
+      24.2299605
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7532333385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7532333385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.915Z"
+  },
+  {
+    "slug": "statue-of-lord-shiva-north-tripura-tr",
+    "name": {
+      "en": "Statue of Lord Shiva",
+      "local": "Statue of Lord Shiva"
+    },
+    "names": {
+      "en": "Statue of Lord Shiva"
+    },
+    "searchText": "Statue of Lord Shiva Statue of Lord Shiva Statue of Lord Shiva monument North Tripura TR",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.1622007,
+      24.3799106
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9215488817"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9215488817",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.915Z"
+  },
+  {
+    "slug": "kali-bari-north-tripura-tr",
+    "name": {
+      "en": "Kali bari",
+      "local": "Kali bari"
+    },
+    "names": {
+      "en": "Kali bari"
+    },
+    "searchText": "Kali bari Kali bari Kali bari Local Goddess / Amman shrine North Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      92.1626926,
+      24.3798726
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9215488818"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9215488818",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.915Z"
+  },
+  {
+    "slug": "iskcon-temple-north-tripura-tr",
+    "name": {
+      "en": "Iskcon Temple",
+      "local": "Iskcon Temple"
+    },
+    "names": {
+      "en": "Iskcon Temple"
+    },
+    "searchText": "Iskcon Temple Iskcon Temple Iskcon Temple shrine North Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.1643329,
+      24.3743323
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9217693017"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9217693017",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.915Z"
+  },
+  {
+    "slug": "lalcherra-shiv-mandir-north-tripura-tr",
+    "name": {
+      "en": "Lalcherra Shiv Mandir",
+      "local": "Lalcherra Shiv Mandir"
+    },
+    "names": {
+      "en": "Lalcherra Shiv Mandir"
+    },
+    "searchText": "Lalcherra Shiv Mandir Lalcherra Shiv Mandir Lalcherra Shiv Mandir shrine North Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.1922761,
+      24.4263881
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9262779917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9262779917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.915Z"
+  },
+  {
+    "slug": "pemtala-kalibari-north-tripura-tr",
+    "name": {
+      "en": "Pemtala Kalibari",
+      "local": "প্রেমতলা কালীবাড়ী"
+    },
+    "names": {
+      "en": "Pemtala Kalibari"
+    },
+    "searchText": "Pemtala Kalibari প্রেমতলা কালীবাড়ী Pemtala Kalibari shrine North Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.2266147,
+      24.4469443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9263000917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9263000917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.916Z"
+  },
+  {
+    "slug": "buddha-mandir-north-tripura-tr",
+    "name": {
+      "en": "Buddha Mandir",
+      "local": "Buddha Mandir"
+    },
+    "names": {
+      "en": "Buddha Mandir"
+    },
+    "searchText": "Buddha Mandir Buddha Mandir Buddha Mandir Dharmanagar, Tripura hindu temple North Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:dharmanagar, tripura",
+      "osm_import",
+      "north-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "north-tripura",
+    "village": "Dharmanagar, Tripura",
+    "deity": null,
+    "coordinates": [
+      92.181694,
+      24.3841341
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10587129405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10587129405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:57.916Z"
+  }
+]

@@ -1,0 +1,1003 @@
+[
+  {
+    "slug": "shiva-temple-karur-tn",
+    "name": {
+      "en": "Shiva temple",
+      "local": "Shiva temple"
+    },
+    "names": {
+      "en": "Shiva temple"
+    },
+    "searchText": "Shiva temple Shiva temple Shiva temple Shiva hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      77.9228387,
+      10.6564935
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/818618953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/818618953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "palani-andavar-thirukovil-karur-tn",
+    "name": {
+      "en": "Palani Andavar Thirukovil",
+      "local": "Palani Andavar Thirukovil"
+    },
+    "names": {
+      "en": "Palani Andavar Thirukovil"
+    },
+    "searchText": "Palani Andavar Thirukovil Palani Andavar Thirukovil Palani Andavar Thirukovil hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8894966,
+      11.04242
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1831929688"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1831929688",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "saint-teresa-church-karur-tn",
+    "name": {
+      "en": "Saint Teresa Church",
+      "local": "Saint Teresa Church"
+    },
+    "names": {
+      "en": "Saint Teresa Church"
+    },
+    "searchText": "Saint Teresa Church Saint Teresa Church Saint Teresa Church church Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0785942,
+      10.963233
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1930179677"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1930179677",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "murugan-temple-karur-tn",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      77.847202,
+      10.8516794
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4161498789"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4161498789",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "vennaimalai-murugan-kovil-karur-tn",
+    "name": {
+      "en": "vennaimalai murugan kovil",
+      "local": "vennaimalai murugan kovil"
+    },
+    "names": {
+      "en": "vennaimalai murugan kovil"
+    },
+    "searchText": "vennaimalai murugan kovil vennaimalai murugan kovil vennaimalai murugan kovil karur Murugan hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "village:karur",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": "karur",
+    "deity": "Murugan",
+    "coordinates": [
+      78.0726858,
+      10.9918269
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4292833936"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4292833936",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "perumal-temple-karur-tn",
+    "name": {
+      "en": "Perumal Temple",
+      "local": "Perumal Temple"
+    },
+    "names": {
+      "en": "Perumal Temple"
+    },
+    "searchText": "Perumal Temple Perumal Temple Perumal Temple Vishnu hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.8822531,
+      10.8140103
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4445028790"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4445028790",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "ayyappan-temple-karur-tn",
+    "name": {
+      "en": "Ayyappan Temple",
+      "local": "Ayyappan Temple"
+    },
+    "names": {
+      "en": "Ayyappan Temple"
+    },
+    "searchText": "Ayyappan Temple Ayyappan Temple Ayyappan Temple hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8879703,
+      10.8148587
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4445057989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4445057989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "maariyamman-temple-karur-tn",
+    "name": {
+      "en": "Maariyamman Temple",
+      "local": "Maariyamman Temple"
+    },
+    "names": {
+      "en": "Maariyamman Temple"
+    },
+    "searchText": "Maariyamman Temple Maariyamman Temple Maariyamman Temple hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8937949,
+      10.8031789
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4445058089"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4445058089",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "thanthondrimalai-karur-karur-tn",
+    "name": {
+      "en": "thanthondrimalai,karur",
+      "local": "thanthondrimalai,karur"
+    },
+    "names": {
+      "en": "thanthondrimalai,karur"
+    },
+    "searchText": "thanthondrimalai,karur thanthondrimalai,karur thanthondrimalai,karur shrine Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.08911,
+      10.9368967
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4445060389"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4445060389",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "sri-sadasiva-brahmendra-jeeva-samadhi-karur-tn",
+    "name": {
+      "en": "Sri Sadasiva Brahmendra Jeeva Samadhi",
+      "local": "Sri Sadasiva Brahmendra Jeeva Samadhi"
+    },
+    "names": {
+      "en": "Sri Sadasiva Brahmendra Jeeva Samadhi"
+    },
+    "searchText": "Sri Sadasiva Brahmendra Jeeva Samadhi Sri Sadasiva Brahmendra Jeeva Samadhi Sri Sadasiva Brahmendra Jeeva Samadhi shrine Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1619667,
+      10.9976051
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 08:00-13:00; Mo-Su 16:00-19:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4451303389"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4451303389",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "eswaran-kovil-thirumukkoodalur-karur-tn",
+    "name": {
+      "en": "Eswaran Kovil Thirumukkoodalur",
+      "local": "Eswaran Kovil Thirumukkoodalur"
+    },
+    "names": {
+      "en": "Eswaran Kovil Thirumukkoodalur"
+    },
+    "searchText": "Eswaran Kovil Thirumukkoodalur Eswaran Kovil Thirumukkoodalur Eswaran Kovil Thirumukkoodalur hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1780577,
+      10.9627074
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4754901629"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4754901629",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "mariyamman-kovil-karur-tn",
+    "name": {
+      "en": "Mariyamman Kovil",
+      "local": "Mariyamman Kovil"
+    },
+    "names": {
+      "en": "Mariyamman Kovil"
+    },
+    "searchText": "Mariyamman Kovil Mariyamman Kovil Mariyamman Kovil hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1772161,
+      10.9640797
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4754913024"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4754913024",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "arulmigu-kadambavanaesuvarar-thirukovil-karur-tn",
+    "name": {
+      "en": "Arulmigu Kadambavanaesuvarar Thirukovil",
+      "local": "Arulmigu Kadambavanaesuvarar Thirukovil"
+    },
+    "names": {
+      "en": "Arulmigu Kadambavanaesuvarar Thirukovil"
+    },
+    "searchText": "Arulmigu Kadambavanaesuvarar Thirukovil Arulmigu Kadambavanaesuvarar Thirukovil Arulmigu Kadambavanaesuvarar Thirukovil hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4179237,
+      10.9424389
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4951079647"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4951079647",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "sri-rathinagireeswarar-temple-karur-tn",
+    "name": {
+      "en": "Sri Rathinagireeswarar Temple",
+      "local": "Sri Rathinagireeswarar Temple"
+    },
+    "names": {
+      "en": "Sri Rathinagireeswarar Temple"
+    },
+    "searchText": "Sri Rathinagireeswarar Temple Sri Rathinagireeswarar Temple Sri Rathinagireeswarar Temple hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3833031,
+      10.8783931
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4977767153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4977767153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-karur-karur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Karur",
+      "local": "Unnamed hindu temple near Karur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Karur"
+    },
+    "searchText": "Unnamed hindu temple near Karur Unnamed hindu temple near Karur hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3875558,
+      10.8794902
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4977767199"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4977767199",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-karur-karur-tn-node-8097021198",
+    "name": {
+      "en": "Unnamed hindu temple near Karur",
+      "local": "Unnamed hindu temple near Karur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Karur"
+    },
+    "searchText": "Unnamed hindu temple near Karur Unnamed hindu temple near Karur hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0859679,
+      10.9606325
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8097021198"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8097021198",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "csi-henry-little-memorial-church-karur-tn",
+    "name": {
+      "en": "csi henry little memorial church",
+      "local": "csi henry little memorial church"
+    },
+    "names": {
+      "en": "csi henry little memorial church"
+    },
+    "searchText": "csi henry little memorial church csi henry little memorial church csi henry little memorial church church Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0814884,
+      10.9628661
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8097108570"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8097108570",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "arulmigu-mariamman-temple-karur-tn",
+    "name": {
+      "en": "arulmigu mariamman temple",
+      "local": "arulmigu mariamman temple"
+    },
+    "names": {
+      "en": "arulmigu mariamman temple"
+    },
+    "searchText": "arulmigu mariamman temple arulmigu mariamman temple arulmigu mariamman temple Local Goddess / Amman hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0388847,
+      10.9630264
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8107926895"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8107926895",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "shri-murugan-temple-karur-tn",
+    "name": {
+      "en": "shri murugan temple",
+      "local": "shri murugan temple"
+    },
+    "names": {
+      "en": "shri murugan temple"
+    },
+    "searchText": "shri murugan temple shri murugan temple shri murugan temple Murugan hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.090833,
+      10.9410479
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8108033163"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8108033163",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "unnamed-church-near-karur-karur-tn",
+    "name": {
+      "en": "Unnamed church near Karur",
+      "local": "Unnamed church near Karur"
+    },
+    "names": {
+      "en": "Unnamed church near Karur"
+    },
+    "searchText": "Unnamed church near Karur Unnamed church near Karur church Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0123696,
+      11.0658535
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12621944782"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12621944782",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "rangamalai-shri-malleeswarar-temple-karur-tn",
+    "name": {
+      "en": "Rangamalai Shri Malleeswarar Temple",
+      "ta": "ரங்கமலை ஶ்ரீ மல்லீஸ்வரர் கோவில்",
+      "local": "Rangamalai Shri Malleeswarar Temple"
+    },
+    "names": {
+      "ta": "ரங்கமலை ஶ்ரீ மல்லீஸ்வரர் கோவில்",
+      "en": "Rangamalai Shri Malleeswarar Temple"
+    },
+    "searchText": "Rangamalai Shri Malleeswarar Temple ரங்கமலை ஶ்ரீ மல்லீஸ்வரர் கோவில் Rangamalai Shri Malleeswarar Temple ரங்கமலை ஶ்ரீ மல்லீஸ்வரர் கோவில் Rangamalai Shri Malleeswarar Temple hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9201548,
+      10.6482189
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12658201363"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12658201363",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "arulmigu-mariyamman-temple-karur-tn",
+    "name": {
+      "en": "Arulmigu Mariyamman Temple",
+      "ta": "அருள்மிகு மாரியம்மன் திருக்கோயில்",
+      "local": "Arulmigu Mariyamman Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு மாரியம்மன் திருக்கோயில்",
+      "en": "Arulmigu Mariyamman Temple"
+    },
+    "searchText": "Arulmigu Mariyamman Temple அருள்மிகு மாரியம்மன் திருக்கோயில் Arulmigu Mariyamman Temple அருள்மிகு மாரியம்மன் திருக்கோயில் Arulmigu Mariyamman Temple hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4247596,
+      10.9352448
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13851193953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13851193953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "arulmigu-maththiyasuneshwarar-temple-karur-tn",
+    "name": {
+      "en": "Arulmigu Maththiyasuneshwarar Temple",
+      "ta": "அருள்மிகு மத்தியார்சுனேஸ்வரர் திருக்கோயில்",
+      "local": "Arulmigu Maththiyasuneshwarar Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு மத்தியார்சுனேஸ்வரர் திருக்கோயில்",
+      "en": "Arulmigu Maththiyasuneshwarar Temple"
+    },
+    "searchText": "Arulmigu Maththiyasuneshwarar Temple அருள்மிகு மத்தியார்சுனேஸ்வரர் திருக்கோயில் Arulmigu Maththiyasuneshwarar Temple அருள்மிகு மத்தியார்சுனேஸ்வரர் திருக்கோயில் Arulmigu Maththiyasuneshwarar Temple hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4448511,
+      10.9203588
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13851193957"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13851193957",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-karur-karur-tn-node-13851193958",
+    "name": {
+      "en": "Unnamed hindu temple near Karur",
+      "local": "Unnamed hindu temple near Karur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Karur"
+    },
+    "searchText": "Unnamed hindu temple near Karur Unnamed hindu temple near Karur hindu temple Karur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "karur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4447998,
+      10.9215324
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13851193958"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13851193958",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:17.106Z"
+  }
+]

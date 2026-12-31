@@ -1,0 +1,246 @@
+{
+  "generatedAt": "2026-12-31",
+  "note": "Official state/UT temple endowment, tourism, and heritage source registry. Reuse status must be reviewed against each portal's terms before automated scraping; Geofabrik India OSM (ODbL-1.0) and Wikidata (CC0-1.0) remain the primary bulk open sources.",
+  "globalSources": [
+    {
+      "name": "Geofabrik India OpenStreetMap Extract",
+      "url": "https://download.geofabrik.de/asia/india-latest.osm.pbf",
+      "license": "ODbL-1.0",
+      "status": "used",
+      "notes": "Primary bulk source for POIs, temples, monuments, waterfalls, beaches, parks, and multilingual name:* tags."
+    },
+    {
+      "name": "Local Government Directory (LGD)",
+      "url": "https://lgdirectory.gov.in/",
+      "license": "GODL-India",
+      "status": "used",
+      "notes": "Official master checklist source for 28 States, 8 UTs, and districts."
+    },
+    {
+      "name": "Archaeological Survey of India (ASI)",
+      "url": "https://asi.nic.in/",
+      "license": "Government Public Info",
+      "status": "unavailable",
+      "notes": "No bulk machine-readable API; referenced via Wikidata/UNESCO cross-links."
+    }
+  ],
+  "states": {
+    "TN": {
+      "stateName": "Tamil Nadu",
+      "testPriority": 1,
+      "templeEndowment": { "name": "HR&CE Department, Tamil Nadu", "url": "https://hrce.tn.gov.in/", "status": "not_permitted_for_reuse", "notes": "Public portal exists; confirm written permission / RTI before bulk reuse." },
+      "tourism": { "name": "Tamil Nadu Tourism (TTDC)", "url": "https://www.tamilnadutourism.tn.gov.in/", "status": "not_permitted_for_reuse", "notes": "HTML portal; link out for official booking instead of scraping." },
+      "heritage": { "name": "TN Department of Archaeology", "url": "https://www.tnarch.gov.in/", "status": "unavailable", "notes": "No bulk open API; cross-referenced with Wikidata/OSM." }
+    },
+    "KL": {
+      "stateName": "Kerala",
+      "templeEndowment": { "name": "Travancore / Cochin / Malabar Devaswom Boards", "url": "https://www.travancoredevaswomboard.org/", "status": "not_permitted_for_reuse", "notes": "Separate board portals; manual verification only." },
+      "tourism": { "name": "Kerala Tourism", "url": "https://www.keralatourism.org/", "status": "not_permitted_for_reuse", "notes": "Rich portal; copyright protected — used for outbound links only." },
+      "heritage": { "name": "Kerala State Archaeology Department", "url": "https://archaeology.kerala.gov.in/", "status": "unavailable", "notes": "No open bulk export." }
+    },
+    "KA": {
+      "stateName": "Karnataka",
+      "templeEndowment": { "name": "Muzrai (Hindu Religious Institutions) Dept", "url": "https://itms.kar.nic.in/", "status": "unavailable", "notes": "No public bulk dataset available." },
+      "tourism": { "name": "Karnataka Tourism", "url": "https://karnatakatourism.org/", "status": "not_permitted_for_reuse", "notes": "Outbound reference only." },
+      "heritage": { "name": "Dept of Archaeology, Museums & Heritage", "url": "https://archaeology.karnataka.gov.in/", "status": "unavailable", "notes": "Cross-referenced via Wikidata/OSM." }
+    },
+    "AP": {
+      "stateName": "Andhra Pradesh",
+      "templeEndowment": { "name": "AP Endowments Department", "url": "https://tms.ap.gov.in/", "status": "not_permitted_for_reuse", "notes": "Portal terms restrict scraping." },
+      "tourism": { "name": "APTDC", "url": "https://tourism.ap.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "AP Archaeology & Museums", "url": "https://www.aparchaeology.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "TS": {
+      "stateName": "Telangana",
+      "templeEndowment": { "name": "Telangana Endowments Dept", "url": "https://endowments.telangana.gov.in/", "status": "unavailable", "notes": "No open bulk JSON/CSV feed." },
+      "tourism": { "name": "Telangana Tourism", "url": "https://tourism.telangana.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Dept of Heritage Telangana", "url": "https://heritage.telangana.gov.in/", "status": "unavailable", "notes": "No open bulk feed." }
+    },
+    "PY": {
+      "stateName": "Puducherry",
+      "templeEndowment": { "name": "Hindu Religious Institutions Dept", "url": "https://py.gov.in/", "status": "unavailable", "notes": "No dedicated bulk API." },
+      "tourism": { "name": "Puducherry Tourism", "url": "https://tourism.py.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "INTACH Puducherry / Heritage Cell", "url": "https://www.intach.org/", "status": "not_permitted_for_reuse", "notes": "Copyrighted listings." }
+    },
+    "LD": {
+      "stateName": "Lakshadweep",
+      "templeEndowment": { "name": "UT Administration", "url": "https://lakshadweep.gov.in/", "status": "unavailable", "notes": "No separate endowment list." },
+      "tourism": { "name": "Lakshadweep Tourism (SPORTS)", "url": "https://lakshadweeptourism.com/", "status": "not_permitted_for_reuse", "notes": "Entry permit portal linked directly." },
+      "heritage": { "name": "ASI Circle / UT Archive", "url": "https://lakshadweep.gov.in/", "status": "unavailable", "notes": "No open bulk export." }
+    },
+    "RJ": {
+      "stateName": "Rajasthan",
+      "templeEndowment": { "name": "Devasthan Department Rajasthan", "url": "https://devasthan.rajasthan.gov.in/", "status": "not_permitted_for_reuse", "notes": "Reference only; confirm reuse terms." },
+      "tourism": { "name": "Rajasthan Tourism (RTDC)", "url": "https://www.tourism.rajasthan.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound reference only." },
+      "heritage": { "name": "Dept of Archaeology & Museums", "url": "https://museumsrajasthan.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "GJ": {
+      "stateName": "Gujarat",
+      "templeEndowment": { "name": "Gujarat Pavitra Yatradham Vikas Board", "url": "https://yatradham.gujarat.gov.in/", "status": "not_permitted_for_reuse", "notes": "Portal terms apply." },
+      "tourism": { "name": "Gujarat Tourism", "url": "https://www.gujarattourism.com/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Archaeology", "url": "https://archaeology.gujarat.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "MH": {
+      "stateName": "Maharashtra",
+      "templeEndowment": { "name": "Charity Commissioner / Devasthan Trusts", "url": "https://charity.maharashtra.gov.in/", "status": "unavailable", "notes": "Trust registry is not structured for tourism." },
+      "tourism": { "name": "MTDC Maharashtra", "url": "https://www.maharashtratourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Archaeology & Museums", "url": "https://maharashtra.gov.in/", "status": "unavailable", "notes": "No bulk export." }
+    },
+    "GA": {
+      "stateName": "Goa",
+      "templeEndowment": { "name": "Goa Devasthan Committee Lists", "url": "https://www.goa.gov.in/", "status": "unavailable", "notes": "No centralized open API." },
+      "tourism": { "name": "Goa Tourism", "url": "https://goatourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Archives & Archaeology", "url": "https://archives.goa.gov.in/", "status": "unavailable", "notes": "No bulk export." }
+    },
+    "DH": {
+      "stateName": "Dadra and Nagar Haveli and Daman and Diu",
+      "templeEndowment": { "name": "UT Administration", "url": "https://ddd.gov.in/", "status": "unavailable", "notes": "No dedicated endowment API." },
+      "tourism": { "name": "Daman & Diu / DNH Tourism", "url": "https://tourism.ddd.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "UT Heritage Cell", "url": "https://ddd.gov.in/", "status": "unavailable", "notes": "Covered via OSM + Wikidata." }
+    },
+    "UP": {
+      "stateName": "Uttar Pradesh",
+      "templeEndowment": { "name": "UP Dharmarth Karya Vibhag", "url": "https://updharmarthkarya.in/", "status": "not_permitted_for_reuse", "notes": "Reference only." },
+      "tourism": { "name": "UP Tourism", "url": "https://uptourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "UP State Archaeology Dept", "url": "https://upculture.up.nic.in/", "status": "unavailable", "notes": "No open bulk API." }
+    },
+    "UK": {
+      "stateName": "Uttarakhand",
+      "templeEndowment": { "name": "Badri-Kedar Temple Committee", "url": "https://badrinath-kedarnath.gov.in/", "status": "not_permitted_for_reuse", "notes": "Official booking link only." },
+      "tourism": { "name": "Uttarakhand Tourism (UTDB)", "url": "https://uttarakhandtourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Culture & Archaeology", "url": "https://culture.uk.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "HP": {
+      "stateName": "Himachal Pradesh",
+      "templeEndowment": { "name": "HP Temple Trusts (Language & Culture)", "url": "https://himachal.nic.in/", "status": "unavailable", "notes": "No centralized bulk API." },
+      "tourism": { "name": "Himachal Tourism (HPTDC)", "url": "https://himachaltourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "State Museum & Archaeology", "url": "https://hp.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "PB": {
+      "stateName": "Punjab",
+      "templeEndowment": { "name": "SGPC / Historic Shrines", "url": "https://sgpc.net/", "status": "not_permitted_for_reuse", "notes": "Official shrine portal only." },
+      "tourism": { "name": "Punjab Tourism", "url": "https://punjabtourism.punjab.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Dept of Tourism & Cultural Affairs", "url": "https://punjab.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "HR": {
+      "stateName": "Haryana",
+      "templeEndowment": { "name": "Haryana Shrine Boards", "url": "https://haryana.gov.in/", "status": "unavailable", "notes": "No unified bulk API." },
+      "tourism": { "name": "Haryana Tourism", "url": "https://haryanatourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Dept of Archaeology & Museums", "url": "https://archaeologyharyana.nic.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "DL": {
+      "stateName": "Delhi",
+      "templeEndowment": { "name": "Delhi Religious Trusts", "url": "https://delhi.gov.in/", "status": "unavailable", "notes": "Covered via OSM + Wikidata." },
+      "tourism": { "name": "Delhi Tourism (DTTDC)", "url": "https://delhitourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Delhi Dept of Archaeology", "url": "https://archaeology.delhi.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "CH": {
+      "stateName": "Chandigarh",
+      "templeEndowment": { "name": "UT Administration", "url": "https://chandigarh.gov.in/", "status": "unavailable", "notes": "No separate endowment portal." },
+      "tourism": { "name": "Chandigarh Tourism", "url": "https://chandigarhtourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "UT Heritage Conservation", "url": "https://chandigarh.gov.in/", "status": "unavailable", "notes": "Covered via OSM + Wikidata." }
+    },
+    "MP": {
+      "stateName": "Madhya Pradesh",
+      "templeEndowment": { "name": "MP Dharmasva Dept / Temple Trusts", "url": "https://mp.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "MP Tourism Board", "url": "https://www.mptourism.com/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Archaeology, Archives & Museums", "url": "https://archaeology.mp.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "CG": {
+      "stateName": "Chhattisgarh",
+      "templeEndowment": { "name": "CG Religious Trusts", "url": "https://cgstate.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Chhattisgarh Tourism Board", "url": "https://www.chhattisgarhtourism.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Culture & Archaeology", "url": "https://cgculture.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "WB": {
+      "stateName": "West Bengal",
+      "templeEndowment": { "name": "WB Religious Trusts", "url": "https://wb.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "WB Tourism", "url": "https://wbtourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "WB Heritage Commission", "url": "https://wbhc.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "OD": {
+      "stateName": "Odisha",
+      "templeEndowment": { "name": "Odisha Endowment Commissioner", "url": "https://endowment.odisha.gov.in/", "status": "unavailable", "notes": "No public bulk tourism feed." },
+      "tourism": { "name": "Odisha Tourism", "url": "https://odishatourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Odisha State Archaeology", "url": "https://odishaculture.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "BR": {
+      "stateName": "Bihar",
+      "templeEndowment": { "name": "Bihar State Board of Religious Trusts", "url": "https://bsbrt.bihar.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Bihar Tourism", "url": "https://tourism.bihar.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Archaeology Bihar", "url": "https://state.bihar.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "JH": {
+      "stateName": "Jharkhand",
+      "templeEndowment": { "name": "Jharkhand Religious Trusts", "url": "https://jharkhand.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Jharkhand Tourism", "url": "https://tourism.jharkhand.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Archaeology", "url": "https://jharkhand.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "AS": {
+      "stateName": "Assam",
+      "templeEndowment": { "name": "Assam Satra & Temple Boards", "url": "https://assam.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Awesome Assam Tourism", "url": "https://tourism.assam.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Archaeology Assam", "url": "https://archaeology.assam.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "AR": {
+      "stateName": "Arunachal Pradesh",
+      "templeEndowment": { "name": "Indigenous & Monastery Lists", "url": "https://arunachalpradesh.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Arunachal Tourism", "url": "https://arunachaltourism.com/", "status": "not_permitted_for_reuse", "notes": "Outbound & eILP portal link." },
+      "heritage": { "name": "Dept of Research & Culture", "url": "https://arunachalpradesh.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "ML": {
+      "stateName": "Meghalaya",
+      "templeEndowment": { "name": "State Cultural Registry", "url": "https://meghalaya.gov.in/", "status": "unavailable", "notes": "No dedicated endowment API." },
+      "tourism": { "name": "Meghalaya Tourism", "url": "https://www.meghalayatourism.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Directorate of Arts & Culture", "url": "https://meghalaya.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "MN": {
+      "stateName": "Manipur",
+      "templeEndowment": { "name": "State Temple Registry", "url": "https://manipur.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Manipur Tourism", "url": "https://manipurtourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound & ILP portal link." },
+      "heritage": { "name": "Dept of Art & Culture", "url": "https://manipur.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "MZ": {
+      "stateName": "Mizoram",
+      "templeEndowment": { "name": "State Cultural Registry", "url": "https://mizoram.gov.in/", "status": "unavailable", "notes": "No dedicated endowment API." },
+      "tourism": { "name": "Mizoram Tourism", "url": "https://tourism.mizoram.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound & ILP portal link." },
+      "heritage": { "name": "Dept of Art & Culture", "url": "https://artandculture.mizoram.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "NL": {
+      "stateName": "Nagaland",
+      "templeEndowment": { "name": "State Cultural Registry", "url": "https://nagaland.gov.in/", "status": "unavailable", "notes": "No dedicated endowment API." },
+      "tourism": { "name": "Nagaland Tourism", "url": "https://tourism.nagaland.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound & ILP portal link." },
+      "heritage": { "name": "Dept of Art & Culture", "url": "https://nagaland.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "TR": {
+      "stateName": "Tripura",
+      "templeEndowment": { "name": "Tripura Religious Trusts", "url": "https://tripura.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Tripura Tourism", "url": "https://tripuratourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Dept of Information & Culture", "url": "https://tripura.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "SK": {
+      "stateName": "Sikkim",
+      "templeEndowment": { "name": "Ecclesiastical Affairs Dept", "url": "https://sikkim.gov.in/", "status": "unavailable", "notes": "No open bulk API." },
+      "tourism": { "name": "Sikkim Tourism", "url": "https://www.sikkimtourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Dept of Culture", "url": "https://sikkim.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "JK": {
+      "stateName": "Jammu and Kashmir",
+      "templeEndowment": { "name": "Shrine Boards (Vaishno Devi / Amarnath)", "url": "https://www.maavaishnodevi.org/", "status": "not_permitted_for_reuse", "notes": "Official shrine portal link only." },
+      "tourism": { "name": "J&K Tourism", "url": "https://tourism.jk.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound link only." },
+      "heritage": { "name": "Dept of Archives, Archaeology & Museums", "url": "https://jk.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "LA": {
+      "stateName": "Ladakh",
+      "templeEndowment": { "name": "Ladakh Monastery Registry", "url": "https://ladakh.gov.in/", "status": "unavailable", "notes": "Covered via OSM + Wikidata." },
+      "tourism": { "name": "Ladakh Tourism", "url": "https://ladakh.nic.in/", "status": "not_permitted_for_reuse", "notes": "Outbound & permit info link." },
+      "heritage": { "name": "UT Culture & Heritage", "url": "https://ladakh.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    },
+    "AN": {
+      "stateName": "Andaman and Nicobar Islands",
+      "templeEndowment": { "name": "UT Administration", "url": "https://www.andaman.gov.in/", "status": "unavailable", "notes": "No dedicated endowment API." },
+      "tourism": { "name": "Andaman Tourism", "url": "https://www.andamantourism.gov.in/", "status": "not_permitted_for_reuse", "notes": "Outbound & RAP info link." },
+      "heritage": { "name": "UT Art & Culture", "url": "https://www.andaman.gov.in/", "status": "unavailable", "notes": "No bulk API." }
+    }
+  }
+}

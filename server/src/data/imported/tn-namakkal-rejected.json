@@ -1,0 +1,416 @@
+[
+  {
+    "osmId": "node/1831929688",
+    "name": "Palani Andavar Thirukovil",
+    "coordinates": [
+      77.8894966,
+      11.04242
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/2690877207",
+    "name": "Maariamman Kovil Temple",
+    "coordinates": [
+      77.727191,
+      11.3153611
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/3582960993",
+    "name": "Sakthi Vinayagar Temple",
+    "coordinates": [
+      77.7173236,
+      11.3441721
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/4416236994",
+    "name": "Marutha Veera Samy Koil",
+    "coordinates": [
+      78.4495223,
+      11.1170034
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/4534818544",
+    "name": null,
+    "coordinates": [
+      77.7303948,
+      11.3310661
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/4535183597",
+    "name": null,
+    "coordinates": [
+      77.9299929,
+      11.0618397
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/4535183598",
+    "name": null,
+    "coordinates": [
+      77.9129609,
+      11.0703004
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/4535200489",
+    "name": null,
+    "coordinates": [
+      77.9325289,
+      11.0676065
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/5238962324",
+    "name": null,
+    "coordinates": [
+      77.7263138,
+      11.3392044
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/5238962325",
+    "name": null,
+    "coordinates": [
+      77.7281501,
+      11.3417666
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/5238962823",
+    "name": null,
+    "coordinates": [
+      77.7251594,
+      11.3343473
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/5338398821",
+    "name": "Sri selca vinayaga Aalayam",
+    "coordinates": [
+      78.3856078,
+      11.0787891
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/5713785406",
+    "name": null,
+    "coordinates": [
+      78.2833495,
+      11.0583934
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/5713786228",
+    "name": null,
+    "coordinates": [
+      78.2832417,
+      11.0381672
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/5892827286",
+    "name": null,
+    "coordinates": [
+      78.007696,
+      11.0884699
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/6168244568",
+    "name": "Sri PonkaliammanTemple",
+    "coordinates": [
+      77.8077414,
+      11.1266562
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/6168244570",
+    "name": "Sangalikaruppan temple",
+    "coordinates": [
+      77.8033265,
+      11.1258916
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/6367893425",
+    "name": "Angala Paremeshwari Temple",
+    "coordinates": [
+      78.4789062,
+      11.0488918
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/6918631880",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      77.7412118,
+      11.3238819
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/6918645061",
+    "name": "kaatu vinayagar",
+    "coordinates": [
+      77.7429069,
+      11.3226655
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/6926233579",
+    "name": null,
+    "coordinates": [
+      77.776868,
+      11.242443
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7169959953",
+    "name": "Erode Corporation Park",
+    "coordinates": [
+      77.7322825,
+      11.3260313
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7171213567",
+    "name": "Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம்",
+    "coordinates": [
+      77.731671,
+      11.3396468
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7689382152",
+    "name": "Sankagiri Fort",
+    "coordinates": [
+      77.8639376,
+      11.4792256
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7689382153",
+    "name": null,
+    "coordinates": [
+      77.8576183,
+      11.4797092
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7693274223",
+    "name": null,
+    "coordinates": [
+      77.8682613,
+      11.5018934
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7693274224",
+    "name": null,
+    "coordinates": [
+      77.8935814,
+      11.5113973
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7693274225",
+    "name": null,
+    "coordinates": [
+      77.8502798,
+      11.5187143
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7693274226",
+    "name": null,
+    "coordinates": [
+      77.8675317,
+      11.5148876
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7693274227",
+    "name": null,
+    "coordinates": [
+      77.8104543,
+      11.5108506
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7693274228",
+    "name": null,
+    "coordinates": [
+      77.8144026,
+      11.5038278
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7693274229",
+    "name": null,
+    "coordinates": [
+      77.8201532,
+      11.5369428
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/7846258757",
+    "name": "park 1",
+    "coordinates": [
+      77.8238302,
+      11.2403701
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/8106055317",
+    "name": null,
+    "coordinates": [
+      77.7190194,
+      11.3480753
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/8325071899",
+    "name": "siddhi vinayagar",
+    "coordinates": [
+      77.7282942,
+      11.3272206
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/8382668884",
+    "name": null,
+    "coordinates": [
+      77.7492893,
+      11.2009883
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/8382668885",
+    "name": null,
+    "coordinates": [
+      77.7519956,
+      11.199428
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/8797164023",
+    "name": "Kaliamman Temple",
+    "coordinates": [
+      77.9407747,
+      11.4736143
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/8797169155",
+    "name": "Mariyamman Temple",
+    "coordinates": [
+      77.9405052,
+      11.4732621
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/9430755903",
+    "name": "புஜங்கேஸ்வரர் கோவில்",
+    "coordinates": [
+      77.8743416,
+      11.4234416
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/9505632329",
+    "name": "Ellaiyaperumal Kovil",
+    "coordinates": [
+      78.4122851,
+      11.1568295
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/11144558267",
+    "name": "Maariyamman temple",
+    "coordinates": [
+      78.4017723,
+      11.1462001
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/11250470500",
+    "name": null,
+    "coordinates": [
+      78.4129941,
+      11.1575274
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/12621944782",
+    "name": null,
+    "coordinates": [
+      78.0123696,
+      11.0658535
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/12883451369",
+    "name": null,
+    "coordinates": [
+      77.7378638,
+      11.1261218
+    ],
+    "reason": "outside_namakkal_polygon"
+  },
+  {
+    "osmId": "node/13765988743",
+    "name": null,
+    "coordinates": [
+      78.0185728,
+      11.567878
+    ],
+    "reason": "outside_namakkal_polygon"
+  }
+]

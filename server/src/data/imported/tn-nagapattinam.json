@@ -1,0 +1,333 @@
+[
+  {
+    "slug": "agneeswarar-temple-thirukollikadu-pongu-sani-stalam-nagapattinam-tn",
+    "name": {
+      "en": "Agneeswarar Temple - Thirukollikadu Pongu Sani Stalam",
+      "local": "Agneeswarar Temple - Thirukollikadu Pongu Sani Stalam"
+    },
+    "names": {
+      "en": "Agneeswarar Temple - Thirukollikadu Pongu Sani Stalam"
+    },
+    "searchText": "Agneeswarar Temple - Thirukollikadu Pongu Sani Stalam Agneeswarar Temple - Thirukollikadu Pongu Sani Stalam Agneeswarar Temple - Thirukollikadu Pongu Sani Stalam hindu temple Nagapattinam TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6934454,
+      10.5088451
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4558788100"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4558788100",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.735Z"
+  },
+  {
+    "slug": "veerataneswarar-temple-thiruvirkudi-nagapattinam-tn",
+    "name": {
+      "en": "Veerataneswarar Temple - Thiruvirkudi",
+      "local": "Veerataneswarar Temple - Thiruvirkudi"
+    },
+    "names": {
+      "en": "Veerataneswarar Temple - Thiruvirkudi"
+    },
+    "searchText": "Veerataneswarar Temple - Thiruvirkudi Veerataneswarar Temple - Thiruvirkudi Veerataneswarar Temple - Thiruvirkudi hindu temple Nagapattinam TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6513193,
+      10.8293718
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4970186227"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4970186227",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.739Z"
+  },
+  {
+    "slug": "unnamed-garden-near-nagapattinam-nagapattinam-tn",
+    "name": {
+      "en": "Unnamed garden near Nagapattinam",
+      "local": "Unnamed garden near Nagapattinam"
+    },
+    "names": {
+      "en": "Unnamed garden near Nagapattinam"
+    },
+    "searchText": "Unnamed garden near Nagapattinam Unnamed garden near Nagapattinam garden Nagapattinam TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6735744,
+      10.5973355
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6098982325"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6098982325",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.739Z"
+  },
+  {
+    "slug": "uzhavar-sandhai-nagapattinam-tn",
+    "name": {
+      "en": "Uzhavar Sandhai",
+      "local": "Uzhavar Sandhai"
+    },
+    "names": {
+      "en": "Uzhavar Sandhai"
+    },
+    "searchText": "Uzhavar Sandhai Uzhavar Sandhai Uzhavar Sandhai market Nagapattinam TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8434431,
+      10.770223
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6160458427"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6160458427",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.739Z"
+  },
+  {
+    "slug": "vedaranyam-satyagraha-memorial-nagapattinam-tn",
+    "name": {
+      "en": "Vedaranyam Satyagraha Memorial",
+      "local": "Vedaranyam Satyagraha Memorial"
+    },
+    "names": {
+      "en": "Vedaranyam Satyagraha Memorial"
+    },
+    "searchText": "Vedaranyam Satyagraha Memorial Vedaranyam Satyagraha Memorial Vedaranyam Satyagraha Memorial memorial Nagapattinam TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8616806,
+      10.3592351
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9518327214"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9518327214",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.739Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nagapattinam-nagapattinam-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Nagapattinam",
+      "local": "Unnamed hindu temple near Nagapattinam"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nagapattinam"
+    },
+    "searchText": "Unnamed hindu temple near Nagapattinam Unnamed hindu temple near Nagapattinam hindu temple Nagapattinam TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7986455,
+      10.7510575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12047492824"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12047492824",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.739Z"
+  },
+  {
+    "slug": "shri-mariyamman-temple-nagapattinam-tn",
+    "name": {
+      "en": "Shri Mariyamman Temple",
+      "ta": "ஶ்ரீ மாரியம்மன் டெம்பிள்",
+      "local": "Shri Mariyamman Temple"
+    },
+    "names": {
+      "ml": "ശ്രീ മാരിയമ്മൻ ക്ഷേത്രം",
+      "ta": "ஶ்ரீ மாரியம்மன் டெம்பிள்",
+      "en": "Shri Mariyamman Temple"
+    },
+    "searchText": "Shri Mariyamman Temple ஶ்ரீ மாரியம்மன் டெம்பிள் Shri Mariyamman Temple ശ്രീ മാരിയമ്മൻ ക്ഷേത്രം ஶ்ரீ மாரியம்மன் டெம்பிள் Shri Mariyamman Temple hindu temple Nagapattinam TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8615239,
+      10.4519511
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12084923972"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12084923972",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.740Z"
+  },
+  {
+    "slug": "shri-muthu-mariyamman-temple-siruthalaikadu-nagapattinam-tn",
+    "name": {
+      "en": "Shri Muthu Mariyamman Temple Siruthalaikadu",
+      "ta": "ஶ்ரீ முத்து மாரியம்மன் டெம்பிள் சிறுதலைக்காடு",
+      "local": "Shri Muthu Mariyamman Temple Siruthalaikadu"
+    },
+    "names": {
+      "ml": "ശ്രീ മുത്തു മാരിയമ്മൻ ക്ഷേത്രം സിരുതലയ്ക്കാട്",
+      "ta": "ஶ்ரீ முத்து மாரியம்மன் டெம்பிள் சிறுதலைக்காடு",
+      "en": "Shri Muthu Mariyamman Temple Siruthalaikadu"
+    },
+    "searchText": "Shri Muthu Mariyamman Temple Siruthalaikadu ஶ்ரீ முத்து மாரியம்மன் டெம்பிள் சிறுதலைக்காடு Shri Muthu Mariyamman Temple Siruthalaikadu ശ്രീ മുത്തു മാരിയമ്മൻ ക്ഷേത്രം സിരുതലയ്ക്കാട് ஶ்ரீ முத்து மாரியம்மன் டெம்பிள் சிறுதலைக்காடு Shri Muthu Mariyamman Temple Siruthalaikadu hindu temple Nagapattinam TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nagapattinam"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nagapattinam",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7624163,
+      10.3386588
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12084933577"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12084933577",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:08.740Z"
+  }
+]

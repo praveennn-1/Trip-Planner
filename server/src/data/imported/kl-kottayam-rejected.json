@@ -1,0 +1,776 @@
+[
+  {
+    "osmId": "node/425213471",
+    "name": "St Stephen's Church, Mundiappally",
+    "coordinates": [
+      76.6190575,
+      9.4219757
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/1165401199",
+    "name": "Kanjar Church",
+    "coordinates": [
+      76.791143,
+      9.8266656
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/1718995957",
+    "name": "Thumpichi Mala Building",
+    "coordinates": [
+      76.8424538,
+      9.8199117
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/1718995964",
+    "name": "Thumpichi Mala Top of way of cross",
+    "coordinates": [
+      76.842545,
+      9.8195209
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/1718998249",
+    "name": "Nadukani Viewpoint",
+    "coordinates": [
+      76.8670714,
+      9.7977528
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/1784850048",
+    "name": "Kurishumala",
+    "coordinates": [
+      76.8868364,
+      9.6773364
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/2241717761",
+    "name": "Kurishumala",
+    "coordinates": [
+      76.8072668,
+      9.8372132
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2288781622",
+    "name": "Thalumkal Home Appliance",
+    "coordinates": [
+      76.8513259,
+      9.7919217
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2315578530",
+    "name": null,
+    "coordinates": [
+      76.8234391,
+      9.8062202
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2664703112",
+    "name": "Kavumpadi Temple",
+    "coordinates": [
+      76.4620779,
+      9.4846296
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2801055930",
+    "name": "St. George Forane Church",
+    "coordinates": [
+      76.8487076,
+      9.7948907
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2914697931",
+    "name": "Nellapara Palli",
+    "coordinates": [
+      76.6778056,
+      9.8462997
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2920026527",
+    "name": null,
+    "coordinates": [
+      76.4037858,
+      9.4430718
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2984336578",
+    "name": "Alekadu sreedharma daiva kshethram",
+    "coordinates": [
+      76.39154,
+      9.8271267
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/2990412885",
+    "name": "murinjapuzha fish market",
+    "coordinates": [
+      76.3906609,
+      9.8201056
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3132596879",
+    "name": "anantha vishnu temple",
+    "coordinates": [
+      76.3924131,
+      9.8298365
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3133561164",
+    "name": null,
+    "coordinates": [
+      76.3851634,
+      9.8481904
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3389565244",
+    "name": "St. Mary’s Chapel, Chorakuzhy",
+    "coordinates": [
+      76.5914002,
+      9.8474929
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3389565258",
+    "name": "Yakobaya",
+    "coordinates": [
+      76.588288,
+      9.8470675
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3412648865",
+    "name": null,
+    "coordinates": [
+      76.5768836,
+      9.8340902
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3592495023",
+    "name": "CSI Church",
+    "coordinates": [
+      76.7563552,
+      9.4351346
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3592496323",
+    "name": "Nagappara",
+    "coordinates": [
+      76.7568366,
+      9.433021
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3592503501",
+    "name": "Oottupara",
+    "coordinates": [
+      76.7638285,
+      9.4480487
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3592519008",
+    "name": "Perumthenaruvi Waterfall",
+    "coordinates": [
+      76.875874,
+      9.4128949
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3605043609",
+    "name": "Nagappara Waterfall",
+    "coordinates": [
+      76.7565665,
+      9.4336787
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3807984415",
+    "name": "Culvert",
+    "coordinates": [
+      76.9649043,
+      9.4212476
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3807984416",
+    "name": "Culvert",
+    "coordinates": [
+      76.9687329,
+      9.4213909
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3807984418",
+    "name": "Hidhaythul Islam Juma Masjid Thulaplly",
+    "coordinates": [
+      76.9705713,
+      9.4220225
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3807984420",
+    "name": "Sree Vaikundapuram Sreekrishnan Swami Temple",
+    "coordinates": [
+      76.9692755,
+      9.4243753
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120889",
+    "name": "Culvert",
+    "coordinates": [
+      76.9473672,
+      9.420378
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120890",
+    "name": "Culvert",
+    "coordinates": [
+      76.9505714,
+      9.4211804
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120891",
+    "name": "Culvert",
+    "coordinates": [
+      76.946614,
+      9.4214343
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120892",
+    "name": "Culvert",
+    "coordinates": [
+      76.9431277,
+      9.421637
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120893",
+    "name": "Culvert",
+    "coordinates": [
+      76.9528779,
+      9.4228526
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120894",
+    "name": "Culvert",
+    "coordinates": [
+      76.9620529,
+      9.4237337
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120895",
+    "name": "Culvert",
+    "coordinates": [
+      76.9418406,
+      9.4246331
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808120896",
+    "name": "Culvert",
+    "coordinates": [
+      76.9543903,
+      9.4249024
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3808155013",
+    "name": "Culvert",
+    "coordinates": [
+      76.9375202,
+      9.4930944
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/3808166919",
+    "name": "Culvert",
+    "coordinates": [
+      76.9100665,
+      9.5160478
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/3809515130",
+    "name": "Culvert",
+    "coordinates": [
+      76.8923631,
+      9.5284711
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/3809515132",
+    "name": "Culvert",
+    "coordinates": [
+      76.8891208,
+      9.5293847
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/3809557777",
+    "name": "Culvert",
+    "coordinates": [
+      76.9710134,
+      9.4127134
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809557778",
+    "name": "Culvert",
+    "coordinates": [
+      76.968897,
+      9.4136898
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809557780",
+    "name": "Culvert",
+    "coordinates": [
+      76.9678811,
+      9.4147695
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809557781",
+    "name": "Culvert",
+    "coordinates": [
+      76.9684175,
+      9.4152231
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809648119",
+    "name": "Culvert",
+    "coordinates": [
+      76.9674953,
+      9.4160321
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809648120",
+    "name": "Culvert",
+    "coordinates": [
+      76.9438699,
+      9.4175165
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809648121",
+    "name": "Culvert",
+    "coordinates": [
+      76.9443534,
+      9.4178126
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809648123",
+    "name": "Culvert",
+    "coordinates": [
+      76.9659925,
+      9.4181981
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809648125",
+    "name": "Culvert",
+    "coordinates": [
+      76.9616207,
+      9.4194561
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809648126",
+    "name": "Culvert",
+    "coordinates": [
+      76.9541477,
+      9.4197709
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3809648127",
+    "name": "Culvert",
+    "coordinates": [
+      76.9553463,
+      9.4201406
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812199104",
+    "name": "Culvert",
+    "coordinates": [
+      76.8684575,
+      9.4237274
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812199105",
+    "name": "Culvert",
+    "coordinates": [
+      76.8578589,
+      9.4246985
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812199112",
+    "name": "St. Marys Church Niravu",
+    "coordinates": [
+      76.8651888,
+      9.4262372
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812212601",
+    "name": "Chathanthara juma masjid",
+    "coordinates": [
+      76.8819927,
+      9.4250067
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812212611",
+    "name": "Sharon Fellowship Church",
+    "coordinates": [
+      76.8807129,
+      9.4384129
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812212612",
+    "name": "St. Sebastian Roman Cathelic church",
+    "coordinates": [
+      76.8804016,
+      9.4282143
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812244257",
+    "name": "Kulamamkuzhy St Andrew's Marthoma church",
+    "coordinates": [
+      76.8536703,
+      9.4412448
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812244269",
+    "name": "St. Bernabas CSI Church",
+    "coordinates": [
+      76.8531401,
+      9.4385671
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812244271",
+    "name": "St. Josephs Church",
+    "coordinates": [
+      76.8517582,
+      9.4329929
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812342506",
+    "name": "Culvert",
+    "coordinates": [
+      76.8659728,
+      9.4111145
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812342507",
+    "name": "Culvert",
+    "coordinates": [
+      76.8609836,
+      9.4167107
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812342508",
+    "name": "Curve & Culvert",
+    "coordinates": [
+      76.8643875,
+      9.4102358
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812342513",
+    "name": "Mar Gregorious Orthodox Church",
+    "coordinates": [
+      76.8551929,
+      9.4230966
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812342528",
+    "name": "Sree Mahadeva Temple Paruva",
+    "coordinates": [
+      76.8675709,
+      9.410774
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812342529",
+    "name": "St. Josephs Malankara Catholic Church",
+    "coordinates": [
+      76.8605286,
+      9.4184746
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3812352854",
+    "name": "San Thome Church",
+    "coordinates": [
+      76.9398382,
+      9.4223938
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/3816559498",
+    "name": "St. George Church",
+    "coordinates": [
+      76.9679237,
+      9.5982105
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/4078390312",
+    "name": "Carmel Mount Chapel",
+    "coordinates": [
+      76.7967262,
+      9.7977245
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/4078390313",
+    "name": null,
+    "coordinates": [
+      76.795137,
+      9.7984342
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/4423498395",
+    "name": null,
+    "coordinates": [
+      76.9470502,
+      9.649425
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/4537441514",
+    "name": "St Sebastians Church Pannimattom",
+    "coordinates": [
+      76.8304017,
+      9.8486687
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/5358618093",
+    "name": "St. Mary's Kananaya Catholic",
+    "coordinates": [
+      76.7419806,
+      9.8409225
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/5510944374",
+    "name": "ST.Xavier's Church Kannankara",
+    "coordinates": [
+      76.3804208,
+      9.6494863
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/6312132839",
+    "name": "Baghath Maram",
+    "coordinates": [
+      76.9405193,
+      9.8509613
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/6312132840",
+    "name": "Gillatin Tree",
+    "coordinates": [
+      76.9410841,
+      9.8511407
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/6367483412",
+    "name": "St. Xavier’s Church, Veliyanadu",
+    "coordinates": [
+      76.4650635,
+      9.4383537
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/6837822085",
+    "name": "Tea Lake Boating",
+    "coordinates": [
+      76.9103763,
+      9.6887934
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/6897361380",
+    "name": "Padappad Sree Devi Temple",
+    "coordinates": [
+      76.5852611,
+      9.4108715
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/7137984110",
+    "name": "Rockhill View Point",
+    "coordinates": [
+      76.9157768,
+      9.7073385
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/7161880446",
+    "name": "St.Marys Church,Arakulam(New)",
+    "coordinates": [
+      76.8309298,
+      9.8104541
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/7171102459",
+    "name": "Mallappally Police Station",
+    "coordinates": [
+      76.6554699,
+      9.4446477
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/7215945222",
+    "name": "Anjilithanam Maha Vishnu Temple",
+    "coordinates": [
+      76.6019934,
+      9.4150289
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/7215976129",
+    "name": "Seventh Day Church, Anjilithanam",
+    "coordinates": [
+      76.6020711,
+      9.4139758
+    ],
+    "reason": "outside_kottayam_polygon"
+  },
+  {
+    "osmId": "node/7290786625",
+    "name": "Parathodu Meenmuttypara Falls",
+    "coordinates": [
+      76.6849803,
+      9.4250397
+    ],
+    "reason": "outside_kottayam_polygon"
+  }
+]

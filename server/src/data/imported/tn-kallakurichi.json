@@ -1,0 +1,1080 @@
+[
+  {
+    "slug": "kattakopuram-kallakurichi-tn",
+    "name": {
+      "en": "kattakopuram",
+      "local": "kattakopuram"
+    },
+    "names": {
+      "en": "kattakopuram"
+    },
+    "searchText": "kattakopuram kattakopuram kattakopuram Thirukoilur hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:thirukoilur",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": "Thirukoilur",
+    "deity": null,
+    "coordinates": [
+      79.2027428,
+      11.9680527
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3591801627"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3591801627",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-thirukovilur-kallakurichi-tn",
+    "name": {
+      "en": "Unnamed mosque near thirukovilur",
+      "local": "Unnamed mosque near thirukovilur"
+    },
+    "names": {
+      "en": "Unnamed mosque near thirukovilur"
+    },
+    "searchText": "Unnamed mosque near thirukovilur Unnamed mosque near thirukovilur thirukovilur mosque Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:thirukovilur",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": "thirukovilur",
+    "deity": null,
+    "coordinates": [
+      79.2018374,
+      11.9657037
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3591907519"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3591907519",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "perumal-koil-periya-gopuram-kallakurichi-tn",
+    "name": {
+      "en": "perumal koil periya Gopuram",
+      "local": "perumal koil periya Gopuram"
+    },
+    "names": {
+      "en": "perumal koil periya Gopuram"
+    },
+    "searchText": "perumal koil periya Gopuram perumal koil periya Gopuram perumal koil periya Gopuram thirukovilur Vishnu hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "village:thirukovilur",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": "thirukovilur",
+    "deity": "Vishnu",
+    "coordinates": [
+      79.204935,
+      11.9664247
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3591907520"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3591907520",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "iratai-pilayar-koil-vinayar-temple-kallakurichi-tn",
+    "name": {
+      "en": "iratai_pilayar_koil_(vinayar_temple)",
+      "local": "iratai_pilayar_koil_(vinayar_temple)"
+    },
+    "names": {
+      "en": "iratai_pilayar_koil_(vinayar_temple)"
+    },
+    "searchText": "iratai_pilayar_koil_(vinayar_temple) iratai_pilayar_koil_(vinayar_temple) iratai_pilayar_koil_(vinayar_temple) thirukkoilur hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:thirukkoilur",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": "thirukkoilur",
+    "deity": null,
+    "coordinates": [
+      79.2003544,
+      11.9644443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3591907531"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3591907531",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "ulagalantha-perumaal-koil-kallakurichi-tn",
+    "name": {
+      "en": "Ulagalantha Perumaal Koil",
+      "local": "Ulagalantha Perumaal Koil"
+    },
+    "names": {
+      "en": "Ulagalantha Perumaal Koil"
+    },
+    "searchText": "Ulagalantha Perumaal Koil Ulagalantha Perumaal Koil Ulagalantha Perumaal Koil hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2020149,
+      11.9669964
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3760299179"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3760299179",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "hanuman-temple-kallakurichi-tn",
+    "name": {
+      "en": "Hanuman temple",
+      "local": "Hanuman temple"
+    },
+    "names": {
+      "en": "Hanuman temple"
+    },
+    "searchText": "Hanuman temple Hanuman temple Hanuman temple Hanuman hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.2992613,
+      11.6913078
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4592097578"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4592097578",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "angalamman-temple-kallakurichi-tn",
+    "name": {
+      "en": "Angalamman Temple",
+      "local": "Angalamman Temple"
+    },
+    "names": {
+      "en": "Angalamman Temple"
+    },
+    "searchText": "Angalamman Temple Angalamman Temple Angalamman Temple hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2932977,
+      11.692866
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4592111233"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4592111233",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "ayyanar-temple-kallakurichi-tn",
+    "name": {
+      "en": "ayyanar temple",
+      "local": "ayyanar temple"
+    },
+    "names": {
+      "en": "ayyanar temple"
+    },
+    "searchText": "ayyanar temple ayyanar temple ayyanar temple Guardian Deity hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      78.7987649,
+      11.662142
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5224388054"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5224388054",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "maniyaman-temple-kallakurichi-tn",
+    "name": {
+      "en": "Maniyaman temple",
+      "local": "Maniyaman temple"
+    },
+    "names": {
+      "en": "Maniyaman temple"
+    },
+    "searchText": "Maniyaman temple Maniyaman temple Maniyaman temple hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7981426,
+      11.6609342
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5224391877"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5224391877",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "annai-kulam-temple-kallakurichi-tn",
+    "name": {
+      "en": "Annai kulam temple",
+      "local": "Annai kulam temple"
+    },
+    "names": {
+      "en": "Annai kulam temple"
+    },
+    "searchText": "Annai kulam temple Annai kulam temple Annai kulam temple hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7997461,
+      11.6667357
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5224404813"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5224404813",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "vanayagar-temple-kallakurichi-tn",
+    "name": {
+      "en": "vanayagar temple",
+      "local": "vanayagar temple"
+    },
+    "names": {
+      "en": "vanayagar temple"
+    },
+    "searchText": "vanayagar temple vanayagar temple vanayagar temple hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8003472,
+      11.6701241
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5224404814"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5224404814",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "kanavai-muniyappan-temple-kallakurichi-tn",
+    "name": {
+      "en": "Kanavai muniyappan temple",
+      "local": "Kanavai muniyappan temple"
+    },
+    "names": {
+      "en": "Kanavai muniyappan temple"
+    },
+    "searchText": "Kanavai muniyappan temple Kanavai muniyappan temple Kanavai muniyappan temple hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7962188,
+      11.6686538
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5224405138"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5224405138",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-market-near-kallakurichi-kallakurichi-tn",
+    "name": {
+      "en": "Unnamed market near Kallakurichi",
+      "local": "Unnamed market near Kallakurichi"
+    },
+    "names": {
+      "en": "Unnamed market near Kallakurichi"
+    },
+    "searchText": "Unnamed market near Kallakurichi Unnamed market near Kallakurichi market Kallakurichi TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.286778,
+      11.6917393
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5226958264"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5226958264",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "fish-market-kallakurichi-tn",
+    "name": {
+      "en": "Fish Market",
+      "local": "Fish Market"
+    },
+    "names": {
+      "en": "Fish Market"
+    },
+    "searchText": "Fish Market Fish Market Fish Market market Kallakurichi TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2923319,
+      11.6913657
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5227114468"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5227114468",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "kaileshanathar-temple-kallakurichi-tn",
+    "name": {
+      "en": "kaileshanathar Temple",
+      "local": "kaileshanathar Temple"
+    },
+    "names": {
+      "en": "kaileshanathar Temple"
+    },
+    "searchText": "kaileshanathar Temple kaileshanathar Temple kaileshanathar Temple hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2913366,
+      11.6928978
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5228585974"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5228585974",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "eshwaran-temple-kallakurichi-tn",
+    "name": {
+      "en": "Eshwaran Temple",
+      "local": "Eshwaran Temple"
+    },
+    "names": {
+      "en": "Eshwaran Temple"
+    },
+    "searchText": "Eshwaran Temple Eshwaran Temple Eshwaran Temple hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2910509,
+      11.6932656
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5228596059"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5228596059",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "angalamman-temple-kallakurichi-tn-node-5235107207",
+    "name": {
+      "en": "Angalamman Temple",
+      "local": "Angalamman Temple"
+    },
+    "names": {
+      "en": "Angalamman Temple"
+    },
+    "searchText": "Angalamman Temple Angalamman Temple Angalamman Temple ulundurpet hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:ulundurpet",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": "ulundurpet",
+    "deity": null,
+    "coordinates": [
+      79.2923027,
+      11.6931392
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5235107207"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5235107207",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "faith-center-church-igl-ammaiyagaram-kallakurichi-tn",
+    "name": {
+      "en": "Faith Center Church - IGL, Ammaiyagaram",
+      "local": "Faith Center Church - IGL, Ammaiyagaram"
+    },
+    "names": {
+      "en": "Faith Center Church - IGL, Ammaiyagaram"
+    },
+    "searchText": "Faith Center Church - IGL, Ammaiyagaram Faith Center Church - IGL, Ammaiyagaram Faith Center Church - IGL, Ammaiyagaram Villupuram church Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:villupuram",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": "Villupuram",
+    "deity": null,
+    "coordinates": [
+      78.8454721,
+      11.6167688
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5255165932"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5255165932",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "adi-perumal-temple-kallakurichi-tn",
+    "name": {
+      "en": "Adi perumal temple",
+      "local": "Adi perumal temple"
+    },
+    "names": {
+      "en": "Adi perumal temple"
+    },
+    "searchText": "Adi perumal temple Adi perumal temple Adi perumal temple Vishnu hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.7950653,
+      11.6988729
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5258171993"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5258171993",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "micheal-s-church-michelpuram-kallakurichi-tn",
+    "name": {
+      "en": "Micheal's Church Michelpuram",
+      "local": "Micheal's Church Michelpuram"
+    },
+    "names": {
+      "en": "Micheal's Church Michelpuram"
+    },
+    "searchText": "Micheal's Church Michelpuram Micheal's Church Michelpuram Micheal's Church Michelpuram Michelpuram church Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:michelpuram",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": "Michelpuram",
+    "deity": null,
+    "coordinates": [
+      78.9541912,
+      12.0273812
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7159836773"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7159836773",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-kallakurichi-kallakurichi-tn",
+    "name": {
+      "en": "Unnamed viewpoint near Kallakurichi",
+      "local": "Unnamed viewpoint near Kallakurichi"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Kallakurichi"
+    },
+    "searchText": "Unnamed viewpoint near Kallakurichi Unnamed viewpoint near Kallakurichi viewpoint Kallakurichi TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8142964,
+      11.7929312
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7810005272"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7810005272",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kallakurichi-kallakurichi-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Kallakurichi",
+      "local": "Unnamed hindu temple near Kallakurichi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kallakurichi"
+    },
+    "searchText": "Unnamed hindu temple near Kallakurichi Unnamed hindu temple near Kallakurichi hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4463572,
+      11.7754293
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9813590320"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9813590320",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-kallakurichi-kallakurichi-tn",
+    "name": {
+      "en": "Unnamed mosque near Kallakurichi",
+      "local": "Unnamed mosque near Kallakurichi"
+    },
+    "names": {
+      "en": "Unnamed mosque near Kallakurichi"
+    },
+    "searchText": "Unnamed mosque near Kallakurichi Unnamed mosque near Kallakurichi mosque Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4054582,
+      11.7949873
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9813590820"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9813590820",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kallakurichi-kallakurichi-tn-node-10197726129",
+    "name": {
+      "en": "Unnamed hindu temple near Kallakurichi",
+      "local": "Unnamed hindu temple near Kallakurichi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kallakurichi"
+    },
+    "searchText": "Unnamed hindu temple near Kallakurichi Unnamed hindu temple near Kallakurichi hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1893583,
+      11.7446034
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10197726129"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10197726129",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kallakurichi-kallakurichi-tn-node-10939090379",
+    "name": {
+      "en": "Unnamed hindu temple near Kallakurichi",
+      "local": "Unnamed hindu temple near Kallakurichi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kallakurichi"
+    },
+    "searchText": "Unnamed hindu temple near Kallakurichi Unnamed hindu temple near Kallakurichi hindu temple Kallakurichi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7888299,
+      11.6797139
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10939090379"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10939090379",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-kallakurichi-kallakurichi-tn",
+    "name": {
+      "en": "Unnamed wayside shrine near Kallakurichi",
+      "local": "Unnamed wayside shrine near Kallakurichi"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Kallakurichi"
+    },
+    "searchText": "Unnamed wayside shrine near Kallakurichi Unnamed wayside shrine near Kallakurichi wayside shrine Kallakurichi TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "christian",
+      "osm_import",
+      "kallakurichi"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "kallakurichi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4012314,
+      11.8031641
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13096992600"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13096992600",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:13.921Z"
+  }
+]

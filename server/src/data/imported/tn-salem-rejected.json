@@ -1,0 +1,713 @@
+[
+  {
+    "osmId": "node/1668206696",
+    "name": "Weekly Market",
+    "coordinates": [
+      77.7488199,
+      11.3605669
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1668208173",
+    "name": "Temple",
+    "coordinates": [
+      77.7472532,
+      11.3761443
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1668208277",
+    "name": "Temple",
+    "coordinates": [
+      77.7566088,
+      11.3747875
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1974082126",
+    "name": "Arulmigu Sri Sangameswarar Kovil",
+    "coordinates": [
+      77.6825865,
+      11.4341844
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1974108678",
+    "name": null,
+    "coordinates": [
+      77.6913734,
+      11.4410617
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1974108876",
+    "name": "Soundamman Temple",
+    "coordinates": [
+      77.6916416,
+      11.4410407
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1974114966",
+    "name": "Sri Kaaliamman Kovil",
+    "coordinates": [
+      77.6916309,
+      11.4438799
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1974128859",
+    "name": "Sri Siddhi Vinayakar Kovil",
+    "coordinates": [
+      77.6956767,
+      11.438129
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/1974137352",
+    "name": "Sri Lakshmi Narayanan Kovil",
+    "coordinates": [
+      77.6884445,
+      11.4380437
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/2272217633",
+    "name": "Muneeswaran Koil",
+    "coordinates": [
+      78.1321668,
+      11.4980772
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/3582960993",
+    "name": "Sakthi Vinayagar Temple",
+    "coordinates": [
+      77.7173236,
+      11.3441721
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/4305461796",
+    "name": "Aaya Kovil",
+    "coordinates": [
+      78.1475616,
+      11.4563179
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/4305472993",
+    "name": "Selliamman Temple",
+    "coordinates": [
+      78.0268193,
+      11.3920875
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/4305472994",
+    "name": "Old Selliamman Temple",
+    "coordinates": [
+      78.0288565,
+      11.3984397
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/4404250093",
+    "name": "Uratchikottai",
+    "coordinates": [
+      77.6905995,
+      11.4765555
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/4526751191",
+    "name": "Mudhaliyar Mariyamman Temple",
+    "coordinates": [
+      77.6909125,
+      11.4387362
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/4526763989",
+    "name": "Raja Vinayagar Temple",
+    "coordinates": [
+      77.6926863,
+      11.4406139
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/4796064421",
+    "name": null,
+    "coordinates": [
+      78.2714961,
+      11.374739
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5185525228",
+    "name": null,
+    "coordinates": [
+      78.4227356,
+      11.8928662
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5209715721",
+    "name": "Bathrakali Amman Kovil",
+    "coordinates": [
+      77.8969792,
+      11.3815081
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5224388054",
+    "name": "ayyanar temple",
+    "coordinates": [
+      78.7987649,
+      11.662142
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5224391877",
+    "name": "Maniyaman temple",
+    "coordinates": [
+      78.7981426,
+      11.6609342
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5224404813",
+    "name": "Annai kulam temple",
+    "coordinates": [
+      78.7997461,
+      11.6667357
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5224404814",
+    "name": "vanayagar temple",
+    "coordinates": [
+      78.8003472,
+      11.6701241
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5224405138",
+    "name": "Kanavai muniyappan temple",
+    "coordinates": [
+      78.7962188,
+      11.6686538
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5238962324",
+    "name": null,
+    "coordinates": [
+      77.7263138,
+      11.3392044
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5238962325",
+    "name": null,
+    "coordinates": [
+      77.7281501,
+      11.3417666
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5251591353",
+    "name": "Farmer Market",
+    "coordinates": [
+      78.0805463,
+      11.4146849
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5251615821",
+    "name": "Kannanoor Mariamman Temple",
+    "coordinates": [
+      78.0691949,
+      11.4474358
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5258171993",
+    "name": "Adi perumal temple",
+    "coordinates": [
+      78.7950653,
+      11.6988729
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5267457882",
+    "name": "Vaaniyar Dam",
+    "coordinates": [
+      78.3296309,
+      11.9029512
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/5267458051",
+    "name": null,
+    "coordinates": [
+      78.341379,
+      11.9576428
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/6367892647",
+    "name": "Manjula house",
+    "coordinates": [
+      78.1943933,
+      11.4603995
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7161554502",
+    "name": "chruch",
+    "coordinates": [
+      78.1896718,
+      11.457794
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7161554506",
+    "name": "anjanaeyar temple",
+    "coordinates": [
+      78.1851888,
+      11.4600355
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7161554507",
+    "name": "temple",
+    "coordinates": [
+      78.1855536,
+      11.4594677
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7161554508",
+    "name": "Shri nithya sumangali maariyamman temple",
+    "coordinates": [
+      78.1839872,
+      11.4594151
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7161554512",
+    "name": "muniyappan temple",
+    "coordinates": [
+      78.1742883,
+      11.4555772
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7161554516",
+    "name": "jummah masjid",
+    "coordinates": [
+      78.1843012,
+      11.4623477
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7161554520",
+    "name": "krishna temple",
+    "coordinates": [
+      78.1928206,
+      11.4568642
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7166399899",
+    "name": "kandhasamy temple",
+    "coordinates": [
+      77.9961013,
+      11.4707645
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7171213567",
+    "name": "Thanthai Periyar Memorial House தந்தை பெரியார் நினைவு இல்லம்",
+    "coordinates": [
+      77.731671,
+      11.3396468
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7690389905",
+    "name": null,
+    "coordinates": [
+      78.1189084,
+      11.4690897
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7690389907",
+    "name": null,
+    "coordinates": [
+      77.8898048,
+      11.404733
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7690389908",
+    "name": null,
+    "coordinates": [
+      77.9206824,
+      11.3519749
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7690394754",
+    "name": null,
+    "coordinates": [
+      77.903409,
+      11.3725597
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7690394755",
+    "name": null,
+    "coordinates": [
+      77.9016924,
+      11.3741269
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/7810005272",
+    "name": null,
+    "coordinates": [
+      78.8142964,
+      11.7929312
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/8106055317",
+    "name": null,
+    "coordinates": [
+      77.7190194,
+      11.3480753
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/8984791259",
+    "name": "Pillayar temple",
+    "coordinates": [
+      78.1416299,
+      11.4097017
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/8984803162",
+    "name": "Om kaliyamman temple",
+    "coordinates": [
+      78.1316778,
+      11.4313129
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/8984806185",
+    "name": "Shri Subramaniar temple",
+    "coordinates": [
+      78.1347011,
+      11.4286307
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/8984808743",
+    "name": "Badrakali Amman Kovil Pillanallur 637403",
+    "coordinates": [
+      78.1314598,
+      11.4325231
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/9081412771",
+    "name": "Shri karpaga Vinayagar Temple",
+    "coordinates": [
+      78.16438,
+      11.3823679
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/9081428731",
+    "name": "Shri Aavudaiyar Swamy Thirukovil",
+    "coordinates": [
+      78.1580734,
+      11.4129957
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/9387287314",
+    "name": null,
+    "coordinates": [
+      78.4350872,
+      11.8638651
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/9425132633",
+    "name": "வெள்ளநல்லாம்பாளையம் - மாரியம்மன் கோவில்",
+    "coordinates": [
+      77.8442577,
+      11.4080062
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/9430679878",
+    "name": "வெள்ளநல்லாம்பாளையம் - முனியப்பன் கோவில்",
+    "coordinates": [
+      77.8556387,
+      11.4099824
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/9430755903",
+    "name": "புஜங்கேஸ்வரர் கோவில்",
+    "coordinates": [
+      77.8743416,
+      11.4234416
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/9864875544",
+    "name": "Pannaiyamman Temple",
+    "coordinates": [
+      78.1370778,
+      11.407123
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/10931917434",
+    "name": null,
+    "coordinates": [
+      77.7543786,
+      11.3491691
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/10939090379",
+    "name": null,
+    "coordinates": [
+      78.7888299,
+      11.6797139
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/11013612382",
+    "name": "Sri Pannai Amman Temple",
+    "coordinates": [
+      78.1524853,
+      11.427972
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/11264043964",
+    "name": "Thethukkadu Mariamman temple",
+    "coordinates": [
+      78.247007,
+      11.3500213
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347240591",
+    "name": "Sellandi Amman",
+    "coordinates": [
+      78.0308354,
+      11.4937759
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347240592",
+    "name": "Masjidul Quba",
+    "coordinates": [
+      78.0315823,
+      11.4933612
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347240594",
+    "name": "Easwaran Temple",
+    "coordinates": [
+      78.0320526,
+      11.4921026
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347240597",
+    "name": "PeriyaMariyamman Temple",
+    "coordinates": [
+      78.0321879,
+      11.4909999
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347240598",
+    "name": "Arulmigu Tharmastha Aiyappan Temple",
+    "coordinates": [
+      78.0355205,
+      11.4927837
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347240599",
+    "name": "Karuppanar Swamy Temple",
+    "coordinates": [
+      78.0357354,
+      11.492789
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347266602",
+    "name": "Pattappan Swamy Temple",
+    "coordinates": [
+      78.0378734,
+      11.5107285
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347266603",
+    "name": "Sri Periyandichi Amman Thirukovil",
+    "coordinates": [
+      78.0388617,
+      11.512713
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347266612",
+    "name": "Azhaguraja Perumal Temple",
+    "coordinates": [
+      78.0323733,
+      11.4913218
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347266614",
+    "name": "Chinna Mariyamman Kovil",
+    "coordinates": [
+      78.0324361,
+      11.49281
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347266615",
+    "name": "Sri Kottamedu Vinayakar Kovil",
+    "coordinates": [
+      78.0316391,
+      11.4896091
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12347266616",
+    "name": "Muniyappan Kovil",
+    "coordinates": [
+      78.0305314,
+      11.4897421
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/12754065378",
+    "name": "Kadakadappan kovil",
+    "coordinates": [
+      78.0321993,
+      11.4885318
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/13466558382",
+    "name": "Massabielle Mountain",
+    "coordinates": [
+      78.2984125,
+      11.9528613
+    ],
+    "reason": "outside_salem_polygon"
+  },
+  {
+    "osmId": "node/13884262233",
+    "name": "Kuravan Kovil",
+    "coordinates": [
+      78.6164118,
+      11.8968272
+    ],
+    "reason": "outside_salem_polygon"
+  }
+]

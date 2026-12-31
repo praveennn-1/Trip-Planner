@@ -1,0 +1,6341 @@
+[
+  {
+    "slug": "parvadhanmalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Parvadhanmalai",
+      "local": "Parvadhanmalai"
+    },
+    "names": {
+      "en": "Parvadhanmalai"
+    },
+    "searchText": "Parvadhanmalai Parvadhanmalai Parvadhanmalai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9721324,
+      12.4381758
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/332371739"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/332371739",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "arunachaleshwar-tiruvannamalai-tn",
+    "name": {
+      "en": "Arunachaleshwar",
+      "ta": "அருணாசலேஸ்வரர்",
+      "local": "Arunachaleshwar"
+    },
+    "names": {
+      "ml": "അരുണാചലേശ്വരർ",
+      "ta": "அருணாசலேஸ்வரர்",
+      "en": "Arunachaleshwar"
+    },
+    "searchText": "Arunachaleshwar அருணாசலேஸ்வரர் Arunachaleshwar അരുണാചലേശ്വരർ அருணாசலேஸ்வரர் Arunachaleshwar peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0573363,
+      12.2415011
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/681291682",
+      "wikidataId": "Q2008024"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/681291682",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Arunachala.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Arunachala",
+      "attribution": "Poetseer",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2008024"
+    }
+  },
+  {
+    "slug": "unnamed-dam-near-tiruvannamalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Unnamed dam near Tiruvannamalai",
+      "local": "Unnamed dam near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed dam near Tiruvannamalai"
+    },
+    "searchText": "Unnamed dam near Tiruvannamalai Unnamed dam near Tiruvannamalai dam Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0869337,
+      12.2043722
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1068987176"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1068987176",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "seshadri-asram-tiruvannamalai-tn",
+    "name": {
+      "en": "Seshadri Asram",
+      "local": "Seshadri Asram"
+    },
+    "names": {
+      "en": "Seshadri Asram"
+    },
+    "searchText": "Seshadri Asram Seshadri Asram Seshadri Asram hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0587228,
+      12.2238382
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1128102026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1128102026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "mooji-satsang-tiruvannamalai-tn",
+    "name": {
+      "en": "Mooji Satsang",
+      "local": "Mooji Satsang"
+    },
+    "names": {
+      "en": "Mooji Satsang"
+    },
+    "searchText": "Mooji Satsang Mooji Satsang Mooji Satsang shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0492134,
+      12.2197842
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1187983261"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1187983261",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "athithi-ashram-tiruvannamalai-tn",
+    "name": {
+      "en": "Athithi Ashram",
+      "local": "Athithi Ashram"
+    },
+    "names": {
+      "en": "Athithi Ashram"
+    },
+    "searchText": "Athithi Ashram Athithi Ashram Athithi Ashram shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0549701,
+      12.220206
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1664996672"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1664996672",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "kannappan-ayanar-tiruvannamalai-tn",
+    "name": {
+      "en": "Kannappan Ayanar",
+      "local": "Kannappan Ayanar"
+    },
+    "names": {
+      "en": "Kannappan Ayanar"
+    },
+    "searchText": "Kannappan Ayanar Kannappan Ayanar Kannappan Ayanar hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0339655,
+      12.2418992
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1664997999"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1664997999",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "doorvasa-maharishi-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Doorvasa Maharishi Temple",
+      "local": "Doorvasa Maharishi Temple"
+    },
+    "names": {
+      "en": "Doorvasa Maharishi Temple"
+    },
+    "searchText": "Doorvasa Maharishi Temple Doorvasa Maharishi Temple Doorvasa Maharishi Temple hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0382588,
+      12.2315521
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074903"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074903",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "panjmuktan-tiruvannamalai-tn",
+    "name": {
+      "en": "Panjmuktan",
+      "local": "Panjmuktan"
+    },
+    "names": {
+      "en": "Panjmuktan"
+    },
+    "searchText": "Panjmuktan Panjmuktan Panjmuktan hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.065956,
+      12.251941
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074912"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074912",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "ganesha-tiruvannamalai-tn",
+    "name": {
+      "en": "Ganesha",
+      "local": "Ganesha"
+    },
+    "names": {
+      "en": "Ganesha"
+    },
+    "searchText": "Ganesha Ganesha Ganesha Ganesha hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.0610595,
+      12.2245736
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074925"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074925",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "sri-parashakti-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Sri Parashakti Temple",
+      "local": "Sri Parashakti Temple"
+    },
+    "names": {
+      "en": "Sri Parashakti Temple"
+    },
+    "searchText": "Sri Parashakti Temple Sri Parashakti Temple Sri Parashakti Temple hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0475763,
+      12.2253153
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074931"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074931",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "arulmigu-yamalingam-tiruvannamalai-tn",
+    "name": {
+      "en": "Arulmigu Yamalingam",
+      "ta": "அருள்மிகு ஓம் எமலிங்கம்",
+      "local": "Arulmigu Yamalingam"
+    },
+    "names": {
+      "en": "Arulmigu Yamalingam",
+      "ta": "அருள்மிகு ஓம் எமலிங்கம்"
+    },
+    "searchText": "Arulmigu Yamalingam அருள்மிகு ஓம் எமலிங்கம் Arulmigu Yamalingam Arulmigu Yamalingam அருள்மிகு ஓம் எமலிங்கம் hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0444003,
+      12.2264435
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074938"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074938",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "om-valampuri-vinayagar-tiruvannamalai-tn",
+    "name": {
+      "en": "Om Valampuri Vinayagar",
+      "ta": "ஓம் வலம்புரி விநாயகர் கோயில்",
+      "local": "Om Valampuri Vinayagar"
+    },
+    "names": {
+      "en": "Om Valampuri Vinayagar",
+      "ta": "ஓம் வலம்புரி விநாயகர் கோயில்"
+    },
+    "searchText": "Om Valampuri Vinayagar ஓம் வலம்புரி விநாயகர் கோயில் Om Valampuri Vinayagar Om Valampuri Vinayagar ஓம் வலம்புரி விநாயகர் கோயில் Ganesha hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.0413944,
+      12.2285718
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074957"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074957",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "shiva-tiruvannamalai-tn",
+    "name": {
+      "en": "Shiva",
+      "local": "Shiva"
+    },
+    "names": {
+      "en": "Shiva"
+    },
+    "searchText": "Shiva Shiva Shiva Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.0669525,
+      12.2288727
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074958"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074958",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "shri-maha-sakthi-tiruvannamalai-tn",
+    "name": {
+      "en": "Shri Maha Sakthi",
+      "local": "Shri Maha Sakthi"
+    },
+    "names": {
+      "en": "Shri Maha Sakthi"
+    },
+    "searchText": "Shri Maha Sakthi Shri Maha Sakthi Shri Maha Sakthi Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.0355883,
+      12.233296
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074990"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074990",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "sri-devi-karumari-amman-tiruvannamalai-tn",
+    "name": {
+      "en": "Sri Devi Karumari Amman",
+      "local": "Sri Devi Karumari Amman"
+    },
+    "names": {
+      "en": "Sri Devi Karumari Amman"
+    },
+    "searchText": "Sri Devi Karumari Amman Sri Devi Karumari Amman Sri Devi Karumari Amman Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.0629492,
+      12.2339831
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154074993"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154074993",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "shri-niruthi-lingam-tiruvannamalai-tn",
+    "name": {
+      "en": "Shri Niruthi Lingam",
+      "ta": "ஶ்ரீ நிருதி லிங்கம்",
+      "local": "Shri Niruthi Lingam"
+    },
+    "names": {
+      "en": "Shri Niruthi Lingam",
+      "ta": "ஶ்ரீ நிருதி லிங்கம்"
+    },
+    "searchText": "Shri Niruthi Lingam ஶ்ரீ நிருதி லிங்கம் Shri Niruthi Lingam Shri Niruthi Lingam ஶ்ரீ நிருதி லிங்கம் Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.0323142,
+      12.2346578
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075000"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075000",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "unnamed-cave-entrance-near-tiruvannamalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Unnamed cave entrance near Tiruvannamalai",
+      "local": "Unnamed cave entrance near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed cave entrance near Tiruvannamalai"
+    },
+    "searchText": "Unnamed cave entrance near Tiruvannamalai Unnamed cave entrance near Tiruvannamalai cave entrance Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "cave_entrance",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "cave entrance"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0615023,
+      12.2350619
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075003"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075003",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "thiru-ner-annamalai-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Thiru Ner Annamalai Temple",
+      "ta": "திருநேர் அண்ணாமலை",
+      "local": "Thiru Ner Annamalai Temple"
+    },
+    "names": {
+      "en": "Thiru Ner Annamalai Temple",
+      "ta": "திருநேர் அண்ணாமலை"
+    },
+    "searchText": "Thiru Ner Annamalai Temple திருநேர் அண்ணாமலை Thiru Ner Annamalai Temple Thiru Ner Annamalai Temple திருநேர் அண்ணாமலை hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0317261,
+      12.2381638
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075030"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075030",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.074139,
+      12.2452092
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075063"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075063",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "arulmigu-sri-varuna-lingam-tiruvannamalai-tn",
+    "name": {
+      "en": "Arulmigu Sri Varuna Lingam",
+      "local": "Arulmigu Sri Varuna Lingam"
+    },
+    "names": {
+      "en": "Arulmigu Sri Varuna Lingam"
+    },
+    "searchText": "Arulmigu Sri Varuna Lingam Arulmigu Sri Varuna Lingam Arulmigu Sri Varuna Lingam Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.0346694,
+      12.2494334
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075143"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075143",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-2154075178",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0644402,
+      12.2520989
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075178"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075178",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "kubera-lingam-tiruvannamalai-tn",
+    "name": {
+      "en": "Kubera Lingam",
+      "ta": "குபேர லிங்கம்",
+      "local": "Kubera Lingam"
+    },
+    "names": {
+      "en": "Kubera Lingam",
+      "ta": "குபேர லிங்கம்"
+    },
+    "searchText": "Kubera Lingam குபேர லிங்கம் Kubera Lingam Kubera Lingam குபேர லிங்கம் Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.0609685,
+      12.2552002
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075184"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075184",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "vayu-lingam-tiruvannamalai-tn",
+    "name": {
+      "en": "Vayu Lingam",
+      "local": "Vayu Lingam"
+    },
+    "names": {
+      "en": "Vayu Lingam"
+    },
+    "searchText": "Vayu Lingam Vayu Lingam Vayu Lingam Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.047373,
+      12.2576443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075191"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075191",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "raja-rajaswaree-tiruvannamalai-tn",
+    "name": {
+      "en": "Raja Rajaswaree",
+      "local": "Raja Rajaswaree"
+    },
+    "names": {
+      "en": "Raja Rajaswaree"
+    },
+    "searchText": "Raja Rajaswaree Raja Rajaswaree Raja Rajaswaree hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.031394,
+      12.2422203
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075210"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075210",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "sri-siva-shakti-ammaiyar-ashram-tiruvannamalai-tn",
+    "name": {
+      "en": "Sri Siva Shakti Ammaiyar Ashram",
+      "local": "Sri Siva Shakti Ammaiyar Ashram"
+    },
+    "names": {
+      "en": "Sri Siva Shakti Ammaiyar Ashram"
+    },
+    "searchText": "Sri Siva Shakti Ammaiyar Ashram Sri Siva Shakti Ammaiyar Ashram Sri Siva Shakti Ammaiyar Ashram Shiva shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.0580682,
+      12.2199153
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075216"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075216",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "virupaksha-cave-tiruvannamalai-tn",
+    "name": {
+      "en": "Virupaksha cave",
+      "local": "Virupaksha cave"
+    },
+    "names": {
+      "en": "Virupaksha cave"
+    },
+    "searchText": "Virupaksha cave Virupaksha cave Virupaksha cave hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0616659,
+      12.233859
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2154075221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2154075221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "kodantham-home-tiruvannamalai-tn",
+    "name": {
+      "en": "kodantham home",
+      "local": "kodantham home"
+    },
+    "names": {
+      "en": "kodantham home"
+    },
+    "searchText": "kodantham home kodantham home kodantham home attraction Tiruvannamalai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1887117,
+      12.6808367
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4407650190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4407650190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "arasu-narayanaswamy-tiruvannamalai-tn",
+    "name": {
+      "en": "Arasu Narayanaswamy",
+      "local": "Arasu Narayanaswamy"
+    },
+    "names": {
+      "en": "Arasu Narayanaswamy"
+    },
+    "searchText": "Arasu Narayanaswamy Arasu Narayanaswamy Arasu Narayanaswamy attraction Tiruvannamalai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2850456,
+      12.6786873
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4418521591"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4418521591",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "gunasekaran-house-tiruvannamalai-tn",
+    "name": {
+      "en": "GUNASEKARAN HOUSE",
+      "local": "GUNASEKARAN HOUSE"
+    },
+    "names": {
+      "en": "GUNASEKARAN HOUSE"
+    },
+    "searchText": "GUNASEKARAN HOUSE GUNASEKARAN HOUSE GUNASEKARAN HOUSE attraction Tiruvannamalai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2468117,
+      12.7037383
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4430684890"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4430684890",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-4484499495",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5392263,
+      12.6695237
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4484499495"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4484499495",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "shiva-cave-tiruvannamalai-tn",
+    "name": {
+      "en": "Shiva cave",
+      "local": "Shiva cave"
+    },
+    "names": {
+      "en": "Shiva cave"
+    },
+    "searchText": "Shiva cave Shiva cave Shiva cave monument Tiruvannamalai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0610014,
+      12.2392901
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4522411389"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4522411389",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "iswaran-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Iswaran Kovil",
+      "local": "Iswaran Kovil"
+    },
+    "names": {
+      "en": "Iswaran Kovil"
+    },
+    "searchText": "Iswaran Kovil Iswaran Kovil Iswaran Kovil hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.142214,
+      12.7372296
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145907141"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145907141",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "kuppan-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Kuppan Malai",
+      "local": "Kuppan Malai"
+    },
+    "names": {
+      "en": "Kuppan Malai"
+    },
+    "searchText": "Kuppan Malai Kuppan Malai Kuppan Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0649128,
+      12.6284036
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145980896"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145980896",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "kota-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Kota Malai",
+      "local": "Kota Malai"
+    },
+    "names": {
+      "en": "Kota Malai"
+    },
+    "searchText": "Kota Malai Kota Malai Kota Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.05442,
+      12.6621334
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145980902"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145980902",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "durgam-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Durgam Malai",
+      "local": "Durgam Malai"
+    },
+    "names": {
+      "en": "Durgam Malai"
+    },
+    "searchText": "Durgam Malai Durgam Malai Durgam Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0533471,
+      12.6579672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145980909"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145980909",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "pura-kallu-tiruvannamalai-tn",
+    "name": {
+      "en": "Pura Kallu",
+      "local": "Pura Kallu"
+    },
+    "names": {
+      "en": "Pura Kallu"
+    },
+    "searchText": "Pura Kallu Pura Kallu Pura Kallu peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0306234,
+      12.6663834
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145980912"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145980912",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "attu-p-rai-tiruvannamalai-tn",
+    "name": {
+      "en": "Attu Pārai",
+      "local": "Attu Pārai"
+    },
+    "names": {
+      "en": "Attu Pārai"
+    },
+    "searchText": "Attu Pārai Attu Pārai Attu Pārai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0736675,
+      12.6791537
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145980915"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145980915",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "kanlyan-kallu-tiruvannamalai-tn",
+    "name": {
+      "en": "Kanlyan Kallu",
+      "local": "Kanlyan Kallu"
+    },
+    "names": {
+      "en": "Kanlyan Kallu"
+    },
+    "searchText": "Kanlyan Kallu Kanlyan Kallu Kanlyan Kallu peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0767574,
+      12.7140071
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145980917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145980917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "valal-p-rai-tiruvannamalai-tn",
+    "name": {
+      "en": "Valal Pārai",
+      "local": "Valal Pārai"
+    },
+    "names": {
+      "en": "Valal Pārai"
+    },
+    "searchText": "Valal Pārai Valal Pārai Valal Pārai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0554714,
+      12.7065554
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145980918"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145980918",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "perunkadu-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Perunkadu Malai",
+      "local": "Perunkadu Malai"
+    },
+    "names": {
+      "en": "Perunkadu Malai"
+    },
+    "searchText": "Perunkadu Malai Perunkadu Malai Perunkadu Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.039421,
+      12.6818333
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145981431"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145981431",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "sengana-kallu-tiruvannamalai-tn",
+    "name": {
+      "en": "Sengana Kallu",
+      "local": "Sengana Kallu"
+    },
+    "names": {
+      "en": "Sengana Kallu"
+    },
+    "searchText": "Sengana Kallu Sengana Kallu Sengana Kallu peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0455901,
+      12.6977009
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145981432"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145981432",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "tenkal-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Tenkal Malai",
+      "local": "Tenkal Malai"
+    },
+    "names": {
+      "en": "Tenkal Malai"
+    },
+    "searchText": "Tenkal Malai Tenkal Malai Tenkal Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0619731,
+      12.6985592
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145981434"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145981434",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "danou-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Danou Malai",
+      "local": "Danou Malai"
+    },
+    "names": {
+      "en": "Danou Malai"
+    },
+    "searchText": "Danou Malai Danou Malai Danou Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1157675,
+      12.7312541
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145981436"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145981436",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "manmot-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Manmot Malai",
+      "local": "Manmot Malai"
+    },
+    "names": {
+      "en": "Manmot Malai"
+    },
+    "searchText": "Manmot Malai Manmot Malai Manmot Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1020345,
+      12.7200353
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5145981437"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5145981437",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "amman-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Amman Kovil",
+      "local": "Amman Kovil"
+    },
+    "names": {
+      "en": "Amman Kovil"
+    },
+    "searchText": "Amman Kovil Amman Kovil Amman Kovil Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.1138899,
+      12.6605528
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5146093050"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5146093050",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "perum-l-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Perumāl Kovil",
+      "local": "Perumāl Kovil"
+    },
+    "names": {
+      "en": "Perumāl Kovil"
+    },
+    "searchText": "Perumāl Kovil Perumāl Kovil Perumāl Kovil hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1037431,
+      12.657347
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5146093051"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5146093051",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "musakiri-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Musakiri Malai",
+      "local": "Musakiri Malai"
+    },
+    "names": {
+      "en": "Musakiri Malai"
+    },
+    "searchText": "Musakiri Malai Musakiri Malai Musakiri Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9117908,
+      12.6588466
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5146093054"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5146093054",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "nacha-kallu-tiruvannamalai-tn",
+    "name": {
+      "en": "Nacha Kallu",
+      "local": "Nacha Kallu"
+    },
+    "names": {
+      "en": "Nacha Kallu"
+    },
+    "searchText": "Nacha Kallu Nacha Kallu Nacha Kallu peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.960843,
+      12.665211
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5146093058"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5146093058",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "puliyankuppam-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Puliyankuppam Malai",
+      "local": "Puliyankuppam Malai"
+    },
+    "names": {
+      "en": "Puliyankuppam Malai"
+    },
+    "searchText": "Puliyankuppam Malai Puliyankuppam Malai Puliyankuppam Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0134556,
+      12.625215
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5146094610"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5146094610",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "vira-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Vira Kovil",
+      "local": "Vira Kovil"
+    },
+    "names": {
+      "en": "Vira Kovil"
+    },
+    "searchText": "Vira Kovil Vira Kovil Vira Kovil shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1540265,
+      12.7307309
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5148043557"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5148043557",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.653Z"
+  },
+  {
+    "slug": "dharm-r-j-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Dharmārājā Kovil",
+      "local": "Dharmārājā Kovil"
+    },
+    "names": {
+      "en": "Dharmārājā Kovil"
+    },
+    "searchText": "Dharmārājā Kovil Dharmārājā Kovil Dharmārājā Kovil hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1326439,
+      12.720433
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5148043564"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5148043564",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "perm-l-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Permāl Kovil",
+      "local": "Permāl Kovil"
+    },
+    "names": {
+      "en": "Permāl Kovil"
+    },
+    "searchText": "Permāl Kovil Permāl Kovil Permāl Kovil hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9047836,
+      12.5974048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5157803797"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5157803797",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "nadupurattan-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Nadupurattan Malai",
+      "local": "Nadupurattan Malai"
+    },
+    "names": {
+      "en": "Nadupurattan Malai"
+    },
+    "searchText": "Nadupurattan Malai Nadupurattan Malai Nadupurattan Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0127277,
+      12.5910465
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5157858334"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5157858334",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "musukuriki-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Musukuriki Malai",
+      "local": "Musukuriki Malai"
+    },
+    "names": {
+      "en": "Musukuriki Malai"
+    },
+    "searchText": "Musukuriki Malai Musukuriki Malai Musukuriki Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9838886,
+      12.6041137
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5157858341"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5157858341",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "padiri-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Padiri Malai",
+      "local": "Padiri Malai"
+    },
+    "names": {
+      "en": "Padiri Malai"
+    },
+    "searchText": "Padiri Malai Padiri Malai Padiri Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9558649,
+      12.6000093
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5157858405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5157858405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "molain-r-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Molainūr Malai",
+      "local": "Molainūr Malai"
+    },
+    "names": {
+      "en": "Molainūr Malai"
+    },
+    "searchText": "Molainūr Malai Molainūr Malai Molainūr Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8731456,
+      12.5121891
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5157858412"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5157858412",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "kuppachi-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Kuppachi Malai",
+      "local": "Kuppachi Malai"
+    },
+    "names": {
+      "en": "Kuppachi Malai"
+    },
+    "searchText": "Kuppachi Malai Kuppachi Malai Kuppachi Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8361351,
+      12.518933
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5157858622"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5157858622",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-church-near-tiruvannamalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Unnamed church near Tiruvannamalai",
+      "local": "Unnamed church near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed church near Tiruvannamalai"
+    },
+    "searchText": "Unnamed church near Tiruvannamalai Unnamed church near Tiruvannamalai church Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1308851,
+      12.5146009
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5224316145"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5224316145",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-tiruvannamalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Unnamed viewpoint near Tiruvannamalai",
+      "local": "Unnamed viewpoint near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Tiruvannamalai"
+    },
+    "searchText": "Unnamed viewpoint near Tiruvannamalai Unnamed viewpoint near Tiruvannamalai viewpoint Tiruvannamalai TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0427706,
+      12.2367192
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5237859822"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5237859822",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "dhamma-arunachala-vipassana-meditation-centre-tiruvannamalai-tn",
+    "name": {
+      "en": "Dhamma Arunachala Vipassana Meditation Centre",
+      "local": "Dhamma Arunachala Vipassana Meditation Centre"
+    },
+    "names": {
+      "en": "Dhamma Arunachala Vipassana Meditation Centre"
+    },
+    "searchText": "Dhamma Arunachala Vipassana Meditation Centre Dhamma Arunachala Vipassana Meditation Centre Dhamma Arunachala Vipassana Meditation Centre shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9831108,
+      12.215739
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5787254181"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5787254181",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "meditation-centre-tiruvannamalai-tn",
+    "name": {
+      "en": "Meditation Centre",
+      "local": "Meditation Centre"
+    },
+    "names": {
+      "en": "Meditation Centre"
+    },
+    "searchText": "Meditation Centre Meditation Centre Meditation Centre shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.983044,
+      12.215726
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6007636385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6007636385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "renugambal-amman-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Renugambal Amman Temple",
+      "local": "Renugambal Amman Temple"
+    },
+    "names": {
+      "en": "Renugambal Amman Temple"
+    },
+    "searchText": "Renugambal Amman Temple Renugambal Amman Temple Renugambal Amman Temple Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.1469176,
+      12.239319
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7475466620"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7475466620",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "amman-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "amman temple",
+      "local": "amman temple"
+    },
+    "names": {
+      "en": "amman temple"
+    },
+    "searchText": "amman temple amman temple amman temple Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.9655989,
+      12.2996178
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880273017"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880273017",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "pillaiyar-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Pillaiyar temple",
+      "local": "Pillaiyar temple"
+    },
+    "names": {
+      "en": "Pillaiyar temple"
+    },
+    "searchText": "Pillaiyar temple Pillaiyar temple Pillaiyar temple thiruvannamalai Ganesha hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "village:thiruvannamalai",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": "thiruvannamalai",
+    "deity": "Ganesha",
+    "coordinates": [
+      78.9673295,
+      12.2995872
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880279810"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880279810",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "sri-krishna-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "sri krishna temple",
+      "local": "sri krishna temple"
+    },
+    "names": {
+      "en": "sri krishna temple"
+    },
+    "searchText": "sri krishna temple sri krishna temple sri krishna temple Vishnu hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.9521683,
+      12.2662322
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880333728"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880333728",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "sri-kaali-amman-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "sri kaali amman temple",
+      "local": "sri kaali amman temple"
+    },
+    "names": {
+      "en": "sri kaali amman temple"
+    },
+    "searchText": "sri kaali amman temple sri kaali amman temple sri kaali amman temple Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.9688453,
+      12.301839
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880349119"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880349119",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "kavuthi-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Kavuthi Malai",
+      "local": "Kavuthi Malai"
+    },
+    "names": {
+      "en": "Kavuthi Malai"
+    },
+    "searchText": "Kavuthi Malai Kavuthi Malai Kavuthi Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0096766,
+      12.2975306
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880461395"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880461395",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "vediyappan-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Vediyappan temple",
+      "local": "Vediyappan temple"
+    },
+    "names": {
+      "en": "Vediyappan temple"
+    },
+    "searchText": "Vediyappan temple Vediyappan temple Vediyappan temple hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0383977,
+      12.2996376
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880461396"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880461396",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "arulmigu-murugan-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Arulmigu Murugan temple",
+      "local": "Arulmigu Murugan temple"
+    },
+    "names": {
+      "en": "Arulmigu Murugan temple"
+    },
+    "searchText": "Arulmigu Murugan temple Arulmigu Murugan temple Arulmigu Murugan temple Murugan hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.9587639,
+      12.2946328
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880480548"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880480548",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "pillaiyar-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Pillaiyar kovil",
+      "local": "Pillaiyar kovil"
+    },
+    "names": {
+      "en": "Pillaiyar kovil"
+    },
+    "searchText": "Pillaiyar kovil Pillaiyar kovil Pillaiyar kovil Ganesha hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.9637513,
+      12.3835658
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880706853"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880706853",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "selva-vinayagar-tiruvannamalai-tn",
+    "name": {
+      "en": "Selva vinayagar",
+      "local": "Selva vinayagar"
+    },
+    "names": {
+      "en": "Selva vinayagar"
+    },
+    "searchText": "Selva vinayagar Selva vinayagar Selva vinayagar Ganesha hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.9611093,
+      12.3847316
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880706871"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880706871",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "vinayagar-kovil-tiruvannamalai-tn",
+    "name": {
+      "en": "Vinayagar Kovil",
+      "local": "Vinayagar Kovil"
+    },
+    "names": {
+      "en": "Vinayagar Kovil"
+    },
+    "searchText": "Vinayagar Kovil Vinayagar Kovil Vinayagar Kovil Ganesha hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.9610262,
+      12.3835003
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880706872"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880706872",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "anjaneyar-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Anjaneyar Temple",
+      "local": "Anjaneyar Temple"
+    },
+    "names": {
+      "en": "Anjaneyar Temple"
+    },
+    "searchText": "Anjaneyar Temple Anjaneyar Temple Anjaneyar Temple Hanuman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      78.9592157,
+      12.384509
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880706873"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880706873",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-8261933006",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9720334,
+      12.4375391
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8261933006"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8261933006",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-8261933007",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.972136,
+      12.4378229
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8261933007"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8261933007",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-tiruvannamalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Unnamed mosque near Tiruvannamalai",
+      "local": "Unnamed mosque near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Tiruvannamalai"
+    },
+    "searchText": "Unnamed mosque near Tiruvannamalai Unnamed mosque near Tiruvannamalai mosque Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7739126,
+      12.2890554
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9813590328"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9813590328",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-9813590329",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7647035,
+      12.2853556
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9813590329"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9813590329",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-peak-near-tiruvannamalai-tiruvannamalai-tn",
+    "name": {
+      "en": "Unnamed peak near Tiruvannamalai",
+      "local": "Unnamed peak near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed peak near Tiruvannamalai"
+    },
+    "searchText": "Unnamed peak near Tiruvannamalai Unnamed peak near Tiruvannamalai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0716934,
+      12.6081762
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10059099058"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10059099058",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-peak-near-tiruvannamalai-tiruvannamalai-tn-node-10059099059",
+    "name": {
+      "en": "Unnamed peak near Tiruvannamalai",
+      "local": "Unnamed peak near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed peak near Tiruvannamalai"
+    },
+    "searchText": "Unnamed peak near Tiruvannamalai Unnamed peak near Tiruvannamalai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0741396,
+      12.5772246
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10059099059"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10059099059",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10197695825",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0979737,
+      12.1413904
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10197695825"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10197695825",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10197711386",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1215243,
+      12.1038307
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10197711386"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10197711386",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-church-near-tiruvannamalai-tiruvannamalai-tn-node-10201933469",
+    "name": {
+      "en": "Unnamed church near Tiruvannamalai",
+      "local": "Unnamed church near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed church near Tiruvannamalai"
+    },
+    "searchText": "Unnamed church near Tiruvannamalai Unnamed church near Tiruvannamalai church Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0923196,
+      12.3742874
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201933469"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201933469",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201953244",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0548574,
+      12.2234003
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201953244"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201953244",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "gowthama-maharishi-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Gowthama Maharishi Temple",
+      "local": "Gowthama Maharishi Temple"
+    },
+    "names": {
+      "en": "Gowthama Maharishi Temple"
+    },
+    "searchText": "Gowthama Maharishi Temple Gowthama Maharishi Temple Gowthama Maharishi Temple hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0313549,
+      12.2445976
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201953245"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201953245",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "science-park-tiruvannamalai-tn",
+    "name": {
+      "en": "Science Park",
+      "ta": "அறிவியல் பூங்கா",
+      "local": "Science Park"
+    },
+    "names": {
+      "ta": "அறிவியல் பூங்கா",
+      "en": "Science Park"
+    },
+    "searchText": "Science Park அறிவியல் பூங்கா Science Park அறிவியல் பூங்கா Science Park park Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0696262,
+      12.2678283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201953249"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201953249",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201953252",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0701392,
+      12.2738656
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201953252"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201953252",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201953257",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "ta": "ஶ்ரீ கெங்கையம்மன் ஆலயம்",
+      "local": "ஶ்ரீ கெங்கையம்மன் ஆலயம்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ கெங்கையம்மன் ஆலயம்",
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai ஶ்ரீ கெங்கையம்மன் ஆலயம் ஶ்ரீ கெங்கையம்மன் ஆலயம் ஶ்ரீ கெங்கையம்மன் ஆலயம் Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0725788,
+      12.2383632
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201953257"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201953257",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "shri-kumaran-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Shri Kumaran Temple",
+      "ta": "ஶ்ரீ குமரன் கோயில்",
+      "local": "Shri Kumaran Temple"
+    },
+    "names": {
+      "en": "Shri Kumaran Temple",
+      "ta": "ஶ்ரீ குமரன் கோயில்"
+    },
+    "searchText": "Shri Kumaran Temple ஶ்ரீ குமரன் கோயில் Shri Kumaran Temple Shri Kumaran Temple ஶ்ரீ குமரன் கோயில் hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0668633,
+      12.2274812
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201953261"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201953261",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-tiruvannamalai-tiruvannamalai-tn-node-10201953263",
+    "name": {
+      "en": "Unnamed mosque near Tiruvannamalai",
+      "local": "Unnamed mosque near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Tiruvannamalai"
+    },
+    "searchText": "Unnamed mosque near Tiruvannamalai Unnamed mosque near Tiruvannamalai mosque Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0653521,
+      12.2223627
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201953263"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201953263",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201964205",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8426925,
+      12.2842331
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201964205"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201964205",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966277",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0628132,
+      12.4431724
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966277"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966277",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966278",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.073027,
+      12.4354935
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966278"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966278",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966279",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0787111,
+      12.430452
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966279"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966279",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966280",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0808925,
+      12.429965
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966280"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966280",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966281",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0833267,
+      12.4311682
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966281"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966281",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966282",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0851438,
+      12.4316101
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966282"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966282",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966283",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0938697,
+      12.4358914
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966283"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966283",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966284",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0967763,
+      12.4345489
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966284"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966284",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966285",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1045118,
+      12.4334051
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966285"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966285",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-10201966288",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1071461,
+      12.4171943
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966288"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966288",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "suyambu-siva-subramanya-swami-aalayam-tiruvannamalai-tn",
+    "name": {
+      "en": "Suyambu Siva Subramanya Swami Aalayam",
+      "ta": "அருள்மிகு சுயம்பு சிவசுப்ரமணியசுவாமி திருக்கோவில்",
+      "local": "Suyambu Siva Subramanya Swami Aalayam"
+    },
+    "names": {
+      "ta": "அருள்மிகு சுயம்பு சிவசுப்ரமணியசுவாமி திருக்கோவில்",
+      "en": "Suyambu Siva Subramanya Swami Aalayam"
+    },
+    "searchText": "Suyambu Siva Subramanya Swami Aalayam அருள்மிகு சுயம்பு சிவசுப்ரமணியசுவாமி திருக்கோவில் Suyambu Siva Subramanya Swami Aalayam அருள்மிகு சுயம்பு சிவசுப்ரமணியசுவாமி திருக்கோவில் Suyambu Siva Subramanya Swami Aalayam Villvarani Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "village:villvarani",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": "Villvarani",
+    "deity": "Shiva",
+    "coordinates": [
+      79.0562404,
+      12.4455721
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201966292"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201966292",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "thadagapureeswarar-koil-madam-tiruvannamalai-tn",
+    "name": {
+      "en": "Thadagapureeswarar Koil, Madam",
+      "local": "Thadagapureeswarar Koil, Madam"
+    },
+    "names": {
+      "en": "Thadagapureeswarar Koil, Madam"
+    },
+    "searchText": "Thadagapureeswarar Koil, Madam Thadagapureeswarar Koil, Madam Thadagapureeswarar Koil, Madam hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4409062,
+      12.4469238
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10679045255"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10679045255",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.766141,
+      12.3894183
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10922010619"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10922010619",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-11034484132",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0575459,
+      12.2231963
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11034484132"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11034484132",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-11034508694",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7235039,
+      12.2739954
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11034508694"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11034508694",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "sri-sai-baba-mandir-tiruvannamalai-tn",
+    "name": {
+      "en": "Sri Sai Baba Mandir",
+      "local": "Sri Sai Baba Mandir"
+    },
+    "names": {
+      "en": "Sri Sai Baba Mandir"
+    },
+    "searchText": "Sri Sai Baba Mandir Sri Sai Baba Mandir Sri Sai Baba Mandir shrine Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "Sai Baba",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0318627,
+      12.2465798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11528435519"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11528435519",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12051389581",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8943442,
+      12.5446591
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12051389581"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12051389581",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "sikkal-gudda-tiruvannamalai-tn",
+    "name": {
+      "en": "Sikkal Gudda",
+      "local": "Sikkal Gudda"
+    },
+    "names": {
+      "en": "Sikkal Gudda"
+    },
+    "searchText": "Sikkal Gudda Sikkal Gudda Sikkal Gudda peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9028693,
+      12.5710873
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12051389582"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12051389582",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12051405515",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9001846,
+      12.5486291
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12051405515"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12051405515",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12051406574",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9140211,
+      12.5675336
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12051406574"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12051406574",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "pappanuttu-mallai-tiruvannamalai-tn",
+    "name": {
+      "en": "Pappanuttu Mallai",
+      "local": "Pappanuttu Mallai"
+    },
+    "names": {
+      "en": "Pappanuttu Mallai"
+    },
+    "searchText": "Pappanuttu Mallai Pappanuttu Mallai Pappanuttu Mallai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9458836,
+      12.5765404
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053441062"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053441062",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "kani-guddau-tiruvannamalai-tn",
+    "name": {
+      "en": "Kani Guddau",
+      "local": "Kani Guddau"
+    },
+    "names": {
+      "en": "Kani Guddau"
+    },
+    "searchText": "Kani Guddau Kani Guddau Kani Guddau peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9785698,
+      12.5827574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053443520"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053443520",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "parava-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Parava Malai",
+      "local": "Parava Malai"
+    },
+    "names": {
+      "en": "Parava Malai"
+    },
+    "searchText": "Parava Malai Parava Malai Parava Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9613805,
+      12.6289406
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053619932"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053619932",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "vellakkal-mallai-tiruvannamalai-tn",
+    "name": {
+      "en": "Vellakkal Mallai",
+      "local": "Vellakkal Mallai"
+    },
+    "names": {
+      "en": "Vellakkal Mallai"
+    },
+    "searchText": "Vellakkal Mallai Vellakkal Mallai Vellakkal Mallai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9835074,
+      12.5562286
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053639039"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053639039",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "kondikal-guddai-tiruvannamalai-tn",
+    "name": {
+      "en": "Kondikal Guddai",
+      "local": "Kondikal Guddai"
+    },
+    "names": {
+      "en": "Kondikal Guddai"
+    },
+    "searchText": "Kondikal Guddai Kondikal Guddai Kondikal Guddai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9681414,
+      12.5812115
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053639040"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053639040",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "kottai-malai-tiruvannamalai-tn",
+    "name": {
+      "en": "Kottai Malai",
+      "local": "Kottai Malai"
+    },
+    "names": {
+      "en": "Kottai Malai"
+    },
+    "searchText": "Kottai Malai Kottai Malai Kottai Malai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9065959,
+      12.5981544
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053661551"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053661551",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "kallankottikal-mallai-tiruvannamalai-tn",
+    "name": {
+      "en": "Kallankottikal Mallai",
+      "local": "Kallankottikal Mallai"
+    },
+    "names": {
+      "en": "Kallankottikal Mallai"
+    },
+    "searchText": "Kallankottikal Mallai Kallankottikal Mallai Kallankottikal Mallai peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9737365,
+      12.5702985
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053667277"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053667277",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "enimanda-guddau-tiruvannamalai-tn",
+    "name": {
+      "en": "Enimanda Guddau",
+      "local": "Enimanda Guddau"
+    },
+    "names": {
+      "en": "Enimanda Guddau"
+    },
+    "searchText": "Enimanda Guddau Enimanda Guddau Enimanda Guddau peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9672822,
+      12.575158
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053668058"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053668058",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "avankal-gudda-tiruvannamalai-tn",
+    "name": {
+      "en": "Avankal Gudda",
+      "local": "Avankal Gudda"
+    },
+    "names": {
+      "en": "Avankal Gudda"
+    },
+    "searchText": "Avankal Gudda Avankal Gudda Avankal Gudda peak Tiruvannamalai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.958119,
+      12.5826597
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12053671406"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12053671406",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12506978921",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9964441,
+      12.2276818
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12506978921"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12506978921",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "greenland-ashram-tiruvannamalai-tn",
+    "name": {
+      "en": "Greenland Ashram",
+      "local": "Greenland Ashram"
+    },
+    "names": {
+      "en": "Greenland Ashram"
+    },
+    "searchText": "Greenland Ashram Greenland Ashram Greenland Ashram hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0081417,
+      12.2728165
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12556633995"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12556633995",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "shri-maha-nandi-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Shri Maha Nandi Temple",
+      "local": "Shri Maha Nandi Temple"
+    },
+    "names": {
+      "en": "Shri Maha Nandi Temple"
+    },
+    "searchText": "Shri Maha Nandi Temple Shri Maha Nandi Temple Shri Maha Nandi Temple hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0423002,
+      12.2277377
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12579340330"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12579340330",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "om-nava-lingam-tiruvannamalai-tn",
+    "name": {
+      "en": "Om NAVA LINGAM",
+      "ta": "ஓம் நவ லிங்கம்",
+      "local": "Om NAVA LINGAM"
+    },
+    "names": {
+      "en": "Om NAVA LINGAM",
+      "ta": "ஓம் நவ லிங்கம்"
+    },
+    "searchText": "Om NAVA LINGAM ஓம் நவ லிங்கம் Om NAVA LINGAM Om NAVA LINGAM ஓம் நவ லிங்கம் Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.0323275,
+      12.2366097
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12579454695"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12579454695",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "arulmigu-shri-raghavendra-tiruvannamalai-tn",
+    "name": {
+      "en": "Arulmigu Shri Raghavendra",
+      "ta": "ஶ்ரீ ராகவேந்திரா கோவில்",
+      "local": "Arulmigu Shri Raghavendra"
+    },
+    "names": {
+      "en": "Arulmigu Shri Raghavendra",
+      "ta": "ஶ்ரீ ராகவேந்திரா கோவில்"
+    },
+    "searchText": "Arulmigu Shri Raghavendra ஶ்ரீ ராகவேந்திரா கோவில் Arulmigu Shri Raghavendra Arulmigu Shri Raghavendra ஶ்ரீ ராகவேந்திரா கோவில் hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.031754,
+      12.239107
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12579480134"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12579480134",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "arulmigu-om-chandra-lingam-tiruvannamalai-tn",
+    "name": {
+      "en": "Arulmigu Om Chandra Lingam",
+      "local": "Arulmigu Om Chandra Lingam"
+    },
+    "names": {
+      "en": "Arulmigu Om Chandra Lingam"
+    },
+    "searchText": "Arulmigu Om Chandra Lingam Arulmigu Om Chandra Lingam Arulmigu Om Chandra Lingam Shiva hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      79.0526926,
+      12.2590099
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12580050240"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12580050240",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "idukku-pillaiyar-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "IDUKKU PILLAIYAR TEMPLE",
+      "ta": "இடுக்குப் பிள்ளையார் கோவில்",
+      "local": "IDUKKU PILLAIYAR TEMPLE"
+    },
+    "names": {
+      "en": "IDUKKU PILLAIYAR TEMPLE",
+      "ta": "இடுக்குப் பிள்ளையார் கோவில்"
+    },
+    "searchText": "IDUKKU PILLAIYAR TEMPLE இடுக்குப் பிள்ளையார் கோவில் IDUKKU PILLAIYAR TEMPLE IDUKKU PILLAIYAR TEMPLE இடுக்குப் பிள்ளையார் கோவில் Ganesha hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.0645387,
+      12.2528834
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12580074337"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12580074337",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "ramanatheeswarar-tiruvannamalai-tn",
+    "name": {
+      "en": "Ramanatheeswarar",
+      "ta": "இராமநாத ஈஸ்வரர்",
+      "local": "Ramanatheeswarar"
+    },
+    "names": {
+      "ta": "இராமநாத ஈஸ்வரர்",
+      "en": "Ramanatheeswarar"
+    },
+    "searchText": "Ramanatheeswarar இராமநாத ஈஸ்வரர் Ramanatheeswarar இராமநாத ஈஸ்வரர் Ramanatheeswarar hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5925624,
+      12.7901031
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12582458665"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12582458665",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "sri-devi-karumari-amman-tiruvannamalai-tn-node-12586645902",
+    "name": {
+      "en": "Sri Devi Karumari Amman",
+      "local": "Sri Devi Karumari Amman"
+    },
+    "names": {
+      "en": "Sri Devi Karumari Amman"
+    },
+    "searchText": "Sri Devi Karumari Amman Sri Devi Karumari Amman Sri Devi Karumari Amman Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.0639922,
+      12.233542
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12586645902"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12586645902",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "ayya-mouna-guru-yogi-tiruvannamalai-tn",
+    "name": {
+      "en": "Ayya Mouna Guru Yogi",
+      "local": "Ayya Mouna Guru Yogi"
+    },
+    "names": {
+      "en": "Ayya Mouna Guru Yogi"
+    },
+    "searchText": "Ayya Mouna Guru Yogi Ayya Mouna Guru Yogi Ayya Mouna Guru Yogi hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0620156,
+      12.2335652
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12586866726"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12586866726",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "thalapureeswarar-krupanatha-swami-tiruvannamalai-tn",
+    "name": {
+      "en": "Thalapureeswarar, Krupanatha Swami",
+      "ta": "தாளபுரீஸ்வரர், கிருபாநாத ஸ்வாமி",
+      "local": "Thalapureeswarar, Krupanatha Swami"
+    },
+    "names": {
+      "ta": "தாளபுரீஸ்வரர், கிருபாநாத ஸ்வாமி",
+      "en": "Thalapureeswarar, Krupanatha Swami"
+    },
+    "searchText": "Thalapureeswarar, Krupanatha Swami தாளபுரீஸ்வரர், கிருபாநாத ஸ்வாமி Thalapureeswarar, Krupanatha Swami தாளபுரீஸ்வரர், கிருபாநாத ஸ்வாமி Thalapureeswarar, Krupanatha Swami hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6134932,
+      12.8010052
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12600706984"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12600706984",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "valeeswarar-tiruvannamalai-tn",
+    "name": {
+      "en": "Valeeswarar",
+      "ta": "வலீஸ்வரர்",
+      "local": "Valeeswarar"
+    },
+    "names": {
+      "ta": "வலீஸ்வரர்",
+      "en": "Valeeswarar"
+    },
+    "searchText": "Valeeswarar வலீஸ்வரர் Valeeswarar வலீஸ்வரர் Valeeswarar hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6909795,
+      12.7672361
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12600957264"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12600957264",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "arulmigu-thirunerthi-amman-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Arulmigu Thirunerthi Amman Temple",
+      "ta": "அருள்மிகு திருநேர்த்தி அம்மன் ஆலையம்",
+      "local": "Arulmigu Thirunerthi Amman Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு திருநேர்த்தி அம்மன் ஆலையம்",
+      "en": "Arulmigu Thirunerthi Amman Temple"
+    },
+    "searchText": "Arulmigu Thirunerthi Amman Temple அருள்மிகு திருநேர்த்தி அம்மன் ஆலையம் Arulmigu Thirunerthi Amman Temple அருள்மிகு திருநேர்த்தி அம்மன் ஆலையம் Arulmigu Thirunerthi Amman Temple Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.0866724,
+      12.2111231
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12640953727"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12640953727",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12883421276",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9765983,
+      12.1812039
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12883421276"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12883421276",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12883421280",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.009386,
+      12.1818636
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12883421280"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12883421280",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12883421281",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.977141,
+      12.2053169
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12883421281"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12883421281",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-12883421376",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9510551,
+      12.2576622
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12883421376"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12883421376",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "battle-of-wandiwash-memorial-tiruvannamalai-tn",
+    "name": {
+      "en": "Battle of Wandiwash Memorial",
+      "local": "Battle of Wandiwash Memorial"
+    },
+    "names": {
+      "en": "Battle of Wandiwash Memorial"
+    },
+    "searchText": "Battle of Wandiwash Memorial Battle of Wandiwash Memorial Battle of Wandiwash Memorial memorial Tiruvannamalai TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6037018,
+      12.5078275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12991089744"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12991089744",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-13097003211",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0335365,
+      12.2303538
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13097003211"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13097003211",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-13097015561",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8104324,
+      12.3000775
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13097015561"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13097015561",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "bhagawan-adinath-jain-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Bhagawan Adinath Jain Temple",
+      "ta": "பகவான் ஆதிநாத் ஜினாலய",
+      "local": "Bhagawan Adinath Jain Temple"
+    },
+    "names": {
+      "ta": "பகவான் ஆதிநாத் ஜினாலய",
+      "en": "Bhagawan Adinath Jain Temple"
+    },
+    "searchText": "Bhagawan Adinath Jain Temple பகவான் ஆதிநாத் ஜினாலய Bhagawan Adinath Jain Temple பகவான் ஆதிநாத் ஜினாலய Bhagawan Adinath Jain Temple hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6265095,
+      12.5362857
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13147666987"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13147666987",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "pacchai-amman-tiruvannamalai-tn",
+    "name": {
+      "en": "Pacchai Amman",
+      "ta": "பச்சையம்மன்",
+      "local": "Pacchai Amman"
+    },
+    "names": {
+      "ta": "பச்சையம்மன்",
+      "en": "Pacchai Amman"
+    },
+    "searchText": "Pacchai Amman பச்சையம்மன் Pacchai Amman பச்சையம்மன் Pacchai Amman Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6665164,
+      12.747454
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13200955442"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13200955442",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "chelliyamman-tiruvannamalai-tn",
+    "name": {
+      "en": "Chelliyamman",
+      "ta": "செல்லியம்மன்",
+      "local": "Chelliyamman"
+    },
+    "names": {
+      "ta": "செல்லியம்மன்",
+      "en": "Chelliyamman"
+    },
+    "searchText": "Chelliyamman செல்லியம்மன் Chelliyamman செல்லியம்மன் Chelliyamman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6917924,
+      12.7677562
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13201008907"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13201008907",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-14133357462",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0565182,
+      12.2229716
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14133357462"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14133357462",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-14133357489",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0603112,
+      12.2239537
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14133357489"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14133357489",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-14133793621",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.067351,
+      12.2304877
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14133793621"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14133793621",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvannamalai-tiruvannamalai-tn-node-14134412040",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvannamalai",
+      "local": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvannamalai"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvannamalai Unnamed hindu temple near Tiruvannamalai hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0641829,
+      12.2315863
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14134412040"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14134412040",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "st-anthony-s-church-tiruvannamalai-tn",
+    "name": {
+      "en": "St. Anthony's Church",
+      "local": "St. Anthony's Church"
+    },
+    "names": {
+      "en": "St. Anthony's Church"
+    },
+    "searchText": "St. Anthony's Church St. Anthony's Church St. Anthony's Church church Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4625124,
+      12.4211593
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14329264078"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14329264078",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "mallinathar-jain-temple-tiruvannamalai-tn",
+    "name": {
+      "en": "Mallinathar Jain Temple",
+      "local": "Mallinathar Jain Temple"
+    },
+    "names": {
+      "en": "Mallinathar Jain Temple"
+    },
+    "searchText": "Mallinathar Jain Temple Mallinathar Jain Temple Mallinathar Jain Temple jain temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "jain_temple",
+      "jain",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "jain temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.464756,
+      12.4221567
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14329264083"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14329264083",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "tiruvannamalai-tn",
+    "name": {
+      "en": "மாரியம்மன் கோவில் பழவேரி",
+      "local": "மாரியம்மன் கோவில் பழவேரி"
+    },
+    "names": {
+      "en": "மாரியம்மன் கோவில் பழவேரி"
+    },
+    "searchText": "மாரியம்மன் கோவில் பழவேரி மாரியம்மன் கோவில் பழவேரி மாரியம்மன் கோவில் பழவேரி cheyyar Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:cheyyar",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": "cheyyar",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.5156382,
+      12.7061283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14395508026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14395508026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "tiruvannamalai-tn-node-14395645944",
+    "name": {
+      "en": "துலுக்கானத்து அம்மன் கோவில்",
+      "local": "துலுக்கானத்து அம்மன் கோவில்"
+    },
+    "names": {
+      "en": "துலுக்கானத்து அம்மன் கோவில்"
+    },
+    "searchText": "துலுக்கானத்து அம்மன் கோவில் துலுக்கானத்து அம்மன் கோவில் துலுக்கானத்து அம்மன் கோவில் செய்யாறு Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:செய்யாறு",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": "செய்யாறு",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.5145358,
+      12.7043075
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14395645944"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14395645944",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "tiruvannamalai-tn-node-14395670407",
+    "name": {
+      "en": "கங்கை அம்மன் கோவில்",
+      "local": "கங்கை அம்மன் கோவில்"
+    },
+    "names": {
+      "en": "கங்கை அம்மன் கோவில்"
+    },
+    "searchText": "கங்கை அம்மன் கோவில் கங்கை அம்மன் கோவில் கங்கை அம்மன் கோவில் செய்யாறு Local Goddess / Amman hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:செய்யாறு",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": "செய்யாறு",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.5146451,
+      12.7052461
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14395670407"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14395670407",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  },
+  {
+    "slug": "tiruvannamalai-tn-node-14395768122",
+    "name": {
+      "en": "பொன்னியம்மன் கோவில் பழவேரி",
+      "local": "பொன்னியம்மன் கோவில் பழவேரி"
+    },
+    "names": {
+      "en": "பொன்னியம்மன் கோவில் பழவேரி"
+    },
+    "searchText": "பொன்னியம்மன் கோவில் பழவேரி பொன்னியம்மன் கோவில் பழவேரி பொன்னியம்மன் கோவில் பழவேரி செய்யாறு hindu temple Tiruvannamalai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:செய்யாறு",
+      "osm_import",
+      "tiruvannamalai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvannamalai",
+    "village": "செய்யாறு",
+    "deity": null,
+    "coordinates": [
+      79.5159919,
+      12.7061433
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14395768122"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14395768122",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:46.654Z"
+  }
+]

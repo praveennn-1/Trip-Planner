@@ -1,0 +1,920 @@
+[
+  {
+    "osmId": "node/838465363",
+    "name": null,
+    "coordinates": [
+      75.6298904,
+      12.2715433
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/1132556461",
+    "name": "Tadiandamol",
+    "coordinates": [
+      75.608815,
+      12.2175641
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/1686047130",
+    "name": "Annur Temple",
+    "coordinates": [
+      75.1995357,
+      12.1330914
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/1889339120",
+    "name": "Koodalil Mosque",
+    "coordinates": [
+      75.7914591,
+      11.6838839
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/1889339127",
+    "name": "Kayalvattam temple",
+    "coordinates": [
+      75.8167892,
+      11.6928223
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/1889674896",
+    "name": "Chappenthottam Church",
+    "coordinates": [
+      75.8112123,
+      11.6983563
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2985945834",
+    "name": "Muchilot Bhagavathi Temple",
+    "coordinates": [
+      75.1738596,
+      12.175221
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2985950576",
+    "name": "Thirunelli Kovval Siva Temple",
+    "coordinates": [
+      75.172398,
+      12.1762555
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2985954147",
+    "name": "Chembilot Bhagavathi Temple",
+    "coordinates": [
+      75.1682502,
+      12.1827268
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986048517",
+    "name": "Town Juma Masjid",
+    "coordinates": [
+      75.1770441,
+      12.1438249
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986052248",
+    "name": "Sri Chakrapani Kshethram",
+    "coordinates": [
+      75.1805563,
+      12.1306787
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986053504",
+    "name": "Sree Payyakkal Bhagavathi Temple",
+    "coordinates": [
+      75.1847831,
+      12.1526996
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986056048",
+    "name": null,
+    "coordinates": [
+      75.1846162,
+      12.1548192
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986058933",
+    "name": "Temple",
+    "coordinates": [
+      75.1789491,
+      12.156152
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986062229",
+    "name": "Moolaillathe Molom Temple",
+    "coordinates": [
+      75.1688359,
+      12.1756258
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986065233",
+    "name": "Thadiyan Kovval Mundyakkaal Temple",
+    "coordinates": [
+      75.1707552,
+      12.1714991
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986099072",
+    "name": "Temple",
+    "coordinates": [
+      75.1901799,
+      12.1729605
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986099439",
+    "name": "Karivellur Raktha Sakshi Nagar",
+    "coordinates": [
+      75.1899807,
+      12.1771959
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986102607",
+    "name": "... Temple",
+    "coordinates": [
+      75.1863847,
+      12.1774912
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986114983",
+    "name": "Maniyat Bard Palli",
+    "coordinates": [
+      75.173155,
+      12.1783486
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986296147",
+    "name": "Kalarikkaal devasthaanam",
+    "coordinates": [
+      75.1658532,
+      12.1909723
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986466360",
+    "name": "--Temple",
+    "coordinates": [
+      75.174785,
+      12.1913699
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/2986472183",
+    "name": "Chandera Juma Masjid",
+    "coordinates": [
+      75.1699125,
+      12.1883206
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3303924986",
+    "name": "Mrutyunjaya Temple",
+    "coordinates": [
+      75.9044207,
+      12.0321222
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3796478097",
+    "name": null,
+    "coordinates": [
+      75.6083019,
+      12.2169527
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3796478135",
+    "name": "Tadiyandmol Peak View Point",
+    "coordinates": [
+      75.6089269,
+      12.2174508
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3796478270",
+    "name": null,
+    "coordinates": [
+      75.6095464,
+      12.2220934
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3796478277",
+    "name": null,
+    "coordinates": [
+      75.6142269,
+      12.2248591
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3796478288",
+    "name": null,
+    "coordinates": [
+      75.6095097,
+      12.220492
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3797809996",
+    "name": "Sophia Church Chathengottunada",
+    "coordinates": [
+      75.7994273,
+      11.6909506
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3799800086",
+    "name": "St. Mary's Church",
+    "coordinates": [
+      75.7794069,
+      11.7104285
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3807737357",
+    "name": "Azhiyur Sree Paradevatha Temple",
+    "coordinates": [
+      75.5489027,
+      11.6907202
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/3807808552",
+    "name": "Anjampeedika Juma Masjid",
+    "coordinates": [
+      75.5443482,
+      11.685764
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/4032439697",
+    "name": "Groto",
+    "coordinates": [
+      75.8119492,
+      11.6988617
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/4032440040",
+    "name": null,
+    "coordinates": [
+      75.8272583,
+      11.6842761
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/4590982491",
+    "name": "Chingaara Waterfall",
+    "coordinates": [
+      75.6544927,
+      12.2308911
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/4595992095",
+    "name": null,
+    "coordinates": [
+      75.6305189,
+      12.2320179
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/4681917991",
+    "name": null,
+    "coordinates": [
+      75.8752979,
+      12.2941384
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/4988741622",
+    "name": "Kalikkadav Masjid",
+    "coordinates": [
+      75.1691587,
+      12.1918955
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/5217707521",
+    "name": "Karimala",
+    "coordinates": [
+      75.9365971,
+      11.9341764
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6198849285",
+    "name": "Makkiyad Meenmutty",
+    "coordinates": [
+      75.8861412,
+      11.7281302
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6469315815",
+    "name": null,
+    "coordinates": [
+      75.2140134,
+      12.0104534
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6594850853",
+    "name": "Padi Igguthappa Temple",
+    "coordinates": [
+      75.6275627,
+      12.2898771
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6751777098",
+    "name": "Korome st marys orthdox church palery",
+    "coordinates": [
+      75.8801294,
+      11.7564869
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6752884176",
+    "name": null,
+    "coordinates": [
+      75.6334414,
+      11.6831306
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6894715746",
+    "name": "temple",
+    "coordinates": [
+      75.1807301,
+      12.1549552
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032026",
+    "name": "Vishnumangalam Dam",
+    "coordinates": [
+      75.6659286,
+      11.7011183
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032028",
+    "name": "kallummal juma masjid",
+    "coordinates": [
+      75.6661919,
+      11.7039976
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032030",
+    "name": "koyiloth serambi",
+    "coordinates": [
+      75.6697263,
+      11.7065412
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032031",
+    "name": "meadow",
+    "coordinates": [
+      75.667876,
+      11.706011
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032035",
+    "name": "jathiyeri town juma musjid",
+    "coordinates": [
+      75.6705237,
+      11.7118361
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032050",
+    "name": "nk complex",
+    "coordinates": [
+      75.6539267,
+      11.6849721
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032051",
+    "name": "nadapuram juma musjid",
+    "coordinates": [
+      75.6532719,
+      11.6836101
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032053",
+    "name": "musjid",
+    "coordinates": [
+      75.6566271,
+      11.686251
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032057",
+    "name": "kallachi juma musjid",
+    "coordinates": [
+      75.6665675,
+      11.6910242
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/6908032058",
+    "name": "othiyil juma musjid",
+    "coordinates": [
+      75.6659328,
+      11.6994117
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7358110131",
+    "name": "Uthamanthil kshetra palaka kshetram ,Thankayam",
+    "coordinates": [
+      75.1840248,
+      12.1385077
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7388495597",
+    "name": "chelakadu juma masjid",
+    "coordinates": [
+      75.6829927,
+      11.6834559
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7390066507",
+    "name": "Chokli Juma Masjid",
+    "coordinates": [
+      75.5549472,
+      11.727384
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7390066521",
+    "name": "KOYYOTTUTHERU GANAPATHY TEMPLE",
+    "coordinates": [
+      75.5374289,
+      11.732837
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7400166984",
+    "name": "Poomala bagavthi temple",
+    "coordinates": [
+      75.1980644,
+      12.1335206
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7400181320",
+    "name": "Thattarkadavu muthappan temple",
+    "coordinates": [
+      75.1899408,
+      12.1342364
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7411446504",
+    "name": null,
+    "coordinates": [
+      75.1773036,
+      12.1483428
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7444438791",
+    "name": null,
+    "coordinates": [
+      75.8797905,
+      11.7671394
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7447117043",
+    "name": "sree vishnumurthi Temple , Cheemeni",
+    "coordinates": [
+      75.2361628,
+      12.2374685
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7453210715",
+    "name": null,
+    "coordinates": [
+      75.9004856,
+      11.7412885
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7465825949",
+    "name": "Kunjalin Keezhil Sree Vishnumoorthi",
+    "coordinates": [
+      75.1843031,
+      12.1544911
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7472793640",
+    "name": "anidil padinhatta annur",
+    "coordinates": [
+      75.1958556,
+      12.1313312
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7478381050",
+    "name": null,
+    "coordinates": [
+      75.1696666,
+      12.1500067
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7482404220",
+    "name": null,
+    "coordinates": [
+      75.8982313,
+      11.7968548
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7482404230",
+    "name": "Sree kurikkilal bhagavathi temple",
+    "coordinates": [
+      75.9013479,
+      11.7932411
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7483314210",
+    "name": "pekkadam masjid",
+    "coordinates": [
+      75.1701694,
+      12.1483968
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7483314215",
+    "name": "udinoor juma masjid",
+    "coordinates": [
+      75.1698685,
+      12.1536159
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7483314229",
+    "name": null,
+    "coordinates": [
+      75.1746593,
+      12.1433786
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7483345542",
+    "name": null,
+    "coordinates": [
+      75.1789929,
+      12.144219
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7484657650",
+    "name": null,
+    "coordinates": [
+      75.1718664,
+      12.1403115
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7488484416",
+    "name": null,
+    "coordinates": [
+      75.1764127,
+      12.1414308
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7496119989",
+    "name": "Masjid",
+    "coordinates": [
+      75.1720704,
+      12.1564204
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7496213741",
+    "name": "Masjid",
+    "coordinates": [
+      75.1715971,
+      12.1582698
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7509652403",
+    "name": "kudamkunn juma masjid",
+    "coordinates": [
+      75.903665,
+      11.7908415
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7509763226",
+    "name": null,
+    "coordinates": [
+      75.9060638,
+      11.80672
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7511181106",
+    "name": "Valad Puthoor Juma Majid",
+    "coordinates": [
+      75.9117095,
+      11.7928564
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7511567742",
+    "name": "Cheriyamoola juma masjid",
+    "coordinates": [
+      75.8955532,
+      11.7906075
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7511894233",
+    "name": "Ideal Islamic Center",
+    "coordinates": [
+      75.5485545,
+      11.6818561
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7511987701",
+    "name": "Refayi masjid",
+    "coordinates": [
+      75.5413102,
+      11.6898634
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7513963246",
+    "name": "chovva",
+    "coordinates": [
+      75.4061721,
+      11.8669625
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/7514003842",
+    "name": "chovva market",
+    "coordinates": [
+      75.4064021,
+      11.8668319
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/7516393943",
+    "name": "kochuvayal mosque (under East Vellilady)",
+    "coordinates": [
+      75.932577,
+      11.7405563
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7516428285",
+    "name": "vellamunda mosque",
+    "coordinates": [
+      75.9365282,
+      11.7344594
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7518646528",
+    "name": "ch spring",
+    "coordinates": [
+      75.1832508,
+      12.1313597
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7525139309",
+    "name": "St. Sebastian's Church, Mangalassary",
+    "coordinates": [
+      75.9267193,
+      11.7226654
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7801507874",
+    "name": "Banasura Peak",
+    "coordinates": [
+      75.9078861,
+      11.6938099
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/7852852408",
+    "name": "Manayil Sree Naga Bhagavathi Temple",
+    "coordinates": [
+      75.545379,
+      11.693021
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8284186733",
+    "name": "Puthiyankavu",
+    "coordinates": [
+      75.2033629,
+      12.1408135
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8324481574",
+    "name": "moyiloth shiva temple",
+    "coordinates": [
+      75.5946956,
+      11.6951466
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8553753238",
+    "name": "Kuttamath Bhagavathi Temple",
+    "coordinates": [
+      75.1651837,
+      12.2190064
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8560844875",
+    "name": "Ponmalam Vishnumurthi Temple",
+    "coordinates": [
+      75.1673229,
+      12.222443
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8750089738",
+    "name": "Kunjalthara Metta Sree Vishnu Devasthanam",
+    "coordinates": [
+      75.181086,
+      12.1849596
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8772812600",
+    "name": "Thirunelli Para",
+    "coordinates": [
+      75.1835265,
+      12.2410466
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8778358450",
+    "name": "Mamuni Vaikkath Tharavad",
+    "coordinates": [
+      75.1896893,
+      12.1464084
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8778369059",
+    "name": "Sree Pulinaath Tharavadu Koyonkara",
+    "coordinates": [
+      75.184159,
+      12.1505524
+    ],
+    "reason": "outside_kannur_polygon"
+  },
+  {
+    "osmId": "node/8792322661",
+    "name": "Sree Chamundeswari Temple",
+    "coordinates": [
+      75.3203888,
+      12.2898934
+    ],
+    "reason": "outside_kannur_polygon"
+  }
+]

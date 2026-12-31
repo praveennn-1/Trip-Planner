@@ -1,0 +1,514 @@
+[
+  {
+    "slug": "purba-para-loknath-temple-south-tripura-tr",
+    "name": {
+      "en": "Purba Para Loknath Temple",
+      "local": "Purba Para Loknath Temple"
+    },
+    "names": {
+      "en": "Purba Para Loknath Temple"
+    },
+    "searchText": "Purba Para Loknath Temple Purba Para Loknath Temple Purba Para Loknath Temple hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.5694468,
+      23.3095171
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440101"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440101",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "uttar-para-kali-mandir-south-tripura-tr",
+    "name": {
+      "en": "Uttar Para Kali Mandir",
+      "local": "Uttar Para Kali Mandir"
+    },
+    "names": {
+      "en": "Uttar Para Kali Mandir"
+    },
+    "searchText": "Uttar Para Kali Mandir Uttar Para Kali Mandir Uttar Para Kali Mandir Local Goddess / Amman hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      91.5651644,
+      23.3126861
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440102"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440102",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "ramthakur-ashram-south-tripura-tr",
+    "name": {
+      "en": "RAMTHAKUR ASHRAM",
+      "local": "RAMTHAKUR ASHRAM"
+    },
+    "names": {
+      "bn": "রামঠাকুর আশ্রম",
+      "en": "RAMTHAKUR ASHRAM"
+    },
+    "searchText": "RAMTHAKUR ASHRAM RAMTHAKUR ASHRAM রামঠাকুর আশ্রম RAMTHAKUR ASHRAM hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.5638062,
+      23.3051409
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440103"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440103",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "anukulthakur-ashram-south-tripura-tr",
+    "name": {
+      "en": "Anukulthakur Ashram",
+      "local": "Anukulthakur Ashram"
+    },
+    "names": {
+      "bn": "অনুকূলঠাকুর আশ্রম",
+      "en": "Anukulthakur Ashram"
+    },
+    "searchText": "Anukulthakur Ashram Anukulthakur Ashram অনুকূলঠাকুর আশ্রম Anukulthakur Ashram hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.5644751,
+      23.3036067
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440104"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440104",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "hanuman-temple-south-tripura-tr",
+    "name": {
+      "en": "Hanuman temple",
+      "local": "Hanuman temple"
+    },
+    "names": {
+      "bn": "হনুমান টেম্পল",
+      "en": "Hanuman temple"
+    },
+    "searchText": "Hanuman temple Hanuman temple হনুমান টেম্পল Hanuman temple Hanuman hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      91.5662193,
+      23.3022931
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440105"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440105",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "radha-govinda-mandir-south-tripura-tr",
+    "name": {
+      "en": "RADHA GOVINDA MANDIR",
+      "local": "RADHA GOVINDA MANDIR"
+    },
+    "names": {
+      "bn": "রাধা গোবিন্দ মন্দির",
+      "en": "RADHA GOVINDA MANDIR"
+    },
+    "searchText": "RADHA GOVINDA MANDIR RADHA GOVINDA MANDIR রাধা গোবিন্দ মন্দির RADHA GOVINDA MANDIR hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.5664103,
+      23.3015575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "purba-para-kali-mandir-south-tripura-tr",
+    "name": {
+      "en": "Purba Para Kali Mandir",
+      "local": "Purba Para Kali Mandir"
+    },
+    "names": {
+      "en": "Purba Para Kali Mandir"
+    },
+    "searchText": "Purba Para Kali Mandir Purba Para Kali Mandir Purba Para Kali Mandir Local Goddess / Amman hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      91.5669331,
+      23.3088727
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440107"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440107",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "radha-madhav-mandir-south-tripura-tr",
+    "name": {
+      "en": "Radha Madhav Mandir",
+      "local": "Radha Madhav Mandir"
+    },
+    "names": {
+      "bn": "রাধা মাধব মন্দির",
+      "en": "Radha Madhav Mandir"
+    },
+    "searchText": "Radha Madhav Mandir Radha Madhav Mandir রাধা মাধব মন্দির Radha Madhav Mandir hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.5605014,
+      23.3105256
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440108"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440108",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "ramkrishna-temple-south-tripura-tr",
+    "name": {
+      "en": "Ramkrishna Temple",
+      "local": "Ramkrishna Temple"
+    },
+    "names": {
+      "bn": "রামকৃষ্ণ মন্দির",
+      "en": "Ramkrishna Temple"
+    },
+    "searchText": "Ramkrishna Temple Ramkrishna Temple রামকৃষ্ণ মন্দির Ramkrishna Temple hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.5619817,
+      23.3121983
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440109"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440109",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "bhadraswari-kali-mandir-south-tripura-tr",
+    "name": {
+      "en": "Bhadraswari kali mandir",
+      "local": "Bhadraswari kali mandir"
+    },
+    "names": {
+      "bn": "ভদ্রেশ্বর কালি মন্দির",
+      "en": "Bhadraswari kali mandir"
+    },
+    "searchText": "Bhadraswari kali mandir Bhadraswari kali mandir ভদ্রেশ্বর কালি মন্দির Bhadraswari kali mandir Local Goddess / Amman hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      91.5617306,
+      23.3141286
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14403440110"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14403440110",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "ashram-tilla-shiva-temple-south-tripura-tr",
+    "name": {
+      "en": "Ashram Tilla Shiva Temple",
+      "local": "Ashram Tilla Shiva Temple"
+    },
+    "names": {
+      "bn": "আশ্রম টিলা শিব মন্দির",
+      "en": "Ashram Tilla Shiva Temple"
+    },
+    "searchText": "Ashram Tilla Shiva Temple Ashram Tilla Shiva Temple আশ্রম টিলা শিব মন্দির Ashram Tilla Shiva Temple Shiva hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      91.5779869,
+      23.3116248
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14404886979"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14404886979",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  },
+  {
+    "slug": "ashram-tila-kali-bari-south-tripura-tr",
+    "name": {
+      "en": "Ashram Tila Kali Bari",
+      "local": "Ashram Tila Kali Bari"
+    },
+    "names": {
+      "en": "Ashram Tila Kali Bari"
+    },
+    "searchText": "Ashram Tila Kali Bari Ashram Tila Kali Bari Ashram Tila Kali Bari Local Goddess / Amman hindu temple South Tripura TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-tripura"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "south-tripura",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      91.579189,
+      23.3102972
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14404942077"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14404942077",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:07.980Z"
+  }
+]

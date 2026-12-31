@@ -1,0 +1,326 @@
+[
+  {
+    "osmId": "node/1196826318",
+    "name": null,
+    "coordinates": [
+      79.1846981,
+      11.9781267
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/1760720224",
+    "name": "Raghothama Swami Brindhavan",
+    "coordinates": [
+      79.206205,
+      11.9771786
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/2039959382",
+    "name": "Subramania Swamy Temple",
+    "coordinates": [
+      79.4058215,
+      12.0072971
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/3591971202",
+    "name": "Kabilar rocks",
+    "coordinates": [
+      79.2111274,
+      11.9727232
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/4621834755",
+    "name": "Vinayaka Temple",
+    "coordinates": [
+      78.788542,
+      11.5612844
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/4970186525",
+    "name": "Veerateeswarar Temple - Thirukovilur",
+    "coordinates": [
+      79.2108016,
+      11.9713023
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/5179617924",
+    "name": null,
+    "coordinates": [
+      79.39087,
+      11.5265483
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/6961619585",
+    "name": null,
+    "coordinates": [
+      78.6407753,
+      11.7907958
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/9312720895",
+    "name": "ஶ்ரீ திரௌபதி அம்மன் திருக்கோயில்",
+    "coordinates": [
+      79.4134526,
+      11.5313549
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/9813590418",
+    "name": null,
+    "coordinates": [
+      79.3591787,
+      11.8379211
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/9813590917",
+    "name": null,
+    "coordinates": [
+      79.3863897,
+      11.8217324
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/11179765700",
+    "name": null,
+    "coordinates": [
+      79.4004378,
+      11.52673
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12077064234",
+    "name": "Gangaiyamman Temple",
+    "coordinates": [
+      79.4466515,
+      11.900867
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12078445555",
+    "name": null,
+    "coordinates": [
+      79.1925719,
+      11.5343323
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12078445556",
+    "name": null,
+    "coordinates": [
+      79.1861031,
+      11.535365
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12078461969",
+    "name": null,
+    "coordinates": [
+      79.4326334,
+      11.5376403
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12078461970",
+    "name": null,
+    "coordinates": [
+      79.4406533,
+      11.5384669
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310072383",
+    "name": null,
+    "coordinates": [
+      79.1284075,
+      11.5279058
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310072384",
+    "name": null,
+    "coordinates": [
+      79.1284214,
+      11.5286188
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310072385",
+    "name": null,
+    "coordinates": [
+      79.1300549,
+      11.5292977
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310072386",
+    "name": null,
+    "coordinates": [
+      79.127538,
+      11.5266578
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310072388",
+    "name": null,
+    "coordinates": [
+      79.1137959,
+      11.5248886
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097718",
+    "name": null,
+    "coordinates": [
+      79.2483309,
+      11.5247039
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097719",
+    "name": "Bethel Community Church",
+    "coordinates": [
+      79.2308089,
+      11.5278764
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097724",
+    "name": null,
+    "coordinates": [
+      79.461968,
+      11.5389669
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097748",
+    "name": "Resurrection Of Jesus Christ Church",
+    "coordinates": [
+      79.4548613,
+      11.5389926
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097752",
+    "name": null,
+    "coordinates": [
+      79.417882,
+      11.5324212
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097754",
+    "name": null,
+    "coordinates": [
+      79.4174937,
+      11.5366647
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097757",
+    "name": null,
+    "coordinates": [
+      79.39292,
+      11.5248772
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097759",
+    "name": null,
+    "coordinates": [
+      79.3869199,
+      11.5235779
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097762",
+    "name": null,
+    "coordinates": [
+      79.3545826,
+      11.5246497
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097763",
+    "name": null,
+    "coordinates": [
+      79.3559635,
+      11.5257611
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097764",
+    "name": null,
+    "coordinates": [
+      79.3584858,
+      11.5257473
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/12310097765",
+    "name": null,
+    "coordinates": [
+      79.3559151,
+      11.5271901
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/13097016015",
+    "name": null,
+    "coordinates": [
+      79.2647986,
+      11.910529
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  },
+  {
+    "osmId": "node/13097029702",
+    "name": null,
+    "coordinates": [
+      79.3810792,
+      11.8247735
+    ],
+    "reason": "outside_kallakurichi_polygon"
+  }
+]

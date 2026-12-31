@@ -1,0 +1,795 @@
+[
+  {
+    "slug": "vinayagar-temple-ariyalur-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Koothangudi Ganesha ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:koothangudi",
+      "osm_import",
+      "ariyalur",
+      "deity:ganesha"
+    ],
+    "categories": [
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": "Koothangudi",
+    "deity": "Ganesha",
+    "coordinates": [
+      79.3849358,
+      11.0905936
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4003657811"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4003657811",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.478Z"
+  },
+  {
+    "slug": "unnamed-dam-near-ariyalur-ariyalur-tn",
+    "name": {
+      "en": "Unnamed dam near Ariyalur",
+      "local": "Unnamed dam near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed dam near Ariyalur"
+    },
+    "searchText": "Unnamed dam near Ariyalur Unnamed dam near Ariyalur dam Ariyalur TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3073201,
+      11.0824164
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9238702955"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9238702955",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.483Z"
+  },
+  {
+    "slug": "kalladikuttai-mariamman-koil-ariyalur-tn",
+    "name": {
+      "en": "Kalladikuttai Mariamman Koil",
+      "ta": "கல்லடிக்குட்டை மாரியம்மன் கோயில்",
+      "local": "Kalladikuttai Mariamman Koil"
+    },
+    "names": {
+      "ta": "கல்லடிக்குட்டை மாரியம்மன் கோயில்",
+      "en": "Kalladikuttai Mariamman Koil"
+    },
+    "searchText": "Kalladikuttai Mariamman Koil கல்லடிக்குட்டை மாரியம்மன் கோயில் Kalladikuttai Mariamman Koil கல்லடிக்குட்டை மாரியம்மன் கோயில் Kalladikuttai Mariamman Koil Kalladikuttai - கல்லடிக்குட்டை Local Goddess / Amman hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:kalladikuttai - கல்லடிக்குட்டை",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": "Kalladikuttai - கல்லடிக்குட்டை",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.5009577,
+      11.2428625
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9671389992"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9671389992",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.483Z"
+  },
+  {
+    "slug": "kalladikuttai-muneeshwaran-temple-ariyalur-tn",
+    "name": {
+      "en": "Kalladikuttai Muneeshwaran Temple",
+      "ta": "கல்லடிக்குட்டை முனீஸ்வரன் ஆலயம்",
+      "local": "Kalladikuttai Muneeshwaran Temple"
+    },
+    "names": {
+      "ta": "கல்லடிக்குட்டை முனீஸ்வரன் ஆலயம்",
+      "en": "Kalladikuttai Muneeshwaran Temple"
+    },
+    "searchText": "Kalladikuttai Muneeshwaran Temple கல்லடிக்குட்டை முனீஸ்வரன் ஆலயம் Kalladikuttai Muneeshwaran Temple கல்லடிக்குட்டை முனீஸ்வரன் ஆலயம் Kalladikuttai Muneeshwaran Temple Kalladikuttai - கல்லடிக்குட்டை hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:kalladikuttai - கல்லடிக்குட்டை",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": "Kalladikuttai - கல்லடிக்குட்டை",
+    "deity": null,
+    "coordinates": [
+      79.49982,
+      11.2440626
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9671446569"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9671446569",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.483Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4763068,
+      11.2367469
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11782310529"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11782310529",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.483Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-12187065834",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4535007,
+      11.1414054
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12187065834"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12187065834",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.483Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-12187065835",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4521392,
+      11.1409574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12187065835"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12187065835",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.483Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-12187065867",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4511028,
+      11.1522337
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12187065867"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12187065867",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.483Z"
+  },
+  {
+    "slug": "payaraneeswarar-temple-udayarpalayam-ariyalur-tn",
+    "name": {
+      "en": "Payaraneeswarar Temple, Udayarpalayam",
+      "ta": "பயறணீசுவர் சுவாமி",
+      "local": "Payaraneeswarar Temple, Udayarpalayam"
+    },
+    "names": {
+      "ta": "பயறணீசுவர் சுவாமி",
+      "en": "Payaraneeswarar Temple, Udayarpalayam"
+    },
+    "searchText": "Payaraneeswarar Temple, Udayarpalayam பயறணீசுவர் சுவாமி Payaraneeswarar Temple, Udayarpalayam பயறணீசுவர் சுவாமி Payaraneeswarar Temple, Udayarpalayam hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2922478,
+      11.1907288
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13165309071"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13165309071",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "ter-mandapam-udayarpalayam-ariyalur-tn",
+    "name": {
+      "en": "Ter Mandapam, Udayarpalayam",
+      "local": "Ter Mandapam, Udayarpalayam"
+    },
+    "names": {
+      "en": "Ter Mandapam, Udayarpalayam"
+    },
+    "searchText": "Ter Mandapam, Udayarpalayam Ter Mandapam, Udayarpalayam Ter Mandapam, Udayarpalayam hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2926142,
+      11.1850653
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13165370739"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13165370739",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "kamakshi-mandapam-udayarpalayam-ariyalur-tn",
+    "name": {
+      "en": "Kamakshi Mandapam, Udayarpalayam",
+      "local": "Kamakshi Mandapam, Udayarpalayam"
+    },
+    "names": {
+      "en": "Kamakshi Mandapam, Udayarpalayam"
+    },
+    "searchText": "Kamakshi Mandapam, Udayarpalayam Kamakshi Mandapam, Udayarpalayam Kamakshi Mandapam, Udayarpalayam hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2926339,
+      11.1911111
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13165378250"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13165378250",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "prasanna-venkatesa-swamy-ariyalur-tn",
+    "name": {
+      "en": "Prasanna Venkatesa Swamy",
+      "local": "Prasanna Venkatesa Swamy"
+    },
+    "names": {
+      "en": "Prasanna Venkatesa Swamy"
+    },
+    "searchText": "Prasanna Venkatesa Swamy Prasanna Venkatesa Swamy Prasanna Venkatesa Swamy Vishnu hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.2902988,
+      11.189827
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13202638660"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13202638660",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "st-antony-s-church-koovathur-ariyalur-tn",
+    "name": {
+      "en": "St. Antony's Church, Koovathur",
+      "local": "St. Antony's Church, Koovathur"
+    },
+    "names": {
+      "en": "St. Antony's Church, Koovathur"
+    },
+    "searchText": "St. Antony's Church, Koovathur St. Antony's Church, Koovathur St. Antony's Church, Koovathur koovathur church Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:koovathur",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": "koovathur",
+    "deity": null,
+    "coordinates": [
+      79.3748221,
+      11.3006983
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13917567912"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13917567912",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-13938799963",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3789897,
+      11.3365792
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938799963"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938799963",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-13938799964",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3810599,
+      11.3386518
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938799964"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938799964",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-13938799965",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3788256,
+      11.3423038
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938799965"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938799965",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-13938799966",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3801199,
+      11.3431203
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938799966"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938799966",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ariyalur-ariyalur-tn-node-13938799968",
+    "name": {
+      "en": "Unnamed hindu temple near Ariyalur",
+      "local": "Unnamed hindu temple near Ariyalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ariyalur"
+    },
+    "searchText": "Unnamed hindu temple near Ariyalur Unnamed hindu temple near Ariyalur hindu temple Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3825638,
+      11.3453672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938799968"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938799968",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  },
+  {
+    "slug": "st-martin-de-porres-church-ariyalur-tn",
+    "name": {
+      "en": "St. Martin De Porres Church",
+      "local": "St. Martin De Porres Church"
+    },
+    "names": {
+      "en": "St. Martin De Porres Church"
+    },
+    "searchText": "St. Martin De Porres Church St. Martin De Porres Church St. Martin De Porres Church church Ariyalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ariyalur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ariyalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.375466,
+      11.3326633
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938799969"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938799969",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:40.484Z"
+  }
+]

@@ -1,0 +1,1667 @@
+[
+  {
+    "osmId": "node/247177691",
+    "name": "Shiva Temple, 1500 years old",
+    "coordinates": [
+      76.9397289,
+      11.0844709
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/280167017",
+    "name": "Black Thunder",
+    "coordinates": [
+      76.9132248,
+      11.326354
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/388585876",
+    "name": null,
+    "coordinates": [
+      76.8737794,
+      11.1558926
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/581686346",
+    "name": null,
+    "coordinates": [
+      76.9298021,
+      11.3580627
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1039493031",
+    "name": "Ganapathi Koil (Small)",
+    "coordinates": [
+      76.9795216,
+      11.0389158
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1039511715",
+    "name": "Koil",
+    "coordinates": [
+      76.9781063,
+      11.0357027
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1464278870",
+    "name": "அனுவாவி சுபுரமணியர் திருக்கோயில்",
+    "coordinates": [
+      76.8490683,
+      11.0573064
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1469135381",
+    "name": "Ganesh Temple",
+    "coordinates": [
+      76.9900218,
+      11.0806736
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1469158143",
+    "name": null,
+    "coordinates": [
+      76.9393468,
+      11.0846482
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1469158990",
+    "name": "Ganesh Temple",
+    "coordinates": [
+      76.9355219,
+      11.1147087
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470788210",
+    "name": "St. Antony's Church",
+    "coordinates": [
+      76.9369456,
+      11.3043347
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470803163",
+    "name": "Ganesh Temple",
+    "coordinates": [
+      76.933499,
+      11.3073884
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470803944",
+    "name": "Chinna Palli Vasal",
+    "coordinates": [
+      76.9327265,
+      11.3079459
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470808957",
+    "name": "Subramaniyar Temple",
+    "coordinates": [
+      76.9335499,
+      11.3106865
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470811251",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      76.9316563,
+      11.3096424
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470818359",
+    "name": "Valampuri Vinayagar Temple",
+    "coordinates": [
+      76.9335472,
+      11.2991454
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470819280",
+    "name": null,
+    "coordinates": [
+      76.9318628,
+      11.2989744
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470819556",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      76.9311616,
+      11.3003013
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470819716",
+    "name": "Kattor Masjid",
+    "coordinates": [
+      76.9317812,
+      11.3008195
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470821237",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      76.9302238,
+      11.2998425
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470823869",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      76.922341,
+      11.2983063
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470908274",
+    "name": "Karamadai Aranganathar Temple",
+    "coordinates": [
+      76.9603086,
+      11.2426017
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470909186",
+    "name": "Ayyappan Temple",
+    "coordinates": [
+      76.9592733,
+      11.2417152
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470920876",
+    "name": "Madhampalayam Vinayagar Temple",
+    "coordinates": [
+      76.9649569,
+      11.2030327
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1470940655",
+    "name": "Chockalingeswarar Temple",
+    "coordinates": [
+      76.9451191,
+      11.1572269
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1474329375",
+    "name": "Karivaradharaja Perumal Temple",
+    "coordinates": [
+      77.0019574,
+      11.0767083
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1474358051",
+    "name": "Arulmigu Badhrakali Amman Temple",
+    "coordinates": [
+      77.0015685,
+      11.0685456
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1480248801",
+    "name": "Annai Velankanni Church",
+    "coordinates": [
+      76.9455894,
+      11.2822348
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1668206696",
+    "name": "Weekly Market",
+    "coordinates": [
+      77.7488199,
+      11.3605669
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1668208173",
+    "name": "Temple",
+    "coordinates": [
+      77.7472532,
+      11.3761443
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1668208277",
+    "name": "Temple",
+    "coordinates": [
+      77.7566088,
+      11.3747875
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1771339537",
+    "name": "Kondathu Kaliamman Temple",
+    "coordinates": [
+      77.3573205,
+      11.2078045
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1813680297",
+    "name": "Guruvayurappan Temple",
+    "coordinates": [
+      77.3470533,
+      11.1100153
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1813682053",
+    "name": "Tiruppur Tirupathi",
+    "coordinates": [
+      77.3481583,
+      11.110347
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1813686210",
+    "name": "Chatherine Cherch",
+    "coordinates": [
+      77.3421609,
+      11.1052252
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1824109500",
+    "name": "Akkamma Temple",
+    "coordinates": [
+      77.4795907,
+      11.2482381
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1828313742",
+    "name": "Godhanda Ramar Temple",
+    "coordinates": [
+      76.9828578,
+      11.0600842
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1933887079",
+    "name": null,
+    "coordinates": [
+      76.9157819,
+      11.5252461
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/1933887090",
+    "name": null,
+    "coordinates": [
+      76.9143174,
+      11.5205996
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/2053991413",
+    "name": "Shridi Sai Baba Temple",
+    "coordinates": [
+      76.9938556,
+      11.0986881
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/2064199732",
+    "name": "Karattumedu Temple",
+    "coordinates": [
+      77.0105435,
+      11.0938959
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/2071296043",
+    "name": "ISKON Krishna Temple",
+    "coordinates": [
+      77.0283128,
+      11.0404484
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/2320342424",
+    "name": null,
+    "coordinates": [
+      76.95874,
+      11.2433443
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/2320542332",
+    "name": "மேட்டுப்பாளையம் உழவர் சந்தை",
+    "coordinates": [
+      76.937417,
+      11.3010351
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/2320570852",
+    "name": "Mettupalayam Anna Market",
+    "coordinates": [
+      76.938187,
+      11.3047782
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/2852899288",
+    "name": "Thottikarapalayam Mariamman Temple",
+    "coordinates": [
+      77.8078424,
+      11.3207207
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3265309588",
+    "name": "Makali Amman Temple",
+    "coordinates": [
+      76.9087749,
+      11.2360887
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3268843751",
+    "name": "Ayyappa Temple",
+    "coordinates": [
+      76.9592537,
+      11.2414964
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3292281099",
+    "name": "Jeyamangala Anjaneya Temple",
+    "coordinates": [
+      76.901477,
+      11.2305146
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3293805158",
+    "name": "Thimmaraya Perumal Temple",
+    "coordinates": [
+      76.9225145,
+      11.2403228
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3618900441",
+    "name": "Anjaneya Swami Temple",
+    "coordinates": [
+      76.934811,
+      11.9237804
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3624308981",
+    "name": "Veerabhadreshwa Tempke",
+    "coordinates": [
+      76.9361953,
+      11.9254957
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3624312279",
+    "name": "Kolada Ganapathi Temple",
+    "coordinates": [
+      76.9352827,
+      11.9244014
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3695165434",
+    "name": "M. G. Ramachandran Statue",
+    "coordinates": [
+      76.8733616,
+      11.4251793
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3836933604",
+    "name": null,
+    "coordinates": [
+      76.85755,
+      11.4379283
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3961186619",
+    "name": "Aravaan Temple",
+    "coordinates": [
+      76.9422109,
+      11.0819758
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3961186620",
+    "name": "Bala Vinayagar Temple",
+    "coordinates": [
+      76.9421464,
+      11.0817832
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/3961186621",
+    "name": "Bala anjaneyar Temple",
+    "coordinates": [
+      76.9424271,
+      11.081799
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4052079698",
+    "name": null,
+    "coordinates": [
+      77.0227025,
+      11.3316826
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4089482861",
+    "name": "EASWARAN KOVIL",
+    "coordinates": [
+      77.4549091,
+      11.1706349
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4292818097",
+    "name": "renugadevi kovil",
+    "coordinates": [
+      76.9388435,
+      11.1397874
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4292831711",
+    "name": "play ground",
+    "coordinates": [
+      77.3403956,
+      11.1048175
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4320846090",
+    "name": "working ofdice",
+    "coordinates": [
+      76.9758799,
+      11.0553277
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4402543215",
+    "name": "Temple",
+    "coordinates": [
+      76.9435711,
+      11.0826071
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4404751557",
+    "name": null,
+    "coordinates": [
+      77.490938,
+      11.062217
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4426138044",
+    "name": null,
+    "coordinates": [
+      76.9438015,
+      11.0827376
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4426138045",
+    "name": "sadachiamman temple",
+    "coordinates": [
+      76.9437532,
+      11.0826406
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4466461305",
+    "name": null,
+    "coordinates": [
+      77.3448529,
+      11.1231871
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4505126149",
+    "name": null,
+    "coordinates": [
+      77.018229,
+      11.3085809
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4505126164",
+    "name": null,
+    "coordinates": [
+      77.0154113,
+      11.3170643
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4571538293",
+    "name": null,
+    "coordinates": [
+      77.0767597,
+      11.7795537
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4610811689",
+    "name": null,
+    "coordinates": [
+      77.1119484,
+      11.0607736
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4721613871",
+    "name": null,
+    "coordinates": [
+      77.1776636,
+      11.9167396
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/4804088122",
+    "name": "Kaithamali Murugan Kovil",
+    "coordinates": [
+      77.4461736,
+      11.1772944
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5069217150",
+    "name": "Madheshwaran Temple",
+    "coordinates": [
+      76.9586813,
+      11.2786024
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5175693682",
+    "name": "Dhargua",
+    "coordinates": [
+      76.9749552,
+      11.049795
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5209715721",
+    "name": "Bathrakali Amman Kovil",
+    "coordinates": [
+      77.8969792,
+      11.3815081
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5273646496",
+    "name": "karamadai transport mundy market",
+    "coordinates": [
+      76.9559317,
+      11.252799
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5325275428",
+    "name": null,
+    "coordinates": [
+      76.9323195,
+      11.355923
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5348534822",
+    "name": "Dzogchen Monastery",
+    "coordinates": [
+      77.2397232,
+      11.8707074
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5873446789",
+    "name": null,
+    "coordinates": [
+      76.8489799,
+      11.4265599
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5875389385",
+    "name": "John Sullivan Memorial",
+    "coordinates": [
+      76.8563394,
+      11.4407315
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5879022826",
+    "name": "Catherine Falls",
+    "coordinates": [
+      76.8551844,
+      11.3844457
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5879603766",
+    "name": null,
+    "coordinates": [
+      76.8587851,
+      11.4701727
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5879603767",
+    "name": null,
+    "coordinates": [
+      76.8830537,
+      11.4467138
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5879603768",
+    "name": null,
+    "coordinates": [
+      76.8765735,
+      11.5449949
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5879603771",
+    "name": null,
+    "coordinates": [
+      76.895121,
+      11.4359273
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/5879603772",
+    "name": null,
+    "coordinates": [
+      76.866188,
+      11.3948048
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6127296339",
+    "name": "Melmaruvathur aadiparasakthi siddhar sakthi peedam",
+    "coordinates": [
+      76.9592031,
+      11.181629
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6149508932",
+    "name": null,
+    "coordinates": [
+      76.9441754,
+      11.0812444
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6152778264",
+    "name": null,
+    "coordinates": [
+      76.9440863,
+      11.0817021
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6367891922",
+    "name": "Mariyamman Kovil",
+    "coordinates": [
+      77.7576754,
+      11.6520417
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6418706665",
+    "name": "arulmigu santhana venugopala swamy temple",
+    "coordinates": [
+      76.9589314,
+      11.2420192
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6421047909",
+    "name": null,
+    "coordinates": [
+      77.0050694,
+      11.2193883
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6421073217",
+    "name": "mariamman temple",
+    "coordinates": [
+      76.8638187,
+      11.0819428
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6460403110",
+    "name": "vinayagar temple",
+    "coordinates": [
+      76.9751233,
+      11.3080703
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6480852543",
+    "name": "Sivanmalai",
+    "coordinates": [
+      77.5373039,
+      11.0356583
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6580768275",
+    "name": "sri varasikthi vinayagar",
+    "coordinates": [
+      76.9355231,
+      11.1144361
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6580769108",
+    "name": "arulmigu makaliamman temple",
+    "coordinates": [
+      76.9585322,
+      11.2425929
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6583160867",
+    "name": "Arulmigu Ellai Makaliamman Temple",
+    "coordinates": [
+      76.9449926,
+      11.0595273
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6587865462",
+    "name": null,
+    "coordinates": [
+      76.9460831,
+      11.2386277
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6623447791",
+    "name": "makaliamman temple",
+    "coordinates": [
+      76.9326929,
+      11.0957259
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6648711018",
+    "name": null,
+    "coordinates": [
+      76.9483439,
+      11.1639607
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/6951079486",
+    "name": null,
+    "coordinates": [
+      76.9094136,
+      11.236462
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7689382152",
+    "name": "Sankagiri Fort",
+    "coordinates": [
+      77.8639376,
+      11.4792256
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7689382153",
+    "name": null,
+    "coordinates": [
+      77.8576183,
+      11.4797092
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7690389906",
+    "name": null,
+    "coordinates": [
+      77.8152019,
+      11.3325667
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7690389907",
+    "name": null,
+    "coordinates": [
+      77.8898048,
+      11.404733
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274216",
+    "name": null,
+    "coordinates": [
+      77.828865,
+      11.737294
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274217",
+    "name": null,
+    "coordinates": [
+      77.8488635,
+      11.7230916
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274218",
+    "name": null,
+    "coordinates": [
+      77.8450011,
+      11.7120821
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274219",
+    "name": null,
+    "coordinates": [
+      77.8505587,
+      11.7678394
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274220",
+    "name": null,
+    "coordinates": [
+      77.8041457,
+      11.7330922
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274221",
+    "name": null,
+    "coordinates": [
+      77.7588271,
+      11.7497311
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274222",
+    "name": null,
+    "coordinates": [
+      77.735052,
+      11.6928354
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274223",
+    "name": null,
+    "coordinates": [
+      77.8682613,
+      11.5018934
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274224",
+    "name": null,
+    "coordinates": [
+      77.8935814,
+      11.5113973
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274225",
+    "name": null,
+    "coordinates": [
+      77.8502798,
+      11.5187143
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274226",
+    "name": null,
+    "coordinates": [
+      77.8675317,
+      11.5148876
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274227",
+    "name": null,
+    "coordinates": [
+      77.8104543,
+      11.5108506
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274228",
+    "name": null,
+    "coordinates": [
+      77.8144026,
+      11.5038278
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7693274229",
+    "name": null,
+    "coordinates": [
+      77.8201532,
+      11.5369428
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7838522358",
+    "name": null,
+    "coordinates": [
+      76.8995819,
+      11.2419852
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7838522359",
+    "name": null,
+    "coordinates": [
+      76.9003129,
+      11.2424927
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7838522360",
+    "name": null,
+    "coordinates": [
+      76.9003065,
+      11.2425305
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7838522361",
+    "name": null,
+    "coordinates": [
+      76.9003011,
+      11.2425828
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7838522362",
+    "name": null,
+    "coordinates": [
+      76.9002055,
+      11.2429934
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/7846258757",
+    "name": "park 1",
+    "coordinates": [
+      77.8238302,
+      11.2403701
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/8047743685",
+    "name": "Muniyappan Temple Kollapatti",
+    "coordinates": [
+      77.806415,
+      11.6150338
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/8050629785",
+    "name": null,
+    "coordinates": [
+      77.7855102,
+      11.6420214
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/8086735220",
+    "name": "Sri Othimalai Murugan Temple",
+    "coordinates": [
+      77.0873572,
+      11.3639863
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/8441974846",
+    "name": "arulmigu ulakalantha perumal kovil",
+    "coordinates": [
+      76.9157391,
+      11.0821777
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/9125720364",
+    "name": "K Gudi",
+    "coordinates": [
+      77.095929,
+      11.9024325
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/9396126626",
+    "name": "Avinasilingeswar",
+    "coordinates": [
+      77.2683827,
+      11.1882051
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/9425132633",
+    "name": "வெள்ளநல்லாம்பாளையம் - மாரியம்மன் கோவில்",
+    "coordinates": [
+      77.8442577,
+      11.4080062
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/9430679878",
+    "name": "வெள்ளநல்லாம்பாளையம் - முனியப்பன் கோவில்",
+    "coordinates": [
+      77.8556387,
+      11.4099824
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/9430755903",
+    "name": "புஜங்கேஸ்வரர் கோவில்",
+    "coordinates": [
+      77.8743416,
+      11.4234416
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/9524735638",
+    "name": "Mettupalayam Market",
+    "coordinates": [
+      76.9634905,
+      11.3082732
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/10572383557",
+    "name": "Ponnuthu Amman Temple",
+    "coordinates": [
+      76.8861389,
+      11.0992107
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/10707319521",
+    "name": "Madeshwarar Thiru koil",
+    "coordinates": [
+      77.0615132,
+      11.0646785
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/10845027830",
+    "name": "Palaniaandavar Temple",
+    "coordinates": [
+      77.0012185,
+      11.2474974
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/10931917434",
+    "name": null,
+    "coordinates": [
+      77.7543786,
+      11.3491691
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11105039362",
+    "name": "Kathavarayan Temple",
+    "coordinates": [
+      76.9763812,
+      11.4568417
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11105049839",
+    "name": "Sri Ranganathan Temple",
+    "coordinates": [
+      76.9743848,
+      11.459746
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11105055890",
+    "name": "Mariyamman",
+    "coordinates": [
+      76.9670314,
+      11.4178751
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11171627982",
+    "name": "BR Hills Peak",
+    "coordinates": [
+      77.1727308,
+      11.8917465
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11181043463",
+    "name": "Sri Vathiyar thottathu Karuppasamy Temple",
+    "coordinates": [
+      77.1965225,
+      11.1679983
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11212585302",
+    "name": "Lord Vishnu",
+    "coordinates": [
+      77.268754,
+      11.1890295
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11415063666",
+    "name": null,
+    "coordinates": [
+      77.8065305,
+      11.8016394
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11468684026",
+    "name": "Mettur",
+    "coordinates": [
+      77.7604081,
+      11.7626222
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11468699072",
+    "name": null,
+    "coordinates": [
+      77.8180747,
+      11.8104556
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11703372606",
+    "name": "Spring",
+    "coordinates": [
+      76.8551931,
+      11.1182079
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11703382385",
+    "name": "Spring",
+    "coordinates": [
+      76.8594016,
+      11.1224498
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/11703384369",
+    "name": "Melmudi Peak",
+    "coordinates": [
+      76.861168,
+      11.1273121
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/12078016820",
+    "name": "VISHNU KRUPA",
+    "coordinates": [
+      76.9647803,
+      11.0421645
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/12168342168",
+    "name": "ECI Trinity Church இ.சி.ஐ.டிரினிட்டி சர்ச்",
+    "coordinates": [
+      77.038904,
+      11.1352343
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/12168348720",
+    "name": "Vinayagar Temple,Balaji Nagar,kovil Palayam விநாயகர் டெம்பிள்,பாலாஜி நகர்,கோவில் பாளையம்",
+    "coordinates": [
+      77.0400615,
+      11.1367043
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/12278812537",
+    "name": "Sri Sarvamugoortha Ganapathy",
+    "coordinates": [
+      77.0681496,
+      11.0854297
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/12409191907",
+    "name": "Vinayagar temple",
+    "coordinates": [
+      77.023769,
+      11.1268867
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/12622868531",
+    "name": null,
+    "coordinates": [
+      77.2128263,
+      11.1785416
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13360060185",
+    "name": "St. Mary Magdalin Church",
+    "coordinates": [
+      76.9601911,
+      11.2306497
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13360091485",
+    "name": "Good Shepherd Church",
+    "coordinates": [
+      76.9561443,
+      11.2319674
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13434210508",
+    "name": "PSG GRD Museum of Science & Technology",
+    "coordinates": [
+      77.0935081,
+      11.0663812
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13621926515",
+    "name": "Saint Joseph's Church",
+    "coordinates": [
+      77.3325576,
+      11.1224569
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13644180512",
+    "name": "Mahaveera Circle",
+    "coordinates": [
+      76.9371812,
+      11.9255071
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13644789115",
+    "name": "Uzhiyum Nanum",
+    "coordinates": [
+      77.0265462,
+      11.1006451
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13769333112",
+    "name": null,
+    "coordinates": [
+      76.925652,
+      11.0390837
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13805552966",
+    "name": null,
+    "coordinates": [
+      77.3085976,
+      11.1523283
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13805552979",
+    "name": null,
+    "coordinates": [
+      77.3324568,
+      11.1198487
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/13805552996",
+    "name": null,
+    "coordinates": [
+      77.3887079,
+      11.0625136
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14143616286",
+    "name": "CODEA Industrial Park",
+    "coordinates": [
+      77.0250141,
+      11.1164761
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14205483302",
+    "name": "Masjidur Rahman",
+    "coordinates": [
+      76.9871777,
+      11.0386073
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315900896",
+    "name": null,
+    "coordinates": [
+      77.1958496,
+      11.1743845
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904026",
+    "name": null,
+    "coordinates": [
+      77.1892428,
+      11.1637347
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904073",
+    "name": null,
+    "coordinates": [
+      77.0607055,
+      11.0523919
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904081",
+    "name": null,
+    "coordinates": [
+      77.2038175,
+      11.1417077
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904128",
+    "name": null,
+    "coordinates": [
+      76.9382034,
+      11.3024593
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904387",
+    "name": null,
+    "coordinates": [
+      77.1581711,
+      11.0979426
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904412",
+    "name": null,
+    "coordinates": [
+      77.1964173,
+      11.1743986
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904436",
+    "name": null,
+    "coordinates": [
+      77.196158,
+      11.1746425
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904445",
+    "name": null,
+    "coordinates": [
+      77.2129657,
+      11.1589933
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904527",
+    "name": null,
+    "coordinates": [
+      77.2090253,
+      11.1756365
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904703",
+    "name": null,
+    "coordinates": [
+      77.2158253,
+      11.1669619
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14315904761",
+    "name": null,
+    "coordinates": [
+      77.1910183,
+      11.1636012
+    ],
+    "reason": "outside_erode_polygon"
+  },
+  {
+    "osmId": "node/14419938968",
+    "name": "AnugumadaiGarden",
+    "coordinates": [
+      77.2329167,
+      11.2734608
+    ],
+    "reason": "outside_erode_polygon"
+  }
+]

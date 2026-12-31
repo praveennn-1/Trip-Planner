@@ -1,0 +1,11 @@
+[
+  {
+    "osmId": "node/2842453393",
+    "name": null,
+    "coordinates": [
+      72.794213,
+      20.3379621
+    ],
+    "reason": "outside_daman_polygon"
+  }
+]

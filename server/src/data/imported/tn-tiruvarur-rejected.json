@@ -1,0 +1,830 @@
+[
+  {
+    "osmId": "node/1458518758",
+    "name": "Thirunaageswaram - Rahu temple",
+    "coordinates": [
+      79.4292631,
+      10.963614
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/1473192191",
+    "name": "Thirumigu Swamimalai Murugan temple",
+    "coordinates": [
+      79.3259015,
+      10.9569638
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/2153276862",
+    "name": "Thirumigu Swetha Vinayagar Temple",
+    "coordinates": [
+      79.3271561,
+      10.9449787
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/2271373155",
+    "name": "Thirumigu Kasi Vishwanathar Koil",
+    "coordinates": [
+      79.3823551,
+      10.9566658
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/2356058344",
+    "name": "St. Mary Cathedral",
+    "coordinates": [
+      79.3880993,
+      10.956486
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/2731993343",
+    "name": "Shri Prasanna Venkatesa Perumal Temple",
+    "coordinates": [
+      79.4511298,
+      10.9964229
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/2732008496",
+    "name": "Shri Angala Parameshwari Amman Temple",
+    "coordinates": [
+      79.4466473,
+      10.9929614
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/4537516556",
+    "name": "Shivan temple",
+    "coordinates": [
+      79.3963337,
+      10.4953699
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/4544679394",
+    "name": "Mariamman temple",
+    "coordinates": [
+      79.3912245,
+      10.4954274
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/4558788100",
+    "name": "Agneeswarar Temple - Thirukollikadu Pongu Sani Stalam",
+    "coordinates": [
+      79.6934454,
+      10.5088451
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/4586476191",
+    "name": "Sacred Heart Church",
+    "coordinates": [
+      79.7585611,
+      10.9283888
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5405287090",
+    "name": "Thirumigu Uchi Pillaiyar Temple",
+    "coordinates": [
+      79.3768617,
+      10.9590584
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5733980429",
+    "name": "Sri Karumbairam Vinayagar Temple",
+    "coordinates": [
+      79.3697867,
+      10.9619507
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5770543974",
+    "name": "Masjid Noor",
+    "coordinates": [
+      79.3815799,
+      10.3467892
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5893838798",
+    "name": "TNTJ Mosque",
+    "coordinates": [
+      79.3779521,
+      10.3353225
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5893838804",
+    "name": null,
+    "coordinates": [
+      79.3759746,
+      10.3362375
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5893838822",
+    "name": "Salahiyah Mosque",
+    "coordinates": [
+      79.3781877,
+      10.3360337
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5917013722",
+    "name": "Abubacker Siddiq (RA) Mosque",
+    "coordinates": [
+      79.3738697,
+      10.339713
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/5917013724",
+    "name": "Al-Bakiyathus Salihat Masjid",
+    "coordinates": [
+      79.374218,
+      10.3417108
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6098982325",
+    "name": null,
+    "coordinates": [
+      79.6735744,
+      10.5973355
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6110450846",
+    "name": null,
+    "coordinates": [
+      79.3173189,
+      10.504467
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130394127",
+    "name": "Thiru Meenakshi Sundareshwarar Temple",
+    "coordinates": [
+      79.382323,
+      10.9688693
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130394723",
+    "name": "Thirumigu Sundaramoorthy Vinayagar Ayyappan Temple",
+    "coordinates": [
+      79.3844609,
+      10.9695049
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130398417",
+    "name": "Thirumigu Siddhi Vinayagar Temple",
+    "coordinates": [
+      79.3835435,
+      10.9644343
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130399982",
+    "name": "Thirumigu Banapureeswarar Temple",
+    "coordinates": [
+      79.3825682,
+      10.9644104
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130438755",
+    "name": "Thirumigu Samayapuram Mariamman Temple",
+    "coordinates": [
+      79.3787218,
+      10.9609365
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130450934",
+    "name": "Thirumigu ThiruSakthi Mutram Shiva Temple",
+    "coordinates": [
+      79.3436863,
+      10.92669
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130453662",
+    "name": "Thirumigu Abimugeshwarar Temple",
+    "coordinates": [
+      79.3827725,
+      10.9553877
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6130455138",
+    "name": "Thirumigu Saibaba Temple",
+    "coordinates": [
+      79.3811507,
+      10.9560367
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6300430632",
+    "name": null,
+    "coordinates": [
+      79.3190348,
+      10.7919979
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/6597912946",
+    "name": "Thirumigu Airavateswarar Temple",
+    "coordinates": [
+      79.3566069,
+      10.9483914
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/7257824521",
+    "name": "SHREE PRASANNA VENKATESA PERUMAL TEMPLE",
+    "coordinates": [
+      79.319923,
+      10.4255139
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/7257824522",
+    "name": "Vishalakshi Ambika Sametha Kasi Vishwanatha Swamy Temple",
+    "coordinates": [
+      79.3199102,
+      10.4260749
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/7343363604",
+    "name": "Padakatti Amman Temple",
+    "coordinates": [
+      79.3957947,
+      10.8923902
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/7345786352",
+    "name": "Tillaiyambur Sivan Temple",
+    "coordinates": [
+      79.3812986,
+      10.8988836
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/7345786354",
+    "name": "Tillaiyambur Vinayakar Temple",
+    "coordinates": [
+      79.3810419,
+      10.8969059
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/7345786355",
+    "name": "Tillaiyambur Venugopalaswamy Temple",
+    "coordinates": [
+      79.3792056,
+      10.8979043
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11091213857",
+    "name": "Museum Of Rajendra Chola",
+    "coordinates": [
+      79.3409684,
+      10.9648896
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11091247842",
+    "name": "Chola Shivlinga",
+    "coordinates": [
+      79.3216201,
+      11.0056783
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11476810475",
+    "name": "Sarangapani Temple",
+    "coordinates": [
+      79.374801,
+      10.9592597
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11694599269",
+    "name": null,
+    "coordinates": [
+      79.355441,
+      10.9499606
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297000",
+    "name": null,
+    "coordinates": [
+      79.4279293,
+      10.926578
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297002",
+    "name": null,
+    "coordinates": [
+      79.3477898,
+      10.9544292
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297004",
+    "name": null,
+    "coordinates": [
+      79.3306878,
+      10.9450204
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297005",
+    "name": null,
+    "coordinates": [
+      79.3268904,
+      10.9432837
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297006",
+    "name": null,
+    "coordinates": [
+      79.306965,
+      10.9406255
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297007",
+    "name": null,
+    "coordinates": [
+      79.2749834,
+      10.9316105
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297014",
+    "name": null,
+    "coordinates": [
+      79.4110427,
+      10.9563006
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297015",
+    "name": null,
+    "coordinates": [
+      79.4290738,
+      10.9286614
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297016",
+    "name": null,
+    "coordinates": [
+      79.4287387,
+      10.9285561
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297018",
+    "name": null,
+    "coordinates": [
+      79.4230171,
+      10.9245028
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297019",
+    "name": null,
+    "coordinates": [
+      79.416121,
+      10.9243385
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297020",
+    "name": null,
+    "coordinates": [
+      79.416121,
+      10.9245293
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297021",
+    "name": null,
+    "coordinates": [
+      79.4076827,
+      10.924386
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297022",
+    "name": null,
+    "coordinates": [
+      79.4008417,
+      10.9246766
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297023",
+    "name": null,
+    "coordinates": [
+      79.3923407,
+      10.923126
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297024",
+    "name": null,
+    "coordinates": [
+      79.3857322,
+      10.9246863
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297025",
+    "name": null,
+    "coordinates": [
+      79.3848556,
+      10.9284638
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297026",
+    "name": null,
+    "coordinates": [
+      79.3683282,
+      10.9278846
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297027",
+    "name": null,
+    "coordinates": [
+      79.3602328,
+      10.9278561
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11782297030",
+    "name": null,
+    "coordinates": [
+      79.3419952,
+      10.925509
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11831919106",
+    "name": "Thirumigu Theanupureshwarar Temple",
+    "coordinates": [
+      79.3445419,
+      10.9246742
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11831919107",
+    "name": "Arulmigu Somanathar Temple",
+    "coordinates": [
+      79.3613676,
+      10.9238527
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11831919108",
+    "name": "Pazhayarai Vadathalai Temple",
+    "coordinates": [
+      79.3533733,
+      10.9273799
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/11831919109",
+    "name": "Great King Raja Raja Chozhan I Memorial",
+    "coordinates": [
+      79.3674909,
+      10.9151126
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12084933577",
+    "name": "Shri Muthu Mariyamman Temple Siruthalaikadu",
+    "coordinates": [
+      79.7624163,
+      10.3386588
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065853",
+    "name": null,
+    "coordinates": [
+      79.3680203,
+      10.9576853
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065857",
+    "name": null,
+    "coordinates": [
+      79.3815084,
+      10.9729813
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065859",
+    "name": null,
+    "coordinates": [
+      79.3804126,
+      10.9662352
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065860",
+    "name": "Pachayappan Kulam",
+    "coordinates": [
+      79.3786253,
+      10.9634638
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065861",
+    "name": null,
+    "coordinates": [
+      79.3791081,
+      10.9707863
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065862",
+    "name": null,
+    "coordinates": [
+      79.3801971,
+      10.9721306
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065868",
+    "name": "C.S.I St. Thomas Church",
+    "coordinates": [
+      79.3640086,
+      10.9553656
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065869",
+    "name": null,
+    "coordinates": [
+      79.3649311,
+      10.9543404
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065870",
+    "name": null,
+    "coordinates": [
+      79.366717,
+      10.953654
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065872",
+    "name": null,
+    "coordinates": [
+      79.3658727,
+      10.9569575
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065874",
+    "name": null,
+    "coordinates": [
+      79.3657186,
+      10.9562796
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065876",
+    "name": null,
+    "coordinates": [
+      79.3657313,
+      10.9556889
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065879",
+    "name": null,
+    "coordinates": [
+      79.3706368,
+      10.9578904
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065883",
+    "name": null,
+    "coordinates": [
+      79.3730894,
+      10.9596567
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065888",
+    "name": null,
+    "coordinates": [
+      79.3783258,
+      10.9628821
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065891",
+    "name": null,
+    "coordinates": [
+      79.3781369,
+      10.9630262
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065896",
+    "name": null,
+    "coordinates": [
+      79.3776361,
+      10.9672687
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187065898",
+    "name": null,
+    "coordinates": [
+      79.3794541,
+      10.968195
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187070907",
+    "name": null,
+    "coordinates": [
+      79.3828461,
+      10.9613243
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187070914",
+    "name": null,
+    "coordinates": [
+      79.3918673,
+      10.9861198
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187070915",
+    "name": null,
+    "coordinates": [
+      79.3927497,
+      10.9872859
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187070918",
+    "name": null,
+    "coordinates": [
+      79.4073136,
+      11.0075894
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/12187070921",
+    "name": null,
+    "coordinates": [
+      79.3651789,
+      10.9556423
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/13061668841",
+    "name": "vayumoolai anchaneyar koil",
+    "coordinates": [
+      79.4323728,
+      10.992044
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/14338192418",
+    "name": null,
+    "coordinates": [
+      79.4352268,
+      10.9888856
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  },
+  {
+    "osmId": "node/14338192419",
+    "name": null,
+    "coordinates": [
+      79.4501496,
+      10.9945381
+    ],
+    "reason": "outside_tiruvarur_polygon"
+  }
+]

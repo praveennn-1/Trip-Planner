@@ -1,0 +1,1904 @@
+[
+  {
+    "slug": "muthumariamman-kovil-pudukkottai-tn",
+    "name": {
+      "en": "Muthumariamman Kovil",
+      "local": "Muthumariamman Kovil"
+    },
+    "names": {
+      "en": "Muthumariamman Kovil"
+    },
+    "searchText": "Muthumariamman Kovil Muthumariamman Kovil Muthumariamman Kovil hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8095469,
+      10.2496636
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/522685811"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/522685811",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "elanjavur-muthumariamman-temple-pudukkottai-tn",
+    "name": {
+      "en": "Elanjavur Muthumariamman Temple",
+      "local": "Elanjavur Muthumariamman Temple"
+    },
+    "names": {
+      "en": "Elanjavur Muthumariamman Temple"
+    },
+    "searchText": "Elanjavur Muthumariamman Temple Elanjavur Muthumariamman Temple Elanjavur Muthumariamman Temple hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7654831,
+      10.248752
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/525483480"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/525483480",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0226098,
+      10.6532662
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2124178612"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2124178612",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "government-museum-pudukkottai-tn",
+    "name": {
+      "en": "Government Museum",
+      "local": "Government Museum"
+    },
+    "names": {
+      "en": "Government Museum"
+    },
+    "searchText": "Government Museum Government Museum Government Museum museum Pudukkottai TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7998193,
+      10.3889261
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2859571325"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2859571325",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "murugan-temple-viralimalai-pudukkottai-tn",
+    "name": {
+      "en": "murugan temple, viralimalai",
+      "local": "murugan temple, viralimalai"
+    },
+    "names": {
+      "en": "murugan temple, viralimalai"
+    },
+    "searchText": "murugan temple, viralimalai murugan temple, viralimalai murugan temple, viralimalai Murugan hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.5453816,
+      10.603155
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3237468774"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3237468774",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "sittanavasal-cave-pudukkottai-tn",
+    "name": {
+      "en": "Sittanavasal Cave",
+      "ta": "சித்தன்னவாசல் குகை",
+      "local": "Sittanavasal Cave"
+    },
+    "names": {
+      "ta": "சித்தன்னவாசல் குகை",
+      "en": "Sittanavasal Cave"
+    },
+    "searchText": "Sittanavasal Cave சித்தன்னவாசல் குகை Sittanavasal Cave சித்தன்னவாசல் குகை Sittanavasal Cave archaeological site Pudukkottai TN",
+    "type": "heritage",
+    "tags": [
+      "archaeological_site",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "archaeological site"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7248312,
+      10.4548539
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4283061863",
+      "wikidataId": "Q7532018"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4283061863",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "kalyana-ramar-kovil-pudukkottai-tn",
+    "name": {
+      "en": "Kalyana Ramar Kovil",
+      "local": "Kalyana Ramar Kovil"
+    },
+    "names": {
+      "en": "Kalyana Ramar Kovil"
+    },
+    "searchText": "Kalyana Ramar Kovil Kalyana Ramar Kovil Kalyana Ramar Kovil Vishnu hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.1423439,
+      9.9217796
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4391380492"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4391380492",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "anjaneyar-kovil-pudukkottai-tn",
+    "name": {
+      "en": "Anjaneyar Kovil",
+      "local": "Anjaneyar Kovil"
+    },
+    "names": {
+      "en": "Anjaneyar Kovil"
+    },
+    "searchText": "Anjaneyar Kovil Anjaneyar Kovil Anjaneyar Kovil Hanuman hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.1402968,
+      9.9227906
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4391401195"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4391401195",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "muthu-mariyamman-temple-pudukkottai-tn",
+    "name": {
+      "en": "Muthu Mariyamman Temple",
+      "local": "Muthu Mariyamman Temple"
+    },
+    "names": {
+      "en": "Muthu Mariyamman Temple"
+    },
+    "searchText": "Muthu Mariyamman Temple Muthu Mariyamman Temple Muthu Mariyamman Temple hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1406644,
+      9.9237126
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4391413189"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4391413189",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "muniyaya-kovil-pudukkottai-tn",
+    "name": {
+      "en": "Muniyaya Kovil",
+      "local": "Muniyaya Kovil"
+    },
+    "names": {
+      "en": "Muniyaya Kovil"
+    },
+    "searchText": "Muniyaya Kovil Muniyaya Kovil Muniyaya Kovil hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1397805,
+      9.9189105
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4391461190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4391461190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "anna-statue-pudukkottai-tn",
+    "name": {
+      "en": "anna statue",
+      "local": "anna statue"
+    },
+    "names": {
+      "en": "anna statue"
+    },
+    "searchText": "anna statue anna statue anna statue monument Pudukkottai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7429315,
+      10.6578713
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4801784602"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4801784602",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "paiyal-pudukkottai-tn",
+    "name": {
+      "en": "Paiyal",
+      "local": "Paiyal"
+    },
+    "names": {
+      "en": "Paiyal"
+    },
+    "searchText": "Paiyal Paiyal Paiyal peak Pudukkottai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5889816,
+      10.4443445
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5308366373"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5308366373",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "annavasal-pudukkottai-tn",
+    "name": {
+      "en": "Annavasal",
+      "local": "Annavasal"
+    },
+    "names": {
+      "en": "Annavasal"
+    },
+    "searchText": "Annavasal Annavasal Annavasal peak Pudukkottai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7241649,
+      10.4505907
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5370878856"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5370878856",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "mariyamman-kovil-pudukkottai-tn",
+    "name": {
+      "en": "Mariyamman Kovil",
+      "local": "Mariyamman Kovil"
+    },
+    "names": {
+      "en": "Mariyamman Kovil"
+    },
+    "searchText": "Mariyamman Kovil Mariyamman Kovil Mariyamman Kovil hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.774054,
+      10.5095592
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5387171007"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5387171007",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-5395577824",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6505383,
+      10.2559511
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5395577824"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5395577824",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "kallakotta-pudukkottai-tn",
+    "name": {
+      "en": "Kallakotta",
+      "local": "Kallakotta"
+    },
+    "names": {
+      "en": "Kallakotta"
+    },
+    "searchText": "Kallakotta Kallakotta Kallakotta peak Pudukkottai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1223872,
+      10.5143957
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5432131359"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5432131359",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.307Z"
+  },
+  {
+    "slug": "unnamed-church-near-pudukkottai-pudukkottai-tn",
+    "name": {
+      "en": "Unnamed church near Pudukkottai",
+      "local": "Unnamed church near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed church near Pudukkottai"
+    },
+    "searchText": "Unnamed church near Pudukkottai Unnamed church near Pudukkottai church Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7945065,
+      10.2646118
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5579210006"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5579210006",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "puram-pudukkottai-tn",
+    "name": {
+      "en": "Puram",
+      "local": "Puram"
+    },
+    "names": {
+      "en": "Puram"
+    },
+    "searchText": "Puram Puram Puram peak Pudukkottai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8743686,
+      10.273117
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5595069657"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5595069657",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "sevalimalai-pudukkottai-tn",
+    "name": {
+      "en": "Sevalimalai",
+      "local": "Sevalimalai"
+    },
+    "names": {
+      "en": "Sevalimalai"
+    },
+    "searchText": "Sevalimalai Sevalimalai Sevalimalai peak Pudukkottai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.613379,
+      10.2780787
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5650180566"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5650180566",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "vrvm-chettiars-house-pudukkottai-tn",
+    "name": {
+      "en": "VRVM chettiars House",
+      "local": "C.V.R.M. House"
+    },
+    "names": {
+      "en": "VRVM chettiars House"
+    },
+    "searchText": "VRVM chettiars House C.V.R.M. House VRVM chettiars House Kanadukathan attraction Pudukkottai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "village:kanadukathan",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": "Kanadukathan",
+    "deity": null,
+    "coordinates": [
+      78.7779049,
+      10.1767916
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5806643254"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5806643254",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "jain-monument-pudukkottai-tn",
+    "name": {
+      "en": "Jain Monument",
+      "local": "Jain Monument"
+    },
+    "names": {
+      "en": "Jain Monument"
+    },
+    "searchText": "Jain Monument Jain Monument Jain Monument ruins Pudukkottai TN",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8252767,
+      10.6654898
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6126092460"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6126092460",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "jain-temple-ruins-pudukkottai-tn",
+    "name": {
+      "en": "Jain temple ruins",
+      "local": "Jain temple ruins"
+    },
+    "names": {
+      "en": "Jain temple ruins"
+    },
+    "searchText": "Jain temple ruins Jain temple ruins Jain temple ruins ruins Pudukkottai TN",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8166678,
+      10.6627858
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6126093129"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6126093129",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-ruins-near-pudukkottai-pudukkottai-tn",
+    "name": {
+      "en": "Unnamed ruins near Pudukkottai",
+      "local": "Unnamed ruins near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed ruins near Pudukkottai"
+    },
+    "searchText": "Unnamed ruins near Pudukkottai Unnamed ruins near Pudukkottai ruins Pudukkottai TN",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8986582,
+      10.2016191
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6227534406"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6227534406",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "water-body-pudukkottai-tn",
+    "name": {
+      "en": "Water Body",
+      "local": "Water Body"
+    },
+    "names": {
+      "en": "Water Body"
+    },
+    "searchText": "Water Body Water Body Water Body waterfall Pudukkottai TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8715396,
+      10.2858253
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6231660310"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6231660310",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "arasumugam-temple-alappiranthan-pudukkottai-tn",
+    "name": {
+      "en": "Arasumugam Temple Alappiranthan",
+      "local": "Arasumugam Temple Alappiranthan"
+    },
+    "names": {
+      "en": "Arasumugam Temple Alappiranthan"
+    },
+    "searchText": "Arasumugam Temple Alappiranthan Arasumugam Temple Alappiranthan Arasumugam Temple Alappiranthan hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9526843,
+      10.1839468
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11243225621"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11243225621",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "shri-elangudi-ayyanar-temple-8qmf-r29-namanasamudhram-bypass-tamil-nadu-622422-indien-pudukkottai-tn",
+    "name": {
+      "en": "Shri Elangudi Ayyanar Temple; 8QMF+R29, Namanasamudhram Bypass, Tamil Nadu 622422, Indien",
+      "local": "Shri Elangudi Ayyanar Temple; 8QMF+R29, Namanasamudhram Bypass, Tamil Nadu 622422, Indien"
+    },
+    "names": {
+      "en": "Shri Elangudi Ayyanar Temple; 8QMF+R29, Namanasamudhram Bypass, Tamil Nadu 622422, Indien"
+    },
+    "searchText": "Shri Elangudi Ayyanar Temple; 8QMF+R29, Namanasamudhram Bypass, Tamil Nadu 622422, Indien Shri Elangudi Ayyanar Temple; 8QMF+R29, Namanasamudhram Bypass, Tamil Nadu 622422, Indien Shri Elangudi Ayyanar Temple; 8QMF+R29, Namanasamudhram Bypass, Tamil Nadu 622422, Indien Guardian Deity shrine Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:guardian deity",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "shrine",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      78.7726202,
+      10.3352448
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11758840969"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11758840969",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14040911382",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9581669,
+      10.1786582
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14040911382"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14040911382",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14040911383",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9649041,
+      10.1811962
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14040911383"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14040911383",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14040911384",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9730509,
+      10.1695836
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14040911384"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14040911384",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "thiru-kalliiyamman-temple-pudukkottai-tn",
+    "name": {
+      "en": "Thiru kalliiyamman Temple",
+      "local": "Thiru kalliiyamman Temple"
+    },
+    "names": {
+      "en": "Thiru kalliiyamman Temple"
+    },
+    "searchText": "Thiru kalliiyamman Temple Thiru kalliiyamman Temple Thiru kalliiyamman Temple shrine Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0482522,
+      10.5696072
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14340556401"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14340556401",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "adi-boominadha-lingeswarar-temple-pudukkottai-tn",
+    "name": {
+      "en": "Adi Boominadha Lingeswarar Temple",
+      "ta": "ஆதி பூமிநாத லிங்கேஸ்வரர் திருக்கோயில்",
+      "local": "Adi Boominadha Lingeswarar Temple"
+    },
+    "names": {
+      "ta": "ஆதி பூமிநாத லிங்கேஸ்வரர் திருக்கோயில்",
+      "en": "Adi Boominadha Lingeswarar Temple"
+    },
+    "searchText": "Adi Boominadha Lingeswarar Temple ஆதி பூமிநாத லிங்கேஸ்வரர் திருக்கோயில் Adi Boominadha Lingeswarar Temple ஆதி பூமிநாத லிங்கேஸ்வரர் திருக்கோயில் Adi Boominadha Lingeswarar Temple Lingamalai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:lingamalai",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": "Lingamalai",
+    "deity": null,
+    "coordinates": [
+      78.6632694,
+      10.6094693
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852954"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852954",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852955",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6508821,
+      10.6061399
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852955"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852955",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852977",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6522792,
+      10.6275485
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852977"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852977",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852978",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.666003,
+      10.6306345
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852978"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852978",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852984",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6730479,
+      10.6402553
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852984"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852984",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852989",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6793323,
+      10.6515224
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852990",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6793784,
+      10.6512372
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852990"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852990",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852991",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6759964,
+      10.6543176
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852991"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852991",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852995",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6798399,
+      10.6706979
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852995"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852995",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "sri-singamuthu-mariyamman-temple-pudukkottai-tn",
+    "name": {
+      "en": "Sri Singamuthu Mariyamman Temple",
+      "ta": "ஸ்ரீ சிங்கமுத்து மாரியம்மன் திருக்கோயில்",
+      "local": "Sri Singamuthu Mariyamman Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ சிங்கமுத்து மாரியம்மன் திருக்கோயில்",
+      "en": "Sri Singamuthu Mariyamman Temple"
+    },
+    "searchText": "Sri Singamuthu Mariyamman Temple ஸ்ரீ சிங்கமுத்து மாரியம்மன் திருக்கோயில் Sri Singamuthu Mariyamman Temple ஸ்ரீ சிங்கமுத்து மாரியம்மன் திருக்கோயில் Sri Singamuthu Mariyamman Temple hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.688696,
+      10.6758886
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852996"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852996",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-pudukkottai-pudukkottai-tn-node-14341852997",
+    "name": {
+      "en": "Unnamed hindu temple near Pudukkottai",
+      "local": "Unnamed hindu temple near Pudukkottai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Pudukkottai"
+    },
+    "searchText": "Unnamed hindu temple near Pudukkottai Unnamed hindu temple near Pudukkottai hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6883237,
+      10.6776202
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341852997"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341852997",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "sri-kaliyamman-temple-pudukkottai-tn",
+    "name": {
+      "en": "Sri Kaliyamman Temple",
+      "ta": "அருள்மிகு ஸ்ரீ காளியம்மன் திருக்கோயில்",
+      "local": "Sri Kaliyamman Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஸ்ரீ காளியம்மன் திருக்கோயில்",
+      "en": "Sri Kaliyamman Temple"
+    },
+    "searchText": "Sri Kaliyamman Temple அருள்மிகு ஸ்ரீ காளியம்மன் திருக்கோயில் Sri Kaliyamman Temple அருள்மிகு ஸ்ரீ காளியம்மன் திருக்கோயில் Sri Kaliyamman Temple hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6570506,
+      10.6676274
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341853000"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341853000",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "arulmigu-sri-ekambari-amman-temple-pudukkottai-tn",
+    "name": {
+      "en": "Arulmigu Sri Ekambari Amman Temple",
+      "ta": "அருள்மிகு ஸ்ரீ ஏகாம்பரி அம்மன் திருக்கோயில்",
+      "local": "Arulmigu Sri Ekambari Amman Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஸ்ரீ ஏகாம்பரி அம்மன் திருக்கோயில்",
+      "en": "Arulmigu Sri Ekambari Amman Temple"
+    },
+    "searchText": "Arulmigu Sri Ekambari Amman Temple அருள்மிகு ஸ்ரீ ஏகாம்பரி அம்மன் திருக்கோயில் Arulmigu Sri Ekambari Amman Temple அருள்மிகு ஸ்ரீ ஏகாம்பரி அம்மன் திருக்கோயில் Arulmigu Sri Ekambari Amman Temple Local Goddess / Amman hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.6570428,
+      10.6675326
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341855001"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341855001",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "sri-valamburi-vinayagar-temple-pudukkottai-tn",
+    "name": {
+      "en": "Sri Valamburi Vinayagar Temple",
+      "ta": "ஸ்ரீ வலம்புரி விநாயகர் திருக்கோயில்",
+      "local": "Sri Valamburi Vinayagar Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ வலம்புரி விநாயகர் திருக்கோயில்",
+      "en": "Sri Valamburi Vinayagar Temple"
+    },
+    "searchText": "Sri Valamburi Vinayagar Temple ஸ்ரீ வலம்புரி விநாயகர் திருக்கோயில் Sri Valamburi Vinayagar Temple ஸ்ரீ வலம்புரி விநாயகர் திருக்கோயில் Sri Valamburi Vinayagar Temple Ganesha hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.6570042,
+      10.6674011
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341855002"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341855002",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "vinayagar-temple-pudukkottai-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.6497395,
+      10.6707128
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341855003"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341855003",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  },
+  {
+    "slug": "sri-bhagavathi-amman-temple-pudukkottai-tn",
+    "name": {
+      "en": "Sri Bhagavathi Amman Temple",
+      "local": "Sri Bhagavathi Amman Temple"
+    },
+    "names": {
+      "en": "Sri Bhagavathi Amman Temple"
+    },
+    "searchText": "Sri Bhagavathi Amman Temple Sri Bhagavathi Amman Temple Sri Bhagavathi Amman Temple Local Goddess / Amman hindu temple Pudukkottai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "pudukkottai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "pudukkottai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.646571,
+      10.6674012
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14341855005"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14341855005",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:16.308Z"
+  }
+]

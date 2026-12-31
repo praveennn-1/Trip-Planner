@@ -1,0 +1,272 @@
+[
+  {
+    "osmId": "node/2191995168",
+    "name": "Mattaparai Subramaniyaswamy Temple",
+    "coordinates": [
+      78.2912924,
+      10.6647012
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/4445028790",
+    "name": "Perumal Temple",
+    "coordinates": [
+      77.8822531,
+      10.8140103
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/4445057989",
+    "name": "Ayyappan Temple",
+    "coordinates": [
+      77.8879703,
+      10.8148587
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/4445058089",
+    "name": "Maariyamman Temple",
+    "coordinates": [
+      77.8937949,
+      10.8031789
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/4870220254",
+    "name": "Naranapuram Vinayakar Koil",
+    "coordinates": [
+      77.3830289,
+      10.7002861
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/6461529787",
+    "name": null,
+    "coordinates": [
+      77.5327687,
+      10.7369329
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/6477934085",
+    "name": "Utchi Maha Kaliyamman",
+    "coordinates": [
+      77.3301536,
+      10.5560738
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/6908004985",
+    "name": null,
+    "coordinates": [
+      78.159029,
+      10.0992996
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/6919770786",
+    "name": null,
+    "coordinates": [
+      78.1451509,
+      10.1046849
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/6919771185",
+    "name": null,
+    "coordinates": [
+      78.160605,
+      10.0942011
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9873935183",
+    "name": "Pass Peak",
+    "coordinates": [
+      77.3451876,
+      10.1376016
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9873972706",
+    "name": "Falls 18m",
+    "coordinates": [
+      77.3089027,
+      10.2683664
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9873984740",
+    "name": "Falls 60m",
+    "coordinates": [
+      77.314192,
+      10.2401146
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9873984933",
+    "name": "Para Tumbu",
+    "coordinates": [
+      77.2880029,
+      10.2317737
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9874019120",
+    "name": "Pattitalaichi Malai",
+    "coordinates": [
+      77.2763729,
+      10.1756624
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9874021525",
+    "name": "Landslip Hill",
+    "coordinates": [
+      77.3262405,
+      10.1356794
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9919245830",
+    "name": "Katavetti Malai",
+    "coordinates": [
+      77.2938228,
+      10.2422581
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/9919253064",
+    "name": "Falls 20m",
+    "coordinates": [
+      77.3374482,
+      10.2869381
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/10757906377",
+    "name": "Kolakkattu Malai",
+    "coordinates": [
+      77.2703143,
+      10.2353861
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/10777237698",
+    "name": null,
+    "coordinates": [
+      77.2817705,
+      10.1993678
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11342650931",
+    "name": "Arulmigu Kurichipatti Pillaiyar Temple, Vadugapatti",
+    "coordinates": [
+      77.9963168,
+      10.0502755
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816626554",
+    "name": "Temple",
+    "coordinates": [
+      77.6343494,
+      10.192368
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816636686",
+    "name": "Perumal temple",
+    "coordinates": [
+      77.6209424,
+      10.1673678
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816651681",
+    "name": "Temple",
+    "coordinates": [
+      77.6886076,
+      10.1640012
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816651683",
+    "name": "Temple",
+    "coordinates": [
+      77.4691676,
+      10.132244
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816660802",
+    "name": "Temple",
+    "coordinates": [
+      77.6491289,
+      10.1697256
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816661997",
+    "name": "Temple",
+    "coordinates": [
+      77.54514,
+      10.134335
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816672440",
+    "name": "Temple",
+    "coordinates": [
+      77.6893092,
+      10.1696106
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816675721",
+    "name": "Temple",
+    "coordinates": [
+      77.4123418,
+      10.1109489
+    ],
+    "reason": "outside_dindigul_polygon"
+  },
+  {
+    "osmId": "node/11816677574",
+    "name": "Temple",
+    "coordinates": [
+      77.6511647,
+      10.1747712
+    ],
+    "reason": "outside_dindigul_polygon"
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "osmId": "node/293673693",
+    "name": "Jackson Creek",
+    "coordinates": [
+      92.36668,
+      10.73334
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/293673706",
+    "name": "Dugong Creek",
+    "coordinates": [
+      92.61668,
+      10.76667
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/293673707",
+    "name": "Cape Barwell",
+    "coordinates": [
+      92.53334,
+      11.83333
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/293673830",
+    "name": "Stewartganj Creek",
+    "coordinates": [
+      92.7,
+      11.70001
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/293673962",
+    "name": "Mount Kurtz",
+    "coordinates": [
+      92.76667,
+      12.26666
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/1293788611",
+    "name": null,
+    "coordinates": [
+      93.0204318,
+      12.2237391
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/2171704508",
+    "name": "Rajiv Gandhi Memorial",
+    "coordinates": [
+      92.7496893,
+      11.6715958
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/2858524221",
+    "name": null,
+    "coordinates": [
+      93.0139619,
+      11.8320076
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/3622860753",
+    "name": "Ramakrishna Mission",
+    "coordinates": [
+      92.7495817,
+      11.6665758
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/4104921741",
+    "name": "Lime Stone Cave",
+    "coordinates": [
+      92.7450432,
+      12.0930744
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/5251808321",
+    "name": "Natural bridge #2",
+    "coordinates": [
+      93.0150888,
+      11.828526
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/5943750185",
+    "name": "मेरा घर",
+    "coordinates": [
+      92.7887555,
+      12.1766079
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/5974614585",
+    "name": "बीच डेरा चौक",
+    "coordinates": [
+      92.7850079,
+      12.1672101
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/5974632085",
+    "name": "अड्डाज़िग",
+    "coordinates": [
+      92.7976414,
+      12.2634623
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/6265644085",
+    "name": "Sunset point",
+    "coordinates": [
+      93.0127078,
+      11.8497207
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/6831693206",
+    "name": null,
+    "coordinates": [
+      92.616804,
+      11.6210851
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/7252310485",
+    "name": "sea turtle spotting place-snorkeling",
+    "coordinates": [
+      92.9572695,
+      11.9790048
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/9325913428",
+    "name": "Swatantrya Jyot",
+    "coordinates": [
+      92.7476517,
+      11.6738183
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/9333281331",
+    "name": "Buddha",
+    "coordinates": [
+      92.6104425,
+      11.5986556
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/9341510667",
+    "name": "Mahatma Gandhi Marine National Park",
+    "coordinates": [
+      92.6160069,
+      11.5875157
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/11159472367",
+    "name": null,
+    "coordinates": [
+      92.7428618,
+      11.6963757
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/11660435869",
+    "name": "Munda Pahar viewpoint",
+    "coordinates": [
+      92.7107947,
+      11.4797063
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/11682191469",
+    "name": "Parrot island",
+    "coordinates": [
+      92.7203404,
+      12.1812157
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/13356740584",
+    "name": null,
+    "coordinates": [
+      92.7767086,
+      12.0763788
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/13356740585",
+    "name": null,
+    "coordinates": [
+      92.76981,
+      12.0750044
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/14006224534",
+    "name": null,
+    "coordinates": [
+      92.7660052,
+      12.1687702
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/14006231478",
+    "name": null,
+    "coordinates": [
+      92.7781272,
+      12.1621819
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/14014560453",
+    "name": null,
+    "coordinates": [
+      92.6977305,
+      11.6070497
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/14020500308",
+    "name": null,
+    "coordinates": [
+      92.7662681,
+      11.6813873
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/14020500309",
+    "name": null,
+    "coordinates": [
+      92.7664974,
+      11.6816683
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/14109471376",
+    "name": null,
+    "coordinates": [
+      92.6691788,
+      10.9869215
+    ],
+    "reason": "outside_south-andaman_polygon"
+  },
+  {
+    "osmId": "node/14109755607",
+    "name": null,
+    "coordinates": [
+      92.9328708,
+      12.1962581
+    ],
+    "reason": "outside_south-andaman_polygon"
+  }
+]

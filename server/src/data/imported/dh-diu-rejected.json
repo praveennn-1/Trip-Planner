@@ -1,0 +1,29 @@
+[
+  {
+    "osmId": "node/918557408",
+    "name": "Sunset Point",
+    "coordinates": [
+      70.9769247,
+      20.7026566
+    ],
+    "reason": "outside_diu_polygon"
+  },
+  {
+    "osmId": "node/3296282217",
+    "name": null,
+    "coordinates": [
+      70.97889,
+      20.7050687
+    ],
+    "reason": "outside_diu_polygon"
+  },
+  {
+    "osmId": "node/3905281773",
+    "name": null,
+    "coordinates": [
+      70.9566135,
+      20.7053912
+    ],
+    "reason": "outside_diu_polygon"
+  }
+]

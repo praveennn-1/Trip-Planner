@@ -1,0 +1,3840 @@
+[
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2603254,
+      15.2409618
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1187312687"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1187312687",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.887Z"
+  },
+  {
+    "slug": "fernandes-heritage-home-kushavati-ga",
+    "name": {
+      "en": "Fernandes Heritage Home",
+      "local": "Fernandes Heritage Home"
+    },
+    "names": {
+      "en": "Fernandes Heritage Home"
+    },
+    "searchText": "Fernandes Heritage Home Fernandes Heritage Home Fernandes Heritage Home museum Kushavati GA",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0518532,
+      15.2556738
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2614415019"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2614415019",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-kushavati-kushavati-ga",
+    "name": {
+      "en": "Unnamed mosque near Kushavati",
+      "local": "Unnamed mosque near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed mosque near Kushavati"
+    },
+    "searchText": "Unnamed mosque near Kushavati Unnamed mosque near Kushavati mosque Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0082222,
+      15.1697859
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2695042339"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2695042339",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "our-lady-of-pompeii-chapel-kushavati-ga",
+    "name": {
+      "en": "Our Lady of Pompeii Chapel",
+      "local": "Our Lady of Pompeii Chapel"
+    },
+    "names": {
+      "en": "Our Lady of Pompeii Chapel"
+    },
+    "searchText": "Our Lady of Pompeii Chapel Our Lady of Pompeii Chapel Our Lady of Pompeii Chapel church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0358421,
+      15.1873618
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4143976095"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4143976095",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "st-rita-s-church-kushavati-ga",
+    "name": {
+      "en": "St. Rita's Church",
+      "local": "St. Rita's Church"
+    },
+    "names": {
+      "en": "St. Rita's Church"
+    },
+    "searchText": "St. Rita's Church St. Rita's Church St. Rita's Church church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0070427,
+      15.2910005
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4235120292"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4235120292",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "nagesh-gardens-kushavati-ga",
+    "name": {
+      "en": "Nagesh Gardens",
+      "local": "Nagesh Gardens"
+    },
+    "names": {
+      "en": "Nagesh Gardens"
+    },
+    "searchText": "Nagesh Gardens Nagesh Gardens Nagesh Gardens attraction Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.03319,
+      15.242618
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4238756592"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4238756592",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "bamanbudo-waterfall-kushavati-ga",
+    "name": {
+      "en": "Bamanbudo Waterfall",
+      "local": "Bamanbudo Waterfall"
+    },
+    "names": {
+      "en": "Bamanbudo Waterfall"
+    },
+    "searchText": "Bamanbudo Waterfall Bamanbudo Waterfall Bamanbudo Waterfall attraction Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1581769,
+      15.0579951
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4290216992"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4290216992",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "our-lady-of-piety-chapel-kushavati-ga",
+    "name": {
+      "en": "Our Lady of Piety Chapel",
+      "local": "Our Lady of Piety Chapel"
+    },
+    "names": {
+      "en": "Our Lady of Piety Chapel"
+    },
+    "searchText": "Our Lady of Piety Chapel Our Lady of Piety Chapel Our Lady of Piety Chapel church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.18693,
+      15.227072
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4290292190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4290292190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "st-francis-xavier-church-kushavati-ga",
+    "name": {
+      "en": "St. Francis Xavier Church",
+      "local": "St. Francis Xavier Church"
+    },
+    "names": {
+      "en": "St. Francis Xavier Church"
+    },
+    "searchText": "St. Francis Xavier Church St. Francis Xavier Church St. Francis Xavier Church church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.05936,
+      15.289353
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4291049590"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4291049590",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "st-francis-xavier-s-church-kushavati-ga",
+    "name": {
+      "en": "St. Francis Xavier's Church",
+      "local": "St. Francis Xavier's Church"
+    },
+    "names": {
+      "en": "St. Francis Xavier's Church"
+    },
+    "searchText": "St. Francis Xavier's Church St. Francis Xavier's Church St. Francis Xavier's Church church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.08212,
+      15.002013
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4297922190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4297922190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.889Z"
+  },
+  {
+    "slug": "holy-cross-chapel-kushavati-ga",
+    "name": {
+      "en": "Holy Cross Chapel",
+      "local": "Holy Cross Chapel"
+    },
+    "names": {
+      "en": "Holy Cross Chapel"
+    },
+    "searchText": "Holy Cross Chapel Holy Cross Chapel Holy Cross Chapel church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.05927,
+      15.262214
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4300299093"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4300299093",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "holy-cross-hillock-kushavati-ga",
+    "name": {
+      "en": "Holy Cross Hillock",
+      "local": "Holy Cross Hillock"
+    },
+    "names": {
+      "en": "Holy Cross Hillock"
+    },
+    "searchText": "Holy Cross Hillock Holy Cross Hillock Holy Cross Hillock church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.07198,
+      15.211939
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4308222689"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4308222689",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "curdi-kushavati-ga",
+    "name": {
+      "en": "Curdi",
+      "local": "Curdi"
+    },
+    "names": {
+      "en": "Curdi",
+      "gom": "कुर्डी",
+      "mr": "कुर्डी"
+    },
+    "searchText": "Curdi Curdi Curdi कुर्डी कुर्डी attraction Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1867386,
+      15.1650599
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4318212969",
+      "wikidataId": "Q25690904"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4318212969",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "old-church-cotto-kushavati-ga",
+    "name": {
+      "en": "Old Church Cotto",
+      "local": "Old Church Cotto"
+    },
+    "names": {
+      "en": "Old Church Cotto"
+    },
+    "searchText": "Old Church Cotto Old Church Cotto Old Church Cotto church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.003716,
+      15.149054
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4333426489"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4333426489",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "shiv-temple-kushavati-ga",
+    "name": {
+      "en": "Shiv Temple",
+      "local": "Shiv Temple"
+    },
+    "names": {
+      "en": "Shiv Temple"
+    },
+    "searchText": "Shiv Temple Shiv Temple Shiv Temple hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.060182,
+      15.256968
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4335192128"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4335192128",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "ghotmorod-chapel-kushavati-ga",
+    "name": {
+      "en": "Ghotmorod chapel",
+      "local": "Ghotmorod chapel"
+    },
+    "names": {
+      "en": "Ghotmorod chapel"
+    },
+    "searchText": "Ghotmorod chapel Ghotmorod chapel Ghotmorod chapel church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0998197,
+      15.239846
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4335262592"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4335262592",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "holy-cross-church-kushavati-ga",
+    "name": {
+      "en": "Holy Cross Church",
+      "local": "Holy Cross Church"
+    },
+    "names": {
+      "en": "Holy Cross Church"
+    },
+    "searchText": "Holy Cross Church Holy Cross Church Holy Cross Church church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.07489,
+      15.21609
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4342087989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4342087989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "kaleri-chapel-kushavati-ga",
+    "name": {
+      "en": "Kaleri Chapel",
+      "local": "Kaleri Chapel"
+    },
+    "names": {
+      "en": "Kaleri Chapel"
+    },
+    "searchText": "Kaleri Chapel Kaleri Chapel Kaleri Chapel church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0604324,
+      15.2261925
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4359607810"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4359607810",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "guardian-angel-church-kushavati-ga",
+    "name": {
+      "en": "Guardian Angel Church",
+      "local": "Guardian Angel Church"
+    },
+    "names": {
+      "en": "Guardian Angel Church"
+    },
+    "searchText": "Guardian Angel Church Guardian Angel Church Guardian Angel Church church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.11346,
+      15.261651
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4426458597"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4426458597",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-kushavati-kushavati-ga",
+    "name": {
+      "en": "Unnamed viewpoint near Kushavati",
+      "local": "Unnamed viewpoint near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Kushavati"
+    },
+    "searchText": "Unnamed viewpoint near Kushavati Unnamed viewpoint near Kushavati viewpoint Kushavati GA",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0128103,
+      15.0109319
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4623120590"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4623120590",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.890Z"
+  },
+  {
+    "slug": "banyan-tree-kushavati-ga",
+    "name": {
+      "en": "Banyan Tree",
+      "local": "Banyan Tree"
+    },
+    "names": {
+      "en": "Banyan Tree"
+    },
+    "searchText": "Banyan Tree Banyan Tree Banyan Tree attraction Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1064444,
+      14.9951606
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4707667189"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4707667189",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-kushavati-kushavati-ga-node-4826443350",
+    "name": {
+      "en": "Unnamed viewpoint near Kushavati",
+      "local": "Unnamed viewpoint near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Kushavati"
+    },
+    "searchText": "Unnamed viewpoint near Kushavati Unnamed viewpoint near Kushavati viewpoint Kushavati GA",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0371788,
+      15.1938711
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4826443350"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4826443350",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "shri-ram-purush-kushavati-ga",
+    "name": {
+      "en": "Shri Ram Purush",
+      "local": "Shri Ram Purush"
+    },
+    "names": {
+      "en": "Shri Ram Purush"
+    },
+    "searchText": "Shri Ram Purush Shri Ram Purush Shri Ram Purush hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0160264,
+      15.1959735
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4826443523"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4826443523",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "shri-shantadurga-chamundeshwari-temple-kushavati-ga",
+    "name": {
+      "en": "Shri Shantadurga Chamundeshwari Temple",
+      "local": "Shri Shantadurga Chamundeshwari Temple"
+    },
+    "names": {
+      "en": "Shri Shantadurga Chamundeshwari Temple"
+    },
+    "searchText": "Shri Shantadurga Chamundeshwari Temple Shri Shantadurga Chamundeshwari Temple Shri Shantadurga Chamundeshwari Temple hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0197488,
+      15.2906577
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5198014880"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5198014880",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "floating-rock-kushavati-ga",
+    "name": {
+      "en": "Floating Rock",
+      "hi": "फ्लोअतिंग रॉक",
+      "local": "Floating Rock"
+    },
+    "names": {
+      "en": "Floating Rock",
+      "hi": "फ्लोअतिंग रॉक"
+    },
+    "searchText": "Floating Rock फ्लोअतिंग रॉक Floating Rock Floating Rock फ्लोअतिंग रॉक attraction Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0171682,
+      15.0174093
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5472185225"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5472185225",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-kushavati-kushavati-ga",
+    "name": {
+      "en": "Unnamed wayside shrine near Kushavati",
+      "local": "Unnamed wayside shrine near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Kushavati"
+    },
+    "searchText": "Unnamed wayside shrine near Kushavati Unnamed wayside shrine near Kushavati wayside shrine Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0183668,
+      15.0151347
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5477778241"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5477778241",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-kushavati-kushavati-ga-node-5488811821",
+    "name": {
+      "en": "Unnamed viewpoint near Kushavati",
+      "local": "Unnamed viewpoint near Kushavati"
+    },
+    "names": {
+      "ru": "Отличный закат",
+      "en": "Unnamed viewpoint near Kushavati"
+    },
+    "searchText": "Unnamed viewpoint near Kushavati Отличный закат Unnamed viewpoint near Kushavati viewpoint Kushavati GA",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0126619,
+      15.0102689
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5488811821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5488811821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "sai-baba-temple-shirvai-kushavati-ga",
+    "name": {
+      "en": "Sai Baba Temple, Shirvai",
+      "local": "Sai Baba Temple, Shirvai"
+    },
+    "names": {
+      "en": "Sai Baba Temple, Shirvai"
+    },
+    "searchText": "Sai Baba Temple, Shirvai Sai Baba Temple, Shirvai Sai Baba Temple, Shirvai hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1064609,
+      15.1930372
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6432164085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6432164085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "sateri-shantadurga-kushavati-ga",
+    "name": {
+      "en": "Sateri Shantadurga",
+      "local": "Sateri Shantadurga"
+    },
+    "names": {
+      "en": "Sateri Shantadurga"
+    },
+    "searchText": "Sateri Shantadurga Sateri Shantadurga Sateri Shantadurga hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0437438,
+      15.2280186
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6432165147"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6432165147",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "bavis-vadyacha-jalmi-temple-kushavati-ga",
+    "name": {
+      "en": "Bavis Vadyacha Jalmi Temple",
+      "local": "Bavis Vadyacha Jalmi Temple"
+    },
+    "names": {
+      "en": "Bavis Vadyacha Jalmi Temple"
+    },
+    "searchText": "Bavis Vadyacha Jalmi Temple Bavis Vadyacha Jalmi Temple Bavis Vadyacha Jalmi Temple hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0376733,
+      15.2156565
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6432170282"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6432170282",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "siddh-bhairav-temple-kushavati-ga",
+    "name": {
+      "en": "Siddh Bhairav Temple",
+      "local": "Siddh Bhairav Temple"
+    },
+    "names": {
+      "en": "Siddh Bhairav Temple"
+    },
+    "searchText": "Siddh Bhairav Temple Siddh Bhairav Temple Siddh Bhairav Temple hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0374388,
+      15.2154129
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6432171204"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6432171204",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "kal-bhairav-temple-kushavati-ga",
+    "name": {
+      "en": "Kal Bhairav Temple",
+      "local": "Kal Bhairav Temple"
+    },
+    "names": {
+      "en": "Kal Bhairav Temple"
+    },
+    "searchText": "Kal Bhairav Temple Kal Bhairav Temple Kal Bhairav Temple hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0374388,
+      15.2153278
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6432171569"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6432171569",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "samdarshi-ashram-kushavati-ga",
+    "name": {
+      "en": "Samdarshi Ashram",
+      "local": "Samdarshi Ashram"
+    },
+    "names": {
+      "ru": "Ашрам Самдарши",
+      "en": "Samdarshi Ashram"
+    },
+    "searchText": "Samdarshi Ashram Samdarshi Ashram Ашрам Самдарши Samdarshi Ashram shrine Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0254403,
+      15.0272842
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7157889085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7157889085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "savari-waterfalls-kushavati-ga",
+    "name": {
+      "en": "Savari Waterfalls",
+      "local": "Savari Waterfalls"
+    },
+    "names": {
+      "en": "Savari Waterfalls"
+    },
+    "searchText": "Savari Waterfalls Savari Waterfalls Savari Waterfalls waterfall Kushavati GA",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2317869,
+      15.061318
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7236718287"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7236718287",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-9413228215",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1439818,
+      15.2717656
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9413228215"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9413228215",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-9413228216",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1075897,
+      15.2838954
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9413228216"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9413228216",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.891Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-9413871157",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0062236,
+      15.0995545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9413871157"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9413871157",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-9413872239",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0598678,
+      15.1139729
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9413872239"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9413872239",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "barsen-hill-kushavati-ga",
+    "name": {
+      "en": "Barsen hill",
+      "local": "Barsen hill"
+    },
+    "names": {
+      "en": "Barsen hill"
+    },
+    "searchText": "Barsen hill Barsen hill Barsen hill peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0584301,
+      15.0517761
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9413872240"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9413872240",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-9413872241",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1290473,
+      15.0669022
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9413872241"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9413872241",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "chandreshwar-parvat-kushavati-ga",
+    "name": {
+      "en": "Chandreshwar Parvat",
+      "local": "Chandreshwar Parvat"
+    },
+    "names": {
+      "en": "Chandreshwar Parvat"
+    },
+    "searchText": "Chandreshwar Parvat Chandreshwar Parvat Chandreshwar Parvat peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0368008,
+      15.2133629
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9415710818"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9415710818",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-9415710819",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0396762,
+      15.2399059
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9415710819"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9415710819",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "firefly-beach-kushavati-ga",
+    "name": {
+      "en": "Firefly beach",
+      "local": "Firefly beach"
+    },
+    "names": {
+      "en": "Firefly beach"
+    },
+    "searchText": "Firefly beach Firefly beach Firefly beach beach Kushavati GA",
+    "type": "beach",
+    "tags": [
+      "beach",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "beach"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0069766,
+      15.0183013
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10230226028"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10230226028",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "damna-hill-kushavati-ga",
+    "name": {
+      "en": "Damna hill",
+      "local": "Damna hill"
+    },
+    "names": {
+      "en": "Damna hill"
+    },
+    "searchText": "Damna hill Damna hill Damna hill peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0809569,
+      15.0519094
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10230500821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10230500821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "mainapi-waterfall-kushavati-ga",
+    "name": {
+      "en": "Mainapi Waterfall",
+      "local": "Mainapi Waterfall"
+    },
+    "names": {
+      "en": "Mainapi Waterfall"
+    },
+    "searchText": "Mainapi Waterfall Mainapi Waterfall Mainapi Waterfall waterfall Kushavati GA",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2568918,
+      15.0693792
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10943523192"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10943523192",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "shree-sidhi-vinayak-temple-kushavati-ga",
+    "name": {
+      "en": "Shree Sidhi Vinayak Temple",
+      "local": "Shree Sidhi Vinayak Temple"
+    },
+    "names": {
+      "en": "Shree Sidhi Vinayak Temple"
+    },
+    "searchText": "Shree Sidhi Vinayak Temple Shree Sidhi Vinayak Temple Shree Sidhi Vinayak Temple hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0074664,
+      15.16705
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11065084989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11065084989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "view-on-floating-rock-kushavati-ga",
+    "name": {
+      "en": "View on Floating Rock",
+      "local": "View on Floating Rock"
+    },
+    "names": {
+      "en": "View on Floating Rock"
+    },
+    "searchText": "View on Floating Rock View on Floating Rock View on Floating Rock viewpoint Kushavati GA",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0174145,
+      15.0180617
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11637985584"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11637985584",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-spring-near-kushavati-kushavati-ga",
+    "name": {
+      "en": "Unnamed spring near Kushavati",
+      "local": "Unnamed spring near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed spring near Kushavati"
+    },
+    "searchText": "Unnamed spring near Kushavati Unnamed spring near Kushavati spring Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "spring",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "spring"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.111214,
+      15.1648653
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11777893551"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11777893551",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "pandav-gufa-kushavati-ga",
+    "name": {
+      "en": "Pandav Gufa",
+      "local": "Pandav Gufa"
+    },
+    "names": {
+      "en": "Pandav Gufa"
+    },
+    "searchText": "Pandav Gufa Pandav Gufa Pandav Gufa ruins Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2065994,
+      15.0821959
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11832726683"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11832726683",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "gajananan-prasanna-kushavati-ga",
+    "name": {
+      "en": "Gajananan Prasanna",
+      "local": "Gajananan Prasanna"
+    },
+    "names": {
+      "en": "Gajananan Prasanna"
+    },
+    "searchText": "Gajananan Prasanna Gajananan Prasanna Gajananan Prasanna hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2018188,
+      15.0769746
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11832726684"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11832726684",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kushavati-kushavati-ga",
+    "name": {
+      "en": "Unnamed hindu temple near Kushavati",
+      "local": "Unnamed hindu temple near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kushavati"
+    },
+    "searchText": "Unnamed hindu temple near Kushavati Unnamed hindu temple near Kushavati hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2055456,
+      15.0850724
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11832726694"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11832726694",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "excavated-site-kushavati-ga",
+    "name": {
+      "en": "Excavated Site",
+      "local": "Excavated Site"
+    },
+    "names": {
+      "en": "Excavated Site"
+    },
+    "searchText": "Excavated Site Excavated Site Excavated Site ruins Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2074707,
+      15.0818626
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11832726699"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11832726699",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kushavati-kushavati-ga-node-11834896131",
+    "name": {
+      "en": "Unnamed hindu temple near Kushavati",
+      "local": "Unnamed hindu temple near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kushavati"
+    },
+    "searchText": "Unnamed hindu temple near Kushavati Unnamed hindu temple near Kushavati hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1934218,
+      15.0662259
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11834896131"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11834896131",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "maruti-gad-kushavati-ga",
+    "name": {
+      "en": "Maruti Gad",
+      "local": "Maruti Gad"
+    },
+    "names": {
+      "en": "Maruti Gad"
+    },
+    "searchText": "Maruti Gad Maruti Gad Maruti Gad peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1067234,
+      15.256557
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11881084713"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11881084713",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-12851257194",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.283328,
+      15.2759055
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12851257194"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12851257194",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13207279084",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2744875,
+      14.9994686
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13207279084"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13207279084",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13207279085",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2608404,
+      15.0002977
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13207279085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13207279085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13207282605",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2632007,
+      14.9941625
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13207282605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13207282605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "ravana-dongar-kushavati-ga",
+    "name": {
+      "en": "Ravana Dongar",
+      "local": "Ravana Dongar"
+    },
+    "names": {
+      "en": "Ravana Dongar"
+    },
+    "searchText": "Ravana Dongar Ravana Dongar Ravana Dongar peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2290616,
+      15.0363794
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13207282667"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13207282667",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13207282668",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2186975,
+      15.0436116
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13207282668"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13207282668",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13207282719",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2341041,
+      14.9945356
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13207282719"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13207282719",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13207315821",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2026043,
+      15.0392185
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13207315821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13207315821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13230031046",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.3021411,
+      15.1960216
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13230031046"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13230031046",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13230031060",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2861384,
+      15.1243743
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13230031060"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13230031060",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13230031061",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2663557,
+      15.1427997
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13230031061"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13230031061",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "pali-falls-kushavati-ga",
+    "name": {
+      "en": "Pali Falls",
+      "local": "Pali Falls"
+    },
+    "names": {
+      "en": "Pali Falls"
+    },
+    "searchText": "Pali Falls Pali Falls Pali Falls waterfall Kushavati GA",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2473784,
+      15.0964676
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13231433354"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13231433354",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13231433362",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2671918,
+      15.0972756
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13231433362"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13231433362",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13232878486",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2495966,
+      15.2297405
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13232878486"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13232878486",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13232888327",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2868042,
+      15.2333222
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13232888327"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13232888327",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "durga-gudda-kushavati-ga",
+    "name": {
+      "en": "Durga Gudda",
+      "local": "Durga Gudda"
+    },
+    "names": {
+      "en": "Durga Gudda"
+    },
+    "searchText": "Durga Gudda Durga Gudda Durga Gudda peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2834568,
+      15.0306183
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13232996671"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13232996671",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "vagh-dongar-kushavati-ga",
+    "name": {
+      "en": "Vagh Dongar",
+      "local": "Vagh Dongar"
+    },
+    "names": {
+      "en": "Vagh Dongar"
+    },
+    "searchText": "Vagh Dongar Vagh Dongar Vagh Dongar peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2332887,
+      15.0276549
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13249161520"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13249161520",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "ram-dongar-kushavati-ga",
+    "name": {
+      "en": "Ram Dongar",
+      "local": "Ram Dongar"
+    },
+    "names": {
+      "en": "Ram Dongar"
+    },
+    "searchText": "Ram Dongar Ram Dongar Ram Dongar peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2292332,
+      15.0262249
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13249161521"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13249161521",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "codela-dongar-kushavati-ga",
+    "name": {
+      "en": "Codela Dongar",
+      "local": "Codela Dongar"
+    },
+    "names": {
+      "en": "Codela Dongar"
+    },
+    "searchText": "Codela Dongar Codela Dongar Codela Dongar peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.145441,
+      15.1317874
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317039342"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317039342",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13317039343",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.121623,
+      15.1698557
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317039343"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317039343",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "phelitika-dongar-kushavati-ga",
+    "name": {
+      "en": "Phelitika Dongar",
+      "local": "Phelitika Dongar"
+    },
+    "names": {
+      "en": "Phelitika Dongar"
+    },
+    "searchText": "Phelitika Dongar Phelitika Dongar Phelitika Dongar peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1551828,
+      15.1699386
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317039344"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317039344",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "colamla-dongar-kushavati-ga",
+    "name": {
+      "en": "Colamla Dongar",
+      "local": "Colamla Dongar"
+    },
+    "names": {
+      "en": "Colamla Dongar"
+    },
+    "searchText": "Colamla Dongar Colamla Dongar Colamla Dongar peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.1480159,
+      15.1679918
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317039345"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317039345",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "devan-dongar-kushavati-ga",
+    "name": {
+      "en": "Devan Dongar",
+      "local": "Devan Dongar"
+    },
+    "names": {
+      "en": "Devan Dongar"
+    },
+    "searchText": "Devan Dongar Devan Dongar Devan Dongar peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.130764,
+      15.1727551
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317039347"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317039347",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13317368182",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0514993,
+      15.143801
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317368182"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317368182",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13317368183",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0729141,
+      15.1711398
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317368183"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317368183",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13317368185",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0444612,
+      15.1781396
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317368185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317368185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13317368186",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0390539,
+      15.1760272
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13317368186"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13317368186",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13318461914",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0899086,
+      15.1770627
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13318461914"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13318461914",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13335422554",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2636513,
+      15.0897344
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13335422554"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13335422554",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "headless-nandi-kushavati-ga",
+    "name": {
+      "en": "Headless Nandi",
+      "local": "Headless Nandi"
+    },
+    "names": {
+      "en": "Headless Nandi"
+    },
+    "searchText": "Headless Nandi Headless Nandi Headless Nandi ruins Kushavati GA",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0549648,
+      15.2581367
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13383525907"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13383525907",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13519864731",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2520427,
+      15.0359028
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13519864731"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13519864731",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13519864732",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2704105,
+      15.0468443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13519864732"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13519864732",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13519864733",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2525577,
+      15.0493309
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13519864733"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13519864733",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kushavati-kushavati-ga-node-13606876268",
+    "name": {
+      "en": "Unnamed hindu temple near Kushavati",
+      "local": "Unnamed hindu temple near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kushavati"
+    },
+    "searchText": "Unnamed hindu temple near Kushavati Unnamed hindu temple near Kushavati hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2164203,
+      15.0938949
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13606876268"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13606876268",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kushavati-kushavati-ga-node-13606876273",
+    "name": {
+      "en": "Unnamed hindu temple near Kushavati",
+      "local": "Unnamed hindu temple near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kushavati"
+    },
+    "searchText": "Unnamed hindu temple near Kushavati Unnamed hindu temple near Kushavati hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2184631,
+      15.0949631
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13606876273"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13606876273",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "our-lady-of-pilar-chapel-kushavati-ga",
+    "name": {
+      "en": "Our Lady Of Pilar Chapel",
+      "local": "Our Lady Of Pilar Chapel"
+    },
+    "names": {
+      "en": "Our Lady Of Pilar Chapel"
+    },
+    "searchText": "Our Lady Of Pilar Chapel Our Lady Of Pilar Chapel Our Lady Of Pilar Chapel church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.220623,
+      15.0906947
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13606876276"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13606876276",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-kushavati-kushavati-ga-node-13606876278",
+    "name": {
+      "en": "Unnamed hindu temple near Kushavati",
+      "local": "Unnamed hindu temple near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Kushavati"
+    },
+    "searchText": "Unnamed hindu temple near Kushavati Unnamed hindu temple near Kushavati hindu temple Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.2169206,
+      15.0939068
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13606876278"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13606876278",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13667092706",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0318656,
+      15.051258
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13667092706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13667092706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-peak-near-kushavati-kushavati-ga-node-13669517226",
+    "name": {
+      "en": "Unnamed peak near Kushavati",
+      "local": "Unnamed peak near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed peak near Kushavati"
+    },
+    "searchText": "Unnamed peak near Kushavati Unnamed peak near Kushavati peak Kushavati GA",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0027046,
+      15.0847207
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13669517226"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13669517226",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.892Z"
+  },
+  {
+    "slug": "unnamed-church-near-kushavati-kushavati-ga",
+    "name": {
+      "en": "Unnamed church near Kushavati",
+      "local": "Unnamed church near Kushavati"
+    },
+    "names": {
+      "en": "Unnamed church near Kushavati"
+    },
+    "searchText": "Unnamed church near Kushavati Unnamed church near Kushavati church Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.00262,
+      15.1748029
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13864922897"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13864922897",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.893Z"
+  },
+  {
+    "slug": "nossa-senhora-dos-milagres-chapel-monte-kushavati-ga",
+    "name": {
+      "en": "Nossa senhora dos Milagres chapel, monte",
+      "local": "Nossa senhora dos Milagres chapel, monte"
+    },
+    "names": {
+      "en": "Nossa senhora dos Milagres chapel, monte"
+    },
+    "searchText": "Nossa senhora dos Milagres chapel, monte Nossa senhora dos Milagres chapel, monte Nossa senhora dos Milagres chapel, monte shrine Kushavati GA",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "kushavati"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "GA",
+    "districtSlug": "kushavati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      74.0157371,
+      15.2877172
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13866520501"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13866520501",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:03.893Z"
+  }
+]

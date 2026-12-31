@@ -1,0 +1,4758 @@
+[
+  {
+    "slug": "kundrathur-murugan-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kundrathur Murugan Temple",
+      "ta": "குன்றத்தூர் முருகன் கோயில்",
+      "local": "Kundrathur Murugan Temple"
+    },
+    "names": {
+      "ta": "குன்றத்தூர் முருகன் கோயில்",
+      "en": "Kundrathur Murugan Temple"
+    },
+    "searchText": "Kundrathur Murugan Temple குன்றத்தூர் முருகன் கோயில் Kundrathur Murugan Temple குன்றத்தூர் முருகன் கோயில் Kundrathur Murugan Temple Murugan hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      80.0929198,
+      12.9850064
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/332004889",
+      "wikidataId": "Q15240792"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/332004889",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.903Z"
+  },
+  {
+    "slug": "nageswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Nageswarar Temple",
+      "local": "Nageswarar Temple"
+    },
+    "names": {
+      "en": "Nageswarar Temple"
+    },
+    "searchText": "Nageswarar Temple Nageswarar Temple Nageswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0933359,
+      12.998064
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/347366616"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/347366616",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "svce-temple-chengalpattu-tn",
+    "name": {
+      "en": "SVCE Temple",
+      "local": "SVCE Temple"
+    },
+    "names": {
+      "en": "SVCE Temple"
+    },
+    "searchText": "SVCE Temple SVCE Temple SVCE Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.9719689,
+      12.9872633
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/454196431"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/454196431",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "perumal-koil-chengalpattu-tn",
+    "name": {
+      "en": "Perumal Koil",
+      "local": "Perumal Koil"
+    },
+    "names": {
+      "en": "Perumal Koil"
+    },
+    "searchText": "Perumal Koil Perumal Koil Perumal Koil Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      80.0376539,
+      12.9162123
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/978253520"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/978253520",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kanchi-kudil-chengalpattu-tn",
+    "name": {
+      "en": "Kanchi Kudil",
+      "local": "Kanchi Kudil"
+    },
+    "names": {
+      "en": "Kanchi Kudil"
+    },
+    "searchText": "Kanchi Kudil Kanchi Kudil Kanchi Kudil museum Chengalpattu TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6960597,
+      12.8398352
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1012073321"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1012073321",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "jeevan-jothi-church-chengalpattu-tn",
+    "name": {
+      "en": "Jeevan Jothi Church",
+      "local": "Jeevan Jothi Church"
+    },
+    "names": {
+      "en": "Jeevan Jothi Church"
+    },
+    "searchText": "Jeevan Jothi Church Jeevan Jothi Church Jeevan Jothi Church church Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1807515,
+      13.0233612
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1015558623"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1015558623",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "unnamed-monument-near-chengalpattu-chengalpattu-tn",
+    "name": {
+      "en": "Unnamed monument near Chengalpattu",
+      "local": "Unnamed monument near Chengalpattu"
+    },
+    "names": {
+      "en": "Unnamed monument near Chengalpattu"
+    },
+    "searchText": "Unnamed monument near Chengalpattu Unnamed monument near Chengalpattu monument Chengalpattu TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7033347,
+      12.8297761
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1152517547"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1152517547",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "ulagalantha-perumal-temple-chengalpattu-tn",
+    "name": {
+      "en": "Ulagalantha Perumal Temple",
+      "local": "Ulagalantha Perumal Temple"
+    },
+    "names": {
+      "en": "Ulagalantha Perumal Temple"
+    },
+    "searchText": "Ulagalantha Perumal Temple Ulagalantha Perumal Temple Ulagalantha Perumal Temple Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.7051469,
+      12.8390957
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1157063806",
+      "wikidataId": "Q12976736"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1157063806",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kachapeswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kachapeswarar Temple",
+      "ta": "கச்சபேஸ்வரர்",
+      "local": "Kachapeswarar Temple"
+    },
+    "names": {
+      "ta": "கச்சபேஸ்வரர்",
+      "en": "Kachapeswarar Temple"
+    },
+    "searchText": "Kachapeswarar Temple கச்சபேஸ்வரர் Kachapeswarar Temple கச்சபேஸ்வரர் Kachapeswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.700979,
+      12.8380849
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1157074215"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1157074215",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sanjeevi-rayar-chengalpattu-tn",
+    "name": {
+      "en": "Sanjeevi Rayar",
+      "ta": "சஞ்சீவி ராயர் சுவாமி",
+      "local": "Sanjeevi Rayar"
+    },
+    "names": {
+      "ta": "சஞ்சீவி ராயர் சுவாமி",
+      "en": "Sanjeevi Rayar"
+    },
+    "searchText": "Sanjeevi Rayar சஞ்சீவி ராயர் சுவாமி Sanjeevi Rayar சஞ்சீவி ராயர் சுவாமி Sanjeevi Rayar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6616866,
+      12.7838449
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1209206373"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1209206373",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vilakoli-perumal-kovil-chengalpattu-tn",
+    "name": {
+      "en": "Vilakoli Perumal Kovil",
+      "local": "Vilakoli Perumal Kovil"
+    },
+    "names": {
+      "en": "Vilakoli Perumal Kovil"
+    },
+    "searchText": "Vilakoli Perumal Kovil Vilakoli Perumal Kovil Vilakoli Perumal Kovil Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.7051702,
+      12.82446
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1238717725"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1238717725",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "unnamed-church-near-chengalpattu-chengalpattu-tn",
+    "name": {
+      "en": "Unnamed church near Chengalpattu",
+      "local": "Unnamed church near Chengalpattu"
+    },
+    "names": {
+      "en": "Unnamed church near Chengalpattu"
+    },
+    "searchText": "Unnamed church near Chengalpattu Unnamed church near Chengalpattu church Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1722396,
+      13.0134072
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1241226490"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1241226490",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sri-venugopalswami-bajanai-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sri Venugopalswami Bajanai Temple",
+      "ta": "ஸ்ரீ வேணுகோபாலசுவாமி பஜனை கோவில்",
+      "local": "Sri Venugopalswami Bajanai Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ வேணுகோபாலசுவாமி பஜனை கோவில்",
+      "en": "Sri Venugopalswami Bajanai Temple"
+    },
+    "searchText": "Sri Venugopalswami Bajanai Temple ஸ்ரீ வேணுகோபாலசுவாமி பஜனை கோவில் Sri Venugopalswami Bajanai Temple ஸ்ரீ வேணுகோபாலசுவாமி பஜனை கோவில் Sri Venugopalswami Bajanai Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7069307,
+      12.8445921
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1294579346"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1294579346",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "manapakkam-church-chengalpattu-tn",
+    "name": {
+      "en": "Manapakkam Church",
+      "local": "Manapakkam Church"
+    },
+    "names": {
+      "en": "Manapakkam Church"
+    },
+    "searchText": "Manapakkam Church Manapakkam Church Manapakkam Church church Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1722622,
+      13.0134057
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1750901890"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1750901890",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.13088,
+      13.0280338
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1891277841"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1891277841",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-chengalpattu-chengalpattu-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Chengalpattu",
+      "local": "Unnamed hindu temple near Chengalpattu"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Chengalpattu"
+    },
+    "searchText": "Unnamed hindu temple near Chengalpattu Unnamed hindu temple near Chengalpattu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1663708,
+      13.0207761
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2221603054"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2221603054",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "temple-in-manapakkam-chengalpattu-tn",
+    "name": {
+      "en": "Temple in Manapakkam",
+      "local": "Temple in Manapakkam"
+    },
+    "names": {
+      "en": "Temple in Manapakkam"
+    },
+    "searchText": "Temple in Manapakkam Temple in Manapakkam Temple in Manapakkam hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1685607,
+      13.0146359
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2647492293"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2647492293",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "ponniamman-koil-chengalpattu-tn",
+    "name": {
+      "en": "Ponniamman Koil",
+      "local": "Ponniamman Koil"
+    },
+    "names": {
+      "en": "Ponniamman Koil"
+    },
+    "searchText": "Ponniamman Koil Ponniamman Koil Ponniamman Koil Chennai Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:chennai",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": "Chennai",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.1529719,
+      13.0191432
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2943007001"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2943007001",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "karpaga-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Karpaga Vinayagar Temple",
+      "local": "Karpaga Vinayagar Temple"
+    },
+    "names": {
+      "en": "Karpaga Vinayagar Temple"
+    },
+    "searchText": "Karpaga Vinayagar Temple Karpaga Vinayagar Temple Karpaga Vinayagar Temple Chennai hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chennai",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": "Chennai",
+    "deity": null,
+    "coordinates": [
+      80.1480731,
+      13.0189339
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2943008203"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2943008203",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "chokhi-dhani-chengalpattu-tn",
+    "name": {
+      "en": "chokhi Dhani",
+      "local": "chokhi Dhani"
+    },
+    "names": {
+      "en": "chokhi Dhani"
+    },
+    "searchText": "chokhi Dhani chokhi Dhani chokhi Dhani attraction Chengalpattu TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.008949,
+      13.011706
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3509696275"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3509696275",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "veeramakaliamman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Veeramakaliamman Temple",
+      "local": "Veeramakaliamman Temple"
+    },
+    "names": {
+      "en": "Veeramakaliamman Temple"
+    },
+    "searchText": "Veeramakaliamman Temple Veeramakaliamman Temple Veeramakaliamman Temple Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.6889579,
+      12.8347423
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3979296937"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3979296937",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "karumari-amman-koil-chengalpattu-tn",
+    "name": {
+      "en": "Karumari Amman Koil",
+      "local": "Karumari Amman Koil"
+    },
+    "names": {
+      "en": "Karumari Amman Koil"
+    },
+    "searchText": "Karumari Amman Koil Karumari Amman Koil Karumari Amman Koil Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.0607767,
+      12.8707379
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4158507891"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4158507891",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sathyanagar-arch-chengalpattu-tn",
+    "name": {
+      "en": "sathyanagar arch",
+      "local": "sathyanagar arch"
+    },
+    "names": {
+      "en": "sathyanagar arch"
+    },
+    "searchText": "sathyanagar arch sathyanagar arch sathyanagar arch attraction Chengalpattu TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1838098,
+      13.0228186
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4358906001"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4358906001",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "puthu-amman-koil-chengalpattu-tn",
+    "name": {
+      "en": "puthu amman koil",
+      "local": "puthu amman koil"
+    },
+    "names": {
+      "en": "puthu amman koil"
+    },
+    "searchText": "puthu amman koil puthu amman koil puthu amman koil Local Goddess / Amman shrine Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.1836637,
+      13.0225589
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4359088689"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4359088689",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "karumari-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "karumari amman temple",
+      "local": "karumari amman temple"
+    },
+    "names": {
+      "en": "karumari amman temple"
+    },
+    "searchText": "karumari amman temple karumari amman temple karumari amman temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      80.1853115,
+      13.0227505
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4361839540"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4361839540",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sathyanagar-vinnayagar-sillai-chengalpattu-tn",
+    "name": {
+      "en": "sathyanagar vinnayagar sillai",
+      "local": "sathyanagar vinnayagar sillai"
+    },
+    "names": {
+      "en": "sathyanagar vinnayagar sillai"
+    },
+    "searchText": "sathyanagar vinnayagar sillai sathyanagar vinnayagar sillai sathyanagar vinnayagar sillai shrine Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1846496,
+      13.0225892
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4367986191"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4367986191",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sriram-s-chengalpattu-tn",
+    "name": {
+      "en": "sriram.s",
+      "local": "s.sriram"
+    },
+    "names": {
+      "en": "sriram.s"
+    },
+    "searchText": "sriram.s s.sriram sriram.s Chennai attraction Chengalpattu TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "village:chennai",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": "Chennai",
+    "deity": null,
+    "coordinates": [
+      80.1850132,
+      13.0229114
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4368012389"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4368012389",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "muthu-arravind-chengalpattu-tn",
+    "name": {
+      "en": "Muthu arravind",
+      "local": "Muthu arravind"
+    },
+    "names": {
+      "en": "Muthu arravind"
+    },
+    "searchText": "Muthu arravind Muthu arravind Muthu arravind attraction Chengalpattu TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1848126,
+      13.0230756
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4368248989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4368248989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "dr-mgr-house-enterence-chengalpattu-tn",
+    "name": {
+      "en": "Dr.MGR HOUSE ENTERENCE",
+      "local": "Dr.MGR HOUSE ENTERENCE"
+    },
+    "names": {
+      "en": "Dr.MGR HOUSE ENTERENCE"
+    },
+    "searchText": "Dr.MGR HOUSE ENTERENCE Dr.MGR HOUSE ENTERENCE Dr.MGR HOUSE ENTERENCE attraction Chengalpattu TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1815167,
+      13.0223786
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4411841790"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4411841790",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "auto-stand-manapakkam-chengalpattu-tn",
+    "name": {
+      "en": "Auto stand(manapakkam)",
+      "local": "Auto stand(manapakkam)"
+    },
+    "names": {
+      "en": "Auto stand(manapakkam)"
+    },
+    "searchText": "Auto stand(manapakkam) Auto stand(manapakkam) Auto stand(manapakkam) attraction Chengalpattu TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1826984,
+      13.0212794
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4411855189"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4411855189",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vaikundavasa-perumal-temple-chengalpattu-tn",
+    "name": {
+      "en": "Vaikundavasa Perumal Temple",
+      "local": "Vaikundavasa Perumal Temple"
+    },
+    "names": {
+      "en": "Vaikundavasa Perumal Temple"
+    },
+    "searchText": "Vaikundavasa Perumal Temple Vaikundavasa Perumal Temple Vaikundavasa Perumal Temple Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      80.1118875,
+      13.0363504
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4524159391"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4524159391",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "velleeswarar-temple-mangadu-chengalpattu-tn",
+    "name": {
+      "en": "Velleeswarar Temple - Mangadu",
+      "local": "Velleeswarar Temple - Mangadu"
+    },
+    "names": {
+      "en": "Velleeswarar Temple - Mangadu"
+    },
+    "searchText": "Velleeswarar Temple - Mangadu Velleeswarar Temple - Mangadu Velleeswarar Temple - Mangadu Murugan hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      80.1067583,
+      13.0290291
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4524178589"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4524178589",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "thirumeneeswarar-temple-kovur-bhudhan-stalam-chengalpattu-tn",
+    "name": {
+      "en": "Thirumeneeswarar Temple Kovur - Bhudhan Stalam",
+      "local": "Thirumeneeswarar Temple Kovur - Bhudhan Stalam"
+    },
+    "names": {
+      "en": "Thirumeneeswarar Temple Kovur - Bhudhan Stalam"
+    },
+    "searchText": "Thirumeneeswarar Temple Kovur - Bhudhan Stalam Thirumeneeswarar Temple Kovur - Bhudhan Stalam Thirumeneeswarar Temple Kovur - Bhudhan Stalam hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1211467,
+      13.0125315
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4532060593"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4532060593",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "somanatheeswarar-temple-chandra-stalam-chengalpattu-tn",
+    "name": {
+      "en": "Somanatheeswarar Temple - Chandra Stalam",
+      "local": "Somanatheeswarar Temple - Chandra Stalam"
+    },
+    "names": {
+      "en": "Somanatheeswarar Temple - Chandra Stalam"
+    },
+    "searchText": "Somanatheeswarar Temple - Chandra Stalam Somanatheeswarar Temple - Chandra Stalam Somanatheeswarar Temple - Chandra Stalam hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.0377612,
+      12.9450327
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4532136690"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4532136690",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "neelakandeswarar-temple-gerugambakkam-kethu-stalam-chengalpattu-tn",
+    "name": {
+      "en": "Neelakandeswarar Temple Gerugambakkam - Kethu Stalam",
+      "local": "Neelakandeswarar Temple Gerugambakkam - Kethu Stalam"
+    },
+    "names": {
+      "en": "Neelakandeswarar Temple Gerugambakkam - Kethu Stalam"
+    },
+    "searchText": "Neelakandeswarar Temple Gerugambakkam - Kethu Stalam Neelakandeswarar Temple Gerugambakkam - Kethu Stalam Neelakandeswarar Temple Gerugambakkam - Kethu Stalam hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1370181,
+      13.0121971
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4532141590"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4532141590",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "agatheeswarar-temple-surian-stalam-kolapakkam-chengalpattu-tn",
+    "name": {
+      "en": "Agatheeswarar Temple - Surian Stalam (Kolapakkam)",
+      "local": "Agatheeswarar Temple - Surian Stalam (Kolapakkam)"
+    },
+    "names": {
+      "en": "Agatheeswarar Temple - Surian Stalam (Kolapakkam)"
+    },
+    "searchText": "Agatheeswarar Temple - Surian Stalam (Kolapakkam) Agatheeswarar Temple - Surian Stalam (Kolapakkam) Agatheeswarar Temple - Surian Stalam (Kolapakkam) hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.1509733,
+      13.0116268
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4532181589"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4532181589",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "neo-vedanta-mission-vivekananda-ashrama-vivekananda-charity-foundation-chengalpattu-tn",
+    "name": {
+      "en": "Neo Vedanta Mission, Vivekananda Ashrama. Vivekananda Charity Foundation",
+      "local": "Neo Vedanta Mission, Vivekananda Ashrama. Vivekananda Charity Foundation"
+    },
+    "names": {
+      "en": "Neo Vedanta Mission, Vivekananda Ashrama. Vivekananda Charity Foundation"
+    },
+    "searchText": "Neo Vedanta Mission, Vivekananda Ashrama. Vivekananda Charity Foundation Neo Vedanta Mission, Vivekananda Ashrama. Vivekananda Charity Foundation Neo Vedanta Mission, Vivekananda Ashrama. Vivekananda Charity Foundation Vishnu shrine Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "shrine",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      80.1471332,
+      13.004245
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4538820196"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4538820196",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sri-adhikesava-perumal-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sri Adhikesava Perumal temple",
+      "local": "Sri Adhikesava Perumal temple"
+    },
+    "names": {
+      "en": "Sri Adhikesava Perumal temple"
+    },
+    "searchText": "Sri Adhikesava Perumal temple Sri Adhikesava Perumal temple Sri Adhikesava Perumal temple Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.6557244,
+      12.9073699
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4605248428"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4605248428",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "maha-ananda-ruthiresar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Maha Ananda Ruthiresar Temple",
+      "local": "Maha Ananda Ruthiresar Temple"
+    },
+    "names": {
+      "en": "Maha Ananda Ruthiresar Temple"
+    },
+    "searchText": "Maha Ananda Ruthiresar Temple Maha Ananda Ruthiresar Temple Maha Ananda Ruthiresar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6923612,
+      12.8325036
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5246751622"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5246751622",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "temple-chengalpattu-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8050162,
+      12.7962573
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5300479526"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5300479526",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn-node-5300933723",
+    "name": {
+      "en": "Vinayagar temple",
+      "local": "Vinayagar temple"
+    },
+    "names": {
+      "en": "Vinayagar temple"
+    },
+    "searchText": "Vinayagar temple Vinayagar temple Vinayagar temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6938352,
+      12.8321401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5300933723"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5300933723",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "thavazha-kurandai-vinayagar-chengalpattu-tn",
+    "name": {
+      "en": "Thavazha Kurandai Vinayagar",
+      "ta": "தவழ குறைந்த விநாயகர்",
+      "local": "Thavazha Kurandai Vinayagar"
+    },
+    "names": {
+      "ta": "தவழ குறைந்த விநாயகர்",
+      "en": "Thavazha Kurandai Vinayagar"
+    },
+    "searchText": "Thavazha Kurandai Vinayagar தவழ குறைந்த விநாயகர் Thavazha Kurandai Vinayagar தவழ குறைந்த விநாயகர் Thavazha Kurandai Vinayagar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6937621,
+      12.8359273
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5300949123"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5300949123",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "karkeeswarar-laksmiswarar-chengalpattu-tn",
+    "name": {
+      "en": "Karkeeswarar, Laksmiswarar",
+      "ta": "கற்கீஸ்வரர், லட்சுமீஸ்வரர்",
+      "local": "Karkeeswarar, Laksmiswarar"
+    },
+    "names": {
+      "ta": "கற்கீஸ்வரர், லட்சுமீஸ்வரர்",
+      "en": "Karkeeswarar, Laksmiswarar"
+    },
+    "searchText": "Karkeeswarar, Laksmiswarar கற்கீஸ்வரர், லட்சுமீஸ்வரர் Karkeeswarar, Laksmiswarar கற்கீஸ்வரர், லட்சுமீஸ்வரர் Karkeeswarar, Laksmiswarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6947317,
+      12.8373506
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5301532724"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5301532724",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sithi-buthi-kasi-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sithi Buthi Kasi Vinayagar Temple",
+      "local": "Sithi Buthi Kasi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sithi Buthi Kasi Vinayagar Temple"
+    },
+    "searchText": "Sithi Buthi Kasi Vinayagar Temple Sithi Buthi Kasi Vinayagar Temple Sithi Buthi Kasi Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6958952,
+      12.836179
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5301536421"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5301536421",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "agaya-kanniyamman-chengalpattu-tn",
+    "name": {
+      "en": "Agaya Kanniyamman",
+      "ta": "அகாய கன்னி அம்மன், அகாய கன்னியம்மன்",
+      "local": "Agaya Kanniyamman"
+    },
+    "names": {
+      "ta": "அகாய கன்னி அம்மன், அகாய கன்னியம்மன்",
+      "en": "Agaya Kanniyamman"
+    },
+    "searchText": "Agaya Kanniyamman அகாய கன்னி அம்மன், அகாய கன்னியம்மன் Agaya Kanniyamman அகாய கன்னி அம்மன், அகாய கன்னியம்மன் Agaya Kanniyamman Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6976231,
+      12.8370498
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5301541921"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5301541921",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "selva-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Selva Vinayagar Temple",
+      "local": "Selva Vinayagar Temple"
+    },
+    "names": {
+      "en": "Selva Vinayagar Temple"
+    },
+    "searchText": "Selva Vinayagar Temple Selva Vinayagar Temple Selva Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6944444,
+      12.8316282
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302139922"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302139922",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sri-sithi-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sri Sithi Vinayagar Temple",
+      "ta": "ஸ்ரீ சித்தி விநாயகர் கோவில்",
+      "local": "Sri Sithi Vinayagar Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ சித்தி விநாயகர் கோவில்",
+      "en": "Sri Sithi Vinayagar Temple"
+    },
+    "searchText": "Sri Sithi Vinayagar Temple ஸ்ரீ சித்தி விநாயகர் கோவில் Sri Sithi Vinayagar Temple ஸ்ரீ சித்தி விநாயகர் கோவில் Sri Sithi Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7113127,
+      12.8389184
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302163724"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302163724",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "nagareeswarar-chengalpattu-tn",
+    "name": {
+      "en": "Nagareeswarar",
+      "ta": "நகரீஸ்வரர்",
+      "local": "Nagareeswarar"
+    },
+    "names": {
+      "ta": "நகரீஸ்வரர்",
+      "en": "Nagareeswarar"
+    },
+    "searchText": "Nagareeswarar நகரீஸ்வரர் Nagareeswarar நகரீஸ்வரர் Nagareeswarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7067316,
+      12.8367805
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302198723"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302198723",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "varaaithi-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Varaaithi Vinayagar Temple",
+      "local": "Varaaithi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Varaaithi Vinayagar Temple"
+    },
+    "searchText": "Varaaithi Vinayagar Temple Varaaithi Vinayagar Temple Varaaithi Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6979753,
+      12.8317648
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302310123"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302310123",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "subramanian-chengalpattu-tn",
+    "name": {
+      "en": "Subramanian",
+      "local": "Subramanian"
+    },
+    "names": {
+      "en": "Subramanian"
+    },
+    "searchText": "Subramanian Subramanian Subramanian Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.6929854,
+      12.831672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302322823"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302322823",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "varasidhi-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Varasidhi Vinayagar Temple",
+      "local": "Varasidhi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Varasidhi Vinayagar Temple"
+    },
+    "searchText": "Varasidhi Vinayagar Temple Varasidhi Vinayagar Temple Varasidhi Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6955667,
+      12.8319349
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302322825"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302322825",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "durgai-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Durgai Amman Temple",
+      "local": "Durgai Amman Temple"
+    },
+    "names": {
+      "en": "Durgai Amman Temple"
+    },
+    "searchText": "Durgai Amman Temple Durgai Amman Temple Durgai Amman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6891951,
+      12.8330404
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302835521"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302835521",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "anadirudreswarar-chengalpattu-tn",
+    "name": {
+      "en": "Anadirudreswarar",
+      "ta": "அனாதிருத்திரேஸ்வரர்",
+      "local": "Anadirudreswarar"
+    },
+    "names": {
+      "ta": "அனாதிருத்திரேஸ்வரர்",
+      "en": "Anadirudreswarar"
+    },
+    "searchText": "Anadirudreswarar அனாதிருத்திரேஸ்வரர் Anadirudreswarar அனாதிருத்திரேஸ்வரர் Anadirudreswarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6914771,
+      12.8342467
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302835523"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302835523",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kadukali-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kadukali Amman Temple",
+      "local": "Kadukali Amman Temple"
+    },
+    "names": {
+      "en": "Kadukali Amman Temple"
+    },
+    "searchText": "Kadukali Amman Temple Kadukali Amman Temple Kadukali Amman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6910908,
+      12.8328434
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302835621"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302835621",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "selva-vinayagar-temple-chengalpattu-tn-node-5302838523",
+    "name": {
+      "en": "Selva Vinayagar Temple",
+      "local": "Selva Vinayagar Temple"
+    },
+    "names": {
+      "en": "Selva Vinayagar Temple"
+    },
+    "searchText": "Selva Vinayagar Temple Selva Vinayagar Temple Selva Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6896301,
+      12.8349757
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302838523"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302838523",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "soleeswarar-bhairaveswarar-chengalpattu-tn",
+    "name": {
+      "en": "Soleeswarar, Bhairaveswarar",
+      "ta": "சோளீஸ்வரர், வயிரவேஸ்வரர்",
+      "local": "Soleeswarar, Bhairaveswarar"
+    },
+    "names": {
+      "ta": "சோளீஸ்வரர், வயிரவேஸ்வரர்",
+      "en": "Soleeswarar, Bhairaveswarar"
+    },
+    "searchText": "Soleeswarar, Bhairaveswarar சோளீஸ்வரர், வயிரவேஸ்வரர் Soleeswarar, Bhairaveswarar சோளீஸ்வரர், வயிரவேஸ்வரர் Soleeswarar, Bhairaveswarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6857781,
+      12.8353753
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302839822"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302839822",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "tirumetraleeswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Tirumetraleeswarar temple",
+      "local": "Tirumetraleeswarar temple"
+    },
+    "names": {
+      "en": "Tirumetraleeswarar temple"
+    },
+    "searchText": "Tirumetraleeswarar temple Tirumetraleeswarar temple Tirumetraleeswarar temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6917608,
+      12.8351253
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302839823"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302839823",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kanni-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kanni Amman Temple",
+      "local": "Kanni Amman Temple"
+    },
+    "names": {
+      "en": "Kanni Amman Temple"
+    },
+    "searchText": "Kanni Amman Temple Kanni Amman Temple Kanni Amman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6848168,
+      12.8342959
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302841822"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302841822",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "selva-vinayagar-temple-chengalpattu-tn-node-5302843223",
+    "name": {
+      "en": "Selva Vinayagar Temple",
+      "local": "Selva Vinayagar Temple"
+    },
+    "names": {
+      "en": "Selva Vinayagar Temple"
+    },
+    "searchText": "Selva Vinayagar Temple Selva Vinayagar Temple Selva Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6858249,
+      12.8343943
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302843223"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302843223",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn-node-5302854821",
+    "name": {
+      "en": "Vinayagar temple",
+      "local": "Vinayagar temple"
+    },
+    "names": {
+      "en": "Vinayagar temple"
+    },
+    "searchText": "Vinayagar temple Vinayagar temple Vinayagar temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6870416,
+      12.8351088
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302854821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302854821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "uthuketta-muktheeshwara-temple-chengalpattu-tn",
+    "name": {
+      "en": "Uthuketta Muktheeshwara Temple",
+      "ta": "உற்றுகேட்ட முத்தீஸ்வரர்",
+      "local": "Uthuketta Muktheeshwara Temple"
+    },
+    "names": {
+      "ta": "உற்றுகேட்ட முத்தீஸ்வரர்",
+      "en": "Uthuketta Muktheeshwara Temple"
+    },
+    "searchText": "Uthuketta Muktheeshwara Temple உற்றுகேட்ட முத்தீஸ்வரர் Uthuketta Muktheeshwara Temple உற்றுகேட்ட முத்தீஸ்வரர் Uthuketta Muktheeshwara Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6930338,
+      12.8349153
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302858624"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302858624",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kalatteeswarar-chengalpattu-tn",
+    "name": {
+      "en": "Kalatteeswarar",
+      "ta": "காளத்தீஸ்வரர்",
+      "local": "Kalatteeswarar"
+    },
+    "names": {
+      "ta": "காளத்தீஸ்வரர்",
+      "en": "Kalatteeswarar"
+    },
+    "searchText": "Kalatteeswarar காளத்தீஸ்வரர் Kalatteeswarar காளத்தீஸ்வரர் Kalatteeswarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6932085,
+      12.8345464
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302858625"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302858625",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn-node-5302858627",
+    "name": {
+      "en": "Vinayagar temple",
+      "local": "Vinayagar temple"
+    },
+    "names": {
+      "en": "Vinayagar temple"
+    },
+    "searchText": "Vinayagar temple Vinayagar temple Vinayagar temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.691623,
+      12.8344662
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302858627"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302858627",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "tirugnana-sambandar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Tirugnana sambandar temple",
+      "local": "Tirugnana sambandar temple"
+    },
+    "names": {
+      "en": "Tirugnana sambandar temple"
+    },
+    "searchText": "Tirugnana sambandar temple Tirugnana sambandar temple Tirugnana sambandar temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6935668,
+      12.835009
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302868021"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302868021",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "karukkinil-amarnthaval-amman-chengalpattu-tn",
+    "name": {
+      "en": "Karukkinil Amarnthaval Amman",
+      "ta": "கருக்கினில் அமர்ந்தவள் அம்மன்",
+      "local": "Karukkinil Amarnthaval Amman"
+    },
+    "names": {
+      "ta": "கருக்கினில் அமர்ந்தவள் அம்மன்",
+      "en": "Karukkinil Amarnthaval Amman"
+    },
+    "searchText": "Karukkinil Amarnthaval Amman கருக்கினில் அமர்ந்தவள் அம்மன் Karukkinil Amarnthaval Amman கருக்கினில் அமர்ந்தவள் அம்மன் Karukkinil Amarnthaval Amman Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6933805,
+      12.8292633
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302868027"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302868027",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "chidambareswarar-chengalpattu-tn",
+    "name": {
+      "en": "Chidambareswarar",
+      "ta": "சிதம்பரேஸ்வரர்",
+      "local": "Chidambareswarar"
+    },
+    "names": {
+      "ta": "சிதம்பரேஸ்வரர்",
+      "en": "Chidambareswarar"
+    },
+    "searchText": "Chidambareswarar சிதம்பரேஸ்வரர் Chidambareswarar சிதம்பரேஸ்வரர் Chidambareswarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6944808,
+      12.8309756
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302878624"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302878624",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "rudreswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Rudreswarar Temple",
+      "local": "Rudreswarar Temple"
+    },
+    "names": {
+      "en": "Rudreswarar Temple"
+    },
+    "searchText": "Rudreswarar Temple Rudreswarar Temple Rudreswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6941123,
+      12.8309266
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302878625"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302878625",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "tiruvavaduthurai-adheenam-chengalpattu-tn",
+    "name": {
+      "en": "Tiruvavaduthurai Adheenam",
+      "ta": "திருவாவடுதுரை ஆதீனம்",
+      "local": "Tiruvavaduthurai Adheenam"
+    },
+    "names": {
+      "ta": "திருவாவடுதுரை ஆதீனம்",
+      "en": "Tiruvavaduthurai Adheenam"
+    },
+    "searchText": "Tiruvavaduthurai Adheenam திருவாவடுதுரை ஆதீனம் Tiruvavaduthurai Adheenam திருவாவடுதுரை ஆதீனம் Tiruvavaduthurai Adheenam hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6938991,
+      12.8302817
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302878626"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302878626",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "karukinil-amarnthaval-amman-chengalpattu-tn",
+    "name": {
+      "en": "Karukinil Amarnthaval Amman",
+      "ta": "கருக்கினில் அமர்ந்தவள் அம்மன்",
+      "local": "Karukinil Amarnthaval Amman"
+    },
+    "names": {
+      "ta": "கருக்கினில் அமர்ந்தவள் அம்மன்",
+      "en": "Karukinil Amarnthaval Amman"
+    },
+    "searchText": "Karukinil Amarnthaval Amman கருக்கினில் அமர்ந்தவள் அம்மன் Karukinil Amarnthaval Amman கருக்கினில் அமர்ந்தவள் அம்மன் Karukinil Amarnthaval Amman Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.6994253,
+      12.8276148
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302878632"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302878632",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "patavettamman-chengalpattu-tn",
+    "name": {
+      "en": "Patavettamman",
+      "ta": "படவேட்டம்மன்",
+      "local": "Patavettamman"
+    },
+    "names": {
+      "ta": "படவேட்டம்மன்",
+      "en": "Patavettamman"
+    },
+    "searchText": "Patavettamman படவேட்டம்மன் Patavettamman படவேட்டம்மன் Patavettamman Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.7001449,
+      12.8264826
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302892326"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302892326",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "ista-sidhi-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Ista Sidhi Vinayagar Temple",
+      "local": "Ista Sidhi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Ista Sidhi Vinayagar Temple"
+    },
+    "searchText": "Ista Sidhi Vinayagar Temple Ista Sidhi Vinayagar Temple Ista Sidhi Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.703733,
+      12.828261
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5302898126"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5302898126",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Amman Temple",
+      "local": "Amman Temple"
+    },
+    "names": {
+      "en": "Amman Temple"
+    },
+    "searchText": "Amman Temple Amman Temple Amman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.8783564,
+      12.7768275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5303142022"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5303142022",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn-node-5312972621",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7155702,
+      12.8225112
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5312972621"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5312972621",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-chengalpattu-chengalpattu-tn-node-5367536438",
+    "name": {
+      "en": "Unnamed hindu temple near Chengalpattu",
+      "local": "Unnamed hindu temple near Chengalpattu"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Chengalpattu"
+    },
+    "searchText": "Unnamed hindu temple near Chengalpattu Unnamed hindu temple near Chengalpattu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      80.163431,
+      13.0118591
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5367536438"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5367536438",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kanganeswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kanganeswarar Temple",
+      "ta": "கங்கனேஸ்வரர்",
+      "local": "Kanganeswarar Temple"
+    },
+    "names": {
+      "ta": "கங்கனேஸ்வரர்",
+      "en": "Kanganeswarar Temple"
+    },
+    "searchText": "Kanganeswarar Temple கங்கனேஸ்வரர் Kanganeswarar Temple கங்கனேஸ்வரர் Kanganeswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7037367,
+      12.8437867
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5469449721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5469449721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "jai-anjineyer-temple-chengalpattu-tn",
+    "name": {
+      "en": "Jai Anjineyer Temple",
+      "local": "Jai Anjineyer Temple"
+    },
+    "names": {
+      "en": "Jai Anjineyer Temple"
+    },
+    "searchText": "Jai Anjineyer Temple Jai Anjineyer Temple Jai Anjineyer Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69968,
+      12.84868
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5470282721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5470282721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sellaiamman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sellaiamman Temple",
+      "local": "Sellaiamman Temple"
+    },
+    "names": {
+      "en": "Sellaiamman Temple"
+    },
+    "searchText": "Sellaiamman Temple Sellaiamman Temple Sellaiamman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.742437,
+      12.8117389
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5470929522"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5470929522",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "ekambareswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Ekambareswarar Temple",
+      "local": "Ekambareswarar Temple"
+    },
+    "names": {
+      "en": "Ekambareswarar Temple"
+    },
+    "searchText": "Ekambareswarar Temple Ekambareswarar Temple Ekambareswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.70031,
+      12.84581
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044923"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044923",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kamalakannan-vinayakar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kamalakannan Vinayakar Temple",
+      "local": "Kamalakannan Vinayakar Temple"
+    },
+    "names": {
+      "en": "Kamalakannan Vinayakar Temple"
+    },
+    "searchText": "Kamalakannan Vinayakar Temple Kamalakannan Vinayakar Temple Kamalakannan Vinayakar Temple Ganesha hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.69491,
+      12.85082
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044924"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044924",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "gengai-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Gengai Amman Temple",
+      "local": "Gengai Amman Temple"
+    },
+    "names": {
+      "en": "Gengai Amman Temple"
+    },
+    "searchText": "Gengai Amman Temple Gengai Amman Temple Gengai Amman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.695,
+      12.85066
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044925"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044925",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kulakarai-mariamman-thiru-kovil-chengalpattu-tn",
+    "name": {
+      "en": "Kulakarai Mariamman Thiru Kovil",
+      "local": "Kulakarai Mariamman Thiru Kovil"
+    },
+    "names": {
+      "en": "Kulakarai Mariamman Thiru Kovil"
+    },
+    "searchText": "Kulakarai Mariamman Thiru Kovil Kulakarai Mariamman Thiru Kovil Kulakarai Mariamman Thiru Kovil Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.69639,
+      12.845
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044927"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044927",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "pachaivanna-perumal-chengalpattu-tn",
+    "name": {
+      "en": "Pachaivanna Perumal",
+      "ta": "பச்சைவண்ணர் பெருமாள்",
+      "local": "Pachaivanna Perumal"
+    },
+    "names": {
+      "ta": "பச்சைவண்ணர் பெருமாள்",
+      "en": "Pachaivanna Perumal"
+    },
+    "searchText": "Pachaivanna Perumal பச்சைவண்ணர் பெருமாள் Pachaivanna Perumal பச்சைவண்ணர் பெருமாள் Pachaivanna Perumal Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.7045208,
+      12.8444683
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044928"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044928",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sri-angala-parameswari-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sri Angala Parameswari Amman Temple",
+      "local": "Sri Angala Parameswari Amman Temple"
+    },
+    "names": {
+      "en": "Sri Angala Parameswari Amman Temple"
+    },
+    "searchText": "Sri Angala Parameswari Amman Temple Sri Angala Parameswari Amman Temple Sri Angala Parameswari Amman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.70476,
+      12.846045
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044929"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044929",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sundaramoorthy-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sundaramoorthy Vinayagar Temple",
+      "local": "Sundaramoorthy Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sundaramoorthy Vinayagar Temple"
+    },
+    "searchText": "Sundaramoorthy Vinayagar Temple Sundaramoorthy Vinayagar Temple Sundaramoorthy Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69833,
+      12.84934
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044930"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044930",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "angala-parameshwari-temple-chengalpattu-tn",
+    "name": {
+      "en": "Angala Parameshwari Temple",
+      "local": "Angala Parameshwari Temple"
+    },
+    "names": {
+      "en": "Angala Parameshwari Temple"
+    },
+    "searchText": "Angala Parameshwari Temple Angala Parameshwari Temple Angala Parameshwari Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.70285,
+      12.84365
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044931"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044931",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "pasuveswaraswamy-temple-chengalpattu-tn",
+    "name": {
+      "en": "Pasuveswaraswamy Temple",
+      "local": "Pasuveswaraswamy Temple"
+    },
+    "names": {
+      "en": "Pasuveswaraswamy Temple"
+    },
+    "searchText": "Pasuveswaraswamy Temple Pasuveswaraswamy Temple Pasuveswaraswamy Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6967,
+      12.84936
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471044932"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471044932",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sri-mrithingayeshwarar-irava-streethanam-chengalpattu-tn",
+    "name": {
+      "en": "Sri Mrithingayeshwarar(Irava Streethanam)",
+      "local": "Sri Mrithingayeshwarar(Irava Streethanam)"
+    },
+    "names": {
+      "en": "Sri Mrithingayeshwarar(Irava Streethanam)"
+    },
+    "searchText": "Sri Mrithingayeshwarar(Irava Streethanam) Sri Mrithingayeshwarar(Irava Streethanam) Sri Mrithingayeshwarar(Irava Streethanam) hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.70498,
+      12.84551
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051522"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051522",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn-node-5471051524",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.70854,
+      12.84552
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051524"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051524",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "kadageswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kadageswarar Temple",
+      "ta": "கடகேஸ்வரர்",
+      "local": "Kadageswarar Temple"
+    },
+    "names": {
+      "ta": "கடகேஸ்வரர்",
+      "en": "Kadageswarar Temple"
+    },
+    "searchText": "Kadageswarar Temple கடகேஸ்வரர் Kadageswarar Temple கடகேஸ்வரர் Kadageswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.70417,
+      12.8436
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051525"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051525",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn-node-5471051526",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.70713,
+      12.84053
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051526"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051526",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "sri-karpaga-vinayagar-chengalpattu-tn",
+    "name": {
+      "en": "Sri Karpaga Vinayagar",
+      "local": "Sri Karpaga Vinayagar"
+    },
+    "names": {
+      "en": "Sri Karpaga Vinayagar"
+    },
+    "searchText": "Sri Karpaga Vinayagar Sri Karpaga Vinayagar Sri Karpaga Vinayagar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69889,
+      12.84139
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051527"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051527",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "akattisvarar-chengalpattu-tn",
+    "name": {
+      "en": "Akattisvarar",
+      "ta": "அகத்தீஸ்வரர்",
+      "local": "Akattisvarar"
+    },
+    "names": {
+      "ta": "அகத்தீஸ்வரர்",
+      "en": "Akattisvarar"
+    },
+    "searchText": "Akattisvarar அகத்தீஸ்வரர் Akattisvarar அகத்தீஸ்வரர் Akattisvarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6941244,
+      12.8413081
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051528"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051528",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "palani-antavar-chengalpattu-tn",
+    "name": {
+      "en": "Palani Antavar",
+      "ta": "பழநி ஆண்டவர்",
+      "local": "Palani Antavar"
+    },
+    "names": {
+      "ta": "பழநி ஆண்டவர்",
+      "en": "Palani Antavar"
+    },
+    "searchText": "Palani Antavar பழநி ஆண்டவர் Palani Antavar பழநி ஆண்டவர் Palani Antavar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.700118,
+      12.8412329
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051529"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051529",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "suyambu-karka-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Suyambu Karka Vinayagar Temple",
+      "local": "Suyambu Karka Vinayagar Temple"
+    },
+    "names": {
+      "en": "Suyambu Karka Vinayagar Temple"
+    },
+    "searchText": "Suyambu Karka Vinayagar Temple Suyambu Karka Vinayagar Temple Suyambu Karka Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7,
+      12.8425
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051530"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051530",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "eashwaran-koil-and-madam-chengalpattu-tn",
+    "name": {
+      "en": "Eashwaran Koil And Madam",
+      "local": "Eashwaran Koil And Madam"
+    },
+    "names": {
+      "en": "Eashwaran Koil And Madam"
+    },
+    "searchText": "Eashwaran Koil And Madam Eashwaran Koil And Madam Eashwaran Koil And Madam hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7,
+      12.84222
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051531"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051531",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.904Z"
+  },
+  {
+    "slug": "meykantesvarar-chengalpattu-tn",
+    "name": {
+      "en": "Meykantesvarar",
+      "ta": "மெய்கண்ட ஈஸ்வரர்",
+      "local": "Meykantesvarar"
+    },
+    "names": {
+      "ta": "மெய்கண்ட ஈஸ்வரர்",
+      "en": "Meykantesvarar"
+    },
+    "searchText": "Meykantesvarar மெய்கண்ட ஈஸ்வரர் Meykantesvarar மெய்கண்ட ஈஸ்வரர் Meykantesvarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7000317,
+      12.8424382
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051532"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051532",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "renuka-chengalpattu-tn",
+    "name": {
+      "en": "Renuka",
+      "ta": "ரேனுகாம்பள் அம்மன், அன்னை ரெணுகாம்பாள்",
+      "local": "Renuka"
+    },
+    "names": {
+      "ta": "ரேனுகாம்பள் அம்மன், அன்னை ரெணுகாம்பாள்",
+      "en": "Renuka"
+    },
+    "searchText": "Renuka ரேனுகாம்பள் அம்மன், அன்னை ரெணுகாம்பாள் Renuka ரேனுகாம்பள் அம்மன், அன்னை ரெணுகாம்பாள் Renuka hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6997616,
+      12.8397906
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051533"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051533",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "kameswarar-chengalpattu-tn",
+    "name": {
+      "en": "Kameswarar",
+      "ta": "காமேஸ்வரர்",
+      "local": "Kameswarar"
+    },
+    "names": {
+      "ta": "காமேஸ்வரர்",
+      "en": "Kameswarar"
+    },
+    "searchText": "Kameswarar காமேஸ்வரர் Kameswarar காமேஸ்வரர் Kameswarar hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69396,
+      12.84672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051534"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051534",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "sandhiapaa-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sandhiapaa Vinayagar Temple",
+      "local": "Sandhiapaa Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sandhiapaa Vinayagar Temple"
+    },
+    "searchText": "Sandhiapaa Vinayagar Temple Sandhiapaa Vinayagar Temple Sandhiapaa Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69639,
+      12.84417
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051535"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051535",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "subramania-swamy-chengalpattu-tn",
+    "name": {
+      "en": "Subramania Swamy",
+      "local": "Subramania Swamy"
+    },
+    "names": {
+      "en": "Subramania Swamy"
+    },
+    "searchText": "Subramania Swamy Subramania Swamy Subramania Swamy Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.6962307,
+      12.8401752
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051536"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051536",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "sandhaveli-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sandhaveli Amman Temple",
+      "local": "Sandhaveli Amman Temple"
+    },
+    "names": {
+      "en": "Sandhaveli Amman Temple"
+    },
+    "searchText": "Sandhaveli Amman Temple Sandhaveli Amman Temple Sandhaveli Amman Temple Murugan hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      79.69528,
+      12.84389
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051537"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051537",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "kothanda-ramar-bajanai-chengalpattu-tn",
+    "name": {
+      "en": "Kothanda Ramar Bajanai",
+      "ta": "கோதண்ட ராமர் பஜனை",
+      "local": "Kothanda Ramar Bajanai"
+    },
+    "names": {
+      "ta": "கோதண்ட ராமர் பஜனை",
+      "en": "Kothanda Ramar Bajanai"
+    },
+    "searchText": "Kothanda Ramar Bajanai கோதண்ட ராமர் பஜனை Kothanda Ramar Bajanai கோதண்ட ராமர் பஜனை Kothanda Ramar Bajanai Vishnu hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.70106,
+      12.84264
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051538"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051538",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "bhathrakali-amman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Bhathrakali Amman Temple",
+      "local": "Bhathrakali Amman Temple"
+    },
+    "names": {
+      "en": "Bhathrakali Amman Temple"
+    },
+    "searchText": "Bhathrakali Amman Temple Bhathrakali Amman Temple Bhathrakali Amman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.70056,
+      12.83556
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051539"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051539",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "kanniamman-temple-chengalpattu-tn",
+    "name": {
+      "en": "Kanniamman Temple",
+      "local": "Kanniamman Temple"
+    },
+    "names": {
+      "en": "Kanniamman Temple"
+    },
+    "searchText": "Kanniamman Temple Kanniamman Temple Kanniamman Temple Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.70333,
+      12.82556
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051540"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051540",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "celvar-vinayaka-chengalpattu-tn",
+    "name": {
+      "en": "Celvar Vinayaka",
+      "ta": "செல்வ விநாயகர்",
+      "local": "Celvar Vinayaka"
+    },
+    "names": {
+      "ta": "செல்வ விநாயகர்",
+      "en": "Celvar Vinayaka"
+    },
+    "searchText": "Celvar Vinayaka செல்வ விநாயகர் Celvar Vinayaka செல்வ விநாயகர் Celvar Vinayaka Ganesha hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.70354,
+      12.83011
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051541"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051541",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "nagareeswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Nagareeswarar Temple",
+      "local": "Nagareeswarar Temple"
+    },
+    "names": {
+      "en": "Nagareeswarar Temple"
+    },
+    "searchText": "Nagareeswarar Temple Nagareeswarar Temple Nagareeswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7036389,
+      12.8244381
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051542"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051542",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "kanigandisvara-chengalpattu-tn",
+    "name": {
+      "en": "Kanigandisvara",
+      "ta": "கனிகண்டீஸ்வரர்",
+      "local": "Kanigandisvara"
+    },
+    "names": {
+      "ta": "கனிகண்டீஸ்வரர்",
+      "en": "Kanigandisvara"
+    },
+    "searchText": "Kanigandisvara கனிகண்டீஸ்வரர் Kanigandisvara கனிகண்டீஸ்வரர் Kanigandisvara hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.7,
+      12.82639
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051543"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051543",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "mandu-kaneeswarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Mandu Kaneeswarar Temple",
+      "local": "Mandu Kaneeswarar Temple"
+    },
+    "names": {
+      "en": "Mandu Kaneeswarar Temple"
+    },
+    "searchText": "Mandu Kaneeswarar Temple Mandu Kaneeswarar Temple Mandu Kaneeswarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69806,
+      12.83639
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051544"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051544",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "vinayagar-temple-chengalpattu-tn-node-5471051545",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69917,
+      12.83611
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051545"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051545",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "vilvanatheeshwarar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Vilvanatheeshwarar Temple",
+      "local": "Vilvanatheeshwarar Temple"
+    },
+    "names": {
+      "en": "Vilvanatheeshwarar Temple"
+    },
+    "searchText": "Vilvanatheeshwarar Temple Vilvanatheeshwarar Temple Vilvanatheeshwarar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6944387,
+      12.8347072
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051546"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051546",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "sithi-puthi-vinayagar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Sithi Puthi Vinayagar Temple",
+      "local": "Sithi Puthi Vinayagar Temple"
+    },
+    "names": {
+      "en": "Sithi Puthi Vinayagar Temple"
+    },
+    "searchText": "Sithi Puthi Vinayagar Temple Sithi Puthi Vinayagar Temple Sithi Puthi Vinayagar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69583,
+      12.83611
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051547"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051547",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "gangai-amman-chengalpattu-tn",
+    "name": {
+      "en": "Gangai Amman",
+      "ta": "கங்கை அம்மன்",
+      "local": "Gangai Amman"
+    },
+    "names": {
+      "ta": "கங்கை அம்மன்",
+      "en": "Gangai Amman"
+    },
+    "searchText": "Gangai Amman கங்கை அம்மன் Gangai Amman கங்கை அம்மன் Gangai Amman Local Goddess / Amman hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.69444,
+      12.82861
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051548"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051548",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  },
+  {
+    "slug": "selva-vinaygar-temple-chengalpattu-tn",
+    "name": {
+      "en": "Selva Vinaygar Temple",
+      "local": "Selva Vinaygar Temple"
+    },
+    "names": {
+      "en": "Selva Vinaygar Temple"
+    },
+    "searchText": "Selva Vinaygar Temple Selva Vinaygar Temple Selva Vinaygar Temple hindu temple Chengalpattu TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chengalpattu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "chengalpattu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.69444,
+      12.83472
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5471051549"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5471051549",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:41.905Z"
+  }
+]

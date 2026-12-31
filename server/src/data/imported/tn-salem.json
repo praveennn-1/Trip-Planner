@@ -1,0 +1,4537 @@
+[
+  {
+    "slug": "unnamed-viewpoint-near-salem-salem-tn",
+    "name": {
+      "en": "Unnamed viewpoint near Salem",
+      "local": "Unnamed viewpoint near Salem"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Salem"
+    },
+    "searchText": "Unnamed viewpoint near Salem Unnamed viewpoint near Salem viewpoint Salem TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2493644,
+      11.8322725
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354952642"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354952642",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sheravarayan-koil-salem-tn",
+    "name": {
+      "en": "Sheravarayan Koil",
+      "ta": "சேர்வராயன் சுவாமி திருக்கோயில்",
+      "local": "Sheravarayan Koil"
+    },
+    "names": {
+      "ta": "சேர்வராயன் சுவாமி திருக்கோயில்",
+      "en": "Sheravarayan Koil"
+    },
+    "searchText": "Sheravarayan Koil சேர்வராயன் சுவாமி திருக்கோயில் Sheravarayan Koil சேர்வராயன் சுவாமி திருக்கோயில் Sheravarayan Koil hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2180132,
+      11.8149803
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354952646"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354952646",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "cave-salem-tn",
+    "name": {
+      "en": "Cave",
+      "local": "Cave"
+    },
+    "names": {
+      "en": "Cave"
+    },
+    "searchText": "Cave Cave Cave attraction Salem TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2160167,
+      11.8143585
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354952659"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354952659",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-salem-salem-tn-node-354952668",
+    "name": {
+      "en": "Unnamed viewpoint near Salem",
+      "local": "Unnamed viewpoint near Salem"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Salem"
+    },
+    "searchText": "Unnamed viewpoint near Salem Unnamed viewpoint near Salem viewpoint Salem TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2553842,
+      11.8347739
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354952668"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354952668",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "manjakuttai-view-point-salem-tn",
+    "name": {
+      "en": "Manjakuttai view point",
+      "local": "Manjakuttai view point"
+    },
+    "names": {
+      "en": "Manjakuttai view point"
+    },
+    "searchText": "Manjakuttai view point Manjakuttai view point Manjakuttai view point viewpoint Salem TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.234884,
+      11.8068366
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354952671"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354952671",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "salem-view-salem-tn",
+    "name": {
+      "en": "Salem view",
+      "local": "Salem view"
+    },
+    "names": {
+      "en": "Salem view"
+    },
+    "searchText": "Salem view Salem view Salem view viewpoint Salem TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2063344,
+      11.7637309
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354952675"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354952675",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "valley-view-salem-tn",
+    "name": {
+      "en": "Valley View",
+      "local": "Valley View"
+    },
+    "names": {
+      "en": "Valley View"
+    },
+    "searchText": "Valley View Valley View Valley View viewpoint Salem TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2382604,
+      11.8918799
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/354952678"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/354952678",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kanja-malai-salem-tn",
+    "name": {
+      "en": "Kanja Malai",
+      "local": "Kanja Malai"
+    },
+    "names": {
+      "en": "Kanja Malai"
+    },
+    "searchText": "Kanja Malai Kanja Malai Kanja Malai peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0581131,
+      11.6167962
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/360213084"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/360213084",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "my-office-salem-tn",
+    "name": {
+      "en": "My Office",
+      "local": "My Office"
+    },
+    "names": {
+      "en": "My Office"
+    },
+    "searchText": "My Office My Office My Office attraction Salem TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1371296,
+      11.6580518
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4132351990"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4132351990",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "karidayur-view-point-salem-tn",
+    "name": {
+      "en": "karidayur view point",
+      "local": "karidayur view point"
+    },
+    "names": {
+      "en": "karidayur view point"
+    },
+    "searchText": "karidayur view point karidayur view point karidayur view point viewpoint Salem TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1898514,
+      11.8388401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4229410394"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4229410394",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "chevarayan-temple-salem-tn",
+    "name": {
+      "en": "chevarayan temple",
+      "local": "chevarayan temple"
+    },
+    "names": {
+      "en": "chevarayan temple"
+    },
+    "searchText": "chevarayan temple chevarayan temple chevarayan temple shrine Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2177094,
+      11.8150637
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4229411192"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4229411192",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "srichakra-mahameru-temple-salem-tn",
+    "name": {
+      "en": "srichakra mahameru temple",
+      "local": "srichakra mahameru temple"
+    },
+    "names": {
+      "en": "srichakra mahameru temple"
+    },
+    "searchText": "srichakra mahameru temple srichakra mahameru temple srichakra mahameru temple shrine Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2156154,
+      11.8426792
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4229411193"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4229411193",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "anjaneyar-temple-salem-tn",
+    "name": {
+      "en": "Anjaneyar Temple",
+      "local": "Anjaneyar Temple"
+    },
+    "names": {
+      "en": "Anjaneyar Temple"
+    },
+    "searchText": "Anjaneyar Temple Anjaneyar Temple Anjaneyar Temple Hanuman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      78.1677742,
+      11.6567934
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4299395094"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4299395094",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "vennangudi-muniappan-temple-salem-tn",
+    "name": {
+      "en": "Vennangudi Muniappan Temple",
+      "local": "Vennangudi Muniappan Temple"
+    },
+    "names": {
+      "en": "Vennangudi Muniappan Temple"
+    },
+    "searchText": "Vennangudi Muniappan Temple Vennangudi Muniappan Temple Vennangudi Muniappan Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1190625,
+      11.6882701
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4299406995"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4299406995",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "ammapet-lake-salem-tn",
+    "name": {
+      "en": "Ammapet Lake",
+      "local": "Ammapet Lake"
+    },
+    "names": {
+      "en": "Ammapet Lake"
+    },
+    "searchText": "Ammapet Lake Ammapet Lake Ammapet Lake attraction Salem TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.184535,
+      11.6536493
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4299406997"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4299406997",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "raja-ganapathy-temple-salem-tn",
+    "name": {
+      "en": "Raja Ganapathy Temple",
+      "local": "Raja Ganapathy Temple"
+    },
+    "names": {
+      "en": "Raja Ganapathy Temple"
+    },
+    "searchText": "Raja Ganapathy Temple Raja Ganapathy Temple Raja Ganapathy Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1635052,
+      11.6553408
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4299433489"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4299433489",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "avr-roundabout-salem-tn",
+    "name": {
+      "en": "AVR Roundabout",
+      "local": "AVR Roundabout"
+    },
+    "names": {
+      "en": "AVR Roundabout"
+    },
+    "searchText": "AVR Roundabout AVR Roundabout AVR Roundabout monument Salem TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1279485,
+      11.6757518
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4299433690"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4299433690",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "thiruvagoundanur-roundabout-salem-tn",
+    "name": {
+      "en": "ThiruvaGoundanur Roundabout",
+      "local": "ThiruvaGoundanur Roundabout"
+    },
+    "names": {
+      "en": "ThiruvaGoundanur Roundabout"
+    },
+    "searchText": "ThiruvaGoundanur Roundabout ThiruvaGoundanur Roundabout ThiruvaGoundanur Roundabout monument Salem TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1244306,
+      11.667467
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4302953996"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4302953996",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sugavaneshwarar-temple-salem-tn",
+    "name": {
+      "en": "Sugavaneshwarar Temple",
+      "local": "Sugavaneshwarar Temple"
+    },
+    "names": {
+      "en": "Sugavaneshwarar Temple"
+    },
+    "searchText": "Sugavaneshwarar Temple Sugavaneshwarar Temple Sugavaneshwarar Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1598857,
+      11.6570435
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305297389"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305297389",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kottai-mariamman-temple-salem-tn",
+    "name": {
+      "en": "Kottai Mariamman Temple",
+      "local": "Kottai Mariamman Temple"
+    },
+    "names": {
+      "en": "Kottai Mariamman Temple"
+    },
+    "searchText": "Kottai Mariamman Temple Kottai Mariamman Temple Kottai Mariamman Temple Local Goddess / Amman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1594199,
+      11.6543128
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305297490",
+      "wikidataId": "Q16309849"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305297490",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Kottai_Mariyamman_kovil_tower.JPG/960px-Kottai_Mariyamman_kovil_tower.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Kottai Mariyamman kovil tower",
+      "attribution": "Surya Prakash.S.A.",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q16309849"
+    }
+  },
+  {
+    "slug": "kumaragiri-temple-salem-tn",
+    "name": {
+      "en": "Kumaragiri Temple",
+      "local": "Kumaragiri Temple"
+    },
+    "names": {
+      "en": "Kumaragiri Temple"
+    },
+    "searchText": "Kumaragiri Temple Kumaragiri Temple Kumaragiri Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1850235,
+      11.6437019
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305372389"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305372389",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "military-road-roundabout-salem-tn",
+    "name": {
+      "en": "Military Road Roundabout",
+      "local": "Military Road Roundabout"
+    },
+    "names": {
+      "en": "Military Road Roundabout"
+    },
+    "searchText": "Military Road Roundabout Military Road Roundabout Military Road Roundabout monument Salem TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.189469,
+      11.6602549
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305372689"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305372689",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "uthumalai-murugan-temple-salem-tn",
+    "name": {
+      "en": "Uthumalai Murugan Temple",
+      "local": "Uthumalai Murugan Temple"
+    },
+    "names": {
+      "en": "Uthumalai Murugan Temple"
+    },
+    "searchText": "Uthumalai Murugan Temple Uthumalai Murugan Temple Uthumalai Murugan Temple Murugan hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.1506952,
+      11.620072
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4305430690"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4305430690",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "rajeswari-temple-salem-tn",
+    "name": {
+      "en": "Rajeswari Temple",
+      "local": "Rajeswari Temple"
+    },
+    "names": {
+      "en": "Rajeswari Temple"
+    },
+    "searchText": "Rajeswari Temple Rajeswari Temple Rajeswari Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0805781,
+      11.597028
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4416231094"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4416231094",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "international-society-for-krishna-consciousness-temple-salem-tn",
+    "name": {
+      "en": "International Society for Krishna Consciousness Temple",
+      "local": "International Society for Krishna Consciousness Temple"
+    },
+    "names": {
+      "en": "International Society for Krishna Consciousness Temple"
+    },
+    "searchText": "International Society for Krishna Consciousness Temple International Society for Krishna Consciousness Temple International Society for Krishna Consciousness Temple Salem Vishnu hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "village:salem",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Salem",
+    "deity": "Vishnu",
+    "coordinates": [
+      78.0984255,
+      11.7130544
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4416236892"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4416236892",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "vinayagar-temple-salem-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.0796547,
+      11.5970643
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4416245390"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4416245390",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "ohm-namo-sri-sendrayaperumalswamy-temple-salem-tn",
+    "name": {
+      "en": "Ohm Namo Sri SendrayaPerumalSwamy Temple",
+      "local": "Ohm Namo Sri SendrayaPerumalSwamy Temple"
+    },
+    "names": {
+      "en": "Ohm Namo Sri SendrayaPerumalSwamy Temple"
+    },
+    "searchText": "Ohm Namo Sri SendrayaPerumalSwamy Temple Ohm Namo Sri SendrayaPerumalSwamy Temple Ohm Namo Sri SendrayaPerumalSwamy Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0815828,
+      11.6675107
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4435087110"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4435087110",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "st-judes-church-salem-tn",
+    "name": {
+      "en": "St Judes Church",
+      "local": "St Judes Church"
+    },
+    "names": {
+      "en": "St Judes Church"
+    },
+    "searchText": "St Judes Church St Judes Church St Judes Church church Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0649776,
+      11.6730026
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4435087117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4435087117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "rettai-kovil-salem-tn",
+    "name": {
+      "en": "Rettai Kovil",
+      "local": "Rettai Kovil"
+    },
+    "names": {
+      "en": "Rettai Kovil"
+    },
+    "searchText": "Rettai Kovil Rettai Kovil Rettai Kovil shrine Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1585209,
+      11.6266438
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 06:00-21:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4516534495"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4516534495",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "hanuman-temple-salem-tn",
+    "name": {
+      "en": "Hanuman Temple",
+      "local": "Hanuman Temple"
+    },
+    "names": {
+      "en": "Hanuman Temple"
+    },
+    "searchText": "Hanuman Temple Hanuman Temple Hanuman Temple Hanuman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      78.1491064,
+      11.6312868
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 05:00-21:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4517325090"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4517325090",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "vinayaka-temple-salem-tn",
+    "name": {
+      "en": "Vinayaka Temple",
+      "local": "Vinayaka Temple"
+    },
+    "names": {
+      "en": "Vinayaka Temple"
+    },
+    "searchText": "Vinayaka Temple Vinayaka Temple Vinayaka Temple Ganesha hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.788542,
+      11.5612844
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4621834755"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4621834755",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "st-anthony-s-shrine-salem-tn",
+    "name": {
+      "en": "St Anthony's Shrine",
+      "local": "St Anthony's Shrine"
+    },
+    "names": {
+      "en": "St Anthony's Shrine"
+    },
+    "searchText": "St Anthony's Shrine St Anthony's Shrine St Anthony's Shrine church Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1131831,
+      11.6730671
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4878937209"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4878937209",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "perumal-temple-salem-tn",
+    "name": {
+      "en": "Perumal Temple",
+      "local": "Perumal Temple"
+    },
+    "names": {
+      "en": "Perumal Temple"
+    },
+    "searchText": "Perumal Temple Perumal Temple Perumal Temple Vishnu hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.0878854,
+      11.6512517
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4973124881"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4973124881",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "mariamman-temple-salem-tn",
+    "name": {
+      "en": "Mariamman Temple",
+      "local": "Mariamman Temple"
+    },
+    "names": {
+      "en": "Mariamman Temple"
+    },
+    "searchText": "Mariamman Temple Mariamman Temple Mariamman Temple Local Goddess / Amman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0870233,
+      11.6528148
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4973124884"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4973124884",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kottanur-maariyamman-temple-salem-tn",
+    "name": {
+      "en": "Kottanur Maariyamman Temple",
+      "local": "Kottanur Maariyamman Temple"
+    },
+    "names": {
+      "en": "Kottanur Maariyamman Temple"
+    },
+    "searchText": "Kottanur Maariyamman Temple Kottanur Maariyamman Temple Kottanur Maariyamman Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0850571,
+      11.6439795
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4973124895"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4973124895",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "perumal-kovil-salem-tn",
+    "name": {
+      "en": "Perumal Kovil",
+      "local": "Perumal Kovil"
+    },
+    "names": {
+      "en": "Perumal Kovil"
+    },
+    "searchText": "Perumal Kovil Perumal Kovil Perumal Kovil Salem Vishnu hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "village:salem",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Salem",
+    "deity": "Vishnu",
+    "coordinates": [
+      78.0725828,
+      11.6188484
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4992760735"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4992760735",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "south-pillayar-temple-salem-tn",
+    "name": {
+      "en": "South Pillayar Temple",
+      "local": "South Pillayar Temple"
+    },
+    "names": {
+      "en": "South Pillayar Temple"
+    },
+    "searchText": "South Pillayar Temple South Pillayar Temple South Pillayar Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1576057,
+      11.6412435
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5176449051"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5176449051",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sowdambigai-temple-salem-tn",
+    "name": {
+      "en": "Sowdambigai Temple",
+      "local": "Sowdambigai Temple"
+    },
+    "names": {
+      "en": "Sowdambigai Temple"
+    },
+    "searchText": "Sowdambigai Temple Sowdambigai Temple Sowdambigai Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1584593,
+      11.6402642
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5176462507"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5176462507",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "east-muniyappan-temple-salem-tn",
+    "name": {
+      "en": "East Muniyappan Temple",
+      "local": "East Muniyappan Temple"
+    },
+    "names": {
+      "en": "East Muniyappan Temple"
+    },
+    "searchText": "East Muniyappan Temple East Muniyappan Temple East Muniyappan Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1590018,
+      11.6420927
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5176462511"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5176462511",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "mariyamman-kovil-salem-tn",
+    "name": {
+      "en": "Mariyamman Kovil",
+      "local": "Mariyamman Kovil"
+    },
+    "names": {
+      "en": "Mariyamman Kovil"
+    },
+    "searchText": "Mariyamman Kovil Mariyamman Kovil Mariyamman Kovil hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7576754,
+      11.6520417
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367891922"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367891922",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "yercaud-rose-gardens-salem-tn",
+    "name": {
+      "en": "Yercaud Rose Gardens",
+      "local": "Yercaud Rose Gardens"
+    },
+    "names": {
+      "en": "Yercaud Rose Gardens"
+    },
+    "searchText": "Yercaud Rose Gardens Yercaud Rose Gardens Yercaud Rose Gardens attraction Salem TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2006568,
+      11.7719252
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 09:00-17:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6881431185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6881431185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "silk-world-yercaud-salem-tn",
+    "name": {
+      "en": "Silk World Yercaud",
+      "local": "Silk World Yercaud"
+    },
+    "names": {
+      "en": "Silk World Yercaud"
+    },
+    "searchText": "Silk World Yercaud Silk World Yercaud Silk World Yercaud attraction Salem TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2003271,
+      11.7720391
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 09:00-17:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6881450385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6881450385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kiliyur-falls-salem-tn",
+    "name": {
+      "en": "Kiliyur Falls",
+      "local": "Kiliyur Falls"
+    },
+    "names": {
+      "en": "Kiliyur Falls"
+    },
+    "searchText": "Kiliyur Falls Kiliyur Falls Kiliyur Falls waterfall Salem TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1970883,
+      11.7905963
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6881503985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6881503985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "panchavati-farm-salem-tn",
+    "name": {
+      "en": "Panchavati farm",
+      "local": "Panchavati farm"
+    },
+    "names": {
+      "en": "Panchavati farm"
+    },
+    "searchText": "Panchavati farm Panchavati farm Panchavati farm attraction Salem TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6407753,
+      11.7907958
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6961619585"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6961619585",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "nedumaran-house-salem-tn",
+    "name": {
+      "en": "Nedumaran House",
+      "local": "Nedumaran House"
+    },
+    "names": {
+      "en": "Nedumaran House"
+    },
+    "searchText": "Nedumaran House Nedumaran House Nedumaran House memorial Salem TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1737879,
+      11.6586468
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7262883185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7262883185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "manmadan-templa-salem-tn",
+    "name": {
+      "en": "Manmadan templa",
+      "local": "Manmadan templa"
+    },
+    "names": {
+      "en": "Manmadan templa"
+    },
+    "searchText": "Manmadan templa Manmadan templa Manmadan templa hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6571692,
+      11.4967136
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7602388767"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7602388767",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sankagiri-fort-salem-tn",
+    "name": {
+      "en": "Sankagiri Fort",
+      "local": "Sankagiri Fort"
+    },
+    "names": {
+      "en": "Sankagiri Fort"
+    },
+    "searchText": "Sankagiri Fort Sankagiri Fort Sankagiri Fort fort Salem TN",
+    "type": "fort_palace",
+    "tags": [
+      "fort",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "fort"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8639376,
+      11.4792256
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7689382152",
+      "wikidataId": "Q471838"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7689382152",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sangagiri_hill_3.jpg/960px-Sangagiri_hill_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Sangagiri hill 3",
+      "attribution": "JayakanthanG",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q471838"
+    }
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8576183,
+      11.4797092
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7689382153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7689382153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274216",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.828865,
+      11.737294
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274216"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274216",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274217",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8488635,
+      11.7230916
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274217"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274218",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8450011,
+      11.7120821
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274218"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274218",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274219",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8505587,
+      11.7678394
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274219"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274219",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274220",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8041457,
+      11.7330922
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274220"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274220",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274221",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7588271,
+      11.7497311
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274222",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.735052,
+      11.6928354
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274222"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274222",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274223",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8682613,
+      11.5018934
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274223"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274223",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274224",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8935814,
+      11.5113973
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274224"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274224",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274225",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8502798,
+      11.5187143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274225"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274225",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274226",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8675317,
+      11.5148876
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274226"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274226",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274227",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8104543,
+      11.5108506
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274227"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274227",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274228",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8144026,
+      11.5038278
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274228"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274228",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-7693274229",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8201532,
+      11.5369428
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7693274229"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7693274229",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "muniyappan-temple-kollapatti-salem-tn",
+    "name": {
+      "en": "Muniyappan Temple Kollapatti",
+      "local": "Muniyappan Temple Kollapatti"
+    },
+    "names": {
+      "en": "Muniyappan Temple Kollapatti"
+    },
+    "searchText": "Muniyappan Temple Kollapatti Muniyappan Temple Kollapatti Muniyappan Temple Kollapatti hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.806415,
+      11.6150338
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8047743685"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8047743685",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kaasikaadu-salem-tn",
+    "name": {
+      "en": "Kaasikaadu",
+      "local": "Kaasikaadu"
+    },
+    "names": {
+      "en": "Kaasikaadu"
+    },
+    "searchText": "Kaasikaadu Kaasikaadu Kaasikaadu attraction Salem TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7855102,
+      11.6420214
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8050629785"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8050629785",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "vinayakar-temple-salem-tn",
+    "name": {
+      "en": "Vinayakar temple",
+      "local": "Vinayakar temple"
+    },
+    "names": {
+      "en": "Vinayakar temple"
+    },
+    "searchText": "Vinayakar temple Vinayakar temple Vinayakar temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9901261,
+      11.6271891
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8675570739"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8675570739",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "periya-maariyamman-temple-salem-tn",
+    "name": {
+      "en": "Periya Maariyamman Temple",
+      "local": "Periya Maariyamman Temple"
+    },
+    "names": {
+      "en": "Periya Maariyamman Temple"
+    },
+    "searchText": "Periya Maariyamman Temple Periya Maariyamman Temple Periya Maariyamman Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9898797,
+      11.6268348
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8675574082"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8675574082",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "temple-salem-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9257625,
+      11.8013141
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8730627407"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8730627407",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kaliamman-temple-salem-tn",
+    "name": {
+      "en": "Kaliamman Temple",
+      "local": "Kaliamman Temple"
+    },
+    "names": {
+      "en": "Kaliamman Temple"
+    },
+    "searchText": "Kaliamman Temple Kaliamman Temple Kaliamman Temple Salem Local Goddess / Amman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:salem",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Salem",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9407747,
+      11.4736143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8797164023"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8797164023",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "mariyamman-temple-salem-tn",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:salem",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Salem",
+    "deity": null,
+    "coordinates": [
+      77.9405052,
+      11.4732621
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8797169155"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8797169155",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "samundi-amman-kovil-salem-tn",
+    "name": {
+      "en": "Samundi Amman Kovil",
+      "local": "Samundi Amman Kovil"
+    },
+    "names": {
+      "en": "Samundi Amman Kovil"
+    },
+    "searchText": "Samundi Amman Kovil Samundi Amman Kovil Samundi Amman Kovil Local Goddess / Amman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9876657,
+      11.7591798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9063713686"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9063713686",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-9387287315",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3792543,
+      11.7597937
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9387287315"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9387287315",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-9387301850",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3291077,
+      11.7763259
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9387301850"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9387301850",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "arulmigu-badrakali-amman-temple-salem-tn",
+    "name": {
+      "en": "Arulmigu Badrakali Amman Temple",
+      "local": "Arulmigu Badrakali Amman Temple"
+    },
+    "names": {
+      "en": "Arulmigu Badrakali Amman Temple"
+    },
+    "searchText": "Arulmigu Badrakali Amman Temple Arulmigu Badrakali Amman Temple Arulmigu Badrakali Amman Temple Mecheri Local Goddess / Amman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:mecheri",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Mecheri",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9450728,
+      11.8329827
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9811657302"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9811657302",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "pillayar-temple-salem-tn",
+    "name": {
+      "en": "Pillayar Temple",
+      "local": "Pillayar Temple"
+    },
+    "names": {
+      "en": "Pillayar Temple"
+    },
+    "searchText": "Pillayar Temple Pillayar Temple Pillayar Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3087347,
+      11.6505951
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9981077088"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9981077088",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sai-baba-temple-salem-tn",
+    "name": {
+      "en": "Sai Baba Temple",
+      "local": "Sai Baba Temple"
+    },
+    "names": {
+      "en": "Sai Baba Temple"
+    },
+    "searchText": "Sai Baba Temple Sai Baba Temple Sai Baba Temple Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:salem",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Salem",
+    "deity": null,
+    "coordinates": [
+      78.2386775,
+      11.6924448
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10536537944"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10536537944",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-salem-salem-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Salem",
+      "local": "Unnamed hindu temple near Salem"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Salem"
+    },
+    "searchText": "Unnamed hindu temple near Salem Unnamed hindu temple near Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0635132,
+      11.8978484
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10688137723"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10688137723",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-salem-salem-tn-node-10688146857",
+    "name": {
+      "en": "Unnamed hindu temple near Salem",
+      "local": "Unnamed hindu temple near Salem"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Salem"
+    },
+    "searchText": "Unnamed hindu temple near Salem Unnamed hindu temple near Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0554731,
+      11.7360318
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10688146857"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10688146857",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-salem-salem-tn-node-10688146858",
+    "name": {
+      "en": "Unnamed hindu temple near Salem",
+      "local": "Unnamed hindu temple near Salem"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Salem"
+    },
+    "searchText": "Unnamed hindu temple near Salem Unnamed hindu temple near Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0576299,
+      11.734637
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10688146858"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10688146858",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-salem-salem-tn",
+    "name": {
+      "en": "Unnamed shrine near Salem",
+      "local": "Unnamed shrine near Salem"
+    },
+    "names": {
+      "en": "Unnamed shrine near Salem"
+    },
+    "searchText": "Unnamed shrine near Salem Unnamed shrine near Salem shrine Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5184899,
+      11.4375061
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10807231406"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10807231406",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "our-lady-of-good-health-church-salem-tn",
+    "name": {
+      "en": "Our Lady of Good Health Church",
+      "ta": "புனித ஆரோக்கிய அன்னை ஆலயம்",
+      "local": "Our Lady of Good Health Church"
+    },
+    "names": {
+      "ta": "புனித ஆரோக்கிய அன்னை ஆலயம்",
+      "en": "Our Lady of Good Health Church"
+    },
+    "searchText": "Our Lady of Good Health Church புனித ஆரோக்கிய அன்னை ஆலயம் Our Lady of Good Health Church புனித ஆரோக்கிய அன்னை ஆலயம் Our Lady of Good Health Church Salem church Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:salem",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Salem",
+    "deity": null,
+    "coordinates": [
+      78.2064861,
+      11.6660968
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836334975"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836334975",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "soundraraja-perumal-temple-salem-tn",
+    "name": {
+      "en": "Soundraraja Perumal temple",
+      "local": "Soundraraja Perumal temple"
+    },
+    "names": {
+      "en": "Soundraraja Perumal temple"
+    },
+    "searchText": "Soundraraja Perumal temple Soundraraja Perumal temple Soundraraja Perumal temple Vishnu shrine Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:vishnu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "shrine",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.1710683,
+      11.6565299
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10885601906"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10885601906",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sri-sakthi-mariamman-kovil-salem-tn",
+    "name": {
+      "en": "Sri Sakthi Mariamman Kovil",
+      "local": "Sri Sakthi Mariamman Kovil"
+    },
+    "names": {
+      "en": "Sri Sakthi Mariamman Kovil"
+    },
+    "searchText": "Sri Sakthi Mariamman Kovil Sri Sakthi Mariamman Kovil Sri Sakthi Mariamman Kovil Mettupatti Local Goddess / Amman hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:mettupatti",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Mettupatti",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.3097704,
+      11.6511904
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11037260104"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11037260104",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "arulmigu-kaayanirmaleswarar-temple-attur-fort-salem-tn",
+    "name": {
+      "en": "Arulmigu Kaayanirmaleswarar Temple - Attur Fort",
+      "local": "Arulmigu Kaayanirmaleswarar Temple - Attur Fort"
+    },
+    "names": {
+      "en": "Arulmigu Kaayanirmaleswarar Temple - Attur Fort"
+    },
+    "searchText": "Arulmigu Kaayanirmaleswarar Temple - Attur Fort Arulmigu Kaayanirmaleswarar Temple - Attur Fort Arulmigu Kaayanirmaleswarar Temple - Attur Fort hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6009589,
+      11.6034939
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11082599625"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11082599625",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kottai-perumal-temple-salem-tn",
+    "name": {
+      "en": "Kottai Perumal Temple",
+      "local": "Kottai Perumal Temple"
+    },
+    "names": {
+      "en": "Kottai Perumal Temple"
+    },
+    "searchText": "Kottai Perumal Temple Kottai Perumal Temple Kottai Perumal Temple Vishnu hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.5990096,
+      11.6031359
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11082599630"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11082599630",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "mount-madha-church-salem-tn",
+    "name": {
+      "en": "Mount Madha Church",
+      "local": "Mount Madha Church"
+    },
+    "names": {
+      "en": "Mount Madha Church"
+    },
+    "searchText": "Mount Madha Church Mount Madha Church Mount Madha Church church Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.278712,
+      11.6733946
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11176015307"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11176015307",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-11288906814",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.212072,
+      11.6530279
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11288906814"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11288906814",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "rc-church-salem-tn",
+    "name": {
+      "en": "RC Church",
+      "local": "RC Church"
+    },
+    "names": {
+      "en": "RC Church"
+    },
+    "searchText": "RC Church RC Church RC Church church Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0560702,
+      11.7612223
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11393504175"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11393504175",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "zoo-park-salem-tn",
+    "name": {
+      "en": "ZOO PARK",
+      "local": "ZOO PARK"
+    },
+    "names": {
+      "en": "ZOO PARK"
+    },
+    "searchText": "ZOO PARK ZOO PARK ZOO PARK zoo Salem TN",
+    "type": "adventure",
+    "tags": [
+      "zoo",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "zoo"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1707988,
+      11.7454994
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11405584589"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11405584589",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-aquarium-near-salem-salem-tn",
+    "name": {
+      "en": "Unnamed aquarium near Salem",
+      "local": "Unnamed aquarium near Salem"
+    },
+    "names": {
+      "en": "Unnamed aquarium near Salem"
+    },
+    "searchText": "Unnamed aquarium near Salem Unnamed aquarium near Salem aquarium Salem TN",
+    "type": "adventure",
+    "tags": [
+      "aquarium",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "aquarium"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8065305,
+      11.8016394
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11415063666"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11415063666",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "nagaramalai-salem-tn",
+    "name": {
+      "en": "Nagaramalai",
+      "local": "Nagaramalai"
+    },
+    "names": {
+      "en": "Nagaramalai"
+    },
+    "searchText": "Nagaramalai Nagaramalai Nagaramalai peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1434631,
+      11.7112672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11468684023"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11468684023",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "yercaud-hills-salem-tn",
+    "name": {
+      "en": "Yercaud Hills",
+      "local": "Yercaud Hills"
+    },
+    "names": {
+      "en": "Yercaud Hills"
+    },
+    "searchText": "Yercaud Hills Yercaud Hills Yercaud Hills peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2395397,
+      11.7883714
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11468684024"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11468684024",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "jarugumalai-salem-tn",
+    "name": {
+      "en": "Jarugumalai",
+      "ta": "ஜருகுமலை",
+      "local": "Jarugumalai"
+    },
+    "names": {
+      "ml": "ജരുകുമല",
+      "ta": "ஜருகுமலை",
+      "en": "Jarugumalai"
+    },
+    "searchText": "Jarugumalai ஜருகுமலை Jarugumalai ജരുകുമല ஜருகுமலை Jarugumalai peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2182086,
+      11.6208937
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11468684025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11468684025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "mettur-salem-tn",
+    "name": {
+      "en": "Mettur",
+      "local": "Mettur"
+    },
+    "names": {
+      "en": "Mettur"
+    },
+    "searchText": "Mettur Mettur Mettur peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7604081,
+      11.7626222
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11468684026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11468684026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-peak-near-salem-salem-tn-node-11468699072",
+    "name": {
+      "en": "Unnamed peak near Salem",
+      "local": "Unnamed peak near Salem"
+    },
+    "names": {
+      "en": "Unnamed peak near Salem"
+    },
+    "searchText": "Unnamed peak near Salem Unnamed peak near Salem peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8180747,
+      11.8104556
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11468699072"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11468699072",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "muniyappan-temple-salem-tn",
+    "name": {
+      "en": "Muniyappan temple",
+      "ta": "முனியப்பன் கோயில்",
+      "local": "Muniyappan temple"
+    },
+    "names": {
+      "ta": "முனியப்பன் கோயில்",
+      "en": "Muniyappan temple"
+    },
+    "searchText": "Muniyappan temple முனியப்பன் கோயில் Muniyappan temple முனியப்பன் கோயில் Muniyappan temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.319683,
+      11.6670452
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11594999442"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11594999442",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kanagamalai-murugan-temple-salem-tn",
+    "name": {
+      "en": "Kanagamalai Murugan Temple",
+      "local": "Kanagamalai Murugan Temple"
+    },
+    "names": {
+      "en": "Kanagamalai Murugan Temple"
+    },
+    "searchText": "Kanagamalai Murugan Temple Kanagamalai Murugan Temple Kanagamalai Murugan Temple Murugan shrine Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:murugan",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "shrine",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      77.9305351,
+      11.6295613
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11824523353"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11824523353",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kuli-irusayi-amman-temple-salem-tn",
+    "name": {
+      "en": "Kuli Irusayi Amman Temple",
+      "local": "Kuli Irusayi Amman Temple"
+    },
+    "names": {
+      "en": "Kuli Irusayi Amman Temple"
+    },
+    "searchText": "Kuli Irusayi Amman Temple Kuli Irusayi Amman Temple Kuli Irusayi Amman Temple Local Goddess / Amman shrine Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.928388,
+      11.6271758
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11824568087"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11824568087",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-salem-salem-tn-node-12144376986",
+    "name": {
+      "en": "Unnamed hindu temple near Salem",
+      "local": "Unnamed hindu temple near Salem"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Salem"
+    },
+    "searchText": "Unnamed hindu temple near Salem Unnamed hindu temple near Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.061966,
+      11.8135421
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144376986"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144376986",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "arulmigu-balamurgan-temple-yercaud-salem-tn",
+    "name": {
+      "en": "Arulmigu Balamurgan Temple - Yercaud",
+      "local": "Arulmigu Balamurgan Temple - Yercaud"
+    },
+    "names": {
+      "en": "Arulmigu Balamurgan Temple - Yercaud"
+    },
+    "searchText": "Arulmigu Balamurgan Temple - Yercaud Arulmigu Balamurgan Temple - Yercaud Arulmigu Balamurgan Temple - Yercaud hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2018741,
+      11.7773056
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12292216313"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12292216313",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sri-mariyamman-thirukovil-salem-tn",
+    "name": {
+      "en": "Sri Mariyamman Thirukovil",
+      "local": "Sri Mariyamman Thirukovil"
+    },
+    "names": {
+      "en": "Sri Mariyamman Thirukovil"
+    },
+    "searchText": "Sri Mariyamman Thirukovil Sri Mariyamman Thirukovil Sri Mariyamman Thirukovil hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0394385,
+      11.5161145
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266604"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266604",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kalipatti-kandhaswamy-thirukovil-salem-tn",
+    "name": {
+      "en": "Kalipatti Kandhaswamy Thirukovil",
+      "local": "Kalipatti Kandhaswamy Thirukovil"
+    },
+    "names": {
+      "en": "Kalipatti Kandhaswamy Thirukovil"
+    },
+    "searchText": "Kalipatti Kandhaswamy Thirukovil Kalipatti Kandhaswamy Thirukovil Kalipatti Kandhaswamy Thirukovil hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0387946,
+      11.5163554
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347266605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347266605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-salem-salem-tn-node-12564721806",
+    "name": {
+      "en": "Unnamed hindu temple near Salem",
+      "local": "Unnamed hindu temple near Salem"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Salem"
+    },
+    "searchText": "Unnamed hindu temple near Salem Unnamed hindu temple near Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1877585,
+      11.6710855
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564721806"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564721806",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-salem-salem-tn-node-12564721811",
+    "name": {
+      "en": "Unnamed hindu temple near Salem",
+      "ta": "அருள்மிகு குமரகுரு சுப்பிரமணியசுவாமி திருக்கோயில்",
+      "local": "அருள்மிகு குமரகுரு சுப்பிரமணியசுவாமி திருக்கோயில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு குமரகுரு சுப்பிரமணியசுவாமி திருக்கோயில்",
+      "en": "Unnamed hindu temple near Salem"
+    },
+    "searchText": "Unnamed hindu temple near Salem அருள்மிகு குமரகுரு சுப்பிரமணியசுவாமி திருக்கோயில் அருள்மிகு குமரகுரு சுப்பிரமணியசுவாமி திருக்கோயில் அருள்மிகு குமரகுரு சுப்பிரமணியசுவாமி திருக்கோயில் Unnamed hindu temple near Salem Murugan hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.1859292,
+      11.6592051
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564721811"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564721811",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "sree-guruvayurappan-temple-salem-tn",
+    "name": {
+      "en": "Sree Guruvayurappan Temple",
+      "local": "Sree Guruvayurappan Temple"
+    },
+    "names": {
+      "en": "Sree Guruvayurappan Temple"
+    },
+    "searchText": "Sree Guruvayurappan Temple Sree Guruvayurappan Temple Sree Guruvayurappan Temple hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1788113,
+      11.6623556
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564721812"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564721812",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "hari-hara-asramam-salem-tn",
+    "name": {
+      "en": "Hari Hara Asramam",
+      "local": "Hari Hara Asramam"
+    },
+    "names": {
+      "en": "Hari Hara Asramam"
+    },
+    "searchText": "Hari Hara Asramam Hari Hara Asramam Hari Hara Asramam hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.160569,
+      11.6397113
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13389816222"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13389816222",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "iskcon-salem-salem-tn",
+    "name": {
+      "en": "ISKCON Salem",
+      "local": "ISKCON Salem"
+    },
+    "names": {
+      "en": "ISKCON Salem"
+    },
+    "searchText": "ISKCON Salem ISKCON Salem ISKCON Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0975312,
+      11.7090635
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13511612917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13511612917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "m-chettipatti-salem-tn",
+    "name": {
+      "en": "M.CHETTIPATTI",
+      "local": "M.CHETTIPATTI"
+    },
+    "names": {
+      "en": "M.CHETTIPATTI"
+    },
+    "searchText": "M.CHETTIPATTI M.CHETTIPATTI M.CHETTIPATTI park Salem TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0071392,
+      11.7315878
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13564449864"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13564449864",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-salem-salem-tn-node-13765988743",
+    "name": {
+      "en": "Unnamed hindu temple near Salem",
+      "local": "Unnamed hindu temple near Salem"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Salem"
+    },
+    "searchText": "Unnamed hindu temple near Salem Unnamed hindu temple near Salem hindu temple Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0185728,
+      11.567878
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13765988743"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13765988743",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "kumaragiri-salem-tn",
+    "name": {
+      "en": "Kumaragiri",
+      "ta": "குமரகிரி",
+      "local": "Kumaragiri"
+    },
+    "names": {
+      "ml": "കുമാരഗിരി",
+      "ta": "குமரகிரி",
+      "en": "Kumaragiri"
+    },
+    "searchText": "Kumaragiri குமரகிரி Kumaragiri കുമാരഗിരി குமரகிரி Kumaragiri peak Salem TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1850002,
+      11.643484
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13800825292"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13800825292",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  },
+  {
+    "slug": "bethaniya-chruch-salem-tn",
+    "name": {
+      "en": "Bethaniya Chruch",
+      "ta": "பெத்தானியா சபை",
+      "local": "Bethaniya Chruch"
+    },
+    "names": {
+      "ta": "பெத்தானியா சபை",
+      "en": "Bethaniya Chruch"
+    },
+    "searchText": "Bethaniya Chruch பெத்தானியா சபை Bethaniya Chruch பெத்தானியா சபை Bethaniya Chruch Thathampatti church Salem TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:thathampatti",
+      "osm_import",
+      "salem"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "salem",
+    "village": "Thathampatti",
+    "deity": null,
+    "coordinates": [
+      78.203425,
+      11.6692672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14349534528"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14349534528",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:20.635Z"
+  }
+]

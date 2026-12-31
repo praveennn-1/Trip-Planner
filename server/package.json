@@ -2,17 +2,17 @@
   "name": "@bharatyatra/server",
   "version": "1.0.0",
   "type": "module",
-  "main": "./dist/server.js",
+  "main": "./src/server.js",
   "scripts": {
-    "dev": "tsx watch --ignore '../node_modules/**' --ignore 'dist/**' src/server.ts",
-    "build": "tsc -p tsconfig.json",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "node --watch src/server.js",
+    "build": "node -e \"console.log('server JS ready')\"",
+    "typecheck": "node -e \"console.log('JavaScript workspace — no tsc needed')\"",
     "test": "NODE_ENV=test NODE_OPTIONS=--experimental-vm-modules jest",
     "test:coverage": "NODE_ENV=test NODE_OPTIONS=--experimental-vm-modules jest --coverage",
-    "seed:geo": "tsx src/seeds/seedGeo.ts",
-    "import:nationwide": "tsx src/seeds/importNationwide.ts",
-    "seed:rates": "tsx src/seeds/seedRates.ts",
-    "eval": "NODE_ENV=test tsx src/evals/runEval.ts"
+    "seed:geo": "node src/seeds/seedGeo.js",
+    "import:nationwide": "node src/seeds/importNationwide.js",
+    "seed:rates": "node src/seeds/seedRates.js",
+    "eval": "NODE_ENV=test node src/evals/runEval.js"
   },
   "dependencies": {
     "@bharatyatra/shared": "*",

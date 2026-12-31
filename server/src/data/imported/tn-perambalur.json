@@ -1,0 +1,533 @@
+[
+  {
+    "slug": "veppur-temple-perambalur-tn",
+    "name": {
+      "en": "Veppur Temple",
+      "local": "Veppur Temple"
+    },
+    "names": {
+      "en": "Veppur Temple"
+    },
+    "searchText": "Veppur Temple Veppur Temple Veppur Temple hindu temple Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0639642,
+      11.3266556
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4255649689"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4255649689",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.898Z"
+  },
+  {
+    "slug": "place-of-workship-perambalur-tn",
+    "name": {
+      "en": "place of workship",
+      "local": "place of workship"
+    },
+    "names": {
+      "en": "place of workship"
+    },
+    "searchText": "place of workship place of workship place of workship hindu temple Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0849211,
+      11.3263382
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7339779894"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7339779894",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "park-perambalur-tn",
+    "name": {
+      "en": ".park",
+      "local": ".park"
+    },
+    "names": {
+      "en": ".park"
+    },
+    "searchText": ".park .park .park park Perambalur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1223309,
+      11.3415706
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 09:00-21:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7339877720"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7339877720",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-peak-near-perambalur-perambalur-tn",
+    "name": {
+      "en": "Unnamed peak near Perambalur",
+      "local": "Unnamed peak near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed peak near Perambalur"
+    },
+    "searchText": "Unnamed peak near Perambalur Unnamed peak near Perambalur peak Perambalur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6827945,
+      11.1924634
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9235729232"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9235729232",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-peak-near-perambalur-perambalur-tn-node-9235729233",
+    "name": {
+      "en": "Unnamed peak near Perambalur",
+      "local": "Unnamed peak near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed peak near Perambalur"
+    },
+    "searchText": "Unnamed peak near Perambalur Unnamed peak near Perambalur peak Perambalur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7668657,
+      11.1928423
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9235729233"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9235729233",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-peak-near-perambalur-perambalur-tn-node-9235729234",
+    "name": {
+      "en": "Unnamed peak near Perambalur",
+      "local": "Unnamed peak near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed peak near Perambalur"
+    },
+    "searchText": "Unnamed peak near Perambalur Unnamed peak near Perambalur peak Perambalur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8024425,
+      11.1625293
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9235729234"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9235729234",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-church-near-perambalur-perambalur-tn",
+    "name": {
+      "en": "Unnamed church near Perambalur",
+      "local": "Unnamed church near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed church near Perambalur"
+    },
+    "searchText": "Unnamed church near Perambalur Unnamed church near Perambalur church Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9727941,
+      11.3812438
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078410430"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078410430",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-perambalur-perambalur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Perambalur",
+      "local": "Unnamed hindu temple near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Perambalur"
+    },
+    "searchText": "Unnamed hindu temple near Perambalur Unnamed hindu temple near Perambalur hindu temple Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.95854,
+      11.3613599
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078410432"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078410432",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-perambalur-perambalur-tn-node-12078460065",
+    "name": {
+      "en": "Unnamed hindu temple near Perambalur",
+      "local": "Unnamed hindu temple near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Perambalur"
+    },
+    "searchText": "Unnamed hindu temple near Perambalur Unnamed hindu temple near Perambalur hindu temple Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.9341199,
+      11.3278342
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078460065"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078460065",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-perambalur-perambalur-tn-node-12078460494",
+    "name": {
+      "en": "Unnamed hindu temple near Perambalur",
+      "local": "Unnamed hindu temple near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Perambalur"
+    },
+    "searchText": "Unnamed hindu temple near Perambalur Unnamed hindu temple near Perambalur hindu temple Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8327081,
+      11.1166728
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078460494"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078460494",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-perambalur-perambalur-tn-node-12310112727",
+    "name": {
+      "en": "Unnamed hindu temple near Perambalur",
+      "local": "Unnamed hindu temple near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Perambalur"
+    },
+    "searchText": "Unnamed hindu temple near Perambalur Unnamed hindu temple near Perambalur hindu temple Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0036298,
+      11.3972759
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12310112727"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12310112727",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-perambalur-perambalur-tn-node-12310112728",
+    "name": {
+      "en": "Unnamed hindu temple near Perambalur",
+      "ta": "ஶ்ரீ ஜோதீஸ்வரர் ஆலயம்",
+      "local": "ஶ்ரீ ஜோதீஸ்வரர் ஆலயம்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ ஜோதீஸ்வரர் ஆலயம்",
+      "en": "Unnamed hindu temple near Perambalur"
+    },
+    "searchText": "Unnamed hindu temple near Perambalur ஶ்ரீ ஜோதீஸ்வரர் ஆலயம் ஶ்ரீ ஜோதீஸ்வரர் ஆலயம் ஶ்ரீ ஜோதீஸ்வரர் ஆலயம் Unnamed hindu temple near Perambalur hindu temple Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0061621,
+      11.3951511
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12310112728"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12310112728",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  },
+  {
+    "slug": "unnamed-church-near-perambalur-perambalur-tn-node-12310112729",
+    "name": {
+      "en": "Unnamed church near Perambalur",
+      "local": "Unnamed church near Perambalur"
+    },
+    "names": {
+      "en": "Unnamed church near Perambalur"
+    },
+    "searchText": "Unnamed church near Perambalur Unnamed church near Perambalur church Perambalur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "perambalur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "perambalur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.0044809,
+      11.394266
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12310112729"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12310112729",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:14.899Z"
+  }
+]

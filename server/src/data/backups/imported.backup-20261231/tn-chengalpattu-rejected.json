@@ -1,0 +1,1235 @@
+[
+  {
+    "osmId": "node/279222927",
+    "name": "Dharmalingeswarar Temple",
+    "coordinates": [
+      80.1863723,
+      12.9715133
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/280498514",
+    "name": "Siddhi Vinayakar Temple",
+    "coordinates": [
+      80.1846894,
+      12.9744013
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/280498846",
+    "name": "Ardhanarishvarar Temple",
+    "coordinates": [
+      80.1880712,
+      12.9849564
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/280499221",
+    "name": "Varasiddhi Vinayakar Temple",
+    "coordinates": [
+      80.1811044,
+      12.9791978
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/280511180",
+    "name": "Pathala Vigneshvarar Temple",
+    "coordinates": [
+      80.1907604,
+      12.9711569
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/313279838",
+    "name": "Ayyanar Koil",
+    "coordinates": [
+      80.1005792,
+      12.8949981
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/313280518",
+    "name": "Perungulathur",
+    "coordinates": [
+      80.0959014,
+      12.8982276
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/313281655",
+    "name": null,
+    "coordinates": [
+      80.1082009,
+      12.882381
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/313386176",
+    "name": "Pallavaram Hill",
+    "coordinates": [
+      80.1608623,
+      12.9715362
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/313386591",
+    "name": null,
+    "coordinates": [
+      80.1656326,
+      12.9765029
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/323576962",
+    "name": "Pentecostal Mission",
+    "coordinates": [
+      80.1038493,
+      12.910879
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/347339850",
+    "name": "Kali Temple",
+    "coordinates": [
+      80.126428,
+      12.9447808
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/347339851",
+    "name": "Pachaimalai",
+    "coordinates": [
+      80.126531,
+      12.9455002
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/347340980",
+    "name": "Rama Anjaneya Koil",
+    "coordinates": [
+      80.1311487,
+      12.9411169
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/349181996",
+    "name": null,
+    "coordinates": [
+      80.0616429,
+      12.8331891
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/353978541",
+    "name": "Mahishamadhini Cave",
+    "coordinates": [
+      80.1915388,
+      12.6152265
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/365954022",
+    "name": "Nandambakkam Ramar Temple",
+    "coordinates": [
+      80.1914934,
+      13.0172974
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/384727116",
+    "name": "Mosque",
+    "coordinates": [
+      80.0989659,
+      13.0500445
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/469116624",
+    "name": "Pepsi boteling plant",
+    "coordinates": [
+      79.9306867,
+      12.6327372
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/560177036",
+    "name": "gengaiammal temple",
+    "coordinates": [
+      80.1378852,
+      12.9465204
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/582775114",
+    "name": null,
+    "coordinates": [
+      80.1413528,
+      12.9517129
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/582775241",
+    "name": "Rajam Statue",
+    "coordinates": [
+      80.1414056,
+      12.9487041
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/597593837",
+    "name": "Shiva Temple - Vengiswarar Temple",
+    "coordinates": [
+      80.1777022,
+      13.0413889
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/650702948",
+    "name": "Vedhagirishwarar Temple",
+    "coordinates": [
+      80.0593139,
+      12.6099747
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/792271327",
+    "name": "Ganesh Temple",
+    "coordinates": [
+      80.0401265,
+      12.8191098
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/792271329",
+    "name": null,
+    "coordinates": [
+      80.0391388,
+      12.8179343
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/809673463",
+    "name": "Temple",
+    "coordinates": [
+      80.1022087,
+      12.9186832
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/928849475",
+    "name": null,
+    "coordinates": [
+      80.1507244,
+      12.9714121
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/934865005",
+    "name": "Sumooga Vinayagar Temple",
+    "coordinates": [
+      80.1839582,
+      13.0388531
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/934866614",
+    "name": "Gangai Amman Temple",
+    "coordinates": [
+      80.1860874,
+      13.0388066
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/934866615",
+    "name": "MariAmman Temple",
+    "coordinates": [
+      80.1915913,
+      13.0396062
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/934866616",
+    "name": "Purathana MaariAmman Temple",
+    "coordinates": [
+      80.1913177,
+      13.039601
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/983959708",
+    "name": "Pillayar Temple",
+    "coordinates": [
+      80.1286089,
+      12.9712171
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/983959725",
+    "name": "SatSang Temple",
+    "coordinates": [
+      80.1258945,
+      12.9698737
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/983962618",
+    "name": "EGP Office",
+    "coordinates": [
+      80.1262243,
+      12.970937
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/983973076",
+    "name": "EGP Biogas Plant",
+    "coordinates": [
+      80.1254171,
+      12.970893
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1001115423",
+    "name": "Park",
+    "coordinates": [
+      80.1307463,
+      12.9717795
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1001115425",
+    "name": null,
+    "coordinates": [
+      80.1304888,
+      12.9709745
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1116020305",
+    "name": null,
+    "coordinates": [
+      80.126879,
+      12.9362189
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1120146456",
+    "name": null,
+    "coordinates": [
+      79.9666788,
+      12.6808931
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1155184387",
+    "name": "Night Safari",
+    "coordinates": [
+      80.0952989,
+      12.8681353
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1281024776",
+    "name": "Kalasathamman Koil",
+    "coordinates": [
+      80.1879611,
+      13.0254269
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1557414621",
+    "name": "Sivan Temple",
+    "coordinates": [
+      80.1441464,
+      12.9274911
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1557439342",
+    "name": "Yoga Mandhir",
+    "coordinates": [
+      80.1437887,
+      12.9273663
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1693479383",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      80.1697712,
+      12.9211025
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1709866479",
+    "name": "Vandalur Zoo",
+    "coordinates": [
+      80.0823454,
+      12.8800708
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/1863526573",
+    "name": null,
+    "coordinates": [
+      80.114513,
+      12.9635862
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2086712182",
+    "name": "Murukan koil",
+    "coordinates": [
+      80.1848057,
+      12.9561034
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2091847090",
+    "name": "Vasanth & Co",
+    "coordinates": [
+      80.1139459,
+      12.9287669
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2108551485",
+    "name": "Sri Lakshmi Narasimha Navaneetha Krishnan Temple",
+    "coordinates": [
+      80.1839997,
+      12.9720394
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2145395505",
+    "name": "Vembuli Amman Kovil",
+    "coordinates": [
+      80.1853121,
+      12.9875962
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2145403987",
+    "name": "Kubera Vinayagar Temple",
+    "coordinates": [
+      80.1855508,
+      12.9784197
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2202843911",
+    "name": "Srinivasa Perumal Temple",
+    "coordinates": [
+      80.1883173,
+      12.9581348
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2210041747",
+    "name": "Pilliar Kovil",
+    "coordinates": [
+      80.1844884,
+      12.8930966
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2214560981",
+    "name": "Perumal Koil",
+    "coordinates": [
+      80.1774904,
+      13.0513498
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2214561626",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      80.1803952,
+      13.0500302
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2258358306",
+    "name": "Panachiamman Alayam",
+    "coordinates": [
+      80.1884395,
+      12.9848069
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2487718823",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      80.0887653,
+      12.8198303
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2487718828",
+    "name": "Vinayakar Temple",
+    "coordinates": [
+      80.0863019,
+      12.8207516
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2734146675",
+    "name": null,
+    "coordinates": [
+      80.1537162,
+      13.0316689
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/2775553757",
+    "name": "Vembuli Amma Temple",
+    "coordinates": [
+      80.1892664,
+      13.0462177
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3014093886",
+    "name": "CSI St Mark Church",
+    "coordinates": [
+      80.1438885,
+      12.922164
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3016106485",
+    "name": "Sri Ahobila Mutt",
+    "coordinates": [
+      80.136263,
+      12.9238671
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3016140168",
+    "name": null,
+    "coordinates": [
+      80.1328937,
+      12.9225172
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3032378231",
+    "name": "Birameswarar Siva Vishnu Temple",
+    "coordinates": [
+      80.1033588,
+      12.9264688
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3053322452",
+    "name": "Rajarajeswari Temple",
+    "coordinates": [
+      80.1416815,
+      12.9245538
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3240600371",
+    "name": "Sathyanarayana Swamy Temple",
+    "coordinates": [
+      80.1915616,
+      12.9895011
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3278459149",
+    "name": "Kubera Ganapathy temple",
+    "coordinates": [
+      80.0879337,
+      12.9038856
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3278459150",
+    "name": "Sri Sai Baba temple",
+    "coordinates": [
+      80.0881111,
+      12.9043635
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3646935096",
+    "name": "Sacred Heart of Jesus Church",
+    "coordinates": [
+      80.1458669,
+      12.8974655
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3735726048",
+    "name": null,
+    "coordinates": [
+      80.1145567,
+      12.9635232
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3829171450",
+    "name": "Amman Kovil",
+    "coordinates": [
+      80.1833765,
+      12.893442
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3849313763",
+    "name": "Jamia Masjid",
+    "coordinates": [
+      80.146697,
+      12.9688014
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/3849316460",
+    "name": "Green Mosque",
+    "coordinates": [
+      80.1503475,
+      12.9711538
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4121381964",
+    "name": "India Seashell Museum",
+    "coordinates": [
+      80.1876686,
+      12.6094296
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4157555889",
+    "name": "Mahalakshmi Koil",
+    "coordinates": [
+      80.0734948,
+      12.8661401
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4158499390",
+    "name": "Sridevi Amman Koil",
+    "coordinates": [
+      80.0624695,
+      12.8671717
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4158510190",
+    "name": "Siva Rama Anjaneya Murugan Koil",
+    "coordinates": [
+      80.1458857,
+      12.9508931
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4158512489",
+    "name": "Pillayar Koil Bharathipuram",
+    "coordinates": [
+      80.1470023,
+      12.9478429
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4161672692",
+    "name": "Radha Nagar Chromepet",
+    "coordinates": [
+      80.1452408,
+      12.9518426
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4161672789",
+    "name": "Pillayar Koil",
+    "coordinates": [
+      80.1421501,
+      12.9528336
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4170643889",
+    "name": "Reserved Forest",
+    "coordinates": [
+      80.1865648,
+      12.8261917
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4259653960",
+    "name": "Bhavani Amman Kovil",
+    "coordinates": [
+      80.1425152,
+      12.9408826
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4259654145",
+    "name": "Vaikunda Parameshwari Amman Kovil",
+    "coordinates": [
+      80.1426648,
+      12.9417063
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4259655980",
+    "name": "Kumaran Kundram Kovil",
+    "coordinates": [
+      80.1424399,
+      12.9439424
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4313244004",
+    "name": "Amman Temple",
+    "coordinates": [
+      80.1592585,
+      13.0303206
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4329337642",
+    "name": "Yezhoor Amman Temple",
+    "coordinates": [
+      80.1827667,
+      12.9713782
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4411812194",
+    "name": null,
+    "coordinates": [
+      80.1837244,
+      13.0241732
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4411841292",
+    "name": "ஶ்ரீ அங்காளபரமேஸ்வரி ஆலயம்",
+    "coordinates": [
+      80.1869068,
+      13.0180276
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4411851895",
+    "name": "Home Finders Estate",
+    "coordinates": [
+      80.183303,
+      13.0254529
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4411851896",
+    "name": null,
+    "coordinates": [
+      80.1832118,
+      13.0260704
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4411853091",
+    "name": null,
+    "coordinates": [
+      80.1829132,
+      13.0249538
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4524159591",
+    "name": "Vaitheeswarar Temple Poonamalle - Sevai Stalam",
+    "coordinates": [
+      80.0981543,
+      13.0481915
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4530031497",
+    "name": "Jambukeswarar Temple - Water",
+    "coordinates": [
+      80.1623524,
+      12.9203395
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4530032596",
+    "name": "Ekambaresewarar temple",
+    "coordinates": [
+      80.177064,
+      12.9390939
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4532141591",
+    "name": "Ramanatheeswar Temple - Guru Stalam",
+    "coordinates": [
+      80.155619,
+      13.0309356
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4532151290",
+    "name": "Agatheeswarar Temple Pozhichalur - Sani Stalam",
+    "coordinates": [
+      80.1424097,
+      12.9871836
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4546129989",
+    "name": null,
+    "coordinates": [
+      80.0756727,
+      12.8614661
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4639712099",
+    "name": "Rajaganapathy Pillayar Koil",
+    "coordinates": [
+      80.0896968,
+      12.9207665
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4693046894",
+    "name": "Pilayar Kovil",
+    "coordinates": [
+      80.1316106,
+      12.937684
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4721759030",
+    "name": null,
+    "coordinates": [
+      80.1806607,
+      12.9811584
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4793687422",
+    "name": "Ranganatha Perumal Temple",
+    "coordinates": [
+      80.1144526,
+      12.9633872
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4846840124",
+    "name": null,
+    "coordinates": [
+      80.1900136,
+      12.6921725
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4910609721",
+    "name": "Rajeswari Temple",
+    "coordinates": [
+      80.1270383,
+      12.9261602
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4911158031",
+    "name": null,
+    "coordinates": [
+      80.1272207,
+      12.9289747
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/4911158621",
+    "name": null,
+    "coordinates": [
+      80.1285429,
+      12.9328128
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5033636170",
+    "name": "Vallal Yusuf nagar mosque",
+    "coordinates": [
+      80.1485193,
+      12.9260751
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5087493122",
+    "name": "Victory Christian assembly Church",
+    "coordinates": [
+      80.1338678,
+      12.922888
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5087493126",
+    "name": "Karumariamman temple",
+    "coordinates": [
+      80.145961,
+      12.9223879
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5087493226",
+    "name": "Aganda paripurana sachidananda sabai",
+    "coordinates": [
+      80.1493588,
+      12.9224671
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5090924225",
+    "name": "advent christian church",
+    "coordinates": [
+      80.1620926,
+      12.923056
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5096042199",
+    "name": "Pidari",
+    "coordinates": [
+      80.1881026,
+      12.6206719
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5096042202",
+    "name": "Vālmīkanāthar",
+    "coordinates": [
+      80.1907486,
+      12.6072495
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5101769447",
+    "name": "Pillaiyar Kovil",
+    "coordinates": [
+      80.0646043,
+      12.7176701
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5101792895",
+    "name": "Īswaran Kovil",
+    "coordinates": [
+      80.0301111,
+      12.695325
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5103850816",
+    "name": "Kailāsanārāyanaswāmi",
+    "coordinates": [
+      80.1907687,
+      12.7296739
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5103850817",
+    "name": "Subrahmanyaswāmi",
+    "coordinates": [
+      80.1881307,
+      12.7260267
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5103999451",
+    "name": "Jambukeswaraswāmi Kovil",
+    "coordinates": [
+      80.1327002,
+      12.7034521
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5106036681",
+    "name": "Rāma Malal",
+    "coordinates": [
+      80.0855899,
+      12.7386842
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5106089229",
+    "name": "Venugopālaswāmi Kovil",
+    "coordinates": [
+      80.0095653,
+      12.7125628
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5226288616",
+    "name": null,
+    "coordinates": [
+      80.1589142,
+      12.9364219
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5227500018",
+    "name": "Perummal Koil",
+    "coordinates": [
+      79.77677,
+      13.0107975
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5234697494",
+    "name": null,
+    "coordinates": [
+      80.1568868,
+      12.9363428
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5234772953",
+    "name": null,
+    "coordinates": [
+      80.150588,
+      12.943069
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5246586022",
+    "name": null,
+    "coordinates": [
+      80.1160928,
+      12.9194808
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5246751822",
+    "name": "Bethany House of worship பெத்தானியா ஆராதனை வீடு",
+    "coordinates": [
+      80.1158578,
+      12.9182943
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5246751825",
+    "name": "Church of Jesus the Saviour",
+    "coordinates": [
+      80.115592,
+      12.9161188
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5259058324",
+    "name": "Advent Christ Church",
+    "coordinates": [
+      80.1522386,
+      12.8852076
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5259058621",
+    "name": null,
+    "coordinates": [
+      80.148687,
+      12.887133
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5259099366",
+    "name": "Irakalamman temple",
+    "coordinates": [
+      80.1572316,
+      12.8842718
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5259099542",
+    "name": null,
+    "coordinates": [
+      80.1579114,
+      12.8838538
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5259141321",
+    "name": "Karu Mari Amman Temple",
+    "coordinates": [
+      80.1448505,
+      12.9170193
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5259533425",
+    "name": null,
+    "coordinates": [
+      80.1433549,
+      12.9864821
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5302938623",
+    "name": "Sai baba temple",
+    "coordinates": [
+      80.1267106,
+      12.9241702
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5302954421",
+    "name": null,
+    "coordinates": [
+      80.127181,
+      12.9239876
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5304399844",
+    "name": "The Free(ing) Church",
+    "coordinates": [
+      80.1142533,
+      12.9245832
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  },
+  {
+    "osmId": "node/5311605323",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      80.1295121,
+      12.9339311
+    ],
+    "reason": "outside_chengalpattu_polygon"
+  }
+]
