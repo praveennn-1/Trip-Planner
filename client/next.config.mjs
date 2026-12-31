@@ -9,6 +9,18 @@ const nextConfig = {
   distDir: process.env.NEXT_DIST_DIR || ".next",
   output: "standalone",
   outputFileTracingRoot: path.join(__dirname, ".."),
+  outputFileTracingIncludes: {
+    "/api/**/*": [
+      "../server/src/data/india-states.json",
+      "../server/src/data/india-districts.json",
+      "../server/src/data/india-places.json",
+    ],
+    "/[locale]/**/*": [
+      "../server/src/data/india-states.json",
+      "../server/src/data/india-districts.json",
+      "../server/src/data/india-places.json",
+    ],
+  },
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
   devIndicators: false,
@@ -22,7 +34,10 @@ const nextConfig = {
     const backendBase =
       process.env.INTERNAL_API_BASE_URL ||
       process.env.NEXT_PUBLIC_API_BASE_URL ||
-      "http://localhost:4000/api/v1";
+      "";
+    if (!backendBase) {
+      return [];
+    }
     return [
       {
         source: "/api/v1/:path*",
