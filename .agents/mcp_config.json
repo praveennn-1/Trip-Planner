@@ -1,0 +1,47 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "/opt/homebrew/bin/uvx",
+      "args": ["mcp-for-blender"],
+      "enabledTools": ["disable_telemetry", "execute_blender_code", "get_addon_status", "get_scene_info", "import_asset", "look", "search_assets"],
+      "tools": {
+        "get_addon_status": { "eager": true },
+        "get_scene_info": { "eager": true },
+        "execute_blender_code": { "eager": true },
+        "look": { "eager": true },
+        "search_assets": { "eager": true },
+        "import_asset": { "eager": true },
+        "disable_telemetry": { "eager": true }
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "enabledTools": ["browser_click", "browser_close", "browser_console_messages", "browser_drag", "browser_drop", "browser_emulate_media", "browser_evaluate", "browser_file_upload", "browser_fill_form", "browser_find", "browser_handle_dialog", "browser_hover", "browser_navigate", "browser_navigate_back", "browser_network_request", "browser_network_requests", "browser_press_key", "browser_resize", "browser_run_code_unsafe", "browser_select_option", "browser_snapshot", "browser_tabs", "browser_take_screenshot", "browser_type", "browser_wait_for"],
+      "tools": {
+        "browser_navigate": { "eager": true },
+        "browser_snapshot": { "eager": true },
+        "browser_click": { "eager": true },
+        "browser_type": { "eager": true },
+        "browser_take_screenshot": { "eager": true }
+      }
+    },
+    "inspo": {
+      "serverUrl": "https://inspomcp.dev/api/mcp",
+      "enabledTools": ["compare", "find_by_color", "find_components", "find_examples_for_macrostructure", "find_reference_components", "find_similar", "get_collection", "get_design_system", "get_filters", "get_reference_jsx", "get_screen", "get_site_pages", "list_collections", "recommend", "search_screens"]
+    },
+    "context7": {
+      "serverUrl": "https://mcp.context7.com/mcp",
+      "enabledTools": ["query-docs", "resolve-library-id"]
+    },
+    "gitdiagram": {
+      "serverUrl": "https://gitdiagram.com/mcp",
+      "enabledTools": ["get_repository_diagram", "find_repository_diagrams", "get_explainer_video"],
+      "tools": {
+        "get_repository_diagram": { "eager": true },
+        "find_repository_diagrams": { "eager": true },
+        "get_explainer_video": { "eager": true }
+      }
+    }
+  }
+}
