@@ -1,0 +1,5281 @@
+[
+  {
+    "slug": "basava-temple-krishnagiri-tn",
+    "name": {
+      "en": "Basava Temple",
+      "local": "Basava Temple"
+    },
+    "names": {
+      "kn": "ಬಸವ ದೇವಸ್ಥಾನ",
+      "en": "Basava Temple"
+    },
+    "searchText": "Basava Temple Basava Temple ಬಸವ ದೇವಸ್ಥಾನ Basava Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5353533,
+      12.2902701
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1345856761"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1345856761",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "shiva-temple-krishnagiri-tn",
+    "name": {
+      "en": "Shiva Temple",
+      "local": "Shiva Temple"
+    },
+    "names": {
+      "kn": "ಶಿವ ದೇವಸ್ಥಾನ",
+      "en": "Shiva Temple"
+    },
+    "searchText": "Shiva Temple Shiva Temple ಶಿವ ದೇವಸ್ಥಾನ Shiva Temple Shiva hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      77.5467377,
+      12.2069332
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1345857385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1345857385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "stream-krishnagiri-tn",
+    "name": {
+      "en": "stream",
+      "local": "stream"
+    },
+    "names": {
+      "en": "stream"
+    },
+    "searchText": "stream stream stream spring Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "spring",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "spring"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5972724,
+      12.2330533
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1350382376"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1350382376",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed waterfall near Krishnagiri",
+      "local": "Unnamed waterfall near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Krishnagiri"
+    },
+    "searchText": "Unnamed waterfall near Krishnagiri Unnamed waterfall near Krishnagiri waterfall Krishnagiri TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7562529,
+      12.4036865
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1350382381"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1350382381",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "ganapathy-temple-krishnagiri-tn",
+    "name": {
+      "en": "Ganapathy temple",
+      "local": "Ganapathy temple"
+    },
+    "names": {
+      "en": "Ganapathy temple"
+    },
+    "searchText": "Ganapathy temple Ganapathy temple Ganapathy temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8421173,
+      12.7484229
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1482315944"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1482315944",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed viewpoint near Krishnagiri",
+      "local": "Unnamed viewpoint near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Krishnagiri"
+    },
+    "searchText": "Unnamed viewpoint near Krishnagiri Unnamed viewpoint near Krishnagiri viewpoint Krishnagiri TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7524901,
+      12.3971329
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1906481761"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1906481761",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "csi-church-krishnagiri-tn",
+    "name": {
+      "en": "CSI Church",
+      "local": "CSI Church"
+    },
+    "names": {
+      "en": "CSI Church"
+    },
+    "searchText": "CSI Church CSI Church CSI Church church Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8247776,
+      12.7282273
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2344386490"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2344386490",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "ayyappan-temple-krishnagiri-tn",
+    "name": {
+      "en": "Ayyappan Temple",
+      "local": "Ayyappan Temple"
+    },
+    "names": {
+      "kn": "ಅಯ್ಯಪ್ಪ ದೇವಸ್ಥಾನ",
+      "en": "Ayyappan Temple"
+    },
+    "searchText": "Ayyappan Temple Ayyappan Temple ಅಯ್ಯಪ್ಪ ದೇವಸ್ಥಾನ Ayyappan Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8290043,
+      12.728167
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2344407579"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2344407579",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-monument-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed monument near Krishnagiri",
+      "local": "Unnamed monument near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed monument near Krishnagiri"
+    },
+    "searchText": "Unnamed monument near Krishnagiri Unnamed monument near Krishnagiri monument Krishnagiri TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7498748,
+      12.6611316
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2390631750"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2390631750",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "temple-krishnagiri-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8574571,
+      12.6897374
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2696688625"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2696688625",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "sappadi-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sappadi Temple",
+      "local": "Sappadi Temple"
+    },
+    "names": {
+      "en": "Sappadi Temple"
+    },
+    "searchText": "Sappadi Temple Sappadi Temple Sappadi Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9719515,
+      12.6573034
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2696696813"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2696696813",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "krishnagiri-padmavati-temple-krishnagiri-tn",
+    "name": {
+      "en": "Krishnagiri Padmavati temple",
+      "local": "Krishnagiri Padmavati temple"
+    },
+    "names": {
+      "en": "Krishnagiri Padmavati temple"
+    },
+    "searchText": "Krishnagiri Padmavati temple Krishnagiri Padmavati temple Krishnagiri Padmavati temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2652005,
+      12.5301248
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3176298061"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3176298061",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "devarabetta-krishnagiri-tn",
+    "name": {
+      "en": "Devarabetta",
+      "local": "Devarabetta"
+    },
+    "names": {
+      "kn": "ದೇವರಬೆಟ್ಟ",
+      "en": "Devarabetta"
+    },
+    "searchText": "Devarabetta Devarabetta ದೇವರಬೆಟ್ಟ Devarabetta peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6259876,
+      12.625538
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3710998049"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3710998049",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.626213,
+      12.6255497
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3710998088"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3710998088",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "mariyamman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple Denkanikottai hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:denkanikottai",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Denkanikottai",
+    "deity": null,
+    "coordinates": [
+      77.7885369,
+      12.5299231
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4101562822"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4101562822",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "dodda-maramma-temple-krishnagiri-tn",
+    "name": {
+      "en": "Dodda Maramma Temple",
+      "local": "Dodda Maramma Temple"
+    },
+    "names": {
+      "en": "Dodda Maramma Temple"
+    },
+    "searchText": "Dodda Maramma Temple Dodda Maramma Temple Dodda Maramma Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.801912,
+      12.5172316
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4322651194"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4322651194",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "narashimma-swamy-temple-krishnagiri-tn",
+    "name": {
+      "en": "Narashimma Swamy Temple",
+      "local": "Narashimma Swamy Temple"
+    },
+    "names": {
+      "en": "Narashimma Swamy Temple"
+    },
+    "searchText": "Narashimma Swamy Temple Narashimma Swamy Temple Narashimma Swamy Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8114521,
+      12.5143606
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4340845190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4340845190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "denkanikote-kashi-agrahara-krishnagiri-tn",
+    "name": {
+      "en": "Denkanikote Kashi Agrahara",
+      "local": "Denkanikote Kashi Agrahara"
+    },
+    "names": {
+      "en": "Denkanikote Kashi Agrahara"
+    },
+    "searchText": "Denkanikote Kashi Agrahara Denkanikote Kashi Agrahara Denkanikote Kashi Agrahara attraction Krishnagiri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7659399,
+      12.5745692
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4694935892"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4694935892",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "anjiniya-swamy-temple-krishnagiri-tn",
+    "name": {
+      "en": "Anjiniya Swamy Temple",
+      "local": "Anjiniya Swamy Temple"
+    },
+    "names": {
+      "en": "Anjiniya Swamy Temple"
+    },
+    "searchText": "Anjiniya Swamy Temple Anjiniya Swamy Temple Anjiniya Swamy Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8184299,
+      12.4784443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4714622819"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4714622819",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "perum-l-malai-krishnagiri-tn",
+    "name": {
+      "en": "Perumāl Malai",
+      "local": "Perumāl Malai"
+    },
+    "names": {
+      "en": "Perumāl Malai"
+    },
+    "searchText": "Perumāl Malai Perumāl Malai Perumāl Malai peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6091947,
+      12.2668765
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161776446"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161776446",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "shiva-temple-krishnagiri-tn-node-6010009986",
+    "name": {
+      "en": "Shiva temple",
+      "local": "Shiva temple"
+    },
+    "names": {
+      "en": "Shiva temple"
+    },
+    "searchText": "Shiva temple Shiva temple Shiva temple Shiva hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      77.7914274,
+      12.52529
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6010009986"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6010009986",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "murugan-temple-krishnagiri-tn",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.351044,
+      12.5334672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6359513320"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6359513320",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-market-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed market near Krishnagiri",
+      "ta": "உழவர் சந்தை",
+      "local": "உழவர் சந்தை"
+    },
+    "names": {
+      "ta": "உழவர் சந்தை",
+      "en": "Unnamed market near Krishnagiri"
+    },
+    "searchText": "Unnamed market near Krishnagiri உழவர் சந்தை உழவர் சந்தை உழவர் சந்தை Unnamed market near Krishnagiri market Krishnagiri TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2173279,
+      12.417311
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367812212"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367812212",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "perumal-temple-krishnagiri-tn",
+    "name": {
+      "en": "Perumal Temple",
+      "local": "Perumal Temple"
+    },
+    "names": {
+      "en": "Perumal Temple"
+    },
+    "searchText": "Perumal Temple Perumal Temple Perumal Temple Vishnu hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.1787678,
+      12.4042734
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890944"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890944",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "natesha-kalyana-madapam-krishnagiri-tn",
+    "name": {
+      "en": "Natesha Kalyana Madapam",
+      "local": "Natesha Kalyana Madapam"
+    },
+    "names": {
+      "en": "Natesha Kalyana Madapam"
+    },
+    "searchText": "Natesha Kalyana Madapam Natesha Kalyana Madapam Natesha Kalyana Madapam attraction Krishnagiri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2189061,
+      12.432945
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367893396"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367893396",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "anjanayer-temple-krishnagiri-tn",
+    "name": {
+      "en": "Anjanayer Temple",
+      "local": "Anjanayer Temple"
+    },
+    "names": {
+      "en": "Anjanayer Temple"
+    },
+    "searchText": "Anjanayer Temple Anjanayer Temple Anjanayer Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7914422,
+      12.5250663
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6771119845"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6771119845",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "veerabadhra-swamy-temple-krishnagiri-tn",
+    "name": {
+      "en": "Veerabadhra Swamy Temple",
+      "local": "Veerabadhra Swamy Temple"
+    },
+    "names": {
+      "en": "Veerabadhra Swamy Temple"
+    },
+    "searchText": "Veerabadhra Swamy Temple Veerabadhra Swamy Temple Veerabadhra Swamy Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7958989,
+      12.5162707
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6782429927"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6782429927",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "mariamman-kovil-krishnagiri-tn",
+    "name": {
+      "en": "Mariamman Kovil",
+      "local": "Mariamman Kovil"
+    },
+    "names": {
+      "en": "Mariamman Kovil"
+    },
+    "searchText": "Mariamman Kovil Mariamman Kovil Mariamman Kovil Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.7930781,
+      12.529389
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6782455982"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6782455982",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "ganesh-temple-krishnagiri-tn",
+    "name": {
+      "en": "Ganesh Temple",
+      "local": "Ganesh Temple"
+    },
+    "names": {
+      "en": "Ganesh Temple"
+    },
+    "searchText": "Ganesh Temple Ganesh Temple Ganesh Temple Ganesha hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.7820264,
+      12.5391269
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6782467479"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6782467479",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "rajaji-house-krishnagiri-tn",
+    "name": {
+      "en": "Rajaji House",
+      "local": "Rajaji House"
+    },
+    "names": {
+      "en": "Rajaji House"
+    },
+    "searchText": "Rajaji House Rajaji House Rajaji House memorial Krishnagiri TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8799626,
+      12.6859873
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7092269123"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7092269123",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-market-near-krishnagiri-krishnagiri-tn-node-7893849614",
+    "name": {
+      "en": "Unnamed market near Krishnagiri",
+      "local": "Unnamed market near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed market near Krishnagiri"
+    },
+    "searchText": "Unnamed market near Krishnagiri Unnamed market near Krishnagiri market Krishnagiri TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2176601,
+      12.5315974
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7893849614"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7893849614",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-7903002238",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2164806,
+      12.5282129
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7903002238"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7903002238",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-church-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed church near Krishnagiri",
+      "local": "Unnamed church near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed church near Krishnagiri"
+    },
+    "searchText": "Unnamed church near Krishnagiri Unnamed church near Krishnagiri church Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2134876,
+      12.5273193
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7903002239"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7903002239",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-7903002264",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2133579,
+      12.531178
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7903002264"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7903002264",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-7903002279",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2217914,
+      12.514582
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7903002279"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7903002279",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-7930461090",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2148733,
+      12.5345431
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7930461090"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7930461090",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-7930461091",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2138547,
+      12.533992
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7930461091"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7930461091",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "periyamalai-sri-perumalappan-temple-krishnagiri-tn",
+    "name": {
+      "en": "Periyamalai Sri Perumalappan Temple",
+      "local": "Periyamalai Sri Perumalappan Temple"
+    },
+    "names": {
+      "en": "Periyamalai Sri Perumalappan Temple"
+    },
+    "searchText": "Periyamalai Sri Perumalappan Temple Periyamalai Sri Perumalappan Temple Periyamalai Sri Perumalappan Temple Ikondamkothapalli hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:ikondamkothapalli",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Ikondamkothapalli",
+    "deity": null,
+    "coordinates": [
+      78.2823136,
+      12.4257605
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8296761612"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8296761612",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "periyamalai-top-krishnagiri-tn",
+    "name": {
+      "en": "Periyamalai Top",
+      "local": "Periyamalai Top"
+    },
+    "names": {
+      "en": "Periyamalai Top"
+    },
+    "searchText": "Periyamalai Top Periyamalai Top Periyamalai Top peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2878654,
+      12.4324353
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8302167423"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8302167423",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "bala-kondarayana-swamy-temple-krishnagiri-tn",
+    "name": {
+      "en": "Bala Kondarayana Swamy Temple",
+      "local": "Bala Kondarayana Swamy Temple"
+    },
+    "names": {
+      "en": "Bala Kondarayana Swamy Temple"
+    },
+    "searchText": "Bala Kondarayana Swamy Temple Bala Kondarayana Swamy Temple Bala Kondarayana Swamy Temple Balagondarayanadurgam hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:balagondarayanadurgam",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Balagondarayanadurgam",
+    "deity": null,
+    "coordinates": [
+      78.1144215,
+      12.6179779
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8308658026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8308658026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "rayakottai-krishnagiri-tn",
+    "name": {
+      "en": "Rayakottai",
+      "local": "Rayakottai"
+    },
+    "names": {
+      "en": "Rayakottai"
+    },
+    "searchText": "Rayakottai Rayakottai Rayakottai peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0370221,
+      12.5198449
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8420307509"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8420307509",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "sri-kandha-mariyamman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sri Kandha Mariyamman Temple",
+      "local": "Sri Kandha Mariyamman Temple"
+    },
+    "names": {
+      "en": "Sri Kandha Mariyamman Temple"
+    },
+    "searchText": "Sri Kandha Mariyamman Temple Sri Kandha Mariyamman Temple Sri Kandha Mariyamman Temple Uthangarai hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthangarai",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Uthangarai",
+    "deity": null,
+    "coordinates": [
+      78.5394736,
+      12.2910629
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8482923700"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8482923700",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "sri-kandha-poosa-mariyamman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sri Kandha Poosa Mariyamman Temple",
+      "local": "Sri Kandha Poosa Mariyamman Temple"
+    },
+    "names": {
+      "en": "Sri Kandha Poosa Mariyamman Temple"
+    },
+    "searchText": "Sri Kandha Poosa Mariyamman Temple Sri Kandha Poosa Mariyamman Temple Sri Kandha Poosa Mariyamman Temple Uthangarai hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthangarai",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Uthangarai",
+    "deity": null,
+    "coordinates": [
+      78.5400228,
+      12.2918499
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8482923701"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8482923701",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-9282315301",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4272871,
+      12.3973878
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9282315301"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9282315301",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-9813591117",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6172421,
+      12.2540825
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9813591117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9813591117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-10197685081",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1927522,
+      12.5505276
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10197685081"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10197685081",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "sri-thopamma-devi-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sri Thopamma Devi Temple",
+      "ta": "ஶ்ரீ தோப்பம்மா தேவி திருக்கோவில்",
+      "local": "Sri Thopamma Devi Temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ தோப்பம்மா தேவி திருக்கோவில்",
+      "en": "Sri Thopamma Devi Temple"
+    },
+    "searchText": "Sri Thopamma Devi Temple ஶ்ரீ தோப்பம்மா தேவி திருக்கோவில் Sri Thopamma Devi Temple ஶ்ரீ தோப்பம்மா தேவி திருக்கோவில் Sri Thopamma Devi Temple Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8002476,
+      12.755739
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10197703614"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10197703614",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-10201955765",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5673086,
+      12.259774
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10201955765"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10201955765",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "bathalapalli-vegetable-market-krishnagiri-tn",
+    "name": {
+      "en": "Bathalapalli Vegetable Market",
+      "local": "Bathalapalli Vegetable Market"
+    },
+    "names": {
+      "en": "Bathalapalli Vegetable Market"
+    },
+    "searchText": "Bathalapalli Vegetable Market Bathalapalli Vegetable Market Bathalapalli Vegetable Market market Krishnagiri TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8598177,
+      12.7260477
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "04:00-16:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10635479582"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10635479582",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-10688149981",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8213948,
+      12.7383791
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10688149981"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10688149981",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-krishnagiri-krishnagiri-tn-node-10690389970",
+    "name": {
+      "en": "Unnamed waterfall near Krishnagiri",
+      "local": "Unnamed waterfall near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Krishnagiri"
+    },
+    "searchText": "Unnamed waterfall near Krishnagiri Unnamed waterfall near Krishnagiri waterfall Krishnagiri TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.072179,
+      12.5681562
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10690389970"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10690389970",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-spring-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed spring near Krishnagiri",
+      "local": "Unnamed spring near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed spring near Krishnagiri"
+    },
+    "searchText": "Unnamed spring near Krishnagiri Unnamed spring near Krishnagiri spring Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "spring",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "spring"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1990168,
+      12.4842224
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921998836"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921998836",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "temple-krishnagiri-tn-node-10922016490",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1869118,
+      12.4944136
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10922016490"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10922016490",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "akkalapuram-krishnagiri-tn",
+    "name": {
+      "en": "Akkalapuram",
+      "local": "Akkalapuram"
+    },
+    "names": {
+      "en": "Akkalapuram"
+    },
+    "searchText": "Akkalapuram Akkalapuram Akkalapuram peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.226834,
+      12.5423534
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10922033781"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10922033781",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "sivananadapuram-krishnagiri-tn",
+    "name": {
+      "en": "Sivananadapuram",
+      "local": "Sivananadapuram"
+    },
+    "names": {
+      "en": "Sivananadapuram"
+    },
+    "searchText": "Sivananadapuram Sivananadapuram Sivananadapuram peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.225953,
+      12.5503198
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10922038150"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10922038150",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-11034501316",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3708129,
+      12.4267699
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11034501316"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11034501316",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-11034509731",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4963169,
+      12.3062854
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11034509731"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11034509731",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-11034510008",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6361646,
+      12.2524853
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11034510008"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11034510008",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12078450124",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8651549,
+      12.6772383
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12078450124"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12078450124",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12144418823",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9630939,
+      12.6786758
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144418823"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144418823",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "sri-muthu-mariamman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sri Muthu Mariamman Temple",
+      "local": "Sri Muthu Mariamman Temple"
+    },
+    "names": {
+      "en": "Sri Muthu Mariamman Temple"
+    },
+    "searchText": "Sri Muthu Mariamman Temple Sri Muthu Mariamman Temple Sri Muthu Mariamman Temple Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8149777,
+      12.7461772
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144444086"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144444086",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12144450802",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8393096,
+      12.722511
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144450802"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144450802",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Unnamed mosque near Krishnagiri",
+      "local": "Unnamed mosque near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed mosque near Krishnagiri"
+    },
+    "searchText": "Unnamed mosque near Krishnagiri Unnamed mosque near Krishnagiri mosque Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1899429,
+      12.5531749
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144452133"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144452133",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "perendapalli-waterfalls-krishnagiri-tn",
+    "name": {
+      "en": "Perendapalli Waterfalls",
+      "local": "Perendapalli Waterfalls"
+    },
+    "names": {
+      "en": "Perendapalli Waterfalls"
+    },
+    "searchText": "Perendapalli Waterfalls Perendapalli Waterfalls Perendapalli Waterfalls waterfall Krishnagiri TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9121589,
+      12.6775375
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12247789683"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12247789683",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-krishnagiri-krishnagiri-tn-node-12248644084",
+    "name": {
+      "en": "Unnamed viewpoint near Krishnagiri",
+      "local": "Unnamed viewpoint near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Krishnagiri"
+    },
+    "searchText": "Unnamed viewpoint near Krishnagiri Unnamed viewpoint near Krishnagiri viewpoint Krishnagiri TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9123396,
+      12.6773648
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12248644084"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12248644084",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270691039",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8880755,
+      12.7101575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270691039"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270691039",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270691054",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8906477,
+      12.7187427
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270691054"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270691054",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.797Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270691060",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "ta": "அருள்மிகு ஓம் ஶ்ரீ வள்ளி தெய்வானை சமேத சுப்ரமணியர் சுவாமி திருக்கோயில்",
+      "local": "அருள்மிகு ஓம் ஶ்ரீ வள்ளி தெய்வானை சமேத சுப்ரமணியர் சுவாமி திருக்கோயில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஓம் ஶ்ரீ வள்ளி தெய்வானை சமேத சுப்ரமணியர் சுவாமி திருக்கோயில்",
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri அருள்மிகு ஓம் ஶ்ரீ வள்ளி தெய்வானை சமேத சுப்ரமணியர் சுவாமி திருக்கோயில் அருள்மிகு ஓம் ஶ்ரீ வள்ளி தெய்வானை சமேத சுப்ரமணியர் சுவாமி திருக்கோயில் அருள்மிகு ஓம் ஶ்ரீ வள்ளி தெய்வானை சமேத சுப்ரமணியர் சுவாமி திருக்கோயில் Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8836235,
+      12.7129358
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270691060"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270691060",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270691061",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "ta": "அருள்மிகு ஶ்ரீ கற்பக விநாயகர் திருக்கோயில்",
+      "local": "அருள்மிகு ஶ்ரீ கற்பக விநாயகர் திருக்கோயில்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ கற்பக விநாயகர் திருக்கோயில்",
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri அருள்மிகு ஶ்ரீ கற்பக விநாயகர் திருக்கோயில் அருள்மிகு ஶ்ரீ கற்பக விநாயகர் திருக்கோயில் அருள்மிகு ஶ்ரீ கற்பக விநாயகர் திருக்கோயில் Unnamed hindu temple near Krishnagiri Ganesha hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.881532,
+      12.7134354
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270691061"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270691061",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "sri-venkateshwara-swamy-devasthanam-dakshina-tirupathi-krishnagiri-tn",
+    "name": {
+      "en": "Sri Venkateshwara Swamy Devasthanam Dakshina Tirupathi",
+      "local": "Sri Venkateshwara Swamy Devasthanam Dakshina Tirupathi"
+    },
+    "names": {
+      "en": "Sri Venkateshwara Swamy Devasthanam Dakshina Tirupathi"
+    },
+    "searchText": "Sri Venkateshwara Swamy Devasthanam Dakshina Tirupathi Sri Venkateshwara Swamy Devasthanam Dakshina Tirupathi Sri Venkateshwara Swamy Devasthanam Dakshina Tirupathi hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9294787,
+      12.6801777
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Fr,Su 07:00-12:00,16:00-19:00; Sa 07:00-13:00,14:00-19:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270710419"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270710419",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270710424",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9629222,
+      12.6802671
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270710424"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270710424",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270710427",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9727484,
+      12.6681336
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270710427"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270710427",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270717485",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0701852,
+      12.6366732
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270717485"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270717485",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270717487",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0840333,
+      12.6147403
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270717487"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270717487",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270717488",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.082653,
+      12.6172269
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270717488"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270717488",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270717490",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1172724,
+      12.6044398
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270717490"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270717490",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270717494",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1334482,
+      12.5977445
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270717494"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270717494",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12270717495",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1322572,
+      12.5975002
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12270717495"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12270717495",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "temple-krishnagiri-tn-node-12330502165",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3019498,
+      12.4465736
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12330502165"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12330502165",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "adinarayana-swamy-temple-krishnagiri-tn",
+    "name": {
+      "en": "Adinarayana Swamy Temple",
+      "local": "Adinarayana Swamy Temple"
+    },
+    "names": {
+      "en": "Adinarayana Swamy Temple"
+    },
+    "searchText": "Adinarayana Swamy Temple Adinarayana Swamy Temple Adinarayana Swamy Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6473076,
+      12.60146
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12338683442"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12338683442",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "anjaneyar-temple-krishnagiri-tn",
+    "name": {
+      "en": "Anjaneyar Temple",
+      "local": "Anjaneyar Temple"
+    },
+    "names": {
+      "en": "Anjaneyar Temple"
+    },
+    "searchText": "Anjaneyar Temple Anjaneyar Temple Anjaneyar Temple Hanuman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      77.6496468,
+      12.5984885
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12338771029"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12338771029",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "muthalamman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Muthalamman Temple",
+      "local": "Muthalamman Temple"
+    },
+    "names": {
+      "en": "Muthalamman Temple"
+    },
+    "searchText": "Muthalamman Temple Muthalamman Temple Muthalamman Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6494464,
+      12.5988324
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12338771030"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12338771030",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "anjinya-temple-krishnagiri-tn",
+    "name": {
+      "en": "Anjinya Temple",
+      "local": "Anjinya Temple"
+    },
+    "names": {
+      "en": "Anjinya Temple"
+    },
+    "searchText": "Anjinya Temple Anjinya Temple Anjinya Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8185055,
+      12.4783518
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12345219278"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12345219278",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "sri-anantheesawarar-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sri Anantheesawarar Temple",
+      "local": "ஸ்ரீ அனந்தீஸ்வரர் கோவில்"
+    },
+    "names": {
+      "en": "Sri Anantheesawarar Temple"
+    },
+    "searchText": "Sri Anantheesawarar Temple ஸ்ரீ அனந்தீஸ்வரர் கோவில் Sri Anantheesawarar Temple Chennasanthiram hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chennasanthiram",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Chennasanthiram",
+    "deity": null,
+    "coordinates": [
+      77.869346,
+      12.7796732
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12347817601"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12347817601",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "ramar-temple-krishnagiri-tn",
+    "name": {
+      "en": "Ramar Temple",
+      "local": "Ramar Temple"
+    },
+    "names": {
+      "en": "Ramar Temple"
+    },
+    "searchText": "Ramar Temple Ramar Temple Ramar Temple Vishnu hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.8493187,
+      12.6313148
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12357561556"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12357561556",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "mariyamman-temple-krishnagiri-tn-node-12357640144",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.812417,
+      12.5291761
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12357640144"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12357640144",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "vinayakar-temple-venganoor-village-krishnagiri-tn",
+    "name": {
+      "en": "Vinayakar Temple - Venganoor Village",
+      "local": "Vinayakar Temple - Venganoor Village"
+    },
+    "names": {
+      "en": "Vinayakar Temple - Venganoor Village"
+    },
+    "searchText": "Vinayakar Temple - Venganoor Village Vinayakar Temple - Venganoor Village Vinayakar Temple - Venganoor Village hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2961045,
+      12.4016542
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12357708763"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12357708763",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "amman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Amman Temple",
+      "local": "Amman Temple"
+    },
+    "names": {
+      "en": "Amman Temple"
+    },
+    "searchText": "Amman Temple Amman Temple Amman Temple Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.7700562,
+      12.5283795
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12372867430"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12372867430",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "vinayakar-temple-krishnagiri-tn",
+    "name": {
+      "en": "Vinayakar Temple",
+      "local": "Vinayakar Temple"
+    },
+    "names": {
+      "en": "Vinayakar Temple"
+    },
+    "searchText": "Vinayakar Temple Vinayakar Temple Vinayakar Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5014969,
+      12.3228821
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12378470271"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12378470271",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "eswaran-temple-krishnagiri-tn",
+    "name": {
+      "en": "Eswaran Temple",
+      "local": "Eswaran Temple"
+    },
+    "names": {
+      "en": "Eswaran Temple"
+    },
+    "searchText": "Eswaran Temple Eswaran Temple Eswaran Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6955552,
+      12.5033483
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12383817193"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12383817193",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "shivan-temple-krishnagiri-tn",
+    "name": {
+      "en": "Shivan Temple",
+      "local": "Shivan Temple"
+    },
+    "names": {
+      "en": "Shivan Temple"
+    },
+    "searchText": "Shivan Temple Shivan Temple Shivan Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.787179,
+      12.529069
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12389551063"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12389551063",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "mariyamman-temple-krishnagiri-tn-node-12389559005",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4166435,
+      12.2472349
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12389559005"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12389559005",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "mariyamman-temple-krishnagiri-tn-node-12401625975",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2927603,
+      12.3727916
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12401625975"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12401625975",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "sri-mariyamman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sri mariyamman Temple",
+      "hi": "Madamai",
+      "local": "Sri mariyamman Temple"
+    },
+    "names": {
+      "hi": "Madamai",
+      "en": "Sri mariyamman Temple"
+    },
+    "searchText": "Sri mariyamman Temple Madamai Sri mariyamman Temple Madamai Sri mariyamman Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7648301,
+      12.4740686
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12418268582"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12418268582",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "mathurpathi-full-gospel-pentecostal-church-krishnagiri-tn",
+    "name": {
+      "en": "Mathurpathi- Full Gospel Pentecostal Church",
+      "local": "Mathurpathi- Full Gospel Pentecostal Church"
+    },
+    "names": {
+      "en": "Mathurpathi- Full Gospel Pentecostal Church"
+    },
+    "searchText": "Mathurpathi- Full Gospel Pentecostal Church Mathurpathi- Full Gospel Pentecostal Church Mathurpathi- Full Gospel Pentecostal Church church Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4166589,
+      12.3856645
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12430135872"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12430135872",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "poongavanthu-amman-temple-sivampatti-krishnagiri-tn",
+    "name": {
+      "en": "Poongavanthu Amman Temple - Sivampatti",
+      "local": "Poongavanthu Amman Temple - Sivampatti"
+    },
+    "names": {
+      "en": "Poongavanthu Amman Temple - Sivampatti"
+    },
+    "searchText": "Poongavanthu Amman Temple - Sivampatti Poongavanthu Amman Temple - Sivampatti Poongavanthu Amman Temple - Sivampatti Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.4271423,
+      12.3976199
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12430135877"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12430135877",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "muslim-kodamandapatti-panchayat-krishnagiri-tn",
+    "name": {
+      "en": "Muslim -Kodamandapatti Panchayat",
+      "local": "Muslim -Kodamandapatti Panchayat"
+    },
+    "names": {
+      "en": "Muslim -Kodamandapatti Panchayat"
+    },
+    "searchText": "Muslim -Kodamandapatti Panchayat Muslim -Kodamandapatti Panchayat Muslim -Kodamandapatti Panchayat mosque Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4441267,
+      12.324385
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12443059966"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12443059966",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "hfj-church-ananthur-krishnagiri-tn",
+    "name": {
+      "en": "HFJ Church - Ananthur",
+      "local": "HFJ Church - Ananthur"
+    },
+    "names": {
+      "en": "HFJ Church - Ananthur"
+    },
+    "searchText": "HFJ Church - Ananthur HFJ Church - Ananthur HFJ Church - Ananthur church Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3746777,
+      12.2610569
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12462396114"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12462396114",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "murugan-temple-bodichapalli-krishnagiri-tn",
+    "name": {
+      "en": "Murugan Temple BODICHAPALLI",
+      "local": "Murugan Temple BODICHAPALLI"
+    },
+    "names": {
+      "en": "Murugan Temple BODICHAPALLI"
+    },
+    "searchText": "Murugan Temple BODICHAPALLI Murugan Temple BODICHAPALLI Murugan Temple BODICHAPALLI Murugan hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      77.8629696,
+      12.6103175
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12483513127"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12483513127",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "om-sakthi-temple-krishnagiri-tn",
+    "name": {
+      "en": "Om Sakthi Temple",
+      "local": "Om Sakthi Temple"
+    },
+    "names": {
+      "en": "Om Sakthi Temple"
+    },
+    "searchText": "Om Sakthi Temple Om Sakthi Temple Om Sakthi Temple Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.7931912,
+      12.5283638
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12519678375"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12519678375",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12536376066",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8293844,
+      12.7345059
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12536376066"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12536376066",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12564674788",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3383695,
+      12.5507213
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564674788"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564674788",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "shri-mariyamman-temple-krishnagiri-tn",
+    "name": {
+      "en": "Shri Mariyamman Temple",
+      "ta": "ஶ்ரீ மாரியம்மன் ஆலயம்",
+      "local": "Shri Mariyamman Temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ மாரியம்மன் ஆலயம்",
+      "en": "Shri Mariyamman Temple"
+    },
+    "searchText": "Shri Mariyamman Temple ஶ்ரீ மாரியம்மன் ஆலயம் Shri Mariyamman Temple ஶ்ரீ மாரியம்மன் ஆலயம் Shri Mariyamman Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3417551,
+      12.5468721
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564674789"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564674789",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12564674790",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3488517,
+      12.5451372
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564674790"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564674790",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12564681279",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0379327,
+      12.6485525
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564681279"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564681279",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "ganesha-temple-krishnagiri-tn",
+    "name": {
+      "en": "Ganesha Temple",
+      "local": "Ganesha Temple"
+    },
+    "names": {
+      "en": "Ganesha Temple"
+    },
+    "searchText": "Ganesha Temple Ganesha Temple Ganesha Temple Ganesha hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.838389,
+      12.4552266
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12578481059"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12578481059",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "amman-temple-krishnagiri-tn-node-12752543327",
+    "name": {
+      "en": "Amman Temple",
+      "local": "Amman Temple"
+    },
+    "names": {
+      "en": "Amman Temple"
+    },
+    "searchText": "Amman Temple Amman Temple Amman Temple Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8965533,
+      12.8310438
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12752543327"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12752543327",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "shivan-temple-krishnagiri-tn-node-12752543349",
+    "name": {
+      "en": "Shivan Temple",
+      "local": "Shivan Temple"
+    },
+    "names": {
+      "en": "Shivan Temple"
+    },
+    "searchText": "Shivan Temple Shivan Temple Shivan Temple Kalasthipuram hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:kalasthipuram",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Kalasthipuram",
+    "deity": null,
+    "coordinates": [
+      77.8576502,
+      12.7856591
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12752543349"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12752543349",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "ganapathy-temple-krishnagiri-tn-node-12770837606",
+    "name": {
+      "en": "Ganapathy Temple",
+      "local": "Ganapathy Temple"
+    },
+    "names": {
+      "en": "Ganapathy Temple"
+    },
+    "searchText": "Ganapathy Temple Ganapathy Temple Ganapathy Temple hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8891265,
+      12.8273641
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12770837606"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12770837606",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-12876480315",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8504712,
+      12.697723
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12876480315"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12876480315",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13059749473",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8469272,
+      12.701754
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13059749473"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13059749473",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "m-g-r-marketplace-krishnagiri-tn",
+    "name": {
+      "en": "M.G.R Marketplace",
+      "local": "M.G.R Marketplace"
+    },
+    "names": {
+      "en": "M.G.R Marketplace"
+    },
+    "searchText": "M.G.R Marketplace M.G.R Marketplace M.G.R Marketplace market Krishnagiri TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.833107,
+      12.7304363
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13059749482"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13059749482",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13059754869",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9788999,
+      12.5679726
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13059754869"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13059754869",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13096984916",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4438449,
+      12.3544545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13096984916"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13096984916",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13096984917",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4330615,
+      12.3582904
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13096984917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13096984917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13096994065",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3668619,
+      12.4292185
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13096994065"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13096994065",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13096994066",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3651033,
+      12.4324482
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13096994066"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13096994066",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13096999550",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8647449,
+      12.6777288
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13096999550"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13096999550",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13097009270",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9407174,
+      12.6061275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13097009270"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13097009270",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-krishnagiri-krishnagiri-tn-node-13097016989",
+    "name": {
+      "en": "Unnamed hindu temple near Krishnagiri",
+      "local": "Unnamed hindu temple near Krishnagiri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Krishnagiri"
+    },
+    "searchText": "Unnamed hindu temple near Krishnagiri Unnamed hindu temple near Krishnagiri hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7970316,
+      12.7592242
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13097016989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13097016989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "sri-chikkamma-doddamma-devi-temple-krishnagiri-tn",
+    "name": {
+      "en": "Sri Chikkamma Doddamma Devi Temple",
+      "local": "Sri Chikkamma Doddamma Devi Temple"
+    },
+    "names": {
+      "en": "Sri Chikkamma Doddamma Devi Temple"
+    },
+    "searchText": "Sri Chikkamma Doddamma Devi Temple Sri Chikkamma Doddamma Devi Temple Sri Chikkamma Doddamma Devi Temple Local Goddess / Amman hindu temple Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.6530913,
+      12.3457421
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13884526312"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13884526312",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "our-lady-of-lourdes-church-nagamangalam-krishnagiri-tn",
+    "name": {
+      "en": "Our Lady of Lourdes Church, Nagamangalam",
+      "local": "Our Lady of Lourdes Church, Nagamangalam"
+    },
+    "names": {
+      "en": "Our Lady of Lourdes Church, Nagamangalam"
+    },
+    "searchText": "Our Lady of Lourdes Church, Nagamangalam Our Lady of Lourdes Church, Nagamangalam Our Lady of Lourdes Church, Nagamangalam Nagamangalam, Denkanikottai church Krishnagiri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:nagamangalam, denkanikottai",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": "Nagamangalam, Denkanikottai",
+    "deity": null,
+    "coordinates": [
+      77.9448081,
+      12.5789566
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13948158145"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13948158145",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "krishnagiri-krishnagiri-tn",
+    "name": {
+      "en": "Krishnagiri",
+      "local": "Krishnagiri"
+    },
+    "names": {
+      "en": "Krishnagiri"
+    },
+    "searchText": "Krishnagiri Krishnagiri Krishnagiri peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2139955,
+      12.5389574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14090113565"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14090113565",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "thalapalli-hill-krishnagiri-tn",
+    "name": {
+      "en": "Thalapalli Hill",
+      "local": "Thalapalli Hill"
+    },
+    "names": {
+      "en": "Thalapalli Hill"
+    },
+    "searchText": "Thalapalli Hill Thalapalli Hill Thalapalli Hill peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1877414,
+      12.5289827
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14113883443"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14113883443",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "narasimha-malai-krishnagiri-tn",
+    "name": {
+      "en": "Narasimha Malai",
+      "local": "Narasimha Malai"
+    },
+    "names": {
+      "en": "Narasimha Malai"
+    },
+    "searchText": "Narasimha Malai Narasimha Malai Narasimha Malai peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1931204,
+      12.4869568
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14113925571"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14113925571",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "jainkal-betta-krishnagiri-tn",
+    "name": {
+      "en": "Jainkal Betta",
+      "local": "Jainkal Betta"
+    },
+    "names": {
+      "en": "Jainkal Betta"
+    },
+    "searchText": "Jainkal Betta Jainkal Betta Jainkal Betta peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.654736,
+      12.3398551
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14120886178"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14120886178",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "artakkal-betta-krishnagiri-tn",
+    "name": {
+      "en": "Artakkal Betta",
+      "local": "Artakkal Betta"
+    },
+    "names": {
+      "en": "Artakkal Betta"
+    },
+    "searchText": "Artakkal Betta Artakkal Betta Artakkal Betta peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6180648,
+      12.3588669
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14120943005"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14120943005",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  },
+  {
+    "slug": "devara-betta-krishnagiri-tn",
+    "name": {
+      "en": "Devara Betta",
+      "local": "Devara Betta"
+    },
+    "names": {
+      "en": "Devara Betta"
+    },
+    "searchText": "Devara Betta Devara Betta Devara Betta peak Krishnagiri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "krishnagiri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "krishnagiri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6309824,
+      12.3440265
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14120943008"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14120943008",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:18.798Z"
+  }
+]

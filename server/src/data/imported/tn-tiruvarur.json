@@ -1,0 +1,2372 @@
+[
+  {
+    "slug": "unnamed-dam-near-tiruvarur-tiruvarur-tn",
+    "name": {
+      "en": "Unnamed dam near Tiruvarur",
+      "local": "Unnamed dam near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed dam near Tiruvarur"
+    },
+    "searchText": "Unnamed dam near Tiruvarur Unnamed dam near Tiruvarur dam Tiruvarur TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4241977,
+      10.7233667
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/980692185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/980692185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "melappalli-mosque-tiruvarur-tn",
+    "name": {
+      "en": "Melappalli Mosque",
+      "local": "Melappalli Mosque"
+    },
+    "names": {
+      "en": "Melappalli Mosque"
+    },
+    "searchText": "Melappalli Mosque Melappalli Mosque Melappalli Mosque Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5181096,
+      10.7089173
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2535183853"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2535183853",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "kalyana-sundarasar-siva-temple-tiruvarur-tn",
+    "name": {
+      "en": "Kalyana Sundarasar (Siva) Temple",
+      "local": "Kalyana Sundarasar (Siva) Temple"
+    },
+    "names": {
+      "en": "Kalyana Sundarasar (Siva) Temple"
+    },
+    "searchText": "Kalyana Sundarasar (Siva) Temple Kalyana Sundarasar (Siva) Temple Kalyana Sundarasar (Siva) Temple Koothanallur Shiva hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": "Shiva",
+    "coordinates": [
+      79.5144593,
+      10.7141462
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2536015319"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2536015319",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "fathimiya-masjid-tiruvarur-tn",
+    "name": {
+      "en": "Fathimiya Masjid",
+      "local": "Fathimiya Masjid"
+    },
+    "names": {
+      "en": "Fathimiya Masjid"
+    },
+    "searchText": "Fathimiya Masjid Fathimiya Masjid Fathimiya Masjid Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5147241,
+      10.7130893
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2536021970"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2536021970",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "chinnappalli-mosque-tiruvarur-tn",
+    "name": {
+      "en": "Chinnappalli Mosque",
+      "local": "Chinnappalli Mosque"
+    },
+    "names": {
+      "en": "Chinnappalli Mosque"
+    },
+    "searchText": "Chinnappalli Mosque Chinnappalli Mosque Chinnappalli Mosque Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5207571,
+      10.7058982
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2536059048"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2536059048",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "rashidiya-mosque-tiruvarur-tn",
+    "name": {
+      "en": "Rashidiya Mosque",
+      "local": "Rashidiya Mosque"
+    },
+    "names": {
+      "en": "Rashidiya Mosque"
+    },
+    "searchText": "Rashidiya Mosque Rashidiya Mosque Rashidiya Mosque Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5232271,
+      10.7084479
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2536061901"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2536061901",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "thaikkal-masjid-tiruvarur-tn",
+    "name": {
+      "en": "Thaikkal Masjid",
+      "local": "Thaikkal Masjid"
+    },
+    "names": {
+      "en": "Thaikkal Masjid"
+    },
+    "searchText": "Thaikkal Masjid Thaikkal Masjid Thaikkal Masjid Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5159934,
+      10.7134632
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2536079417"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2536079417",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "malekondazhi-noor-palli-tiruvarur-tn",
+    "name": {
+      "en": "Malekondazhi Noor Palli",
+      "local": "Malekondazhi Noor Palli"
+    },
+    "names": {
+      "en": "Malekondazhi Noor Palli"
+    },
+    "searchText": "Malekondazhi Noor Palli Malekondazhi Noor Palli Malekondazhi Noor Palli Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5168859,
+      10.708417
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2547069830"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2547069830",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "sebastier-church-tiruvarur-tn",
+    "name": {
+      "en": "Sebastier Church",
+      "local": "Sebastier Church"
+    },
+    "names": {
+      "en": "Sebastier Church"
+    },
+    "searchText": "Sebastier Church Sebastier Church Sebastier Church Koothanallur church Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5128356,
+      10.7162312
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2550660766"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2550660766",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "rahimiya-mosque-tiruvarur-tn",
+    "name": {
+      "en": "Rahimiya Mosque",
+      "local": "Rahimiya Mosque"
+    },
+    "names": {
+      "en": "Rahimiya Mosque"
+    },
+    "searchText": "Rahimiya Mosque Rahimiya Mosque Rahimiya Mosque Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5135215,
+      10.720022
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2550851082"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2550851082",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-koothanallur-tiruvarur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Koothanallur",
+      "local": "Unnamed hindu temple near Koothanallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Koothanallur"
+    },
+    "searchText": "Unnamed hindu temple near Koothanallur Unnamed hindu temple near Koothanallur Koothanallur hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.521756,
+      10.7109625
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2554296794"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2554296794",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-koothanallur-tiruvarur-tn-node-2554296797",
+    "name": {
+      "en": "Unnamed hindu temple near Koothanallur",
+      "local": "Unnamed hindu temple near Koothanallur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Koothanallur"
+    },
+    "searchText": "Unnamed hindu temple near Koothanallur Unnamed hindu temple near Koothanallur Koothanallur hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5171906,
+      10.7116807
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2554296797"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2554296797",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "masjidul-huda-tiruvarur-tn",
+    "name": {
+      "en": "Masjidul Huda",
+      "local": "Masjidul Huda"
+    },
+    "names": {
+      "en": "Masjidul Huda"
+    },
+    "searchText": "Masjidul Huda Masjidul Huda Masjidul Huda Koothanallur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:koothanallur",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Koothanallur",
+    "deity": null,
+    "coordinates": [
+      79.5221751,
+      10.7152073
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2779599008"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2779599008",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "mohideen-masjid-tiruvarur-tn",
+    "name": {
+      "en": "Mohideen Masjid",
+      "local": "Mohideen Masjid"
+    },
+    "names": {
+      "en": "Mohideen Masjid"
+    },
+    "searchText": "Mohideen Masjid Mohideen Masjid Mohideen Masjid Muthupet mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:muthupet",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Muthupet",
+    "deity": null,
+    "coordinates": [
+      79.492617,
+      10.3954836
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3110448199"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3110448199",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "jamia-masjid-tiruvarur-tn",
+    "name": {
+      "en": "JAMIA MASJID",
+      "local": "JAMIA MASJID"
+    },
+    "names": {
+      "en": "JAMIA MASJID"
+    },
+    "searchText": "JAMIA MASJID JAMIA MASJID JAMIA MASJID muthupet mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:muthupet",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "muthupet",
+    "deity": null,
+    "coordinates": [
+      79.4948915,
+      10.3954124
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3110448772"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3110448772",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "kuttiyar-jumma-masjid-tiruvarur-tn",
+    "name": {
+      "en": "KUTTIYAR JUMMA MASJID",
+      "local": "KUTTIYAR JUMMA MASJID"
+    },
+    "names": {
+      "en": "KUTTIYAR JUMMA MASJID"
+    },
+    "searchText": "KUTTIYAR JUMMA MASJID KUTTIYAR JUMMA MASJID KUTTIYAR JUMMA MASJID MUTHUPET mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:muthupet",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "MUTHUPET",
+    "deity": null,
+    "coordinates": [
+      79.4932649,
+      10.3935439
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3110451881"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3110451881",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-tiruvarur-tiruvarur-tn",
+    "name": {
+      "en": "Unnamed mosque near Tiruvarur",
+      "local": "Unnamed mosque near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed mosque near Tiruvarur"
+    },
+    "searchText": "Unnamed mosque near Tiruvarur Unnamed mosque near Tiruvarur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5086382,
+      10.7338315
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3541175220"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3541175220",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "daruga-tiruvarur-tn",
+    "name": {
+      "en": "Daruga",
+      "local": "Daruga"
+    },
+    "names": {
+      "en": "Daruga"
+    },
+    "searchText": "Daruga Daruga Daruga mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5082517,
+      10.7338159
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3541175221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3541175221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "st-thyagaraja-s-birthplace-tiruvarur-tn",
+    "name": {
+      "en": "St. Thyagaraja's birthplace",
+      "local": "St. Thyagaraja's birthplace"
+    },
+    "names": {
+      "en": "St. Thyagaraja's birthplace"
+    },
+    "searchText": "St. Thyagaraja's birthplace St. Thyagaraja's birthplace St. Thyagaraja's birthplace monument Tiruvarur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6338998,
+      10.7786649
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3972810391"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3972810391",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "st-muthuswami-dikshitar-s-birthplace-tiruvarur-tn",
+    "name": {
+      "en": "St. Muthuswami Dikshitar's birthplace",
+      "local": "St. Muthuswami Dikshitar's birthplace"
+    },
+    "names": {
+      "en": "St. Muthuswami Dikshitar's birthplace"
+    },
+    "searchText": "St. Muthuswami Dikshitar's birthplace St. Muthuswami Dikshitar's birthplace St. Muthuswami Dikshitar's birthplace monument Tiruvarur TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6326682,
+      10.7786125
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3972810520"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3972810520",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "mohaiyadeen-aandavar-pallivasal-tiruvarur-tn",
+    "name": {
+      "en": "mohaiyadeen aandavar pallivasal",
+      "local": "mohaiyadeen aandavar pallivasal"
+    },
+    "names": {
+      "en": "mohaiyadeen aandavar pallivasal"
+    },
+    "searchText": "mohaiyadeen aandavar pallivasal mohaiyadeen aandavar pallivasal mohaiyadeen aandavar pallivasal kodikkalpalayam mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:kodikkalpalayam",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "kodikkalpalayam",
+    "deity": null,
+    "coordinates": [
+      79.6448013,
+      10.7831943
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4292831230"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4292831230",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "maa-pillayar-koil-tiruvarur-tn",
+    "name": {
+      "en": "Maa Pillayar Koil",
+      "local": "Maa Pillayar Koil"
+    },
+    "names": {
+      "en": "Maa Pillayar Koil"
+    },
+    "searchText": "Maa Pillayar Koil Maa Pillayar Koil Maa Pillayar Koil hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4242087,
+      10.5978798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4385078257"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4385078257",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvarur-tiruvarur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvarur",
+      "local": "Unnamed hindu temple near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvarur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvarur Unnamed hindu temple near Tiruvarur hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4177449,
+      10.7457947
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4717358899"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4717358899",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "unnamed-attraction-near-tiruvarur-tiruvarur-tn",
+    "name": {
+      "en": "Unnamed attraction near Tiruvarur",
+      "local": "Unnamed attraction near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed attraction near Tiruvarur"
+    },
+    "searchText": "Unnamed attraction near Tiruvarur Unnamed attraction near Tiruvarur attraction Tiruvarur TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5269921,
+      10.8299053
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4855285423"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4855285423",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "simizhi-tiruvarur-tn",
+    "name": {
+      "en": "simizhi",
+      "local": "simizhi"
+    },
+    "names": {
+      "en": "simizhi"
+    },
+    "searchText": "simizhi simizhi simizhi attraction Tiruvarur TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5268815,
+      10.8298908
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4855313221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4855313221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "veerataneswarar-temple-thiruvirkudi-tiruvarur-tn",
+    "name": {
+      "en": "Veerataneswarar Temple - Thiruvirkudi",
+      "local": "Veerataneswarar Temple - Thiruvirkudi"
+    },
+    "names": {
+      "en": "Veerataneswarar Temple - Thiruvirkudi"
+    },
+    "searchText": "Veerataneswarar Temple - Thiruvirkudi Veerataneswarar Temple - Thiruvirkudi Veerataneswarar Temple - Thiruvirkudi hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6513193,
+      10.8293718
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4970186227"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4970186227",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "shri-jayamkonda-nathar-temple-tiruvarur-tn",
+    "name": {
+      "en": "Shri Jayamkonda Nathar Temple",
+      "local": "Shri Jayamkonda Nathar Temple"
+    },
+    "names": {
+      "en": "Shri Jayamkonda Nathar Temple"
+    },
+    "searchText": "Shri Jayamkonda Nathar Temple Shri Jayamkonda Nathar Temple Shri Jayamkonda Nathar Temple hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4540055,
+      10.6740849
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7344631422"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7344631422",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "srivanjiyam-vanjinathaswamy-temple-gopuram-tiruvarur-tn",
+    "name": {
+      "en": "Srivanjiyam Vanjinathaswamy Temple Gopuram",
+      "ta": "ஸ்ரீவாஞ்சியம் வாஞ்சிநாதசுவாமி கோயில் கோபுரம்",
+      "local": "Srivanjiyam Vanjinathaswamy Temple Gopuram"
+    },
+    "names": {
+      "ta": "ஸ்ரீவாஞ்சியம் வாஞ்சிநாதசுவாமி கோயில் கோபுரம்",
+      "en": "Srivanjiyam Vanjinathaswamy Temple Gopuram"
+    },
+    "searchText": "Srivanjiyam Vanjinathaswamy Temple Gopuram ஸ்ரீவாஞ்சியம் வாஞ்சிநாதசுவாமி கோயில் கோபுரம் Srivanjiyam Vanjinathaswamy Temple Gopuram ஸ்ரீவாஞ்சியம் வாஞ்சிநாதசுவாமி கோயில் கோபுரம் Srivanjiyam Vanjinathaswamy Temple Gopuram hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5735763,
+      10.8716153
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7346848557"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7346848557",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "vanchinathan-tiruvarur-tn",
+    "name": {
+      "en": "Vanchinathan",
+      "ta": "வாஞ்சிநாதசுவாமி சன்னதி",
+      "local": "Vanchinathan"
+    },
+    "names": {
+      "ta": "வாஞ்சிநாதசுவாமி சன்னதி",
+      "en": "Vanchinathan"
+    },
+    "searchText": "Vanchinathan வாஞ்சிநாதசுவாமி சன்னதி Vanchinathan வாஞ்சிநாதசுவாமி சன்னதி Vanchinathan hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5724384,
+      10.8716349
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7349947444"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7349947444",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "mangalambika-tiruvarur-tn",
+    "name": {
+      "en": "Mangalambika",
+      "ta": "மங்கள நாயகி சன்னதி",
+      "local": "Mangalambika"
+    },
+    "names": {
+      "ta": "மங்கள நாயகி சன்னதி",
+      "en": "Mangalambika"
+    },
+    "searchText": "Mangalambika மங்கள நாயகி சன்னதி Mangalambika மங்கள நாயகி சன்னதி Mangalambika hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5729368,
+      10.8717769
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7349947445"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7349947445",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "yama-dharmaraja-tiruvarur-tn",
+    "name": {
+      "en": "Yama Dharmaraja",
+      "ta": "எமதர்மராஜா சன்னதி",
+      "local": "Yama Dharmaraja"
+    },
+    "names": {
+      "ta": "எமதர்மராஜா சன்னதி",
+      "en": "Yama Dharmaraja"
+    },
+    "searchText": "Yama Dharmaraja எமதர்மராஜா சன்னதி Yama Dharmaraja எமதர்மராஜா சன்னதி Yama Dharmaraja hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5733922,
+      10.8715313
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7349947446"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7349947446",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "agasteeshwarar-tiruvarur-tn",
+    "name": {
+      "en": "Agasteeshwarar",
+      "ta": "அகஸ்தீசுவரர்",
+      "local": "Agasteeshwarar"
+    },
+    "names": {
+      "ta": "அகஸ்தீசுவரர்",
+      "en": "Agasteeshwarar"
+    },
+    "searchText": "Agasteeshwarar அகஸ்தீசுவரர் Agasteeshwarar அகஸ்தீசுவரர் Agasteeshwarar hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.563575,
+      10.8563688
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7350265887"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7350265887",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "karpagambika-tiruvarur-tn",
+    "name": {
+      "en": "Karpagambika",
+      "ta": "கற்பகாம்பாள்",
+      "local": "Karpagambika"
+    },
+    "names": {
+      "ta": "கற்பகாம்பாள்",
+      "en": "Karpagambika"
+    },
+    "searchText": "Karpagambika கற்பகாம்பாள் Karpagambika கற்பகாம்பாள் Karpagambika hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5636528,
+      10.8564139
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7350265888"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7350265888",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "ayya-nursery-garden-tiruvarur-tn",
+    "name": {
+      "en": "Ayya nursery Garden",
+      "local": "Ayya nursery Garden"
+    },
+    "names": {
+      "en": "Ayya nursery Garden"
+    },
+    "searchText": "Ayya nursery Garden Ayya nursery Garden Ayya nursery Garden garden Tiruvarur TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3313772,
+      10.9050143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8826429756"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8826429756",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "rahmania-mosque-tiruvarur-tn",
+    "name": {
+      "en": "Rahmania Mosque",
+      "local": "Rahmania Mosque"
+    },
+    "names": {
+      "en": "Rahmania Mosque"
+    },
+    "searchText": "Rahmania Mosque Rahmania Mosque Rahmania Mosque mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6327109,
+      10.4271446
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9565761837"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9565761837",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "al-ameen-masjid-tiruvarur-tn",
+    "name": {
+      "en": "Al Ameen Masjid",
+      "local": "Al Ameen Masjid"
+    },
+    "names": {
+      "en": "Al Ameen Masjid"
+    },
+    "searchText": "Al Ameen Masjid Al Ameen Masjid Al Ameen Masjid Athikkadai mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:athikkadai",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Athikkadai",
+    "deity": null,
+    "coordinates": [
+      79.5036274,
+      10.7536191
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10116747284"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10116747284",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "big-masjid-tiruvarur-tn",
+    "name": {
+      "en": "Big Masjid",
+      "local": "Big Masjid"
+    },
+    "names": {
+      "en": "Big Masjid"
+    },
+    "searchText": "Big Masjid Big Masjid Big Masjid Athikkadai mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:athikkadai",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Athikkadai",
+    "deity": null,
+    "coordinates": [
+      79.5037238,
+      10.7495146
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10116747285"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10116747285",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "west-masjid-tiruvarur-tn",
+    "name": {
+      "en": "West Masjid",
+      "local": "West Masjid"
+    },
+    "names": {
+      "en": "West Masjid"
+    },
+    "searchText": "West Masjid West Masjid West Masjid Athikkadai mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:athikkadai",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Athikkadai",
+    "deity": null,
+    "coordinates": [
+      79.5000473,
+      10.7502265
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10116747286"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10116747286",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "vkm-habula-masjid-tiruvarur-tn",
+    "name": {
+      "en": "VKM Habula Masjid",
+      "local": "VKM Habula Masjid"
+    },
+    "names": {
+      "en": "VKM Habula Masjid"
+    },
+    "searchText": "VKM Habula Masjid VKM Habula Masjid VKM Habula Masjid Athikkadai mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:athikkadai",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Athikkadai",
+    "deity": null,
+    "coordinates": [
+      79.5010512,
+      10.7568569
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10116747287"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10116747287",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "thawheed-marcus-tiruvarur-tn",
+    "name": {
+      "en": "Thawheed Marcus",
+      "local": "Thawheed Marcus"
+    },
+    "names": {
+      "en": "Thawheed Marcus"
+    },
+    "searchText": "Thawheed Marcus Thawheed Marcus Thawheed Marcus Athikkadai mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:athikkadai",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Athikkadai",
+    "deity": null,
+    "coordinates": [
+      79.5077097,
+      10.7499187
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10116747288"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10116747288",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "arulmigu-sri-vidya-rajagopalaswamy-temple-mannargudi-tiruvarur-tn",
+    "name": {
+      "en": "Arulmigu Sri Vidya Rajagopalaswamy Temple, Mannargudi",
+      "ta": "அருள்மிகு ஸ்ரீ வித்யா ராஜகோபால சுவாமி திருக்கோவில், மன்னார்குடி",
+      "local": "Arulmigu Sri Vidya Rajagopalaswamy Temple, Mannargudi"
+    },
+    "names": {
+      "ml": "ശ്രീ വിദ്യാരാജഗോപാല സ്വാമി തിരുക്കോവിൽ, മന്നാർകുടി",
+      "ta": "அருள்மிகு ஸ்ரீ வித்யா ராஜகோபால சுவாமி திருக்கோவில், மன்னார்குடி",
+      "en": "Arulmigu Sri Vidya Rajagopalaswamy Temple, Mannargudi"
+    },
+    "searchText": "Arulmigu Sri Vidya Rajagopalaswamy Temple, Mannargudi அருள்மிகு ஸ்ரீ வித்யா ராஜகோபால சுவாமி திருக்கோவில், மன்னார்குடி Arulmigu Sri Vidya Rajagopalaswamy Temple, Mannargudi ശ്രീ വിദ്യാരാജഗോപാല സ്വാമി തിരുക്കോവിൽ, മന്നാർകുടി அருள்மிகு ஸ்ரீ வித்யா ராஜகோபால சுவாமி திருக்கோவில், மன்னார்குடி Arulmigu Sri Vidya Rajagopalaswamy Temple, Mannargudi hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4422345,
+      10.666976
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11473199025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11473199025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvarur-tiruvarur-tn-node-11782297031",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvarur",
+      "local": "Unnamed hindu temple near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvarur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvarur Unnamed hindu temple near Tiruvarur hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3361466,
+      10.9104147
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11782297031"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11782297031",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.023Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvarur-tiruvarur-tn-node-11782297032",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvarur",
+      "ta": "ஶ்ரீ செல்வ விநாயகர் ஆலயம்",
+      "local": "ஶ்ரீ செல்வ விநாயகர் ஆலயம்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ செல்வ விநாயகர் ஆலயம்",
+      "en": "Unnamed hindu temple near Tiruvarur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvarur ஶ்ரீ செல்வ விநாயகர் ஆலயம் ஶ்ரீ செல்வ விநாயகர் ஆலயம் ஶ்ரீ செல்வ விநாயகர் ஆலயம் Unnamed hindu temple near Tiruvarur Ganesha hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.3347981,
+      10.909021
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11782297032"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11782297032",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvarur-tiruvarur-tn-node-11782297034",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvarur",
+      "local": "Unnamed hindu temple near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvarur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvarur Unnamed hindu temple near Tiruvarur hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3294266,
+      10.9017546
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11782297034"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11782297034",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvarur-tiruvarur-tn-node-11782297037",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvarur",
+      "local": "Unnamed hindu temple near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvarur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvarur Unnamed hindu temple near Tiruvarur hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2903709,
+      10.8793507
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11782297037"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11782297037",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tiruvarur-tiruvarur-tn-node-11782297044",
+    "name": {
+      "en": "Unnamed hindu temple near Tiruvarur",
+      "local": "Unnamed hindu temple near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tiruvarur"
+    },
+    "searchText": "Unnamed hindu temple near Tiruvarur Unnamed hindu temple near Tiruvarur hindu temple Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3221358,
+      10.8963462
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11782297044"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11782297044",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "south-indian-taj-mahal-tiruvarur-tn",
+    "name": {
+      "en": "South Indian Taj mahal",
+      "local": "South Indian Taj mahal"
+    },
+    "names": {
+      "en": "South Indian Taj mahal"
+    },
+    "searchText": "South Indian Taj mahal South Indian Taj mahal South Indian Taj mahal attraction Tiruvarur TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.576666,
+      10.7934923
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12136027756"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12136027756",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "nurul-hudha-masjid-tiruvarur-tn",
+    "name": {
+      "en": "Nurul Hudha Masjid",
+      "local": "Nurul Hudha Masjid"
+    },
+    "names": {
+      "en": "Nurul Hudha Masjid"
+    },
+    "searchText": "Nurul Hudha Masjid Nurul Hudha Masjid Nurul Hudha Masjid Needamangalam mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:needamangalam",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Needamangalam",
+    "deity": null,
+    "coordinates": [
+      79.4174552,
+      10.767944
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12139856610"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12139856610",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "hussainiya-tiruvarur-tn",
+    "name": {
+      "en": "Hussainiya",
+      "local": "Hussainiya"
+    },
+    "names": {
+      "en": "Hussainiya"
+    },
+    "searchText": "Hussainiya Hussainiya Hussainiya Needamangalam mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:needamangalam",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Needamangalam",
+    "deity": null,
+    "coordinates": [
+      79.4132501,
+      10.771216
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12139886411"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12139886411",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "jamia-masjid-tiruvarur-tn-node-12139896997",
+    "name": {
+      "en": "Jamia Masjid",
+      "local": "Jamia Masjid"
+    },
+    "names": {
+      "en": "Jamia Masjid"
+    },
+    "searchText": "Jamia Masjid Jamia Masjid Jamia Masjid Needamangalam mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:needamangalam",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": "Needamangalam",
+    "deity": null,
+    "coordinates": [
+      79.4247995,
+      10.7713092
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12139896997"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12139896997",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "st-antony-s-church-tiruvarur-tn",
+    "name": {
+      "en": "St Antony's Church",
+      "local": "St Antony's Church"
+    },
+    "names": {
+      "en": "St Antony's Church"
+    },
+    "searchText": "St Antony's Church St Antony's Church St Antony's Church church Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6139898,
+      10.7833922
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12451284552"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12451284552",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "dargha-tiruvarur-tn",
+    "name": {
+      "en": "Dargha",
+      "local": "Dargha"
+    },
+    "names": {
+      "en": "Dargha"
+    },
+    "searchText": "Dargha Dargha Dargha shrine Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.5082735,
+      10.3989483
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12705213301"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12705213301",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "tiruvarur-tn",
+    "name": {
+      "en": "சந்தை",
+      "local": "சந்தை"
+    },
+    "names": {
+      "en": "சந்தை"
+    },
+    "searchText": "சந்தை சந்தை சந்தை market Tiruvarur TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.497295,
+      10.4001277
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Th 08:00-20:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12705215006"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12705215006",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "hindu-temple-tiruvarur-tn",
+    "name": {
+      "en": "Hindu Temple",
+      "local": "Hindu Temple"
+    },
+    "names": {
+      "en": "Hindu Temple"
+    },
+    "searchText": "Hindu Temple Hindu Temple Hindu Temple shrine Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.498355,
+      10.4004209
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12705216603"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12705216603",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-tiruvarur-tiruvarur-tn",
+    "name": {
+      "en": "Unnamed shrine near Tiruvarur",
+      "local": "Unnamed shrine near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed shrine near Tiruvarur"
+    },
+    "searchText": "Unnamed shrine near Tiruvarur Unnamed shrine near Tiruvarur shrine Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4969845,
+      10.4003832
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12705216801"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12705216801",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-tiruvarur-tiruvarur-tn-node-13014629302",
+    "name": {
+      "en": "Unnamed mosque near Tiruvarur",
+      "local": "Unnamed mosque near Tiruvarur"
+    },
+    "names": {
+      "en": "Unnamed mosque near Tiruvarur"
+    },
+    "searchText": "Unnamed mosque near Tiruvarur Unnamed mosque near Tiruvarur mosque Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3429699,
+      10.9048561
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13014629302"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13014629302",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  },
+  {
+    "slug": "tntj-masjid-tiruvarur-tn",
+    "name": {
+      "en": "TNTJ Masjid",
+      "local": "TNTJ Masjid"
+    },
+    "names": {
+      "en": "TNTJ Masjid"
+    },
+    "searchText": "TNTJ Masjid TNTJ Masjid TNTJ Masjid shrine Tiruvarur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tiruvarur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tiruvarur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3466175,
+      10.9041565
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14288712200"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14288712200",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:31.024Z"
+  }
+]

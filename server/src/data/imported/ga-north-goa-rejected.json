@@ -1,0 +1,1622 @@
+[
+  {
+    "osmId": "node/493623284",
+    "name": "Colva Beach",
+    "coordinates": [
+      73.9137265,
+      15.2756507
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/1002534290",
+    "name": "Arossim Beach",
+    "coordinates": [
+      73.8929125,
+      15.3351328
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/1633026612",
+    "name": "Our Lady of Lourdes Church, Utorda",
+    "coordinates": [
+      73.9133496,
+      15.32496
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/1707049649",
+    "name": "Sunset Point вид на Тамбли Сурла",
+    "coordinates": [
+      74.2646383,
+      15.4098607
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/1889370739",
+    "name": "Margao Fish Market",
+    "coordinates": [
+      73.9580987,
+      15.2860649
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/1889370743",
+    "name": "Margao Market",
+    "coordinates": [
+      73.958029,
+      15.2854284
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2082435927",
+    "name": "Maruthi Mandhir",
+    "coordinates": [
+      73.9814325,
+      15.2763603
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2084208092",
+    "name": "Siddeshwar Devasthan",
+    "coordinates": [
+      73.735151,
+      15.608287
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2479826377",
+    "name": null,
+    "coordinates": [
+      73.7347032,
+      15.6056917
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2623715350",
+    "name": null,
+    "coordinates": [
+      73.9138239,
+      15.2776689
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2634447577",
+    "name": "Cansaulim Beach",
+    "coordinates": [
+      73.8960344,
+      15.3267818
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2634447591",
+    "name": null,
+    "coordinates": [
+      73.9151802,
+      15.2976894
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2634447620",
+    "name": "Utorda Beach",
+    "coordinates": [
+      73.898934,
+      15.3196353
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2637221112",
+    "name": "Betalbatim Beach",
+    "coordinates": [
+      73.9077452,
+      15.2931923
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2637221291",
+    "name": null,
+    "coordinates": [
+      73.9020421,
+      15.3395433
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/2637221292",
+    "name": null,
+    "coordinates": [
+      73.9008611,
+      15.3601179
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/3105409183",
+    "name": "Chapora Fish Market",
+    "coordinates": [
+      73.7384847,
+      15.6084022
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/3248805261",
+    "name": "Arambol Beach Mountain",
+    "coordinates": [
+      73.6994459,
+      15.6933618
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/3289901179",
+    "name": "Sunset Beach",
+    "coordinates": [
+      73.9050309,
+      15.3010263
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/3734348073",
+    "name": "Ancient Cross",
+    "coordinates": [
+      73.786133,
+      15.4110807
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/3799318434",
+    "name": "Udear Springs",
+    "coordinates": [
+      73.9464745,
+      15.3479781
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/3961897363",
+    "name": "Elephant ride",
+    "coordinates": [
+      74.2454975,
+      15.3377046
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4109577090",
+    "name": "Carmelite Monastery",
+    "coordinates": [
+      73.96569,
+      15.271816
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4225389589",
+    "name": null,
+    "coordinates": [
+      73.98351,
+      15.28103
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4235120292",
+    "name": "St. Rita's Church",
+    "coordinates": [
+      74.0070427,
+      15.2910005
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4236982493",
+    "name": "Our Lady Of Snow Church",
+    "coordinates": [
+      73.9847343,
+      15.3139614
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4236997193",
+    "name": "Rayeshwar Temple",
+    "coordinates": [
+      73.9842426,
+      15.3197341
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4237013791",
+    "name": "St. Francis Xavier Chapel",
+    "coordinates": [
+      73.98989,
+      15.326421
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4242322089",
+    "name": "Our Lady of Fatima Chapel",
+    "coordinates": [
+      73.95434,
+      15.33023
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4254510162",
+    "name": "Church of Our Lady of Livra Febres",
+    "coordinates": [
+      73.91586,
+      15.374475
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4259954489",
+    "name": "Dona Paula Chapel",
+    "coordinates": [
+      73.80335,
+      15.455168
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4269208991",
+    "name": "Abyss Marine Fish Aquarium",
+    "coordinates": [
+      73.9259669,
+      15.3741003
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4269324291",
+    "name": "Monte Hill Viewpoint",
+    "coordinates": [
+      73.9625311,
+      15.2798058
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4270038692",
+    "name": "Ashvek Vintage world- Car Museum",
+    "coordinates": [
+      73.9416552,
+      15.3208441
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4270045092",
+    "name": "Techspots",
+    "coordinates": [
+      73.9765,
+      15.2831
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4270094091",
+    "name": "Big Foot Cross Museum",
+    "coordinates": [
+      73.9876,
+      15.339523
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4270094790",
+    "name": "Ancestral Goa",
+    "coordinates": [
+      73.98668,
+      15.339748
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4271954996",
+    "name": "Holy Cross (Vollant)",
+    "coordinates": [
+      73.917244,
+      15.307054
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4286097195",
+    "name": "Old Church Sancoale",
+    "coordinates": [
+      73.89294,
+      15.4064
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4286102092",
+    "name": "Blessed Joseph Vaz Sanctuary",
+    "coordinates": [
+      73.90393,
+      15.391062
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4286103894",
+    "name": "IPC EL-SHADDAI VASCO, GOA",
+    "coordinates": [
+      73.829515,
+      15.396201
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4291049590",
+    "name": "St. Francis Xavier Church",
+    "coordinates": [
+      74.05936,
+      15.289353
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4294057390",
+    "name": "Holy Cross Chapel",
+    "coordinates": [
+      73.9388928,
+      15.3880235
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4294800623",
+    "name": "Our Lady of Candelaria Church",
+    "coordinates": [
+      73.813054,
+      15.386917
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4295600692",
+    "name": "Our Lady of Rosary Chapel",
+    "coordinates": [
+      73.961639,
+      15.291057
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4296327405",
+    "name": "Martyr's Memorial",
+    "coordinates": [
+      73.8641013,
+      15.7965661
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4296329897",
+    "name": "St Sebastin Chapel",
+    "coordinates": [
+      73.929184,
+      15.32059
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4296790798",
+    "name": "Christ Rei Chapel",
+    "coordinates": [
+      73.91147,
+      15.308122
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4296792389",
+    "name": "Capela de Nossa Senhora da Piedade",
+    "coordinates": [
+      73.9169,
+      15.305422
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4298743994",
+    "name": "Tamil Methodist Church",
+    "coordinates": [
+      73.96435,
+      15.276296
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4298747701",
+    "name": "Derasar",
+    "coordinates": [
+      73.96375,
+      15.273318
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4298768989",
+    "name": "Poriebhat chapel",
+    "coordinates": [
+      73.936874,
+      15.347271
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4298772289",
+    "name": "Our Lady of Monsaratte Chapel",
+    "coordinates": [
+      73.9667,
+      15.308368
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4299439408",
+    "name": "Mae de Deus Church",
+    "coordinates": [
+      73.975332,
+      15.341263
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4303624693",
+    "name": "Our Lady of Mount Carmel Chapel, Mungul",
+    "coordinates": [
+      73.9483,
+      15.281885
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4307051289",
+    "name": "Milsim Goa PaintBall",
+    "coordinates": [
+      73.939759,
+      15.32193
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4307338092",
+    "name": "St. Anthony Chapel",
+    "coordinates": [
+      73.9877,
+      15.337349
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4307338093",
+    "name": "St. Sebastian Chapel",
+    "coordinates": [
+      73.98597,
+      15.335702
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4307352693",
+    "name": "Our Lady of Candeleria Chapel",
+    "coordinates": [
+      73.99722,
+      15.336439
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4307352694",
+    "name": "Our Lady of Candelaria",
+    "coordinates": [
+      73.988928,
+      15.332993
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4307397889",
+    "name": "St. Sebastian Chapel",
+    "coordinates": [
+      73.98918,
+      15.335647
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4307398589",
+    "name": "Ambora Spring",
+    "coordinates": [
+      73.9889,
+      15.336471
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4311034924",
+    "name": "Maison Rodesa",
+    "coordinates": [
+      73.8919606,
+      15.3502289
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4319289847",
+    "name": "Kuskem Waterfall",
+    "coordinates": [
+      74.1240471,
+      15.2992143
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4323097073",
+    "name": "Kesarvale Spring",
+    "coordinates": [
+      73.9290395,
+      15.3834701
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4325007602",
+    "name": "Sateri Temple",
+    "coordinates": [
+      74.189026,
+      15.41742
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4326450522",
+    "name": "Paradise Farm",
+    "coordinates": [
+      73.9623458,
+      15.2927611
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4344398693",
+    "name": "Damodar Temple",
+    "coordinates": [
+      73.957085,
+      15.280375
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4375372489",
+    "name": "Near Chapora Fort",
+    "coordinates": [
+      73.7321763,
+      15.6074052
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4378315391",
+    "name": "Virginkar Park",
+    "coordinates": [
+      73.98199,
+      15.27455
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4378354689",
+    "name": "Eden Gardens",
+    "coordinates": [
+      73.91052,
+      15.31028
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4389545889",
+    "name": "Tambdi Surla waterfall",
+    "coordinates": [
+      74.2658419,
+      15.4217996
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4395615793",
+    "name": "Sri Damodar Temple",
+    "coordinates": [
+      73.9570004,
+      15.276261
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4428514690",
+    "name": "Shiva's face",
+    "coordinates": [
+      73.7337345,
+      15.592392
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4528104810",
+    "name": null,
+    "coordinates": [
+      73.7373866,
+      15.6066307
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4535189412",
+    "name": "Our Lady of Perpetual Succour Chapel",
+    "coordinates": [
+      73.9433222,
+      15.3146342
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4548108303",
+    "name": "Bhagwan Mahaveer Wildlife sanctuary",
+    "coordinates": [
+      74.2495669,
+      15.3401129
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4548726791",
+    "name": "Carmelite Convent",
+    "coordinates": [
+      73.9458034,
+      15.309324
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4560525896",
+    "name": "Perpetual Gardens",
+    "coordinates": [
+      73.9048479,
+      15.3087004
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4560561392",
+    "name": null,
+    "coordinates": [
+      73.9248693,
+      15.2788971
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4566798293",
+    "name": "Devil's Canyon",
+    "coordinates": [
+      74.2622613,
+      15.3393306
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4569290498",
+    "name": null,
+    "coordinates": [
+      73.9187976,
+      15.3879146
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4623101400",
+    "name": "Madrasa Jama Masjid",
+    "coordinates": [
+      73.9645462,
+      15.2703504
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4642152261",
+    "name": "St. Sebastian's Chapel",
+    "coordinates": [
+      73.9573644,
+      15.2762142
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4692564598",
+    "name": null,
+    "coordinates": [
+      73.9098719,
+      15.3996983
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4730152837",
+    "name": null,
+    "coordinates": [
+      74.2715325,
+      15.4083741
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4813160324",
+    "name": "Kalasa Falls",
+    "coordinates": [
+      74.1896746,
+      15.6789114
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4813181922",
+    "name": "Surla Waterfalls",
+    "coordinates": [
+      74.1858964,
+      15.6750877
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4818386322",
+    "name": "Our Lady of Desterro",
+    "coordinates": [
+      73.8038432,
+      15.3978405
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/4945299384",
+    "name": null,
+    "coordinates": [
+      73.9110978,
+      15.3096383
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5065400570",
+    "name": "Holy Family Chapel",
+    "coordinates": [
+      73.9949746,
+      15.3072831
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5079152621",
+    "name": "Siridao Beach",
+    "coordinates": [
+      73.8620418,
+      15.4309011
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5198014880",
+    "name": "Shri Shantadurga Chamundeshwari Temple",
+    "coordinates": [
+      74.0197488,
+      15.2906577
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5198015616",
+    "name": null,
+    "coordinates": [
+      74.0110354,
+      15.2935349
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5198074920",
+    "name": null,
+    "coordinates": [
+      73.9540875,
+      15.272574
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5271745722",
+    "name": null,
+    "coordinates": [
+      73.6913054,
+      15.7863068
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5363385716",
+    "name": "The village",
+    "coordinates": [
+      73.951471,
+      15.3223772
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5578251336",
+    "name": "India Freedom Monument",
+    "coordinates": [
+      73.8328269,
+      15.3990741
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5642497477",
+    "name": "Dattatraya Temple",
+    "coordinates": [
+      74.1161724,
+      15.3355588
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/5809643255",
+    "name": "Aguada Rocky Beach",
+    "coordinates": [
+      73.768097,
+      15.4918737
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/6128194586",
+    "name": "Earth Bowl",
+    "coordinates": [
+      73.7339229,
+      15.5942946
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/6204178118",
+    "name": null,
+    "coordinates": [
+      73.7979689,
+      15.4598795
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/6263535785",
+    "name": "Handdi Khuris",
+    "coordinates": [
+      74.0052161,
+      15.2986148
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/7004095385",
+    "name": null,
+    "coordinates": [
+      74.1191342,
+      15.6496261
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/7530495780",
+    "name": null,
+    "coordinates": [
+      73.8386183,
+      15.370613
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/8409186083",
+    "name": null,
+    "coordinates": [
+      73.7777614,
+      15.4948118
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/8409209722",
+    "name": "Onyx Beach",
+    "coordinates": [
+      73.7777712,
+      15.4930465
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/8410667979",
+    "name": "Kaurati's Caves",
+    "coordinates": [
+      73.7660137,
+      15.4946528
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/8507369782",
+    "name": "Sunset point",
+    "coordinates": [
+      73.7423574,
+      15.5683215
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9057606886",
+    "name": null,
+    "coordinates": [
+      73.8867902,
+      15.383143
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9057606887",
+    "name": null,
+    "coordinates": [
+      73.9051151,
+      15.3863291
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9252137295",
+    "name": "Shri Shantadurga Temple",
+    "coordinates": [
+      74.0561713,
+      15.6735082
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9252137296",
+    "name": "Shri Nirankari Temple",
+    "coordinates": [
+      74.0532686,
+      15.6726027
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9413228215",
+    "name": null,
+    "coordinates": [
+      74.1439818,
+      15.2717656
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9413228216",
+    "name": null,
+    "coordinates": [
+      74.1075897,
+      15.2838954
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9492203417",
+    "name": null,
+    "coordinates": [
+      73.7358173,
+      15.7447787
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9579748811",
+    "name": null,
+    "coordinates": [
+      74.2679643,
+      15.5634072
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9840905045",
+    "name": null,
+    "coordinates": [
+      74.1525961,
+      15.699624
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/9853030519",
+    "name": "Novo Bazaar Chapel",
+    "coordinates": [
+      74.05155,
+      15.2912626
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10242095781",
+    "name": "Caranzalem Bay View Point",
+    "coordinates": [
+      73.7975788,
+      15.4596344
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10741818427",
+    "name": null,
+    "coordinates": [
+      73.7337686,
+      15.6010493
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10819517586",
+    "name": null,
+    "coordinates": [
+      73.7355531,
+      15.6071482
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10819517588",
+    "name": null,
+    "coordinates": [
+      73.7395529,
+      15.6045682
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10819637578",
+    "name": null,
+    "coordinates": [
+      73.7461864,
+      15.6060309
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10951606774",
+    "name": "Vagator Sunset Viewpoint",
+    "coordinates": [
+      73.7335655,
+      15.5993978
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10962018188",
+    "name": null,
+    "coordinates": [
+      73.7418792,
+      15.6036529
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10965960653",
+    "name": "Chapora Fort Hill",
+    "coordinates": [
+      73.7363559,
+      15.6059514
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10965960654",
+    "name": "Anjuna Hilltop",
+    "coordinates": [
+      73.7378096,
+      15.5877588
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10965960655",
+    "name": null,
+    "coordinates": [
+      73.7377855,
+      15.5874953
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10966170469",
+    "name": "Somnath Temple",
+    "coordinates": [
+      74.1372909,
+      15.3531886
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10966175427",
+    "name": "Shri Mana Guru Saton",
+    "coordinates": [
+      74.1184832,
+      15.3625998
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/10966245527",
+    "name": "Mahamaya Brahmani Temple",
+    "coordinates": [
+      74.1890917,
+      15.3575596
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11010706364",
+    "name": "Chikhale Waterfalls",
+    "coordinates": [
+      74.2543495,
+      15.6613098
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11160186810",
+    "name": "St. Sebastian Chapel",
+    "coordinates": [
+      73.9843695,
+      15.3194661
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11160193943",
+    "name": "Memorial For Goan Victims of 1918 Spanish Flu",
+    "coordinates": [
+      73.9839618,
+      15.3129806
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11160193946",
+    "name": "Raia Fish Market",
+    "coordinates": [
+      73.9843011,
+      15.3132639
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11160196871",
+    "name": "Holy Paddy Field Of Raia",
+    "coordinates": [
+      73.9861389,
+      15.3156831
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11203038388",
+    "name": "Monte Hill",
+    "coordinates": [
+      73.9628041,
+      15.2795641
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11302718927",
+    "name": null,
+    "coordinates": [
+      74.174028,
+      15.6613615
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11302719033",
+    "name": "Surla Waterfalls Viewpoint",
+    "coordinates": [
+      74.1746262,
+      15.6674177
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11302719140",
+    "name": "Vajra Sakkal Falls",
+    "coordinates": [
+      74.1072249,
+      15.6581848
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11302719173",
+    "name": null,
+    "coordinates": [
+      74.1247451,
+      15.6590216
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11397174257",
+    "name": null,
+    "coordinates": [
+      73.7364985,
+      15.5888484
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11397985798",
+    "name": "Waterfall ViewPoint",
+    "coordinates": [
+      74.2651818,
+      15.4227382
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11743418469",
+    "name": "Uland",
+    "coordinates": [
+      74.2140229,
+      15.730787
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/11747304170",
+    "name": null,
+    "coordinates": [
+      74.1698034,
+      15.7113827
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12252324904",
+    "name": "Peacock Hill",
+    "coordinates": [
+      73.7472869,
+      15.5933979
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12331574414",
+    "name": null,
+    "coordinates": [
+      74.2365235,
+      15.6680323
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12364201417",
+    "name": "Anjuna Valley Viewpoint",
+    "coordinates": [
+      73.7473331,
+      15.5934748
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12488913459",
+    "name": "Sunset Viewpoint",
+    "coordinates": [
+      73.7371485,
+      15.5845203
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12494409545",
+    "name": null,
+    "coordinates": [
+      73.7334184,
+      15.6052167
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12531681901",
+    "name": "Kasainath",
+    "coordinates": [
+      73.9969498,
+      15.6833481
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12550228901",
+    "name": "SunRiSet",
+    "coordinates": [
+      73.6833431,
+      15.7218726
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12570475763",
+    "name": null,
+    "coordinates": [
+      73.7375156,
+      15.6083197
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12570475772",
+    "name": "Ganapathy",
+    "coordinates": [
+      73.7353201,
+      15.6085921
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12570475787",
+    "name": null,
+    "coordinates": [
+      73.7351501,
+      15.6082435
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12851257167",
+    "name": null,
+    "coordinates": [
+      74.2710971,
+      15.3183353
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12851257193",
+    "name": null,
+    "coordinates": [
+      74.2582655,
+      15.3080701
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12851270229",
+    "name": "Avachitgad",
+    "coordinates": [
+      74.2487382,
+      15.4912972
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/12851270230",
+    "name": null,
+    "coordinates": [
+      74.2622566,
+      15.3747845
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13143799493",
+    "name": "Chapel",
+    "coordinates": [
+      73.8293808,
+      15.3927405
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13156009528",
+    "name": null,
+    "coordinates": [
+      74.2497253,
+      15.4193041
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13229162903",
+    "name": null,
+    "coordinates": [
+      74.117074,
+      15.4113194
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13239327781",
+    "name": null,
+    "coordinates": [
+      74.2689085,
+      15.6101002
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13259806876",
+    "name": "Dongarpal",
+    "coordinates": [
+      73.8966786,
+      15.7799655
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13260122926",
+    "name": "Old Holy Cross",
+    "coordinates": [
+      73.9311171,
+      15.3136557
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13260126574",
+    "name": "Holy Cross Chapel",
+    "coordinates": [
+      73.9303913,
+      15.3152268
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13270915443",
+    "name": null,
+    "coordinates": [
+      74.2050504,
+      15.3101397
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13318454144",
+    "name": null,
+    "coordinates": [
+      74.0549755,
+      15.6544658
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13318454145",
+    "name": null,
+    "coordinates": [
+      74.0296983,
+      15.6687839
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13318454146",
+    "name": null,
+    "coordinates": [
+      74.1040706,
+      15.6449405
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13318454147",
+    "name": "Panji Dongar",
+    "coordinates": [
+      74.0920114,
+      15.6401054
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13335841093",
+    "name": null,
+    "coordinates": [
+      74.2716204,
+      15.4084042
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13335856091",
+    "name": null,
+    "coordinates": [
+      74.2493099,
+      15.3737016
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13401324070",
+    "name": "Royatek Dongar",
+    "coordinates": [
+      74.1976261,
+      15.7262114
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13401598346",
+    "name": null,
+    "coordinates": [
+      74.1409349,
+      15.7182179
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13456297804",
+    "name": null,
+    "coordinates": [
+      74.1178035,
+      15.2947412
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13533640212",
+    "name": "Sankatmochan Mandir",
+    "coordinates": [
+      73.8071999,
+      15.3918535
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/13866520501",
+    "name": "Nossa senhora dos Milagres chapel, monte",
+    "coordinates": [
+      74.0157371,
+      15.2877172
+    ],
+    "reason": "outside_north-goa_polygon"
+  },
+  {
+    "osmId": "node/14104854258",
+    "name": "Windowpane Oyster Conservation Habitat",
+    "coordinates": [
+      73.8530481,
+      15.4028793
+    ],
+    "reason": "outside_north-goa_polygon"
+  }
+]

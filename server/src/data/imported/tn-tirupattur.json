@@ -1,0 +1,2667 @@
+[
+  {
+    "slug": "swamimalai-temple-tirupattur-tn",
+    "name": {
+      "en": "Swamimalai Temple",
+      "local": "Swamimalai Temple"
+    },
+    "names": {
+      "en": "Swamimalai Temple"
+    },
+    "searchText": "Swamimalai Temple Swamimalai Temple Swamimalai Temple hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6672848,
+      12.5976823
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1707027058"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1707027058",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.768Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-tirupattur-tirupattur-tn",
+    "name": {
+      "en": "Unnamed viewpoint near Tirupattur",
+      "local": "Unnamed viewpoint near Tirupattur"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Tirupattur"
+    },
+    "searchText": "Unnamed viewpoint near Tirupattur Unnamed viewpoint near Tirupattur viewpoint Tirupattur TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6377138,
+      12.5896901
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1930284237"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1930284237",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.774Z"
+  },
+  {
+    "slug": "murugan-temple-tirupattur-tn",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.6415441,
+      12.5882532
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2054665990"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2054665990",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.775Z"
+  },
+  {
+    "slug": "7th-curve-view-point-tirupattur-tn",
+    "name": {
+      "en": "7th Curve View Point",
+      "local": "7th Curve View Point"
+    },
+    "names": {
+      "en": "7th Curve View Point"
+    },
+    "searchText": "7th Curve View Point 7th Curve View Point 7th Curve View Point viewpoint Tirupattur TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6157049,
+      12.593762
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2057306936"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2057306936",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.775Z"
+  },
+  {
+    "slug": "village-temple-tirupattur-tn",
+    "name": {
+      "en": "Village Temple",
+      "local": "Village Temple"
+    },
+    "names": {
+      "en": "Village Temple"
+    },
+    "searchText": "Village Temple Village Temple Village Temple hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6574692,
+      12.5855275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3029217822"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3029217822",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.775Z"
+  },
+  {
+    "slug": "pasal-kuppe-tirupattur-tn",
+    "name": {
+      "en": "Pasal Kuppe",
+      "local": "Pasal Kuppe"
+    },
+    "names": {
+      "en": "Pasal Kuppe"
+    },
+    "searchText": "Pasal Kuppe Pasal Kuppe Pasal Kuppe peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8014125,
+      12.7758942
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5124896637"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5124896637",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.775Z"
+  },
+  {
+    "slug": "parthi-kondai-tirupattur-tn",
+    "name": {
+      "en": "Parthi Kondai",
+      "local": "Parthi Kondai"
+    },
+    "names": {
+      "en": "Parthi Kondai"
+    },
+    "searchText": "Parthi Kondai Parthi Kondai Parthi Kondai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7705134,
+      12.7947273
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5124896638"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5124896638",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.775Z"
+  },
+  {
+    "slug": "thanival-kuppe-tirupattur-tn",
+    "name": {
+      "en": "Thanival Kuppe",
+      "local": "Thanival Kuppe"
+    },
+    "names": {
+      "en": "Thanival Kuppe"
+    },
+    "searchText": "Thanival Kuppe Thanival Kuppe Thanival Kuppe peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8045856,
+      12.8266722
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5124896639"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5124896639",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.776Z"
+  },
+  {
+    "slug": "g-ll-malai-tirupattur-tn",
+    "name": {
+      "en": "Gāll Malai",
+      "local": "Gāll Malai"
+    },
+    "names": {
+      "en": "Gāll Malai"
+    },
+    "searchText": "Gāll Malai Gāll Malai Gāll Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7977813,
+      12.7391202
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5159808089"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5159808089",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.777Z"
+  },
+  {
+    "slug": "durgatta-malai-tirupattur-tn",
+    "name": {
+      "en": "Durgatta Malai",
+      "local": "Durgatta Malai"
+    },
+    "names": {
+      "en": "Durgatta Malai"
+    },
+    "searchText": "Durgatta Malai Durgatta Malai Durgatta Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7338637,
+      12.6665509
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5159808091"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5159808091",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.777Z"
+  },
+  {
+    "slug": "kadamba-malai-tirupattur-tn",
+    "name": {
+      "en": "Kadamba Malai",
+      "local": "Kadamba Malai"
+    },
+    "names": {
+      "en": "Kadamba Malai"
+    },
+    "searchText": "Kadamba Malai Kadamba Malai Kadamba Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7601279,
+      12.6787769
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5159808092"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5159808092",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.778Z"
+  },
+  {
+    "slug": "kambatti-malai-tirupattur-tn",
+    "name": {
+      "en": "Kambatti Malai",
+      "local": "Kambatti Malai"
+    },
+    "names": {
+      "en": "Kambatti Malai"
+    },
+    "searchText": "Kambatti Malai Kambatti Malai Kambatti Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7772083,
+      12.618311
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5159808094"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5159808094",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.778Z"
+  },
+  {
+    "slug": "matha-malai-tirupattur-tn",
+    "name": {
+      "en": "Matha Malai",
+      "local": "Matha Malai"
+    },
+    "names": {
+      "en": "Matha Malai"
+    },
+    "searchText": "Matha Malai Matha Malai Matha Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7822509,
+      12.5697479
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5159808095"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5159808095",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.778Z"
+  },
+  {
+    "slug": "kambugudi-malai-tirupattur-tn",
+    "name": {
+      "en": "Kambugudi Malai",
+      "local": "Kambugudi Malai"
+    },
+    "names": {
+      "en": "Kambugudi Malai"
+    },
+    "searchText": "Kambugudi Malai Kambugudi Malai Kambugudi Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7487179,
+      12.4941208
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161310387"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161310387",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.778Z"
+  },
+  {
+    "slug": "rangasamudram-guddai-tirupattur-tn",
+    "name": {
+      "en": "Rangasamudram Guddai",
+      "local": "Rangasamudram Guddai"
+    },
+    "names": {
+      "en": "Rangasamudram Guddai"
+    },
+    "searchText": "Rangasamudram Guddai Rangasamudram Guddai Rangasamudram Guddai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7203884,
+      12.4624327
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161310391"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161310391",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.778Z"
+  },
+  {
+    "slug": "perum-l-kovil-tirupattur-tn",
+    "name": {
+      "en": "Perumāl Kovil",
+      "local": "Perumāl Kovil"
+    },
+    "names": {
+      "en": "Perumāl Kovil"
+    },
+    "searchText": "Perumāl Kovil Perumāl Kovil Perumāl Kovil hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.629023,
+      12.5101048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161699953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161699953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "peram-l-kovil-tirupattur-tn",
+    "name": {
+      "en": "Peramāl Kovil",
+      "local": "Peramāl Kovil"
+    },
+    "names": {
+      "en": "Peramāl Kovil"
+    },
+    "searchText": "Peramāl Kovil Peramāl Kovil Peramāl Kovil hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6510318,
+      12.5219468
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161699958"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161699958",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "kushi-gutta-tirupattur-tn",
+    "name": {
+      "en": "Kushi Gutta",
+      "local": "Kushi Gutta"
+    },
+    "names": {
+      "en": "Kushi Gutta"
+    },
+    "searchText": "Kushi Gutta Kushi Gutta Kushi Gutta peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6948108,
+      12.5096125
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161699998"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161699998",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "padinadu-malai-tirupattur-tn",
+    "name": {
+      "en": "Padinadu Malai",
+      "local": "Padinadu Malai"
+    },
+    "names": {
+      "en": "Padinadu Malai"
+    },
+    "searchText": "Padinadu Malai Padinadu Malai Padinadu Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.695712,
+      12.4928534
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161699999"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161699999",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "domachi-guddai-tirupattur-tn",
+    "name": {
+      "en": "Domachi Guddai",
+      "local": "Domachi Guddai"
+    },
+    "names": {
+      "en": "Domachi Guddai"
+    },
+    "searchText": "Domachi Guddai Domachi Guddai Domachi Guddai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7132215,
+      12.495074
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161700000"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161700000",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "durga-malai-tirupattur-tn",
+    "name": {
+      "en": "Durga Malai",
+      "local": "Durga Malai"
+    },
+    "names": {
+      "en": "Durga Malai"
+    },
+    "searchText": "Durga Malai Durga Malai Durga Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7387132,
+      12.4531927
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161701151"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161701151",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "motub-di-malai-tirupattur-tn",
+    "name": {
+      "en": "Motubādi Malai",
+      "local": "Motubādi Malai"
+    },
+    "names": {
+      "en": "Motubādi Malai"
+    },
+    "searchText": "Motubādi Malai Motubādi Malai Motubādi Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6385917,
+      12.3476319
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161776445"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161776445",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "perum-l-malai-tirupattur-tn",
+    "name": {
+      "en": "Perumāl Malai",
+      "local": "Perumāl Malai"
+    },
+    "names": {
+      "en": "Perumāl Malai"
+    },
+    "searchText": "Perumāl Malai Perumāl Malai Perumāl Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6091947,
+      12.2668765
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161776446"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161776446",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "chankallu-malai-tirupattur-tn",
+    "name": {
+      "en": "Īchankallu Malai",
+      "local": "Īchankallu Malai"
+    },
+    "names": {
+      "en": "Īchankallu Malai"
+    },
+    "searchText": "Īchankallu Malai Īchankallu Malai Īchankallu Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.658719,
+      12.280631
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161776447"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161776447",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "kathar-ti-malai-tirupattur-tn",
+    "name": {
+      "en": "Katharāti Malai",
+      "local": "Katharāti Malai"
+    },
+    "names": {
+      "en": "Katharāti Malai"
+    },
+    "searchText": "Katharāti Malai Katharāti Malai Katharāti Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6706065,
+      12.2974038
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161776448"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161776448",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "tiruppatt-r-malai-tirupattur-tn",
+    "name": {
+      "en": "Tiruppattūr Malai",
+      "local": "Tiruppattūr Malai"
+    },
+    "names": {
+      "en": "Tiruppattūr Malai"
+    },
+    "searchText": "Tiruppattūr Malai Tiruppattūr Malai Tiruppattūr Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.689146,
+      12.317991
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161776449"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161776449",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "eruthu-guddai-tirupattur-tn",
+    "name": {
+      "en": "Eruthu Guddai",
+      "local": "Eruthu Guddai"
+    },
+    "names": {
+      "en": "Eruthu Guddai"
+    },
+    "searchText": "Eruthu Guddai Eruthu Guddai Eruthu Guddai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7323188,
+      12.4027963
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5161827283"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5161827283",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "kadamai-kallu-tirupattur-tn",
+    "name": {
+      "en": "Kadamai Kallu",
+      "local": "Kadamai Kallu"
+    },
+    "names": {
+      "en": "Kadamai Kallu"
+    },
+    "searchText": "Kadamai Kallu Kadamai Kallu Kadamai Kallu peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.8411994,
+      12.8415603
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163095876"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163095876",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "domban-kallu-tirupattur-tn",
+    "name": {
+      "en": "Domban Kallu",
+      "local": "Domban Kallu"
+    },
+    "names": {
+      "en": "Domban Kallu"
+    },
+    "searchText": "Domban Kallu Domban Kallu Domban Kallu peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7370946,
+      12.6992828
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163096257"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163096257",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "irulan-kallu-tirupattur-tn",
+    "name": {
+      "en": "Irulan kallu",
+      "local": "Irulan kallu"
+    },
+    "names": {
+      "en": "Irulan kallu"
+    },
+    "searchText": "Irulan kallu Irulan kallu Irulan kallu peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7394209,
+      12.6769798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163096258"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163096258",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "nadupattan-kallu-tirupattur-tn",
+    "name": {
+      "en": "Nadupattan Kallu",
+      "local": "Nadupattan Kallu"
+    },
+    "names": {
+      "en": "Nadupattan Kallu"
+    },
+    "searchText": "Nadupattan Kallu Nadupattan Kallu Nadupattan Kallu peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7344475,
+      12.6884836
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163096259"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163096259",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "sidapadi-gutta-tirupattur-tn",
+    "name": {
+      "en": "Sidapadi Gutta",
+      "local": "Sidapadi Gutta"
+    },
+    "names": {
+      "en": "Sidapadi Gutta"
+    },
+    "searchText": "Sidapadi Gutta Sidapadi Gutta Sidapadi Gutta peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6818075,
+      12.5545217
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163380073"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163380073",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "periya-gutta-tirupattur-tn",
+    "name": {
+      "en": "Periya Gutta",
+      "local": "Periya Gutta"
+    },
+    "names": {
+      "en": "Periya Gutta"
+    },
+    "searchText": "Periya Gutta Periya Gutta Periya Gutta peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6725807,
+      12.5819577
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163380074"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163380074",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "swami-gutta-tirupattur-tn",
+    "name": {
+      "en": "Swami Gutta",
+      "local": "Swami Gutta"
+    },
+    "names": {
+      "en": "Swami Gutta"
+    },
+    "searchText": "Swami Gutta Swami Gutta Swami Gutta peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6660146,
+      12.5993392
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163380075"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163380075",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "dombakai-gutta-tirupattur-tn",
+    "name": {
+      "en": "Dombakai Gutta",
+      "local": "Dombakai Gutta"
+    },
+    "names": {
+      "en": "Dombakai Gutta"
+    },
+    "searchText": "Dombakai Gutta Dombakai Gutta Dombakai Gutta peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6392891,
+      12.602051
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163380076"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163380076",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "kakershia-gudda-tirupattur-tn",
+    "name": {
+      "en": "Kakershia Gudda",
+      "local": "Kakershia Gudda"
+    },
+    "names": {
+      "en": "Kakershia Gudda"
+    },
+    "searchText": "Kakershia Gudda Kakershia Gudda Kakershia Gudda peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6212539,
+      12.578565
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163380077"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163380077",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "tamburan-gudda-tirupattur-tn",
+    "name": {
+      "en": "Tamburan Gudda",
+      "local": "Tamburan Gudda"
+    },
+    "names": {
+      "en": "Tamburan Gudda"
+    },
+    "searchText": "Tamburan Gudda Tamburan Gudda Tamburan Gudda peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6329698,
+      12.5507778
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163380078"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163380078",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "tengal-gutta-tirupattur-tn",
+    "name": {
+      "en": "Tengal Gutta",
+      "local": "Tengal Gutta"
+    },
+    "names": {
+      "en": "Tengal Gutta"
+    },
+    "searchText": "Tengal Gutta Tengal Gutta Tengal Gutta peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6434841,
+      12.5533907
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5163380079"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5163380079",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "nochukuttal-malai-tirupattur-tn",
+    "name": {
+      "en": "Nochukuttal Malai",
+      "local": "Nochukuttal Malai"
+    },
+    "names": {
+      "en": "Nochukuttal Malai"
+    },
+    "searchText": "Nochukuttal Malai Nochukuttal Malai Nochukuttal Malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.638581,
+      12.3894568
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5169021864"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5169021864",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "rangasw-mi-kovil-tirupattur-tn",
+    "name": {
+      "en": "Rangaswāmi Kovil",
+      "local": "Rangaswāmi Kovil"
+    },
+    "names": {
+      "en": "Rangaswāmi Kovil"
+    },
+    "searchText": "Rangaswāmi Kovil Rangaswāmi Kovil Rangaswāmi Kovil hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6217904,
+      12.5158759
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5169250059"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5169250059",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "unnamed-dam-near-tirupattur-tirupattur-tn",
+    "name": {
+      "en": "Unnamed dam near Tirupattur",
+      "local": "Unnamed dam near Tirupattur"
+    },
+    "names": {
+      "en": "Unnamed dam near Tirupattur"
+    },
+    "searchText": "Unnamed dam near Tirupattur Unnamed dam near Tirupattur dam Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7675363,
+      12.5620511
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5170898285"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5170898285",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.780Z"
+  },
+  {
+    "slug": "perum-l-kovil-tirupattur-tn-node-5170898802",
+    "name": {
+      "en": "Perumāl Kovil",
+      "local": "Perumāl Kovil"
+    },
+    "names": {
+      "en": "Perumāl Kovil"
+    },
+    "searchText": "Perumāl Kovil Perumāl Kovil Perumāl Kovil hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.709445,
+      12.5387106
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5170898802"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5170898802",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "unnamed-dam-near-tirupattur-tirupattur-tn-node-5176879267",
+    "name": {
+      "en": "Unnamed dam near Tirupattur",
+      "local": "Unnamed dam near Tirupattur"
+    },
+    "names": {
+      "en": "Unnamed dam near Tirupattur"
+    },
+    "searchText": "Unnamed dam near Tirupattur Unnamed dam near Tirupattur dam Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7288964,
+      12.7744188
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5176879267"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5176879267",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "mohideen-pura-masjid-tirupattur-tn",
+    "name": {
+      "en": "Mohideen pura Masjid",
+      "local": "Mohideen pura Masjid"
+    },
+    "names": {
+      "en": "Mohideen pura Masjid"
+    },
+    "searchText": "Mohideen pura Masjid Mohideen pura Masjid Mohideen pura Masjid mosque Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.716911,
+      12.7846033
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7723614620"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7723614620",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "vakkanampatti-temple-tirupattur-tn",
+    "name": {
+      "en": "Vakkanampatti Temple",
+      "local": "Vakkanampatti Temple"
+    },
+    "names": {
+      "en": "Vakkanampatti Temple"
+    },
+    "searchText": "Vakkanampatti Temple Vakkanampatti Temple Vakkanampatti Temple hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5817556,
+      12.5632874
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8757963659"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8757963659",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "pazhaiyur-mariamman-temple-tirupattur-tn",
+    "name": {
+      "en": "Pazhaiyur Mariamman Temple",
+      "local": "Pazhaiyur Mariamman Temple"
+    },
+    "names": {
+      "en": "Pazhaiyur Mariamman Temple"
+    },
+    "searchText": "Pazhaiyur Mariamman Temple Pazhaiyur Mariamman Temple Pazhaiyur Mariamman Temple Local Goddess / Amman hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.5831934,
+      12.5665973
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8778693467"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8778693467",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "bharatha-kovil-tirupattur-tn",
+    "name": {
+      "en": "Bharatha kovil",
+      "local": "Bharatha kovil"
+    },
+    "names": {
+      "en": "Bharatha kovil"
+    },
+    "searchText": "Bharatha kovil Bharatha kovil Bharatha kovil hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5889616,
+      12.5642882
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8778693469"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8778693469",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "chendraya-swamy-temple-tirupattur-tn",
+    "name": {
+      "en": "Chendraya swamy temple",
+      "local": "Chendraya swamy temple"
+    },
+    "names": {
+      "en": "Chendraya swamy temple"
+    },
+    "searchText": "Chendraya swamy temple Chendraya swamy temple Chendraya swamy temple hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5923176,
+      12.5554049
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8778693500"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8778693500",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tirupattur-tirupattur-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Tirupattur",
+      "local": "Unnamed hindu temple near Tirupattur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tirupattur"
+    },
+    "searchText": "Unnamed hindu temple near Tirupattur Unnamed hindu temple near Tirupattur hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5998939,
+      12.7452251
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9539298299"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9539298299",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tirupattur-tirupattur-tn-node-9813590821",
+    "name": {
+      "en": "Unnamed hindu temple near Tirupattur",
+      "local": "Unnamed hindu temple near Tirupattur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tirupattur"
+    },
+    "searchText": "Unnamed hindu temple near Tirupattur Unnamed hindu temple near Tirupattur hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5099962,
+      12.5315199
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9813590821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9813590821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tirupattur-tirupattur-tn-node-10792871674",
+    "name": {
+      "en": "Unnamed hindu temple near Tirupattur",
+      "local": "Unnamed hindu temple near Tirupattur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tirupattur"
+    },
+    "searchText": "Unnamed hindu temple near Tirupattur Unnamed hindu temple near Tirupattur hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5697426,
+      12.6193957
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10792871674"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10792871674",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tirupattur-tirupattur-tn-node-10792875786",
+    "name": {
+      "en": "Unnamed hindu temple near Tirupattur",
+      "local": "Unnamed hindu temple near Tirupattur"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tirupattur"
+    },
+    "searchText": "Unnamed hindu temple near Tirupattur Unnamed hindu temple near Tirupattur hindu temple Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.476607,
+      12.5812747
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10792875786"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10792875786",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "talakkal-malai-tirupattur-tn",
+    "name": {
+      "en": "Talakkal malai",
+      "local": "Talakkal malai"
+    },
+    "names": {
+      "en": "Talakkal malai"
+    },
+    "searchText": "Talakkal malai Talakkal malai Talakkal malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7509495,
+      12.7267654
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921968676"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921968676",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "temple-tirupattur-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7344425,
+      12.395483
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921992918"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921992918",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "dombakkal-gutta-tirupattur-tn",
+    "name": {
+      "en": "Dombakkal Gutta",
+      "local": "Dombakkal Gutta"
+    },
+    "names": {
+      "en": "Dombakkal Gutta"
+    },
+    "searchText": "Dombakkal Gutta Dombakkal Gutta Dombakkal Gutta peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6403199,
+      12.6056314
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921995129"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921995129",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "totti-guddai-tirupattur-tn",
+    "name": {
+      "en": "Totti Guddai",
+      "local": "Totti Guddai"
+    },
+    "names": {
+      "en": "Totti Guddai"
+    },
+    "searchText": "Totti Guddai Totti Guddai Totti Guddai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6996474,
+      12.5796446
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921997124"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921997124",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "murugan-temple-tirupattur-tn-node-10921997417",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan shrine Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:murugan",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "shrine",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.6199898,
+      12.5443937
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921997417"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921997417",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "padinadu-malai-tirupattur-tn-node-10921997418",
+    "name": {
+      "en": "Padinadu malai",
+      "local": "Padinadu malai"
+    },
+    "names": {
+      "en": "Padinadu malai"
+    },
+    "searchText": "Padinadu malai Padinadu malai Padinadu malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6864633,
+      12.491094
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921997418"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921997418",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "munukal-malai-tirupattur-tn",
+    "name": {
+      "en": "Munukal malai",
+      "local": "Munukal malai"
+    },
+    "names": {
+      "en": "Munukal malai"
+    },
+    "searchText": "Munukal malai Munukal malai Munukal malai peak Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7654953,
+      12.7106317
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10922002872"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10922002872",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "temple-tirupattur-tn-node-10922006217",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.7280756,
+      12.416706
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10922006217"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10922006217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "swamimalai-viewpoint-tirupattur-tn",
+    "name": {
+      "en": "Swamimalai Viewpoint",
+      "local": "Swamimalai Viewpoint"
+    },
+    "names": {
+      "en": "Swamimalai Viewpoint"
+    },
+    "searchText": "Swamimalai Viewpoint Swamimalai Viewpoint Swamimalai Viewpoint viewpoint Tirupattur TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6670443,
+      12.5975646
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11232804753"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11232804753",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "masjid-e-aqsa-eidgah-masjid-tirupattur-tn",
+    "name": {
+      "en": "Masjid E Aqsa / Eidgah Masjid",
+      "local": "Masjid E Aqsa / Eidgah Masjid"
+    },
+    "names": {
+      "en": "Masjid E Aqsa / Eidgah Masjid"
+    },
+    "searchText": "Masjid E Aqsa / Eidgah Masjid Masjid E Aqsa / Eidgah Masjid Masjid E Aqsa / Eidgah Masjid mosque Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5650934,
+      12.4978276
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12038665887"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12038665887",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "rector-office-tirupattur-tn",
+    "name": {
+      "en": "Rector office",
+      "local": "Rector office"
+    },
+    "names": {
+      "en": "Rector office"
+    },
+    "searchText": "Rector office Rector office Rector office memorial Tirupattur TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6328713,
+      12.5854341
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13108194269"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13108194269",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "church-tirupattur-tn",
+    "name": {
+      "en": "Church",
+      "local": "Church"
+    },
+    "names": {
+      "en": "Church"
+    },
+    "searchText": "Church Church Church church Tirupattur TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6331374,
+      12.5854006
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13108194270"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13108194270",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "armamalai-caves-tirupattur-tn",
+    "name": {
+      "en": "Armamalai Caves",
+      "local": "Armamalai Caves"
+    },
+    "names": {
+      "en": "Armamalai Caves"
+    },
+    "searchText": "Armamalai Caves Armamalai Caves Armamalai Caves archaeological site Tirupattur TN",
+    "type": "heritage",
+    "tags": [
+      "archaeological_site",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "archaeological site"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6405444,
+      12.760157
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14020771394"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14020771394",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  },
+  {
+    "slug": "fundera-park-tirupattur-tn",
+    "name": {
+      "en": "Fundera Park",
+      "local": "Fundera Park"
+    },
+    "names": {
+      "en": "Fundera Park"
+    },
+    "searchText": "Fundera Park Fundera Park Fundera Park vellore park Tirupattur TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:vellore",
+      "osm_import",
+      "tirupattur"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tirupattur",
+    "village": "vellore",
+    "deity": null,
+    "coordinates": [
+      78.6424966,
+      12.5627317
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 09:30-18:30",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14132871266"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14132871266",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:05:37.781Z"
+  }
+]

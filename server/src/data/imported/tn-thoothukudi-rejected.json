@@ -1,0 +1,623 @@
+[
+  {
+    "osmId": "node/1685457447",
+    "name": "Vellankanni Mary",
+    "coordinates": [
+      77.8073691,
+      8.3673284
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/3154748181",
+    "name": "Sahaya Matha Church",
+    "coordinates": [
+      77.738714,
+      8.6892797
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/4399374508",
+    "name": "CSI Church",
+    "coordinates": [
+      77.8704778,
+      8.3362676
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/4399374586",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      77.8651571,
+      8.3350392
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/4764533056",
+    "name": null,
+    "coordinates": [
+      77.7039396,
+      8.7511702
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/4911019220",
+    "name": null,
+    "coordinates": [
+      77.9214808,
+      9.3541188
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/5226050972",
+    "name": null,
+    "coordinates": [
+      78.2158649,
+      9.3481806
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/8418491719",
+    "name": null,
+    "coordinates": [
+      77.7122504,
+      8.5680781
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/8868135745",
+    "name": "St. Francis Xavier's Grotto",
+    "coordinates": [
+      78.0677219,
+      8.3736262
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/8868135767",
+    "name": null,
+    "coordinates": [
+      78.0639041,
+      8.3728905
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/8868135768",
+    "name": null,
+    "coordinates": [
+      78.0638878,
+      8.3729093
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/8920042153",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      77.7558001,
+      8.6991886
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/8922358124",
+    "name": "Shri Srinivasa Perumal Temple",
+    "coordinates": [
+      77.7064773,
+      8.7251487
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9195725338",
+    "name": "Kamakshi Amman Temple",
+    "coordinates": [
+      77.7706902,
+      8.7141186
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9276816096",
+    "name": "Mahadeva swamy temple",
+    "coordinates": [
+      77.7559526,
+      8.7055112
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9526214862",
+    "name": "Arulmigu Palayam Salai Kumaraswamy Temple",
+    "coordinates": [
+      77.7086873,
+      8.7290271
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9725952419",
+    "name": "Ooikkatta Swamy Temple",
+    "coordinates": [
+      77.6949687,
+      8.6785432
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9725952420",
+    "name": null,
+    "coordinates": [
+      77.7006054,
+      8.6755059
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9725953618",
+    "name": null,
+    "coordinates": [
+      78.0985588,
+      8.4713046
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9736263019",
+    "name": null,
+    "coordinates": [
+      78.0488511,
+      8.4020298
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9736263417",
+    "name": null,
+    "coordinates": [
+      78.1129222,
+      8.4893815
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9743031917",
+    "name": null,
+    "coordinates": [
+      77.6968255,
+      8.6764865
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9774195619",
+    "name": "Durgai Amman Temple main enterance",
+    "coordinates": [
+      77.8131245,
+      8.7862764
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9844675348",
+    "name": "Inurtruangai amman",
+    "coordinates": [
+      77.7891535,
+      8.4255356
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9861738368",
+    "name": "Manonmaneeshwar Temple",
+    "coordinates": [
+      77.7913667,
+      8.4225727
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9935812017",
+    "name": "Masjidus Salaam Jumma Masjid",
+    "coordinates": [
+      77.751927,
+      8.7278318
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/9953981192",
+    "name": "Sathiram Pallivasal",
+    "coordinates": [
+      77.7041958,
+      8.7282443
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/10131884972",
+    "name": null,
+    "coordinates": [
+      77.7736908,
+      8.3492751
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/10131910581",
+    "name": null,
+    "coordinates": [
+      77.8235766,
+      8.3797055
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/10252330518",
+    "name": "Kattu Jumma Masjid",
+    "coordinates": [
+      77.7068085,
+      8.6995329
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11342664949",
+    "name": null,
+    "coordinates": [
+      77.9201703,
+      9.2611122
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11535657086",
+    "name": null,
+    "coordinates": [
+      77.713176,
+      8.6559972
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11535657087",
+    "name": null,
+    "coordinates": [
+      77.7236386,
+      8.6629715
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11535717492",
+    "name": null,
+    "coordinates": [
+      77.7030576,
+      8.3353871
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319232",
+    "name": "Immanuel Assembly Of God Church",
+    "coordinates": [
+      77.6849701,
+      8.718727
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319233",
+    "name": null,
+    "coordinates": [
+      77.7340657,
+      8.7265467
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319239",
+    "name": "Prasanna Vinayagar Kovil",
+    "coordinates": [
+      77.7333803,
+      8.7225706
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319240",
+    "name": "Mela Vaasal Subramaniya Swamy Temple",
+    "coordinates": [
+      77.7333878,
+      8.7228441
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319244",
+    "name": null,
+    "coordinates": [
+      77.7367737,
+      8.7211021
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319245",
+    "name": "C.S.I. Christ Church",
+    "coordinates": [
+      77.728971,
+      8.7097287
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319246",
+    "name": "St. Antony's Church",
+    "coordinates": [
+      77.735417,
+      8.7113895
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868319257",
+    "name": "Sri Valampuli Amman Temple",
+    "coordinates": [
+      77.6921239,
+      8.7285454
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11868374577",
+    "name": "Arulmigu Sri Sundara Vinayagar Temple",
+    "coordinates": [
+      77.6850955,
+      8.713999
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/11980355660",
+    "name": "Maipparai Hill Temple",
+    "coordinates": [
+      77.7274146,
+      9.2424623
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12076631058",
+    "name": "Sri Mutharamman Temple",
+    "coordinates": [
+      78.1039311,
+      8.4742709
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12076631059",
+    "name": "Shri Santhana Mariamman Temple",
+    "coordinates": [
+      78.1032777,
+      8.4747479
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12076631060",
+    "name": "Sri Sastha Temple",
+    "coordinates": [
+      78.105054,
+      8.4740307
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077114636",
+    "name": "Sippikulam Church",
+    "coordinates": [
+      78.2499809,
+      8.997427
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077114637",
+    "name": "Sippikulam Sri Muthuramman Temple",
+    "coordinates": [
+      78.2484006,
+      8.9971478
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077128921",
+    "name": "Esakkiyamman Temple",
+    "coordinates": [
+      78.2533557,
+      9.0019851
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077141476",
+    "name": "Periya Swamipuram Periya Temple",
+    "coordinates": [
+      78.3258774,
+      9.0512643
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077143951",
+    "name": "Vinagayar Temple",
+    "coordinates": [
+      78.3354295,
+      9.0570814
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077143952",
+    "name": "Pathrakaliamman Temple",
+    "coordinates": [
+      78.3346926,
+      9.055966
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077147997",
+    "name": "Pachaiyapuram Arulmigu Sri Pathirakaliamman Temple",
+    "coordinates": [
+      78.3447879,
+      9.0644828
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077147998",
+    "name": "Sri Kaniyamman Temple",
+    "coordinates": [
+      78.345025,
+      9.0648731
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12077147999",
+    "name": "Sri Pon Ayyan Kanni Kovil",
+    "coordinates": [
+      78.3454561,
+      9.0642112
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12536345237",
+    "name": null,
+    "coordinates": [
+      77.7088536,
+      8.7310962
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12536385328",
+    "name": null,
+    "coordinates": [
+      77.6990462,
+      8.3350375
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12622173906",
+    "name": null,
+    "coordinates": [
+      77.9149401,
+      9.3457186
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/12622196961",
+    "name": "St. Joseph Church",
+    "coordinates": [
+      77.7314726,
+      8.7965131
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/13059688051",
+    "name": null,
+    "coordinates": [
+      77.7979822,
+      8.7122892
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/13059712984",
+    "name": null,
+    "coordinates": [
+      77.8208955,
+      8.7076127
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/13164948178",
+    "name": "Amman",
+    "coordinates": [
+      77.7900055,
+      8.7161097
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/13164948180",
+    "name": "Krishna",
+    "coordinates": [
+      77.7925461,
+      8.7178914
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/13607099898",
+    "name": null,
+    "coordinates": [
+      77.7127766,
+      8.743865
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/13607110901",
+    "name": null,
+    "coordinates": [
+      77.710788,
+      8.7655368
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/13607110903",
+    "name": null,
+    "coordinates": [
+      77.723854,
+      8.7848309
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/14015240232",
+    "name": "CSI Christ Church",
+    "coordinates": [
+      77.713175,
+      8.6700061
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  },
+  {
+    "osmId": "node/14333399696",
+    "name": "Sri Mariyamman Temple",
+    "coordinates": [
+      77.9860123,
+      9.3315951
+    ],
+    "reason": "outside_thoothukudi_polygon"
+  }
+]

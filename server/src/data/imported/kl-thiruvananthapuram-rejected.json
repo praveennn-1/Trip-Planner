@@ -1,0 +1,299 @@
+[
+  {
+    "osmId": "node/309907456",
+    "name": "Kovalam Lighthouse",
+    "coordinates": [
+      76.9796488,
+      8.3828903
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/309910994",
+    "name": "Elephants Shelter",
+    "coordinates": [
+      76.714644,
+      8.8183655
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/312999730",
+    "name": "Samudra Beach",
+    "coordinates": [
+      76.9732065,
+      8.3962303
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/1304203246",
+    "name": "St Antony's",
+    "coordinates": [
+      77.2091463,
+      8.3126953
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/3438751680",
+    "name": "Bhuthanatha Temple",
+    "coordinates": [
+      76.7143527,
+      8.8589585
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/4606630596",
+    "name": "SNDP Kappil",
+    "coordinates": [
+      76.6781348,
+      8.7815198
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/4606658905",
+    "name": "Kappil Lake",
+    "coordinates": [
+      76.6704997,
+      8.7864379
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/4606682190",
+    "name": "Kollam district Starting Point",
+    "coordinates": [
+      76.6697419,
+      8.7866743
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/4832179568",
+    "name": "திருபரப்பு அருவி",
+    "coordinates": [
+      77.2593978,
+      8.391332
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/5197615421",
+    "name": "Mullakkara Sree Ayiravilly Temple",
+    "coordinates": [
+      76.9345155,
+      8.7787075
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/5293593590",
+    "name": null,
+    "coordinates": [
+      77.2347933,
+      8.3373938
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/5328803065",
+    "name": null,
+    "coordinates": [
+      77.2521257,
+      8.4781026
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/5368250321",
+    "name": "Poredom Muslim Jamaath",
+    "coordinates": [
+      76.833911,
+      8.854074
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/5368257850",
+    "name": "Kalladathanni Vattathil Waterfall",
+    "coordinates": [
+      76.8245404,
+      8.8534184
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/5686413221",
+    "name": null,
+    "coordinates": [
+      77.1815815,
+      8.3441145
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/6841499999",
+    "name": "Varinjam Mahadevar Temple",
+    "coordinates": [
+      76.7435617,
+      8.8579267
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/6894768330",
+    "name": "Mosque ,pulippara",
+    "coordinates": [
+      76.9365018,
+      8.8283883
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7008008591",
+    "name": "jumah mosque poovar",
+    "coordinates": [
+      77.0707653,
+      8.3159689
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7130314849",
+    "name": "sree maha ganapathy temple",
+    "coordinates": [
+      77.087757,
+      8.4017278
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/7140746302",
+    "name": "UKF Garden",
+    "coordinates": [
+      76.7390008,
+      8.800276
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7362032227",
+    "name": null,
+    "coordinates": [
+      76.6758277,
+      8.814981
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7362032228",
+    "name": "Ayiravalli Temple",
+    "coordinates": [
+      76.6799299,
+      8.8174142
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7365863275",
+    "name": "Thudayannoor Sree Arathakandappan Kshethram",
+    "coordinates": [
+      76.9428821,
+      8.8576362
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7365871909",
+    "name": "Kattukulam Murugan Temple",
+    "coordinates": [
+      76.6693268,
+      8.8137751
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7384838763",
+    "name": "Sree bhadra devi temple chithara",
+    "coordinates": [
+      76.9671101,
+      8.8218441
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7391860819",
+    "name": "Marthoma Church, Poovar",
+    "coordinates": [
+      77.0618949,
+      8.3208932
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7457359544",
+    "name": null,
+    "coordinates": [
+      76.6682451,
+      8.7886548
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7463971971",
+    "name": "The pentacostal mission",
+    "coordinates": [
+      76.7552059,
+      8.8585839
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7467600943",
+    "name": "Paripaly Market",
+    "coordinates": [
+      76.7592714,
+      8.8123297
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7468130724",
+    "name": "Valiyathura Fish Market",
+    "coordinates": [
+      76.9251804,
+      8.4645603
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/7469432487",
+    "name": "Kalluvathukkal Masjid",
+    "coordinates": [
+      76.7445723,
+      8.8330781
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7473204712",
+    "name": "Muthala Pozhi View Point",
+    "coordinates": [
+      76.7847861,
+      8.630381
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  },
+  {
+    "osmId": "node/7473204713",
+    "name": "Muthala Pozhi View Point 2",
+    "coordinates": [
+      76.7837937,
+      8.6313092
+    ],
+    "reason": "outside_thiruvananthapuram_polygon"
+  }
+]

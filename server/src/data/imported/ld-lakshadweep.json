@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "mosque-lakshadweep-ld",
+    "name": {
+      "en": "Mosque",
+      "local": "Mosque"
+    },
+    "names": {
+      "ar": "مسجد",
+      "en": "Mosque"
+    },
+    "searchText": "Mosque Mosque مسجد Mosque mosque Lakshadweep LD",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "lakshadweep"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "LD",
+    "districtSlug": "lakshadweep",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.1979677,
+      10.8678947
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1602091818"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1602091818",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:09.251Z"
+  },
+  {
+    "slug": "unnamed-lighthouse-near-lakshadweep-lakshadweep-ld",
+    "name": {
+      "en": "Unnamed lighthouse near Lakshadweep",
+      "local": "Unnamed lighthouse near Lakshadweep"
+    },
+    "names": {
+      "en": "Unnamed lighthouse near Lakshadweep"
+    },
+    "searchText": "Unnamed lighthouse near Lakshadweep Unnamed lighthouse near Lakshadweep lighthouse Lakshadweep LD",
+    "type": "heritage",
+    "tags": [
+      "lighthouse",
+      "osm_import",
+      "lakshadweep"
+    ],
+    "categories": [
+      "lighthouse"
+    ],
+    "stateCode": "LD",
+    "districtSlug": "lakshadweep",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.1887669,
+      11.5974358
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14182690801",
+      "wikidataId": "Q141458971"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14182690801",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:09.251Z"
+  },
+  {
+    "slug": "thinnakara-lighthouse-lakshadweep-ld",
+    "name": {
+      "en": "Thinnakara Lighthouse",
+      "local": "Thinnakara Lighthouse"
+    },
+    "names": {
+      "en": "Thinnakara Lighthouse"
+    },
+    "searchText": "Thinnakara Lighthouse Thinnakara Lighthouse Thinnakara Lighthouse lighthouse Lakshadweep LD",
+    "type": "heritage",
+    "tags": [
+      "lighthouse",
+      "osm_import",
+      "lakshadweep"
+    ],
+    "categories": [
+      "lighthouse"
+    ],
+    "stateCode": "LD",
+    "districtSlug": "lakshadweep",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.3156327,
+      10.9433446
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14183693863",
+      "wikidataId": "Q141467492"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14183693863",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:09.252Z"
+  }
+]

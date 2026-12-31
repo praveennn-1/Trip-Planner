@@ -1,0 +1,56 @@
+[
+  {
+    "osmId": "node/4770915328",
+    "name": "Haripur Zamidar Bari",
+    "coordinates": [
+      91.2574905,
+      24.1085218
+    ],
+    "reason": "outside_west-tripura_polygon"
+  },
+  {
+    "osmId": "node/5172418925",
+    "name": "College Masjid",
+    "coordinates": [
+      91.3026818,
+      24.1106634
+    ],
+    "reason": "outside_west-tripura_polygon"
+  },
+  {
+    "osmId": "node/5172423527",
+    "name": "Madhabpur Central Eidgah",
+    "coordinates": [
+      91.2975102,
+      24.1052899
+    ],
+    "reason": "outside_west-tripura_polygon"
+  },
+  {
+    "osmId": "node/5172679434",
+    "name": "ঝুলন মন্দির",
+    "coordinates": [
+      91.2896214,
+      24.095384
+    ],
+    "reason": "outside_west-tripura_polygon"
+  },
+  {
+    "osmId": "node/5172684567",
+    "name": "Madhabpur Bazar",
+    "coordinates": [
+      91.2884262,
+      24.0951141
+    ],
+    "reason": "outside_west-tripura_polygon"
+  },
+  {
+    "osmId": "node/5174048246",
+    "name": "Islampur Bazar ইসলামপুর বাজার",
+    "coordinates": [
+      91.262471,
+      24.0736664
+    ],
+    "reason": "outside_west-tripura_polygon"
+  }
+]

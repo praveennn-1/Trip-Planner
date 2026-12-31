@@ -1,0 +1,1460 @@
+[
+  {
+    "osmId": "node/353395202",
+    "name": "Temple",
+    "coordinates": [
+      77.0822266,
+      10.0881152
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/353395204",
+    "name": "Tea",
+    "coordinates": [
+      77.0878224,
+      10.0902362
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/560839865",
+    "name": null,
+    "coordinates": [
+      77.0186903,
+      10.0368533
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/560839880",
+    "name": "Cheeyappara Waterfalls",
+    "coordinates": [
+      76.8302748,
+      10.0544072
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/765712383",
+    "name": "Muthalakkodam Church",
+    "coordinates": [
+      76.7331651,
+      9.9106152
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/841739796",
+    "name": "Poovakulam Church",
+    "coordinates": [
+      76.62775,
+      9.8438065
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1116485254",
+    "name": "St. Mary's Forane",
+    "coordinates": [
+      76.7785615,
+      9.9200022
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1147743226",
+    "name": null,
+    "coordinates": [
+      76.9254077,
+      10.2548147
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1165401199",
+    "name": "Kanjar Church",
+    "coordinates": [
+      76.791143,
+      9.8266656
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1172852060",
+    "name": null,
+    "coordinates": [
+      77.0436206,
+      10.0540985
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1172853030",
+    "name": null,
+    "coordinates": [
+      77.0603346,
+      10.0644725
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1566779261",
+    "name": "Cheenikuzhi Church",
+    "coordinates": [
+      76.843588,
+      9.8885257
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1665839599",
+    "name": null,
+    "coordinates": [
+      77.0607,
+      10.0896
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1668684526",
+    "name": null,
+    "coordinates": [
+      76.847,
+      10.038
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1668690629",
+    "name": "MAR IGNATHIOS NOORONO JACOBITE SYRIAN CHURCH,14TH MILE",
+    "coordinates": [
+      76.8941732,
+      10.028906
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1668694786",
+    "name": null,
+    "coordinates": [
+      76.9529936,
+      10.0163556
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1668697736",
+    "name": "Deepa World Spicegarden",
+    "coordinates": [
+      76.9984579,
+      10.023656
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1718995957",
+    "name": "Thumpichi Mala Building",
+    "coordinates": [
+      76.8424538,
+      9.8199117
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1718995964",
+    "name": "Thumpichi Mala Top of way of cross",
+    "coordinates": [
+      76.842545,
+      9.8195209
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1720261103",
+    "name": "Thanamkunnam Church (Old town church)",
+    "coordinates": [
+      76.702549,
+      9.8947946
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1770658410",
+    "name": "Neeramthanam Church",
+    "coordinates": [
+      76.6457253,
+      9.8249631
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1996938797",
+    "name": "Irukallumpara",
+    "coordinates": [
+      76.8324009,
+      9.8588532
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/1997344337",
+    "name": null,
+    "coordinates": [
+      76.8307969,
+      9.8688289
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2013145789",
+    "name": null,
+    "coordinates": [
+      76.5669872,
+      10.2883117
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2013991060",
+    "name": "Knai Thoma Tower",
+    "coordinates": [
+      76.2120387,
+      10.1987135
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2080124718",
+    "name": "Ezhunilakkutthu",
+    "coordinates": [
+      76.8377502,
+      9.9608761
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2081993259",
+    "name": "Ponmudi Hanging Bridge",
+    "coordinates": [
+      77.056824,
+      9.9638305
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2085390130",
+    "name": "St. Sebastian Church",
+    "coordinates": [
+      76.6709558,
+      9.8279043
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2241717761",
+    "name": "Kurishumala",
+    "coordinates": [
+      76.8072668,
+      9.8372132
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2315578530",
+    "name": null,
+    "coordinates": [
+      76.8234391,
+      9.8062202
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2368784904",
+    "name": null,
+    "coordinates": [
+      76.57658,
+      9.8095653
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2528098252",
+    "name": "st. sebastians church annanad",
+    "coordinates": [
+      76.3261929,
+      10.2752717
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2528805438",
+    "name": "velupully temple",
+    "coordinates": [
+      76.3204354,
+      10.2771772
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2528936526",
+    "name": "church",
+    "coordinates": [
+      76.2966788,
+      10.2687261
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2528942952",
+    "name": "kadukutty church",
+    "coordinates": [
+      76.3091987,
+      10.2681363
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2528953554",
+    "name": "St Marys Church Koratty",
+    "coordinates": [
+      76.3447478,
+      10.2636685
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2587602899",
+    "name": "Puthukkulathumana Nagaraja Temple",
+    "coordinates": [
+      76.6985198,
+      9.9084291
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2893099642",
+    "name": null,
+    "coordinates": [
+      77.0262468,
+      9.9728286
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2893469716",
+    "name": "St. Thomas Forane Church",
+    "coordinates": [
+      76.9609483,
+      9.9168352
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2893469733",
+    "name": "Sree Narayanaguru Temple",
+    "coordinates": [
+      76.9590272,
+      9.9187443
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2905873493",
+    "name": "Cheeyappara Waterfalls",
+    "coordinates": [
+      76.8298745,
+      10.0541203
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2914697931",
+    "name": "Nellapara Palli",
+    "coordinates": [
+      76.6778056,
+      9.8462997
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2914737260",
+    "name": "Little Flower Catholic Church",
+    "coordinates": [
+      76.6928769,
+      9.8573803
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2915657909",
+    "name": "St. Mary's Forane CHurch",
+    "coordinates": [
+      76.7026777,
+      9.890747
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2915687468",
+    "name": "Gandhi square",
+    "coordinates": [
+      76.7114041,
+      9.8969463
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2984336578",
+    "name": "Alekadu sreedharma daiva kshethram",
+    "coordinates": [
+      76.39154,
+      9.8271267
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/2990412885",
+    "name": "murinjapuzha fish market",
+    "coordinates": [
+      76.3906609,
+      9.8201056
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3132596879",
+    "name": "anantha vishnu temple",
+    "coordinates": [
+      76.3924131,
+      9.8298365
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3137756495",
+    "name": "Devi's Temple",
+    "coordinates": [
+      76.7278669,
+      9.8997732
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3138218017",
+    "name": "Thakhwa Masjid",
+    "coordinates": [
+      76.7340008,
+      9.8990149
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3158128887",
+    "name": "Eravikulam Mala",
+    "coordinates": [
+      77.0740501,
+      10.2260072
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3158128893",
+    "name": "Naikolli Mala",
+    "coordinates": [
+      77.0431326,
+      10.1518335
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3158128901",
+    "name": "Siluva Mala",
+    "coordinates": [
+      77.0848262,
+      10.2805127
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3158152602",
+    "name": "Samba Mala",
+    "coordinates": [
+      77.0430418,
+      10.2668551
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3249487934",
+    "name": "St. Mary's Knanaya Catholic Church Veliyannoor",
+    "coordinates": [
+      76.6088029,
+      9.8295418
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3412340126",
+    "name": "Monippally Mahadevi Temple",
+    "coordinates": [
+      76.5708153,
+      9.8104156
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3439035638",
+    "name": "Ezhalloor Church",
+    "coordinates": [
+      76.7265022,
+      9.9463674
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3687088576",
+    "name": "BhuvaneshwaryTemple",
+    "coordinates": [
+      76.3349089,
+      10.2111968
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3753001462",
+    "name": "Kuravan Mala",
+    "coordinates": [
+      76.9794457,
+      9.8415188
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3753001463",
+    "name": "Kurathi Mala",
+    "coordinates": [
+      76.9740168,
+      9.8455772
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3831061262",
+    "name": "Cheenikkal Bhagavathy Temple",
+    "coordinates": [
+      76.3385672,
+      10.2849206
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3831067457",
+    "name": "Mullackal Bhagavathy Temple",
+    "coordinates": [
+      76.3299372,
+      10.2827894
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3842289580",
+    "name": "Sndp Temple",
+    "coordinates": [
+      76.909525,
+      9.9672685
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3844227621",
+    "name": "Cheraman Museum",
+    "coordinates": [
+      76.2017857,
+      10.2142563
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3854128771",
+    "name": "St.Sebastian's church",
+    "coordinates": [
+      76.9073334,
+      9.9683781
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3870703093",
+    "name": "Valara Waterfalls",
+    "coordinates": [
+      76.8395362,
+      10.046571
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/3949963127",
+    "name": "Todupuzha Town Church",
+    "coordinates": [
+      76.7085251,
+      9.8951614
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4118603692",
+    "name": "Mala Jewish Cemetery",
+    "coordinates": [
+      76.2682817,
+      10.2402418
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4118631889",
+    "name": "st. antonys chapal",
+    "coordinates": [
+      76.3218193,
+      10.204428
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4122489992",
+    "name": "purakkulam bridge",
+    "coordinates": [
+      76.3109986,
+      10.2318616
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4122489993",
+    "name": "mullankuzhi",
+    "coordinates": [
+      76.2879966,
+      10.2328881
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4293139091",
+    "name": "Nallamudi Poonjolai",
+    "coordinates": [
+      76.9350701,
+      10.2530396
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4293139092",
+    "name": "Ohm Adhi Muruga Holy Place",
+    "coordinates": [
+      76.9344722,
+      10.2526029
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4293144294",
+    "name": "Mari Amman Thiru Kovil",
+    "coordinates": [
+      76.9363005,
+      10.2629893
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4293145093",
+    "name": "Temple",
+    "coordinates": [
+      76.9449775,
+      10.2882672
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4294259589",
+    "name": "St. Thomas Church",
+    "coordinates": [
+      76.5298276,
+      10.2917333
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4349692489",
+    "name": "St: Xavier's Church, S. Thanissery",
+    "coordinates": [
+      76.2782999,
+      10.2139492
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4530460464",
+    "name": "Thrikkekunnu Siva Temple",
+    "coordinates": [
+      76.6407801,
+      9.8841293
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4537406930",
+    "name": "St Mary's Church, Kalayanthani",
+    "coordinates": [
+      76.7762838,
+      9.8727646
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4537406931",
+    "name": "Jumah Masjid Konthalapalli",
+    "coordinates": [
+      76.7799769,
+      9.8724803
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4537441514",
+    "name": "St Sebastians Church Pannimattom",
+    "coordinates": [
+      76.8304017,
+      9.8486687
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4558562694",
+    "name": "Vathikudi",
+    "coordinates": [
+      77.0487992,
+      9.8843267
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4561184089",
+    "name": "St. Mary's church",
+    "coordinates": [
+      76.817784,
+      9.9789013
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4568066533",
+    "name": "Meenuliyanpara",
+    "coordinates": [
+      76.8656538,
+      10.0007745
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4568070358",
+    "name": "kambakakkanam",
+    "coordinates": [
+      76.8383874,
+      9.9737522
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4568073467",
+    "name": null,
+    "coordinates": [
+      76.8637978,
+      10.0020388
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4578679995",
+    "name": "Viczana matha Church",
+    "coordinates": [
+      76.7252901,
+      9.8992507
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4614382593",
+    "name": "Kalloor Siddhiq Juma Masjid",
+    "coordinates": [
+      76.3182818,
+      10.2484428
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4621817191",
+    "name": "Photo Point",
+    "coordinates": [
+      77.089065,
+      10.0923553
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4623725138",
+    "name": "Krishna Temple",
+    "coordinates": [
+      76.2664149,
+      10.255634
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4627941691",
+    "name": "Pothamedu",
+    "coordinates": [
+      77.064075,
+      10.059648
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4690945379",
+    "name": "St. Mary's Church",
+    "coordinates": [
+      76.3397905,
+      10.2163605
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4800802942",
+    "name": "Uduppi temple",
+    "coordinates": [
+      76.1994507,
+      10.2068411
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/4988302483",
+    "name": "Chettarickal Mahadeva Temple",
+    "coordinates": [
+      76.3575457,
+      10.2510631
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5068708622",
+    "name": "Anaimudi view",
+    "coordinates": [
+      77.082205,
+      10.1493322
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5134637110",
+    "name": "Kanni Mala",
+    "coordinates": [
+      77.0866393,
+      10.1368151
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5224499172",
+    "name": "Eruma Mala",
+    "coordinates": [
+      77.0620526,
+      10.2405347
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5224499196",
+    "name": "Umaya Mala",
+    "coordinates": [
+      77.0846271,
+      10.174543
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5224499201",
+    "name": "Anamudi",
+    "coordinates": [
+      77.0616674,
+      10.1700233
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5358598312",
+    "name": "St. Mary's Church",
+    "coordinates": [
+      77.0556558,
+      9.9058669
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5358618093",
+    "name": "St. Mary's Kananaya Catholic",
+    "coordinates": [
+      76.7419806,
+      9.8409225
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5463574823",
+    "name": "Attukad waterfall",
+    "coordinates": [
+      77.0586226,
+      10.0535036
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5679149628",
+    "name": "St Antony's Church",
+    "coordinates": [
+      76.8748022,
+      10.0291455
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5907605810",
+    "name": "Kulappurackal Temple",
+    "coordinates": [
+      76.3266064,
+      10.273754
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5907633482",
+    "name": "Palliyil Bhagavathi Temple",
+    "coordinates": [
+      76.3229821,
+      10.2753597
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/5907648560",
+    "name": "Kambalath Temple",
+    "coordinates": [
+      76.3253763,
+      10.286369
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6037164927",
+    "name": null,
+    "coordinates": [
+      76.2999117,
+      10.1849633
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6039537186",
+    "name": "Saju Joseph Menachery's farm house.",
+    "coordinates": [
+      76.3904244,
+      10.2833368
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6069157521",
+    "name": "De Paul Church",
+    "coordinates": [
+      76.7189995,
+      9.8998349
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6200141330",
+    "name": null,
+    "coordinates": [
+      77.0585084,
+      10.0750266
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6232415087",
+    "name": "Cheeky river crossing to Latchmi Estate",
+    "coordinates": [
+      77.056862,
+      10.0723383
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6235897186",
+    "name": "Tea paddies",
+    "coordinates": [
+      77.0872786,
+      10.0918752
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6235948285",
+    "name": "Tea paddies panorama",
+    "coordinates": [
+      77.0881105,
+      10.0909965
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6312124105",
+    "name": "micro view point",
+    "coordinates": [
+      76.9365545,
+      9.8600296
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6312132839",
+    "name": "Baghath Maram",
+    "coordinates": [
+      76.9405193,
+      9.8509613
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6312132840",
+    "name": "Gillatin Tree",
+    "coordinates": [
+      76.9410841,
+      9.8511407
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6312137885",
+    "name": "St. Mary's Church",
+    "coordinates": [
+      76.9703348,
+      9.8957751
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6375856385",
+    "name": "Ripple Waterfalls",
+    "coordinates": [
+      77.0627685,
+      9.9818197
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6384941078",
+    "name": "Sanjo Mount Vadakkammury",
+    "coordinates": [
+      76.6783523,
+      9.8678667
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6384944546",
+    "name": "St.Joseph Church",
+    "coordinates": [
+      76.6778585,
+      9.8680541
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6537569564",
+    "name": "Mala Synagogue",
+    "coordinates": [
+      76.2629552,
+      10.240298
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6620340640",
+    "name": null,
+    "coordinates": [
+      77.0183149,
+      10.0724672
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6620340671",
+    "name": null,
+    "coordinates": [
+      77.0496357,
+      10.0711335
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6624527760",
+    "name": null,
+    "coordinates": [
+      77.040883,
+      10.1434954
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6624527761",
+    "name": null,
+    "coordinates": [
+      77.040887,
+      10.1438895
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6624527762",
+    "name": null,
+    "coordinates": [
+      77.0385803,
+      10.1435555
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6624527770",
+    "name": null,
+    "coordinates": [
+      77.0398198,
+      10.1430168
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6624527775",
+    "name": null,
+    "coordinates": [
+      77.0362227,
+      10.1424149
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6743733213",
+    "name": "St. Kuriakose Orthodox Church",
+    "coordinates": [
+      76.3662007,
+      10.2535441
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6810778146",
+    "name": "Microwave view point",
+    "coordinates": [
+      76.9373727,
+      9.8554896
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6888695868",
+    "name": "christ king church",
+    "coordinates": [
+      76.3267127,
+      10.2342889
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6897376397",
+    "name": "Muncipal park",
+    "coordinates": [
+      76.7123491,
+      9.8983281
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6897439746",
+    "name": "St Augustine church",
+    "coordinates": [
+      76.6856628,
+      9.8522085
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/6959255228",
+    "name": "chakkamattil temple",
+    "coordinates": [
+      76.2161085,
+      10.2162993
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7035726885",
+    "name": "Sunset point",
+    "coordinates": [
+      77.0390793,
+      10.041295
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7076760662",
+    "name": "Sree Kaimal Matapathi Devi Temple",
+    "coordinates": [
+      76.1972978,
+      10.2913253
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083426575",
+    "name": "Anakkal Dhanwanthari Temple Office",
+    "coordinates": [
+      76.2255809,
+      10.2926099
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083441001",
+    "name": "Marhoom Faqeer Mohammed Haji Maqram",
+    "coordinates": [
+      76.2088648,
+      10.2747437
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083441582",
+    "name": "Devi Temple, Paighode",
+    "coordinates": [
+      76.2036141,
+      10.2928374
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083448539",
+    "name": "St Joseph Church സെന്റ് ജോസഫ് ചർച്ച്",
+    "coordinates": [
+      76.1997154,
+      10.2859546
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083448544",
+    "name": "Mada",
+    "coordinates": [
+      76.2005041,
+      10.2825593
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083450870",
+    "name": "Anakkal Dhanwanthari Temple",
+    "coordinates": [
+      76.225822,
+      10.292463
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083451547",
+    "name": "Sree Kaimal Matapathi Devi Temple",
+    "coordinates": [
+      76.1988493,
+      10.2919684
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083454915",
+    "name": "Kunnath Masjid",
+    "coordinates": [
+      76.2049357,
+      10.2655838
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083464050",
+    "name": "mayasannidhi temple",
+    "coordinates": [
+      76.1998016,
+      10.2864761
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083478385",
+    "name": "Panikasheri Temple",
+    "coordinates": [
+      76.200042,
+      10.2840812
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083480883",
+    "name": "ചാലങ്ങാത്ത്-കാട്ടുപറമ്പിൽ ശ്രീഭുവനേശ്വരി ക്ഷേത്രം",
+    "coordinates": [
+      76.1991851,
+      10.2806449
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7083496552",
+    "name": "Viruthyil Temple",
+    "coordinates": [
+      76.1994047,
+      10.2813649
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7101661885",
+    "name": "Hill Top View Point",
+    "coordinates": [
+      77.0436079,
+      10.0541086
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7118610017",
+    "name": "Tiger Caves - Trekking to Nakshatrakuthu Waterfalls",
+    "coordinates": [
+      76.9480345,
+      10.088947
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7142450667",
+    "name": "Ardha nareeswara Temple",
+    "coordinates": [
+      76.2201195,
+      10.2749812
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7142473954",
+    "name": "തൈനകത്ത് ക്ഷേത്രം",
+    "coordinates": [
+      76.2183728,
+      10.2779587
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7142473955",
+    "name": "Kodakaparambu Shiva Kshethram",
+    "coordinates": [
+      76.2122703,
+      10.2775868
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7142477408",
+    "name": "വാത്യാട്ട് അമ്പലം",
+    "coordinates": [
+      76.216321,
+      10.2733005
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7142641144",
+    "name": "അമ്പലം",
+    "coordinates": [
+      76.2069312,
+      10.2476036
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7142701541",
+    "name": "ചാപ്പാറ ശ്രീ കൃഷ്ണ ക്ഷേത്രം",
+    "coordinates": [
+      76.2118524,
+      10.2293711
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7158767023",
+    "name": "Temple",
+    "coordinates": [
+      76.1937471,
+      10.2524236
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7161880446",
+    "name": "St.Marys Church,Arakulam(New)",
+    "coordinates": [
+      76.8309298,
+      9.8104541
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7185689921",
+    "name": "St.George Church Calvarymount",
+    "coordinates": [
+      77.0268478,
+      9.8232766
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7215859528",
+    "name": "town juma masjid",
+    "coordinates": [
+      76.7142289,
+      9.8981053
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7318358983",
+    "name": "Mudakkari Devi Temple",
+    "coordinates": [
+      76.4760967,
+      9.8273012
+    ],
+    "reason": "outside_ernakulam_polygon"
+  },
+  {
+    "osmId": "node/7318525789",
+    "name": "St.Joseph RC Chapel Erumpayam",
+    "coordinates": [
+      76.4726801,
+      9.8201655
+    ],
+    "reason": "outside_ernakulam_polygon"
+  }
+]

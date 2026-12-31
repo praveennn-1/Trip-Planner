@@ -1,0 +1,884 @@
+[
+  {
+    "osmId": "node/354952642",
+    "name": null,
+    "coordinates": [
+      78.2493644,
+      11.8322725
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/354952646",
+    "name": "Sheravarayan Koil",
+    "coordinates": [
+      78.2180132,
+      11.8149803
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/354952659",
+    "name": "Cave",
+    "coordinates": [
+      78.2160167,
+      11.8143585
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/354952668",
+    "name": null,
+    "coordinates": [
+      78.2553842,
+      11.8347739
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/354952671",
+    "name": "Manjakuttai view point",
+    "coordinates": [
+      78.234884,
+      11.8068366
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/354952678",
+    "name": "Valley View",
+    "coordinates": [
+      78.2382604,
+      11.8918799
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/838576797",
+    "name": "Hogenakkal Falls",
+    "coordinates": [
+      77.7758632,
+      12.1184195
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/1350382381",
+    "name": null,
+    "coordinates": [
+      77.7562529,
+      12.4036865
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/1906481761",
+    "name": null,
+    "coordinates": [
+      77.7524901,
+      12.3971329
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/3176298061",
+    "name": "Krishnagiri Padmavati temple",
+    "coordinates": [
+      78.2652005,
+      12.5301248
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/4101562822",
+    "name": "Mariyamman Temple",
+    "coordinates": [
+      77.7885369,
+      12.5299231
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/4229410394",
+    "name": "karidayur view point",
+    "coordinates": [
+      78.1898514,
+      11.8388401
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/4229411192",
+    "name": "chevarayan temple",
+    "coordinates": [
+      78.2177094,
+      11.8150637
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/4229411193",
+    "name": "srichakra mahameru temple",
+    "coordinates": [
+      78.2156154,
+      11.8426792
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/4322651194",
+    "name": "Dodda Maramma Temple",
+    "coordinates": [
+      77.801912,
+      12.5172316
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/4340845190",
+    "name": "Narashimma Swamy Temple",
+    "coordinates": [
+      77.8114521,
+      12.5143606
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/4714622819",
+    "name": "Anjiniya Swamy Temple",
+    "coordinates": [
+      77.8184299,
+      12.4784443
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161310391",
+    "name": "Rangasamudram Guddai",
+    "coordinates": [
+      78.7203884,
+      12.4624327
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161699953",
+    "name": "Perumāl Kovil",
+    "coordinates": [
+      78.629023,
+      12.5101048
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161699958",
+    "name": "Peramāl Kovil",
+    "coordinates": [
+      78.6510318,
+      12.5219468
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161699998",
+    "name": "Kushi Gutta",
+    "coordinates": [
+      78.6948108,
+      12.5096125
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161699999",
+    "name": "Padinadu Malai",
+    "coordinates": [
+      78.695712,
+      12.4928534
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161700000",
+    "name": "Domachi Guddai",
+    "coordinates": [
+      78.7132215,
+      12.495074
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161776445",
+    "name": "Motubādi Malai",
+    "coordinates": [
+      78.6385917,
+      12.3476319
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161776446",
+    "name": "Perumāl Malai",
+    "coordinates": [
+      78.6091947,
+      12.2668765
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161776447",
+    "name": "Īchankallu Malai",
+    "coordinates": [
+      78.658719,
+      12.280631
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161776448",
+    "name": "Katharāti Malai",
+    "coordinates": [
+      78.6706065,
+      12.2974038
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5161776449",
+    "name": "Tiruppattūr Malai",
+    "coordinates": [
+      78.689146,
+      12.317991
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5169021864",
+    "name": "Nochukuttal Malai",
+    "coordinates": [
+      78.638581,
+      12.3894568
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5169250059",
+    "name": "Rangaswāmi Kovil",
+    "coordinates": [
+      78.6217904,
+      12.5158759
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/5170898802",
+    "name": "Perumāl Kovil",
+    "coordinates": [
+      78.709445,
+      12.5387106
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6010009986",
+    "name": "Shiva temple",
+    "coordinates": [
+      77.7914274,
+      12.52529
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6359513320",
+    "name": "Murugan Temple",
+    "coordinates": [
+      78.351044,
+      12.5334672
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6367812212",
+    "name": null,
+    "coordinates": [
+      78.2173279,
+      12.417311
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6367890944",
+    "name": "Perumal Temple",
+    "coordinates": [
+      78.1787678,
+      12.4042734
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6367893396",
+    "name": null,
+    "coordinates": [
+      78.2189061,
+      12.432945
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6771119845",
+    "name": "Anjanayer Temple",
+    "coordinates": [
+      77.7914422,
+      12.5250663
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6782429927",
+    "name": "Veerabadhra Swamy Temple",
+    "coordinates": [
+      77.7958989,
+      12.5162707
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6782455982",
+    "name": "Mariamman Kovil",
+    "coordinates": [
+      77.7930781,
+      12.529389
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/6782467479",
+    "name": "Ganesh Temple",
+    "coordinates": [
+      77.7820264,
+      12.5391269
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7020233393",
+    "name": null,
+    "coordinates": [
+      77.7754438,
+      12.1230781
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7893849614",
+    "name": null,
+    "coordinates": [
+      78.2176601,
+      12.5315974
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7903002238",
+    "name": null,
+    "coordinates": [
+      78.2164806,
+      12.5282129
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7903002239",
+    "name": null,
+    "coordinates": [
+      78.2134876,
+      12.5273193
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7903002264",
+    "name": null,
+    "coordinates": [
+      78.2133579,
+      12.531178
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7903002279",
+    "name": null,
+    "coordinates": [
+      78.2217914,
+      12.514582
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7930461090",
+    "name": null,
+    "coordinates": [
+      78.2148733,
+      12.5345431
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/7930461091",
+    "name": null,
+    "coordinates": [
+      78.2138547,
+      12.533992
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/8296761612",
+    "name": "Periyamalai Sri Perumalappan Temple",
+    "coordinates": [
+      78.2823136,
+      12.4257605
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/8302167423",
+    "name": "Periyamalai Top",
+    "coordinates": [
+      78.2878654,
+      12.4324353
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/8482923700",
+    "name": "Sri Kandha Mariyamman Temple",
+    "coordinates": [
+      78.5394736,
+      12.2910629
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/8482923701",
+    "name": "Sri Kandha Poosa Mariyamman Temple",
+    "coordinates": [
+      78.5400228,
+      12.2918499
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/9282315301",
+    "name": null,
+    "coordinates": [
+      78.4272871,
+      12.3973878
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/9811657302",
+    "name": "Arulmigu Badrakali Amman Temple",
+    "coordinates": [
+      77.9450728,
+      11.8329827
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/9813590821",
+    "name": null,
+    "coordinates": [
+      78.5099962,
+      12.5315199
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/9813591117",
+    "name": null,
+    "coordinates": [
+      78.6172421,
+      12.2540825
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10201955765",
+    "name": null,
+    "coordinates": [
+      78.5673086,
+      12.259774
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10688137723",
+    "name": null,
+    "coordinates": [
+      78.0635132,
+      11.8978484
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10690401191",
+    "name": "Bolumalai",
+    "coordinates": [
+      78.1309354,
+      12.4381272
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10921997417",
+    "name": "Murugan Temple",
+    "coordinates": [
+      78.6199898,
+      12.5443937
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10921997418",
+    "name": "Padinadu malai",
+    "coordinates": [
+      78.6864633,
+      12.491094
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10921998836",
+    "name": null,
+    "coordinates": [
+      78.1990168,
+      12.4842224
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10922016490",
+    "name": "Temple",
+    "coordinates": [
+      78.1869118,
+      12.4944136
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/10922033781",
+    "name": "Akkalapuram",
+    "coordinates": [
+      78.226834,
+      12.5423534
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/11034501316",
+    "name": null,
+    "coordinates": [
+      78.3708129,
+      12.4267699
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/11034509731",
+    "name": null,
+    "coordinates": [
+      78.4963169,
+      12.3062854
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/11034510008",
+    "name": null,
+    "coordinates": [
+      78.6361646,
+      12.2524853
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/11415063666",
+    "name": null,
+    "coordinates": [
+      77.8065305,
+      11.8016394
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/11468699072",
+    "name": null,
+    "coordinates": [
+      77.8180747,
+      11.8104556
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12038665887",
+    "name": "Masjid E Aqsa / Eidgah Masjid",
+    "coordinates": [
+      78.5650934,
+      12.4978276
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12144376986",
+    "name": null,
+    "coordinates": [
+      78.061966,
+      11.8135421
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12330502165",
+    "name": "Temple",
+    "coordinates": [
+      78.3019498,
+      12.4465736
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12330821831",
+    "name": "Temple",
+    "coordinates": [
+      78.3019998,
+      12.4465939
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12345219278",
+    "name": "Anjinya Temple",
+    "coordinates": [
+      77.8185055,
+      12.4783518
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12357640144",
+    "name": "Mariyamman Temple",
+    "coordinates": [
+      77.812417,
+      12.5291761
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12357708763",
+    "name": "Vinayakar Temple - Venganoor Village",
+    "coordinates": [
+      78.2961045,
+      12.4016542
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12372867430",
+    "name": "Amman Temple",
+    "coordinates": [
+      77.7700562,
+      12.5283795
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12378470271",
+    "name": "Vinayakar Temple",
+    "coordinates": [
+      78.5014969,
+      12.3228821
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12383817193",
+    "name": "Eswaran Temple",
+    "coordinates": [
+      77.6955552,
+      12.5033483
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12389551063",
+    "name": "Shivan Temple",
+    "coordinates": [
+      77.787179,
+      12.529069
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12389559005",
+    "name": "Mariyamman Temple",
+    "coordinates": [
+      78.4166435,
+      12.2472349
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12401625975",
+    "name": "Mariyamman Temple",
+    "coordinates": [
+      78.2927603,
+      12.3727916
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12418268582",
+    "name": "Sri mariyamman Temple",
+    "coordinates": [
+      77.7648301,
+      12.4740686
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12430135872",
+    "name": "Mathurpathi- Full Gospel Pentecostal Church",
+    "coordinates": [
+      78.4166589,
+      12.3856645
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12430135877",
+    "name": "Poongavanthu Amman Temple - Sivampatti",
+    "coordinates": [
+      78.4271423,
+      12.3976199
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12430781595",
+    "name": "Mathurpathi- Full Gospel Pentecostal Church",
+    "coordinates": [
+      78.4166589,
+      12.3856645
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12430781600",
+    "name": "Poongavanthu Amman Temple - Sivampatti",
+    "coordinates": [
+      78.4271423,
+      12.3976199
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12443059966",
+    "name": "Muslim -Kodamandapatti Panchayat",
+    "coordinates": [
+      78.4441267,
+      12.324385
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12462396114",
+    "name": "HFJ Church - Ananthur",
+    "coordinates": [
+      78.3746777,
+      12.2610569
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12519678375",
+    "name": "Om Sakthi Temple",
+    "coordinates": [
+      77.7931912,
+      12.5283638
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/12578481059",
+    "name": "Ganesha Temple",
+    "coordinates": [
+      77.838389,
+      12.4552266
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/13096984916",
+    "name": null,
+    "coordinates": [
+      78.4438449,
+      12.3544545
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/13096984917",
+    "name": null,
+    "coordinates": [
+      78.4330615,
+      12.3582904
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/13096994065",
+    "name": null,
+    "coordinates": [
+      78.3668619,
+      12.4292185
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/13096994066",
+    "name": null,
+    "coordinates": [
+      78.3651033,
+      12.4324482
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/14090113565",
+    "name": "Krishnagiri",
+    "coordinates": [
+      78.2139955,
+      12.5389574
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/14113883443",
+    "name": "Thalapalli Hill",
+    "coordinates": [
+      78.1877414,
+      12.5289827
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  },
+  {
+    "osmId": "node/14113925571",
+    "name": "Narasimha Malai",
+    "coordinates": [
+      78.1931204,
+      12.4869568
+    ],
+    "reason": "outside_dharmapuri_polygon"
+  }
+]

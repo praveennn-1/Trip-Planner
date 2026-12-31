@@ -1,0 +1,11 @@
+[
+  {
+    "osmId": "node/12992102522",
+    "name": null,
+    "coordinates": [
+      79.8538005,
+      10.9964232
+    ],
+    "reason": "outside_karaikal_polygon"
+  }
+]

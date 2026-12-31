@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "sri-sri-jagannath-seva-mandir-gomati-tr",
+    "name": {
+      "en": "Sri Sri Jagannath Seva Mandir",
+      "local": "Sri Sri Jagannath Seva Mandir"
+    },
+    "names": {
+      "en": "Sri Sri Jagannath Seva Mandir"
+    },
+    "searchText": "Sri Sri Jagannath Seva Mandir Sri Sri Jagannath Seva Mandir Sri Sri Jagannath Seva Mandir hindu temple Gomati TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gomati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "gomati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.4880323,
+      23.5354299
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9249953817"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9249953817",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:52.303Z"
+  },
+  {
+    "slug": "mangalchandi-temple-gomati-tr",
+    "name": {
+      "en": "Mangalchandi Temple",
+      "local": "Mangalchandi Temple"
+    },
+    "names": {
+      "en": "Mangalchandi Temple"
+    },
+    "searchText": "Mangalchandi Temple Mangalchandi Temple Mangalchandi Temple Amarpur, Tripura hindu temple Gomati TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:amarpur, tripura",
+      "osm_import",
+      "gomati"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "gomati",
+    "village": "Amarpur, Tripura",
+    "deity": null,
+    "coordinates": [
+      91.6574695,
+      23.522332
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10587050960"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10587050960",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:52.303Z"
+  },
+  {
+    "slug": "jatanbari-bazar-gomati-tr",
+    "name": {
+      "en": "Jatanbari Bazar",
+      "local": "যাতনবাড়ি বাজার"
+    },
+    "names": {
+      "en": "Jatanbari Bazar"
+    },
+    "searchText": "Jatanbari Bazar যাতনবাড়ি বাজার Jatanbari Bazar market Gomati TR",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "gomati"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "gomati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.7578733,
+      23.4209041
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12138120507"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12138120507",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:52.303Z"
+  },
+  {
+    "slug": "panchayat-gomati-tr",
+    "name": {
+      "en": "panchayat",
+      "local": "panchayat"
+    },
+    "names": {
+      "en": "panchayat"
+    },
+    "searchText": "panchayat panchayat panchayat park Gomati TR",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "gomati"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "gomati",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.691691,
+      23.5285553
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12836726942"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12836726942",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:52.303Z"
+  }
+]

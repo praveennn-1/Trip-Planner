@@ -1,0 +1,706 @@
+[
+  {
+    "slug": "kappada-palli-mosque-karaikal-py",
+    "name": {
+      "en": "Kappada Palli Mosque",
+      "local": "Kappada Palli Mosque"
+    },
+    "names": {
+      "fr": "Mosquée Kappada Palli",
+      "en": "Kappada Palli Mosque"
+    },
+    "searchText": "Kappada Palli Mosque Kappada Palli Mosque Mosquée Kappada Palli Kappada Palli Mosque mosque Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8365746,
+      10.9185632
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2019363432"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2019363432",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.047Z"
+  },
+  {
+    "slug": "varasithi-vinayagar-karaikal-py",
+    "name": {
+      "en": "Varasithi Vinayagar",
+      "local": "Varasithi Vinayagar"
+    },
+    "names": {
+      "en": "Varasithi Vinayagar"
+    },
+    "searchText": "Varasithi Vinayagar Varasithi Vinayagar Varasithi Vinayagar Ganesha hindu temple Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.8261061,
+      10.9847919
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4636816665"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4636816665",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.049Z"
+  },
+  {
+    "slug": "vinayagayar-kovil-karaikal-py",
+    "name": {
+      "en": "Vinayagayar Kovil",
+      "local": "Vinayagayar Kovil"
+    },
+    "names": {
+      "en": "Vinayagayar Kovil"
+    },
+    "searchText": "Vinayagayar Kovil Vinayagayar Kovil Vinayagayar Kovil hindu temple Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8209723,
+      10.9789728
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4636819152"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4636819152",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-karaikal-karaikal-py",
+    "name": {
+      "en": "Unnamed shrine near Karaikal",
+      "local": "Unnamed shrine near Karaikal"
+    },
+    "names": {
+      "en": "Unnamed shrine near Karaikal"
+    },
+    "searchText": "Unnamed shrine near Karaikal Unnamed shrine near Karaikal shrine Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8394259,
+      10.9828487
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4636819880"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4636819880",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "temple6-karaikal-py",
+    "name": {
+      "en": "Temple6",
+      "local": "Temple6"
+    },
+    "names": {
+      "en": "Temple6"
+    },
+    "searchText": "Temple6 Temple6 Temple6 hindu temple Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8253833,
+      10.9791842
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4851437262"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4851437262",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "minicipal-park-karaikal-py",
+    "name": {
+      "en": "Minicipal Park",
+      "local": "Minicipal Park"
+    },
+    "names": {
+      "en": "Minicipal Park"
+    },
+    "searchText": "Minicipal Park Minicipal Park Minicipal Park Karaikal park Karaikal PY",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:karaikal",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": "Karaikal",
+    "deity": null,
+    "coordinates": [
+      79.8354697,
+      10.9182417
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 09:00-21:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4947078325"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4947078325",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "thirunallar-saneeshwara-bhagavan-temple-karaikal-py",
+    "name": {
+      "en": "Thirunallar Saneeshwara Bhagavan Temple",
+      "local": "Thirunallar Saneeshwara Bhagavan Temple"
+    },
+    "names": {
+      "en": "Thirunallar Saneeshwara Bhagavan Temple"
+    },
+    "searchText": "Thirunallar Saneeshwara Bhagavan Temple Thirunallar Saneeshwara Bhagavan Temple Thirunallar Saneeshwara Bhagavan Temple viewpoint Karaikal PY",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8213593,
+      10.9268715
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5926874085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5926874085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "police-station-karaikal-py",
+    "name": {
+      "en": "Police Station",
+      "local": "Police Station"
+    },
+    "names": {
+      "en": "Police Station"
+    },
+    "searchText": "Police Station Police Station Police Station Karaikal park Karaikal PY",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:karaikal",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": "Karaikal",
+    "deity": null,
+    "coordinates": [
+      79.8323533,
+      10.9258434
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8110527296"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8110527296",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "name-palli-mosque-karaikal-py",
+    "name": {
+      "en": "(Name) Palli Mosque",
+      "local": "(Name) Palli Mosque"
+    },
+    "names": {
+      "en": "(Name) Palli Mosque"
+    },
+    "searchText": "(Name) Palli Mosque (Name) Palli Mosque (Name) Palli Mosque mosque Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8257881,
+      10.9174489
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8117761488"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8117761488",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "periya-palli-mosque-karaikal-py",
+    "name": {
+      "en": "Periya Palli Mosque",
+      "local": "Periya Palli Mosque"
+    },
+    "names": {
+      "fr": "Mosquée Periya Palli",
+      "en": "Periya Palli Mosque"
+    },
+    "searchText": "Periya Palli Mosque Periya Palli Mosque Mosquée Periya Palli Periya Palli Mosque mosque Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8311311,
+      10.9217417
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8117771401"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8117771401",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "thwheed-palli-mosque-karaikal-py",
+    "name": {
+      "en": "Thwheed Palli Mosque",
+      "local": "Thwheed Palli Mosque"
+    },
+    "names": {
+      "fr": "Mosquée Thwheed Palli",
+      "en": "Thwheed Palli Mosque"
+    },
+    "searchText": "Thwheed Palli Mosque Thwheed Palli Mosque Mosquée Thwheed Palli Thwheed Palli Mosque mosque Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8309674,
+      10.9198033
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8117781288"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8117781288",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "puthuthurai-palli-mosque-karaikal-py",
+    "name": {
+      "en": "Puthuthurai Palli Mosque",
+      "local": "Puthuthurai Palli Mosque"
+    },
+    "names": {
+      "en": "Puthuthurai Palli Mosque"
+    },
+    "searchText": "Puthuthurai Palli Mosque Puthuthurai Palli Mosque Puthuthurai Palli Mosque mosque Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8172882,
+      10.9130717
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8117789908"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8117789908",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "meera-palli-mosque-karaikal-py",
+    "name": {
+      "en": "Meera Palli Mosque",
+      "local": "Meera Palli Mosque"
+    },
+    "names": {
+      "en": "Meera Palli Mosque"
+    },
+    "searchText": "Meera Palli Mosque Meera Palli Mosque Meera Palli Mosque mosque Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8317802,
+      10.9140488
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8117800421"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8117800421",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "coastal-guard-police-station-karaikal-py",
+    "name": {
+      "en": "Coastal Guard Police Station",
+      "local": "Coastal Guard Police Station"
+    },
+    "names": {
+      "en": "Coastal Guard Police Station"
+    },
+    "searchText": "Coastal Guard Police Station Coastal Guard Police Station Coastal Guard Police Station beach Karaikal PY",
+    "type": "beach",
+    "tags": [
+      "beach",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "beach"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8423591,
+      10.911478
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8226835471"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8226835471",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-karaikal-karaikal-py",
+    "name": {
+      "en": "Unnamed hindu temple near Karaikal",
+      "local": "Unnamed hindu temple near Karaikal"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Karaikal"
+    },
+    "searchText": "Unnamed hindu temple near Karaikal Unnamed hindu temple near Karaikal hindu temple Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.8355488,
+      10.9214386
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9591574019"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9591574019",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.050Z"
+  },
+  {
+    "slug": "karaikal-py",
+    "name": {
+      "en": "சித்தி விநாயகர் ஆலயம்",
+      "local": "சித்தி விநாயகர் ஆலயம்"
+    },
+    "names": {
+      "fr": "Temple de Siddhi Vinayak",
+      "en": "சித்தி விநாயகர் ஆலயம்"
+    },
+    "searchText": "சித்தி விநாயகர் ஆலயம் சித்தி விநாயகர் ஆலயம் Temple de Siddhi Vinayak சித்தி விநாயகர் ஆலயம் Ganesha hindu temple Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.8322873,
+      10.9249062
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9725950317"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9725950317",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.051Z"
+  },
+  {
+    "slug": "karaikal-py-node-14525842568",
+    "name": {
+      "en": "ஶ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம்",
+      "local": "ஶ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம்"
+    },
+    "names": {
+      "en": "ஶ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம்"
+    },
+    "searchText": "ஶ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம் ஶ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம் ஶ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம் Ganesha hindu temple Karaikal PY",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "karaikal"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "PY",
+    "districtSlug": "karaikal",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.8313983,
+      10.9348238
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14525842568"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14525842568",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:00.051Z"
+  }
+]

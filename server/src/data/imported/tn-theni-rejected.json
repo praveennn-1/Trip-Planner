@@ -1,0 +1,1028 @@
+[
+  {
+    "osmId": "node/353422005",
+    "name": "Anayirankai dam view",
+    "coordinates": [
+      77.201459,
+      10.0104325
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/649248791",
+    "name": "Meesapulimala",
+    "coordinates": [
+      77.2044331,
+      10.0875588
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/1167052391",
+    "name": "Dolphin's Nose",
+    "coordinates": [
+      77.487211,
+      10.2090447
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/1167052848",
+    "name": "Village Temple",
+    "coordinates": [
+      77.5000821,
+      10.1975733
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/1815810056",
+    "name": "Church",
+    "coordinates": [
+      77.1948549,
+      10.0514407
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/2152354375",
+    "name": "Pillar Rocks View",
+    "coordinates": [
+      77.4651549,
+      10.2099282
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/2152354426",
+    "name": "Suicide Point",
+    "coordinates": [
+      77.4570435,
+      10.2099373
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/2376412391",
+    "name": "Shrine",
+    "coordinates": [
+      77.500947,
+      10.197328
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/2376412490",
+    "name": null,
+    "coordinates": [
+      77.4868523,
+      10.2082047
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/3816643522",
+    "name": "Kambammedu church",
+    "coordinates": [
+      77.2158872,
+      9.7466929
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/3816643535",
+    "name": "Nazreth Mar Thoma Church",
+    "coordinates": [
+      77.1849359,
+      9.7309879
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/3816643538",
+    "name": "Pazhaya Kochara Sree Dharma Sasta Temple",
+    "coordinates": [
+      77.1975202,
+      9.7283863
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/3941131660",
+    "name": "Manna Malai",
+    "coordinates": [
+      77.2028251,
+      10.098448
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/4581655589",
+    "name": "Munnar Stay Place",
+    "coordinates": [
+      77.2148035,
+      10.04336
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/4605093389",
+    "name": null,
+    "coordinates": [
+      77.4252707,
+      10.1881207
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/4621777397",
+    "name": null,
+    "coordinates": [
+      77.2371252,
+      10.1276909
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/4746575823",
+    "name": "Puthadi",
+    "coordinates": [
+      77.2041157,
+      9.9420652
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/4763213171",
+    "name": null,
+    "coordinates": [
+      77.2044455,
+      10.1300333
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/6454026528",
+    "name": null,
+    "coordinates": [
+      77.1883901,
+      9.6672573
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/6454046671",
+    "name": null,
+    "coordinates": [
+      77.1948795,
+      9.6722947
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/6454046679",
+    "name": null,
+    "coordinates": [
+      77.1943058,
+      9.6716639
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7010761099",
+    "name": "St.Lawrence Church Manthippara,Idukki",
+    "coordinates": [
+      77.2103161,
+      9.7253254
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7010765488",
+    "name": "St.Mary's Orthodox Church,Thankachankada",
+    "coordinates": [
+      77.2106033,
+      9.7364092
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7010769668",
+    "name": null,
+    "coordinates": [
+      77.2167724,
+      9.7491362
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7470506934",
+    "name": "Mar Thoma Church",
+    "coordinates": [
+      77.1834476,
+      9.8149609
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7470529577",
+    "name": "St.Mary Orthodox Church",
+    "coordinates": [
+      77.1832537,
+      9.8154414
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7470540449",
+    "name": "Assumption Church",
+    "coordinates": [
+      77.1833485,
+      9.8145604
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7470546942",
+    "name": "Sunday Market",
+    "coordinates": [
+      77.1941338,
+      9.8127021
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7470549919",
+    "name": "St.Mary's Malankara Catholic Church",
+    "coordinates": [
+      77.1852872,
+      9.800853
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7473234340",
+    "name": "Sree Narayana Guru Mandiram",
+    "coordinates": [
+      77.1892602,
+      9.9498692
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7473278777",
+    "name": "Thirdcamp Muslim Jama Ath",
+    "coordinates": [
+      77.199038,
+      9.792833
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7475960816",
+    "name": "St. George Jacobite Church Kappela",
+    "coordinates": [
+      77.1788483,
+      9.9709214
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7476209154",
+    "name": "Mariya Gorothy Catholic Church Kappela",
+    "coordinates": [
+      77.1801731,
+      9.9709877
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/7501520916",
+    "name": null,
+    "coordinates": [
+      77.1870061,
+      9.6619709
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8157108549",
+    "name": "play ground-GHs Chottupara",
+    "coordinates": [
+      77.2060815,
+      9.815228
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8157108550",
+    "name": null,
+    "coordinates": [
+      77.2063223,
+      9.8151956
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8269413608",
+    "name": null,
+    "coordinates": [
+      77.1984076,
+      9.7550929
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8269451664",
+    "name": null,
+    "coordinates": [
+      77.1784301,
+      9.7692737
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8273225586",
+    "name": "Aliyar Ayyappa Temple",
+    "coordinates": [
+      77.1940033,
+      9.7767848
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8285486539",
+    "name": "Thanveer Ul Islam juma masjid",
+    "coordinates": [
+      77.2162293,
+      9.9660197
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8325128052",
+    "name": null,
+    "coordinates": [
+      77.1852925,
+      9.6735396
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8346168037",
+    "name": "dddfff",
+    "coordinates": [
+      77.1925947,
+      9.7060261
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8398987169",
+    "name": "mosque",
+    "coordinates": [
+      77.1945805,
+      9.8131213
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/8399896072",
+    "name": null,
+    "coordinates": [
+      77.1826076,
+      9.942487
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9492383853",
+    "name": "Temple",
+    "coordinates": [
+      77.2588753,
+      10.1824789
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9815272479",
+    "name": "Anayirankal Dam",
+    "coordinates": [
+      77.2073808,
+      10.0094462
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873935181",
+    "name": null,
+    "coordinates": [
+      77.3055982,
+      10.1446354
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873935182",
+    "name": "Ibex Peak",
+    "coordinates": [
+      77.3064351,
+      10.1352147
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873935183",
+    "name": "Pass Peak",
+    "coordinates": [
+      77.3451876,
+      10.1376016
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873935184",
+    "name": "Tula Kanavai",
+    "coordinates": [
+      77.3839241,
+      10.1808896
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873944247",
+    "name": "Vembadi Shola",
+    "coordinates": [
+      77.4040889,
+      10.2051659
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873972707",
+    "name": "Falls 15m",
+    "coordinates": [
+      77.3281517,
+      10.1879698
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873972708",
+    "name": "Falls 28m",
+    "coordinates": [
+      77.303674,
+      10.1750241
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984778",
+    "name": "Falls 95m",
+    "coordinates": [
+      77.3157692,
+      10.2066864
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984802",
+    "name": "Falls 10m",
+    "coordinates": [
+      77.3080766,
+      10.1927692
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984921",
+    "name": "Valley Hill",
+    "coordinates": [
+      77.2937965,
+      10.1365455
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984922",
+    "name": "Falls 25m",
+    "coordinates": [
+      77.2937161,
+      10.1488386
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984923",
+    "name": "Falls 35m",
+    "coordinates": [
+      77.3348558,
+      10.1622508
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984924",
+    "name": "Tuppiyan Kanavai",
+    "coordinates": [
+      77.3551225,
+      10.1871727
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984925",
+    "name": "Arunkula Malai",
+    "coordinates": [
+      77.3910856,
+      10.166475
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9873984928",
+    "name": "Falls 21m",
+    "coordinates": [
+      77.2949981,
+      10.1451634
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874019119",
+    "name": "Pillisuli Nettu",
+    "coordinates": [
+      77.3877382,
+      10.1567593
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874019120",
+    "name": "Pattitalaichi Malai",
+    "coordinates": [
+      77.2763729,
+      10.1756624
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021523",
+    "name": "Vandaravu Malai",
+    "coordinates": [
+      77.2733903,
+      10.1484268
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021524",
+    "name": "Talai Malai",
+    "coordinates": [
+      77.3140955,
+      10.139566
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021525",
+    "name": "Landslip Hill",
+    "coordinates": [
+      77.3262405,
+      10.1356794
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021526",
+    "name": "Chendanurkanal Malai",
+    "coordinates": [
+      77.3586845,
+      10.1527462
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021527",
+    "name": "Mukkamparai Falls 25m",
+    "coordinates": [
+      77.4241912,
+      10.1972091
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021528",
+    "name": "Watch tower",
+    "coordinates": [
+      77.4186158,
+      10.1841948
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021529",
+    "name": "Falls 40m",
+    "coordinates": [
+      77.3723562,
+      10.1941152
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021530",
+    "name": "Pinji Kanavai",
+    "coordinates": [
+      77.379713,
+      10.1738672
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021558",
+    "name": "Uruman Kanavai",
+    "coordinates": [
+      77.3202753,
+      10.1820617
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021559",
+    "name": "Soman Kanavai",
+    "coordinates": [
+      77.3225498,
+      10.1769507
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9874021561",
+    "name": "Periya Malai",
+    "coordinates": [
+      77.3201465,
+      10.1665595
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9919207787",
+    "name": "Mandir",
+    "coordinates": [
+      77.3366666,
+      10.1489528
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9919213981",
+    "name": "Tulukkanpatti Malai",
+    "coordinates": [
+      77.2843607,
+      10.2054985
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9919245618",
+    "name": "Minam Kanavai",
+    "coordinates": [
+      77.3421741,
+      10.2034122
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9919247918",
+    "name": "Falls 25m",
+    "coordinates": [
+      77.3450315,
+      10.2083639
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/9971772917",
+    "name": null,
+    "coordinates": [
+      77.2213889,
+      9.8845456
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10069848276",
+    "name": "Mudiyeruma Market",
+    "coordinates": [
+      77.1818586,
+      9.8177406
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10757852343",
+    "name": "Kudalar ganesan temple",
+    "coordinates": [
+      77.2227881,
+      10.2056089
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10757896463",
+    "name": "Madayari Mala",
+    "coordinates": [
+      77.2020816,
+      10.1940434
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10757966049",
+    "name": "Jenda Mala",
+    "coordinates": [
+      77.2223004,
+      10.1774608
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10757982432",
+    "name": "Silavar",
+    "coordinates": [
+      77.2399918,
+      10.1938898
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10777172636",
+    "name": null,
+    "coordinates": [
+      77.3163402,
+      10.1356588
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10777172637",
+    "name": "Vellaiyan Tuval",
+    "coordinates": [
+      77.294195,
+      10.1755607
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10777193472",
+    "name": "Temple",
+    "coordinates": [
+      77.2965102,
+      10.2038617
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10777237698",
+    "name": null,
+    "coordinates": [
+      77.2817705,
+      10.1993678
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10777254695",
+    "name": null,
+    "coordinates": [
+      77.3168903,
+      10.1404704
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10777257478",
+    "name": "Forest quarters",
+    "coordinates": [
+      77.2981929,
+      10.1606025
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10872735341",
+    "name": null,
+    "coordinates": [
+      77.2214869,
+      9.8852429
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10872735446",
+    "name": "Chathurangapara",
+    "coordinates": [
+      77.2214091,
+      9.8850817
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/10963749329",
+    "name": "Senbagathoppu Kaattalagar peak",
+    "coordinates": [
+      77.5200157,
+      9.5532859
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/11184171081",
+    "name": "Green Valley View",
+    "coordinates": [
+      77.4761063,
+      10.2099861
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/11389416324",
+    "name": null,
+    "coordinates": [
+      77.2193538,
+      10.0464706
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/11518506580",
+    "name": null,
+    "coordinates": [
+      77.2181575,
+      10.0518585
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/11816619180",
+    "name": "Temple",
+    "coordinates": [
+      77.4387634,
+      10.1580351
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/11816661998",
+    "name": "Temple",
+    "coordinates": [
+      77.5105613,
+      10.1888666
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/11816672441",
+    "name": "Temple",
+    "coordinates": [
+      77.5311933,
+      10.1801357
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/11816686076",
+    "name": "Temple",
+    "coordinates": [
+      77.6892804,
+      10.1694842
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/12280775247",
+    "name": null,
+    "coordinates": [
+      77.6255442,
+      9.5255
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12280775249",
+    "name": null,
+    "coordinates": [
+      77.6217916,
+      9.5347569
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12280775250",
+    "name": null,
+    "coordinates": [
+      77.6220578,
+      9.534973
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12280775251",
+    "name": null,
+    "coordinates": [
+      77.6239364,
+      9.5324519
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12280775252",
+    "name": null,
+    "coordinates": [
+      77.6248706,
+      9.5296527
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12280775260",
+    "name": null,
+    "coordinates": [
+      77.6459461,
+      9.5295805
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12336705117",
+    "name": null,
+    "coordinates": [
+      77.2202124,
+      9.8921997
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12543198101",
+    "name": "Ranger office of the periyar park.",
+    "coordinates": [
+      77.1821166,
+      9.603564
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/12657918001",
+    "name": "Kundala Dam",
+    "coordinates": [
+      77.1986777,
+      10.1435525
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/13363124478",
+    "name": null,
+    "coordinates": [
+      77.185695,
+      10.0716607
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/13363145760",
+    "name": null,
+    "coordinates": [
+      77.1985826,
+      10.0726732
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/13481429807",
+    "name": null,
+    "coordinates": [
+      77.1783892,
+      10.0214626
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/13511961001",
+    "name": "Sunset/sunrise view",
+    "coordinates": [
+      77.1876238,
+      10.0922442
+    ],
+    "reason": "outside_theni_polygon"
+  },
+  {
+    "osmId": "node/13997223529",
+    "name": "st.josephs church nettithozhu",
+    "coordinates": [
+      77.1860692,
+      9.7006047
+    ],
+    "reason": "outside_theni_polygon"
+  }
+]

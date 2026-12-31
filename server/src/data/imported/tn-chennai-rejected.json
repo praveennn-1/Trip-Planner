@@ -1,0 +1,434 @@
+[
+  {
+    "osmId": "node/280498846",
+    "name": "Ardhanarishvarar Temple",
+    "coordinates": [
+      80.1880712,
+      12.9849564
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/280499839",
+    "name": "Viswaroopa Anjaneya Temple",
+    "coordinates": [
+      80.1943293,
+      12.9862343
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/280511180",
+    "name": "Pathala Vigneshvarar Temple",
+    "coordinates": [
+      80.1907604,
+      12.9711569
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/299885276",
+    "name": "Subramanya Temple",
+    "coordinates": [
+      80.2049757,
+      12.9852789
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/300299526",
+    "name": "Vinayaka Temple",
+    "coordinates": [
+      80.2017099,
+      12.9893877
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/300314880",
+    "name": "Sri Utthara Guruvayoorapan Temple",
+    "coordinates": [
+      80.1932085,
+      12.9830855
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/300468145",
+    "name": "St. Marks Church",
+    "coordinates": [
+      80.2065651,
+      12.9864443
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/310878136",
+    "name": "Sri Lakshmi Hayavadhana Perumal Temple",
+    "coordinates": [
+      80.1920412,
+      12.9844571
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/310878214",
+    "name": "Sri Varasidhi Vinayagar Temple",
+    "coordinates": [
+      80.1919851,
+      12.9836469
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/325200225",
+    "name": "Alandur",
+    "coordinates": [
+      80.1942837,
+      12.9943729
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/365954022",
+    "name": "Nandambakkam Ramar Temple",
+    "coordinates": [
+      80.1914934,
+      13.0172974
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/366770404",
+    "name": null,
+    "coordinates": [
+      80.2043895,
+      12.998747
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/369642135",
+    "name": "Temple",
+    "coordinates": [
+      80.2009643,
+      13.0255652
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/369642158",
+    "name": "Adhi Arunachaleshwar Temple",
+    "coordinates": [
+      80.2052816,
+      13.025791
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/370495399",
+    "name": "Juma Masjid",
+    "coordinates": [
+      80.1958651,
+      13.0090194
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/391871202",
+    "name": "Karpaga Vinayakar Koil",
+    "coordinates": [
+      80.1994604,
+      12.9968705
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/391871203",
+    "name": "Vembuli Amman Koil",
+    "coordinates": [
+      80.2061681,
+      13.0057368
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/394653914",
+    "name": "Shri Rathina Ganapathi Temple",
+    "coordinates": [
+      80.2096141,
+      13.0274468
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1223934145",
+    "name": null,
+    "coordinates": [
+      80.2074212,
+      13.0020541
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1243945106",
+    "name": "Lakshmi Narasimhar Temple",
+    "coordinates": [
+      80.1951009,
+      12.9889042
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1243945107",
+    "name": "Sri Raja Rajeshwari Temple",
+    "coordinates": [
+      80.1917126,
+      12.9893653
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1243945108",
+    "name": "Devi Karumari Amman Temple",
+    "coordinates": [
+      80.1952645,
+      12.9888415
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1281024776",
+    "name": "Kalasathamman Koil",
+    "coordinates": [
+      80.1879611,
+      13.0254269
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1281038211",
+    "name": "Karpaga vinayagar koil",
+    "coordinates": [
+      80.2027593,
+      13.0016446
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1359319087",
+    "name": "Jumma Masjid",
+    "coordinates": [
+      80.2012952,
+      13.0202517
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1453434170",
+    "name": "Vembuliamman Kovil",
+    "coordinates": [
+      80.2577086,
+      12.9700508
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1453437484",
+    "name": "Vinayakar Kovil",
+    "coordinates": [
+      80.2536488,
+      12.9754585
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1453447479",
+    "name": "Anjaneyar Kovil",
+    "coordinates": [
+      80.2556251,
+      12.97431
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/1764136003",
+    "name": "Government Park",
+    "coordinates": [
+      80.2149946,
+      12.9706821
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/2258358306",
+    "name": "Panachiamman Alayam",
+    "coordinates": [
+      80.1884395,
+      12.9848069
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/2623039928",
+    "name": "Pandurangan Koil",
+    "coordinates": [
+      80.1961426,
+      13.0054892
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/3240600371",
+    "name": "Sathyanarayana Swamy Temple",
+    "coordinates": [
+      80.1915616,
+      12.9895011
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/3240614814",
+    "name": "Sathya Sai Seva Samithi",
+    "coordinates": [
+      80.1923763,
+      12.9859049
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/4411812195",
+    "name": null,
+    "coordinates": [
+      80.1963918,
+      13.008792
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/4411841292",
+    "name": "ஶ்ரீ அங்காளபரமேஸ்வரி ஆலயம்",
+    "coordinates": [
+      80.1869068,
+      13.0180276
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/4411853991",
+    "name": null,
+    "coordinates": [
+      80.196048,
+      13.0105464
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/4923857014",
+    "name": "Ganesha Temple ( முச்சந்தி விநாயகர் கோவில் )",
+    "coordinates": [
+      80.191621,
+      13.0915789
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/5557375680",
+    "name": "St. Mother Theresa Church (Sero Malabar), Velachery-Perungudi",
+    "coordinates": [
+      80.2479225,
+      12.9749042
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/5969629475",
+    "name": "Kalyana Ganapathy Temple",
+    "coordinates": [
+      80.1948236,
+      12.983754
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/6126631558",
+    "name": "Little Mount Syro Malabar Church",
+    "coordinates": [
+      80.1973964,
+      13.0119327
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/6510202758",
+    "name": "Lord Vinayagar Temple",
+    "coordinates": [
+      80.2011722,
+      12.9699486
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/7065876242",
+    "name": "Visa Temple",
+    "coordinates": [
+      80.1868089,
+      12.9883898
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/8094709411",
+    "name": "Valampuri Vinayagar Temple",
+    "coordinates": [
+      80.211305,
+      13.0268056
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/8095418880",
+    "name": "Arulmigu Chelliamman Thirukovil",
+    "coordinates": [
+      80.2100545,
+      13.0262546
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/8097674848",
+    "name": "Padavattaman Kovil",
+    "coordinates": [
+      80.1886142,
+      13.1004978
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/8137632639",
+    "name": "Shri Raghavendra Swamy Mutt (Mrithike Brindavana)",
+    "coordinates": [
+      80.1934709,
+      12.9856365
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/8201272961",
+    "name": null,
+    "coordinates": [
+      80.1952198,
+      12.981572
+    ],
+    "reason": "outside_chennai_polygon"
+  },
+  {
+    "osmId": "node/8653966796",
+    "name": null,
+    "coordinates": [
+      80.2008666,
+      12.9798406
+    ],
+    "reason": "outside_chennai_polygon"
+  }
+]

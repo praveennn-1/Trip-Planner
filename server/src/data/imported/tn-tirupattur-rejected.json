@@ -1,0 +1,308 @@
+[
+  {
+    "osmId": "node/5146093053",
+    "name": "Periya Malai",
+    "coordinates": [
+      78.8780808,
+      12.6591605
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/5146093054",
+    "name": "Musakiri Malai",
+    "coordinates": [
+      78.9117908,
+      12.6588466
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/5146093055",
+    "name": "Tenkal Malai",
+    "coordinates": [
+      78.9134645,
+      12.6857689
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/5154142116",
+    "name": "Karutha Malai",
+    "coordinates": [
+      78.8316679,
+      12.6714497
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/5157803797",
+    "name": "Permāl Kovil",
+    "coordinates": [
+      78.9047836,
+      12.5974048
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/5157858412",
+    "name": "Molainūr Malai",
+    "coordinates": [
+      78.8731456,
+      12.5121891
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/5157858622",
+    "name": "Kuppachi Malai",
+    "coordinates": [
+      78.8361351,
+      12.518933
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/5159808090",
+    "name": "Kuska Malai",
+    "coordinates": [
+      78.8035777,
+      12.7512585
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/8482923700",
+    "name": "Sri Kandha Mariyamman Temple",
+    "coordinates": [
+      78.5394736,
+      12.2910629
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/8482923701",
+    "name": "Sri Kandha Poosa Mariyamman Temple",
+    "coordinates": [
+      78.5400228,
+      12.2918499
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/9282315301",
+    "name": null,
+    "coordinates": [
+      78.4272871,
+      12.3973878
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/9813590328",
+    "name": null,
+    "coordinates": [
+      78.7739126,
+      12.2890554
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/9813590329",
+    "name": null,
+    "coordinates": [
+      78.7647035,
+      12.2853556
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/10201955765",
+    "name": null,
+    "coordinates": [
+      78.5673086,
+      12.259774
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/10201964205",
+    "name": null,
+    "coordinates": [
+      78.8426925,
+      12.2842331
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/10922010619",
+    "name": "Temple",
+    "coordinates": [
+      78.766141,
+      12.3894183
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/11034508694",
+    "name": null,
+    "coordinates": [
+      78.7235039,
+      12.2739954
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/11034509731",
+    "name": null,
+    "coordinates": [
+      78.4963169,
+      12.3062854
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12051389581",
+    "name": null,
+    "coordinates": [
+      78.8943442,
+      12.5446591
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12051389582",
+    "name": "Sikkal Gudda",
+    "coordinates": [
+      78.9028693,
+      12.5710873
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12051405515",
+    "name": null,
+    "coordinates": [
+      78.9001846,
+      12.5486291
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12051406574",
+    "name": null,
+    "coordinates": [
+      78.9140211,
+      12.5675336
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12053661551",
+    "name": "Kottai Malai",
+    "coordinates": [
+      78.9065959,
+      12.5981544
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12378470271",
+    "name": "Vinayakar Temple",
+    "coordinates": [
+      78.5014969,
+      12.3228821
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12430135872",
+    "name": "Mathurpathi- Full Gospel Pentecostal Church",
+    "coordinates": [
+      78.4166589,
+      12.3856645
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12430135877",
+    "name": "Poongavanthu Amman Temple - Sivampatti",
+    "coordinates": [
+      78.4271423,
+      12.3976199
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12430781595",
+    "name": "Mathurpathi- Full Gospel Pentecostal Church",
+    "coordinates": [
+      78.4166589,
+      12.3856645
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12430781600",
+    "name": "Poongavanthu Amman Temple - Sivampatti",
+    "coordinates": [
+      78.4271423,
+      12.3976199
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/12443059966",
+    "name": "Muslim -Kodamandapatti Panchayat",
+    "coordinates": [
+      78.4441267,
+      12.324385
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/13078453430",
+    "name": "Naniyala Elephant Camp",
+    "coordinates": [
+      78.5635799,
+      12.8581629
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/13096984916",
+    "name": null,
+    "coordinates": [
+      78.4438449,
+      12.3544545
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/13096984917",
+    "name": null,
+    "coordinates": [
+      78.4330615,
+      12.3582904
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/13097015561",
+    "name": null,
+    "coordinates": [
+      78.8104324,
+      12.3000775
+    ],
+    "reason": "outside_tirupattur_polygon"
+  },
+  {
+    "osmId": "node/13531648878",
+    "name": "KanakaChamma Temple",
+    "coordinates": [
+      78.4993553,
+      12.6816436
+    ],
+    "reason": "outside_tirupattur_polygon"
+  }
+]

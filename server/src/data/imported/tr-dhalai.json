@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "bir-shrestho-hamidur-rahman-monument-dhalai-tr",
+    "name": {
+      "en": "Bir Shrestho Hamidur Rahman Monument",
+      "local": "Bir Shrestho Hamidur Rahman Monument"
+    },
+    "names": {
+      "en": "Bir Shrestho Hamidur Rahman Monument"
+    },
+    "searchText": "Bir Shrestho Hamidur Rahman Monument Bir Shrestho Hamidur Rahman Monument Bir Shrestho Hamidur Rahman Monument monument Dhalai TR",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "dhalai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "dhalai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.8227584,
+      24.2099588
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9365751117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9365751117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:47.067Z"
+  }
+]

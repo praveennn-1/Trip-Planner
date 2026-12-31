@@ -1,0 +1,3448 @@
+[
+  {
+    "slug": "defence-island-south-andaman-an",
+    "name": {
+      "en": "Defence Island",
+      "local": "Defence Island"
+    },
+    "names": {
+      "en": "Defence Island"
+    },
+    "searchText": "Defence Island Defence Island Defence Island peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.61668,
+      11.94999
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293673712"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293673712",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.762Z"
+  },
+  {
+    "slug": "unnamed-peak-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed peak near South Andaman",
+      "local": "Unnamed peak near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed peak near South Andaman"
+    },
+    "searchText": "Unnamed peak near South Andaman Unnamed peak near South Andaman peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.08336,
+      11.78333
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293674120"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293674120",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.763Z"
+  },
+  {
+    "slug": "forest-museum-south-andaman-an",
+    "name": {
+      "en": "Forest Museum",
+      "local": "Forest Museum"
+    },
+    "names": {
+      "en": "Forest Museum"
+    },
+    "searchText": "Forest Museum Forest Museum Forest Museum museum South Andaman AN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7240092,
+      11.6773956
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293675265"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293675265",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.763Z"
+  },
+  {
+    "slug": "mini-zoo-south-andaman-an",
+    "name": {
+      "en": "Mini Zoo",
+      "local": "Mini Zoo"
+    },
+    "names": {
+      "en": "Mini Zoo"
+    },
+    "searchText": "Mini Zoo Mini Zoo Mini Zoo zoo South Andaman AN",
+    "type": "adventure",
+    "tags": [
+      "zoo",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "zoo"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.72536,
+      11.67744
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293675271"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293675271",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.763Z"
+  },
+  {
+    "slug": "ayyappa-south-andaman-an",
+    "name": {
+      "en": "Ayyappa",
+      "local": "Ayyappa"
+    },
+    "names": {
+      "en": "Ayyappa"
+    },
+    "searchText": "Ayyappa Ayyappa Ayyappa shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.721254,
+      11.6745042
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293684548"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293684548",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.763Z"
+  },
+  {
+    "slug": "radhakrishna-south-andaman-an",
+    "name": {
+      "en": "Radhakrishna",
+      "local": "Radhakrishna"
+    },
+    "names": {
+      "en": "Radhakrishna"
+    },
+    "searchText": "Radhakrishna Radhakrishna Radhakrishna hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.74826,
+      11.66345
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293684642"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293684642",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.763Z"
+  },
+  {
+    "slug": "radhakrishna-south-andaman-an-node-293684645",
+    "name": {
+      "en": "Radhakrishna",
+      "local": "Radhakrishna"
+    },
+    "names": {
+      "en": "Radhakrishna"
+    },
+    "searchText": "Radhakrishna Radhakrishna Radhakrishna hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.74643,
+      11.663
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293684645"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293684645",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "rajastan-south-andaman-an",
+    "name": {
+      "en": "Rajastan",
+      "local": "Rajastan"
+    },
+    "names": {
+      "ur": "راجستھان",
+      "en": "Rajastan"
+    },
+    "searchText": "Rajastan Rajastan راجستھان Rajastan shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.74478,
+      11.66134
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293684651"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293684651",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "radhakrisna-south-andaman-an",
+    "name": {
+      "en": "Radhakrisna",
+      "local": "Radhakrisna"
+    },
+    "names": {
+      "en": "Radhakrisna"
+    },
+    "searchText": "Radhakrisna Radhakrisna Radhakrisna shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.73195,
+      11.66076
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293684652"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293684652",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "kali-south-andaman-an",
+    "name": {
+      "en": "Kali",
+      "local": "Kali"
+    },
+    "names": {
+      "en": "Kali"
+    },
+    "searchText": "Kali Kali Kali Local Goddess / Amman shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      92.72706,
+      11.66325
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293684659"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293684659",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "durge-south-andaman-an",
+    "name": {
+      "en": "Durge",
+      "local": "Durge"
+    },
+    "names": {
+      "en": "Durge"
+    },
+    "searchText": "Durge Durge Durge shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.74373,
+      11.65252
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293684665"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293684665",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "shiva-south-andaman-an",
+    "name": {
+      "en": "Shiva",
+      "local": "Shiva"
+    },
+    "names": {
+      "en": "Shiva"
+    },
+    "searchText": "Shiva Shiva Shiva Shiva shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:shiva",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine",
+      "Shiva Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      92.72532,
+      11.63225
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293685195"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293685195",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mariamma-south-andaman-an",
+    "name": {
+      "en": "Mariamma",
+      "local": "Mariamma"
+    },
+    "names": {
+      "en": "Mariamma"
+    },
+    "searchText": "Mariamma Mariamma Mariamma shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.72875,
+      11.62922
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293685208"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293685208",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "ganesh-south-andaman-an",
+    "name": {
+      "en": "Ganesh",
+      "local": "Ganesh"
+    },
+    "names": {
+      "en": "Ganesh"
+    },
+    "searchText": "Ganesh Ganesh Ganesh Ganesha shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:ganesha",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine",
+      "Ganesha Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      92.71927,
+      11.62328
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293685266"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293685266",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "kali-south-andaman-an-node-293685268",
+    "name": {
+      "en": "Kali",
+      "local": "Kali"
+    },
+    "names": {
+      "en": "Kali"
+    },
+    "searchText": "Kali Kali Kali Local Goddess / Amman shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      92.70558,
+      11.61384
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293685268"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293685268",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "shri-veer-hanuman-temple-south-andaman-an",
+    "name": {
+      "en": "Shri Veer Hanuman Temple",
+      "local": "Shri Veer Hanuman Temple"
+    },
+    "names": {
+      "en": "Shri Veer Hanuman Temple"
+    },
+    "searchText": "Shri Veer Hanuman Temple Shri Veer Hanuman Temple Shri Veer Hanuman Temple Hanuman hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      92.7424,
+      11.66763
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293692112"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293692112",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mathoma-church-complex-south-andaman-an",
+    "name": {
+      "en": "Mathoma Church Complex",
+      "local": "Mathoma Church Complex"
+    },
+    "names": {
+      "en": "Mathoma Church Complex"
+    },
+    "searchText": "Mathoma Church Complex Mathoma Church Complex Mathoma Church Complex attraction South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.73266,
+      11.6651
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/293692113"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/293692113",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-lighthouse-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed lighthouse near South Andaman",
+      "local": "Unnamed lighthouse near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed lighthouse near South Andaman"
+    },
+    "searchText": "Unnamed lighthouse near South Andaman Unnamed lighthouse near South Andaman lighthouse South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "lighthouse",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "lighthouse"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.0293267,
+      12.2782151
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1293788620"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1293788620",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-lighthouse-near-south-andaman-south-andaman-an-node-1293788621",
+    "name": {
+      "en": "Unnamed lighthouse near South Andaman",
+      "local": "Unnamed lighthouse near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed lighthouse near South Andaman"
+    },
+    "searchText": "Unnamed lighthouse near South Andaman Unnamed lighthouse near South Andaman lighthouse South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "lighthouse",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "lighthouse"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.0680693,
+      12.3169288
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1293788621"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1293788621",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "whisper-wave-waterfall-south-andaman-an",
+    "name": {
+      "en": "Whisper Wave Waterfall",
+      "local": "Whisper Wave Waterfall"
+    },
+    "names": {
+      "en": "Whisper Wave Waterfall"
+    },
+    "searchText": "Whisper Wave Waterfall Whisper Wave Waterfall Whisper Wave Waterfall viewpoint South Andaman AN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.4963033,
+      10.697091
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2165699624"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2165699624",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mount-manipur-south-andaman-an",
+    "name": {
+      "en": "Mount Manipur",
+      "local": "Mount Manipur"
+    },
+    "names": {
+      "en": "Mount Manipur"
+    },
+    "searchText": "Mount Manipur Mount Manipur Mount Manipur peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7331495,
+      11.7250469
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2171678794",
+      "wikidataId": "Q108917796"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2171678794",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "zonal-anthropological-museum-south-andaman-an",
+    "name": {
+      "en": "Zonal Anthropological Museum",
+      "local": "Zonal Anthropological Museum"
+    },
+    "names": {
+      "mr": "क्षेत्रीय मानव विज्ञान संग्रहालय",
+      "en": "Zonal Anthropological Museum"
+    },
+    "searchText": "Zonal Anthropological Museum Zonal Anthropological Museum क्षेत्रीय मानव विज्ञान संग्रहालय Zonal Anthropological Museum museum South Andaman AN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7402326,
+      11.66438
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4092073763"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4092073763",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mariamman-kovil-south-andaman-an",
+    "name": {
+      "en": "Mariamman Kovil",
+      "local": "Mariamman Kovil"
+    },
+    "names": {
+      "en": "Mariamman Kovil"
+    },
+    "searchText": "Mariamman Kovil Mariamman Kovil Mariamman Kovil Local Goddess / Amman hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      92.6544935,
+      11.839018
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4104900203"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4104900203",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "fish-market-south-andaman-an",
+    "name": {
+      "en": "Fish Market",
+      "local": "Fish Market"
+    },
+    "names": {
+      "en": "Fish Market"
+    },
+    "searchText": "Fish Market Fish Market Fish Market market South Andaman AN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9956997,
+      12.0302804
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4440825491"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4440825491",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "vegetable-market-south-andaman-an",
+    "name": {
+      "en": "Vegetable Market",
+      "local": "Vegetable Market"
+    },
+    "names": {
+      "en": "Vegetable Market"
+    },
+    "searchText": "Vegetable Market Vegetable Market Vegetable Market market South Andaman AN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.0285671,
+      11.8336007
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4696854990"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4696854990",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed shrine near South Andaman",
+      "local": "Unnamed shrine near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed shrine near South Andaman"
+    },
+    "searchText": "Unnamed shrine near South Andaman Unnamed shrine near South Andaman shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9949028,
+      12.0305719
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4774288484"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4774288484",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-south-andaman-south-andaman-an-node-4774288485",
+    "name": {
+      "en": "Unnamed shrine near South Andaman",
+      "local": "Unnamed shrine near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed shrine near South Andaman"
+    },
+    "searchText": "Unnamed shrine near South Andaman Unnamed shrine near South Andaman shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9950334,
+      12.0305218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4774288485"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4774288485",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7453571,
+      11.6714528
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4774769731"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4774769731",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-lighthouse-near-south-andaman-south-andaman-an-node-5182434765",
+    "name": {
+      "en": "Unnamed lighthouse near South Andaman",
+      "local": "Unnamed lighthouse near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed lighthouse near South Andaman"
+    },
+    "searchText": "Unnamed lighthouse near South Andaman Unnamed lighthouse near South Andaman lighthouse South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "lighthouse",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "lighthouse"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.0805417,
+      11.7866062
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5182434765"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5182434765",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mosque-south-andaman-an",
+    "name": {
+      "en": "Mosque",
+      "local": "Mosque"
+    },
+    "names": {
+      "en": "Mosque"
+    },
+    "searchText": "Mosque Mosque Mosque mosque South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9802665,
+      12.040437
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5204008523"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5204008523",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "fish-market-south-andaman-an-node-5248407821",
+    "name": {
+      "en": "Fish market",
+      "local": "Fish market"
+    },
+    "names": {
+      "en": "Fish market"
+    },
+    "searchText": "Fish market Fish market Fish market market South Andaman AN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.029738,
+      11.832909
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5248407821"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5248407821",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "clock-tower-south-andaman-an",
+    "name": {
+      "en": "Clock tower",
+      "local": "Clock tower"
+    },
+    "names": {
+      "mr": "घड्याळ स्तंब",
+      "en": "Clock tower"
+    },
+    "searchText": "Clock tower Clock tower घड्याळ स्तंब Clock tower monument South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7427759,
+      11.669941
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5253382321"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5253382321",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "gandhi-statue-south-andaman-an",
+    "name": {
+      "en": "Gandhi statue",
+      "local": "Gandhi statue"
+    },
+    "names": {
+      "mr": "गांधी पुतळा",
+      "en": "Gandhi statue"
+    },
+    "searchText": "Gandhi statue Gandhi statue गांधी पुतळा Gandhi statue monument South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7394902,
+      11.6690744
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5253382322"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5253382322",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "scubalov-dive-center-south-andaman-an",
+    "name": {
+      "en": "Scubalov Dive Center",
+      "local": "Scubalov Dive Center"
+    },
+    "names": {
+      "en": "Scubalov Dive Center"
+    },
+    "searchText": "Scubalov Dive Center Scubalov Dive Center Scubalov Dive Center attraction South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.0239123,
+      11.8397971
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": "Mo-Su 07:30-19:30",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5430618221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5430618221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed viewpoint near South Andaman",
+      "local": "Unnamed viewpoint near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near South Andaman"
+    },
+    "searchText": "Unnamed viewpoint near South Andaman Unnamed viewpoint near South Andaman viewpoint South Andaman AN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9446776,
+      12.0085129
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6249360486"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6249360486",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "taj-resort-private-beach-south-andaman-an",
+    "name": {
+      "en": "Taj Resort Private Beach",
+      "local": "Taj Resort Private Beach"
+    },
+    "names": {
+      "mr": "ताज रिसोर्ट खाजगी बीच",
+      "en": "Taj Resort Private Beach"
+    },
+    "searchText": "Taj Resort Private Beach Taj Resort Private Beach ताज रिसोर्ट खाजगी बीच Taj Resort Private Beach beach South Andaman AN",
+    "type": "beach",
+    "tags": [
+      "beach",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "beach"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9551754,
+      11.9834073
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6255117985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6255117985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "statues-military-and-a-base-south-andaman-an",
+    "name": {
+      "en": "Statues, military & a base",
+      "local": "Statues, military & a base"
+    },
+    "names": {
+      "en": "Statues, military & a base"
+    },
+    "searchText": "Statues, military & a base Statues, military & a base Statues, military & a base memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.723207,
+      11.6651605
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6487971685"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6487971685",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "small-temple-south-andaman-an",
+    "name": {
+      "en": "Small Temple",
+      "local": "Small Temple"
+    },
+    "names": {
+      "en": "Small Temple"
+    },
+    "searchText": "Small Temple Small Temple Small Temple shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9577585,
+      11.9830145
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6898419685"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6898419685",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "kali-temple-south-andaman-an",
+    "name": {
+      "en": "Kali Temple",
+      "local": "Kali Temple"
+    },
+    "names": {
+      "en": "Kali Temple"
+    },
+    "searchText": "Kali Temple Kali Temple Kali Temple Local Goddess / Amman shrine South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      92.9813728,
+      12.0415539
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6937539986"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6937539986",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mount-cholunga-south-andaman-an",
+    "name": {
+      "en": "Mount Cholunga",
+      "local": "Mount Cholunga"
+    },
+    "names": {
+      "en": "Mount Cholunga"
+    },
+    "searchText": "Mount Cholunga Mount Cholunga Mount Cholunga peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.6445452,
+      11.7929921
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7401730638"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7401730638",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mount-chattenton-south-andaman-an",
+    "name": {
+      "en": "Mount Chattenton",
+      "local": "Mount Chattenton"
+    },
+    "names": {
+      "en": "Mount Chattenton"
+    },
+    "searchText": "Mount Chattenton Mount Chattenton Mount Chattenton peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.57263,
+      11.7642816
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7401730639"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7401730639",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-beach-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed beach near South Andaman",
+      "local": "Unnamed beach near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed beach near South Andaman"
+    },
+    "searchText": "Unnamed beach near South Andaman Unnamed beach near South Andaman beach South Andaman AN",
+    "type": "beach",
+    "tags": [
+      "beach",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "beach"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.5438128,
+      10.5493385
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8442476794"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8442476794",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "swatantrya-jyot-south-andaman-an",
+    "name": {
+      "en": "Swatantrya Jyot",
+      "local": "Swatantrya Jyot"
+    },
+    "names": {
+      "mr": "वंदे मातरम ज्योती",
+      "en": "Swatantrya Jyot"
+    },
+    "searchText": "Swatantrya Jyot Swatantrya Jyot वंदे मातरम ज्योती Swatantrya Jyot memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.747703,
+      11.6739909
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9325868708"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9325868708",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "kala-pani-south-andaman-an",
+    "name": {
+      "en": "Kala Pani",
+      "local": "Kala Pani"
+    },
+    "names": {
+      "en": "Kala Pani"
+    },
+    "searchText": "Kala Pani Kala Pani Kala Pani museum South Andaman AN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7040928,
+      11.6147888
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9333293936"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9333293936",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "butler-beach-south-andaman-an",
+    "name": {
+      "en": "Butler Beach",
+      "local": "Butler Beach"
+    },
+    "names": {
+      "en": "Butler Beach"
+    },
+    "searchText": "Butler Beach Butler Beach Butler Beach attraction South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.5756878,
+      10.6705294
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9396183117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9396183117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "cellular-jail-watch-tower-south-andaman-an",
+    "name": {
+      "en": "Cellular Jail Watch Tower",
+      "local": "Cellular Jail Watch Tower"
+    },
+    "names": {
+      "mr": "तुरुंग टेहळणी बुरुज",
+      "en": "Cellular Jail Watch Tower"
+    },
+    "searchText": "Cellular Jail Watch Tower Cellular Jail Watch Tower तुरुंग टेहळणी बुरुज Cellular Jail Watch Tower memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7479426,
+      11.6751086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10077716718"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10077716718",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "nort-bay-viewpoint-south-andaman-an",
+    "name": {
+      "en": "Nort bay viewpoint",
+      "local": "Nort bay viewpoint"
+    },
+    "names": {
+      "en": "Nort bay viewpoint"
+    },
+    "searchText": "Nort bay viewpoint Nort bay viewpoint Nort bay viewpoint viewpoint South Andaman AN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7336011,
+      11.7203357
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11159441646"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11159441646",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "emrald-viewpoint-south-andaman-an",
+    "name": {
+      "en": "Emrald viewpoint",
+      "local": "Emrald viewpoint"
+    },
+    "names": {
+      "en": "Emrald viewpoint"
+    },
+    "searchText": "Emrald viewpoint Emrald viewpoint Emrald viewpoint viewpoint South Andaman AN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7341726,
+      11.721217
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11159451194"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11159451194",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-peak-near-south-andaman-south-andaman-an-node-11273508274",
+    "name": {
+      "en": "Unnamed peak near South Andaman",
+      "local": "Unnamed peak near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed peak near South Andaman"
+    },
+    "searchText": "Unnamed peak near South Andaman Unnamed peak near South Andaman peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.2320234,
+      11.5606902
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11273508274"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11273508274",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "veer-savarkar-prison-cell-south-andaman-an",
+    "name": {
+      "en": "Veer Savarkar Prison Cell",
+      "local": "Veer Savarkar Prison Cell"
+    },
+    "names": {
+      "mr": "वीर सावरकर कारागृह",
+      "en": "Veer Savarkar Prison Cell"
+    },
+    "searchText": "Veer Savarkar Prison Cell Veer Savarkar Prison Cell वीर सावरकर कारागृह Veer Savarkar Prison Cell Port Blair attraction South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "village:port blair",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": "Port Blair",
+    "deity": null,
+    "coordinates": [
+      92.7483222,
+      11.6738914
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11404945436"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11404945436",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "biological-park-south-andaman-an",
+    "name": {
+      "en": "Biological Park",
+      "local": "Biological Park"
+    },
+    "names": {
+      "en": "Biological Park",
+      "mr": "जैविक उद्यान"
+    },
+    "searchText": "Biological Park Biological Park Biological Park जैविक उद्यान zoo South Andaman AN",
+    "type": "adventure",
+    "tags": [
+      "zoo",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "zoo"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7022487,
+      11.5029948
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": "Mo off; Tu-Su 09:00-16:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11407521601"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11407521601",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "sunset-point-south-andaman-an",
+    "name": {
+      "en": "Sunset Point",
+      "local": "Sunset Point"
+    },
+    "names": {
+      "mr": "सूर्यास्त पॉइंट",
+      "en": "Sunset Point"
+    },
+    "searchText": "Sunset Point Sunset Point सूर्यास्त पॉइंट Sunset Point attraction South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7009201,
+      11.5023048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11407521602"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11407521602",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "bada-balu-beach-south-andaman-an",
+    "name": {
+      "en": "Bada Balu beach",
+      "local": "Bada Balu beach"
+    },
+    "names": {
+      "en": "Bada Balu beach"
+    },
+    "searchText": "Bada Balu beach Bada Balu beach Bada Balu beach viewpoint South Andaman AN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.6802434,
+      11.5117331
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11660447269"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11660447269",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "joggers-park-south-andaman-an",
+    "name": {
+      "en": "Joggers park",
+      "local": "Joggers park"
+    },
+    "names": {
+      "en": "Joggers park"
+    },
+    "searchText": "Joggers park Joggers park Joggers park attraction South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.741258,
+      11.6565539
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11671061770"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11671061770",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "sitapur-beach-sunrise-point-south-andaman-an",
+    "name": {
+      "en": "Sitapur Beach sunrise point",
+      "local": "Sitapur Beach sunrise point"
+    },
+    "names": {
+      "en": "Sitapur Beach sunrise point"
+    },
+    "searchText": "Sitapur Beach sunrise point Sitapur Beach sunrise point Sitapur Beach sunrise point attraction South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.061697,
+      11.820347
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11721113269"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11721113269",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-peak-near-south-andaman-south-andaman-an-node-12732839415",
+    "name": {
+      "en": "Unnamed peak near South Andaman",
+      "local": "Unnamed peak near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed peak near South Andaman"
+    },
+    "searchText": "Unnamed peak near South Andaman Unnamed peak near South Andaman peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.244966,
+      11.5585337
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12732839415"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12732839415",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-peak-near-south-andaman-south-andaman-an-node-12732839437",
+    "name": {
+      "en": "Unnamed peak near South Andaman",
+      "local": "Unnamed peak near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed peak near South Andaman"
+    },
+    "searchText": "Unnamed peak near South Andaman Unnamed peak near South Andaman peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.2590422,
+      11.5465086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12732839437"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12732839437",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-peak-near-south-andaman-south-andaman-an-node-12732839462",
+    "name": {
+      "en": "Unnamed peak near South Andaman",
+      "local": "Unnamed peak near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed peak near South Andaman"
+    },
+    "searchText": "Unnamed peak near South Andaman Unnamed peak near South Andaman peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.2380352,
+      11.5363541
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12732839462"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12732839462",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-peak-near-south-andaman-south-andaman-an-node-12732839480",
+    "name": {
+      "en": "Unnamed peak near South Andaman",
+      "local": "Unnamed peak near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed peak near South Andaman"
+    },
+    "searchText": "Unnamed peak near South Andaman Unnamed peak near South Andaman peak South Andaman AN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.2538924,
+      11.5785885
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12732839480"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12732839480",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "teepee-south-andaman-an",
+    "name": {
+      "en": "Teepee",
+      "local": "Teepee"
+    },
+    "names": {
+      "en": "Teepee"
+    },
+    "searchText": "Teepee Teepee Teepee ruins South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "ruins",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "ruins"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.2314633,
+      11.5803299
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13550942614"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13550942614",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "baba-lokenath-mandir-south-andaman-an",
+    "name": {
+      "en": "Baba Lokenath Mandir",
+      "local": "Baba Lokenath Mandir"
+    },
+    "names": {
+      "en": "Baba Lokenath Mandir"
+    },
+    "searchText": "Baba Lokenath Mandir Baba Lokenath Mandir Baba Lokenath Mandir hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7476586,
+      11.6760794
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13980225095"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13980225095",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "masjidun-moor-south-andaman-an",
+    "name": {
+      "en": "Masjidun Moor",
+      "local": "Masjidun Moor"
+    },
+    "names": {
+      "en": "Masjidun Moor"
+    },
+    "searchText": "Masjidun Moor Masjidun Moor Masjidun Moor mosque South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7367006,
+      11.6688266
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13980287647"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13980287647",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "radha-krishna-south-andaman-an",
+    "name": {
+      "en": "Radha Krishna",
+      "local": "Radha Krishna"
+    },
+    "names": {
+      "en": "Radha Krishna"
+    },
+    "searchText": "Radha Krishna Radha Krishna Radha Krishna Vishnu hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      92.9779217,
+      12.0095505
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13987987071"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13987987071",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "mary-help-of-christians-south-andaman-an",
+    "name": {
+      "en": "Mary help of christians",
+      "local": "Mary help of christians"
+    },
+    "names": {
+      "en": "Mary help of christians"
+    },
+    "searchText": "Mary help of christians Mary help of christians Mary help of christians church South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9665391,
+      12.0085162
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13987987072"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13987987072",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed hindu temple near South Andaman",
+      "local": "Unnamed hindu temple near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near South Andaman"
+    },
+    "searchText": "Unnamed hindu temple near South Andaman Unnamed hindu temple near South Andaman hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      93.0154653,
+      11.9621333
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13995431953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13995431953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "shri-shri-radha-krishna-south-andaman-an",
+    "name": {
+      "en": "Shri Shri radha krishna",
+      "local": "Shri Shri radha krishna"
+    },
+    "names": {
+      "en": "Shri Shri radha krishna"
+    },
+    "searchText": "Shri Shri radha krishna Shri Shri radha krishna Shri Shri radha krishna Vishnu hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      92.9824086,
+      12.0413557
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13996695832"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13996695832",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-church-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed church near South Andaman",
+      "local": "Unnamed church near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed church near South Andaman"
+    },
+    "searchText": "Unnamed church near South Andaman Unnamed church near South Andaman church South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.6552671,
+      11.786472
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14006218025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14006218025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-south-andaman-south-andaman-an-node-14006221518",
+    "name": {
+      "en": "Unnamed hindu temple near South Andaman",
+      "local": "Unnamed hindu temple near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near South Andaman"
+    },
+    "searchText": "Unnamed hindu temple near South Andaman Unnamed hindu temple near South Andaman hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.6662058,
+      11.6314834
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14006221518"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14006221518",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "sarveshwara-mahadeva-mandir-south-andaman-an",
+    "name": {
+      "en": "Sarveshwara Mahadeva mandir",
+      "local": "Sarveshwara Mahadeva mandir"
+    },
+    "names": {
+      "en": "Sarveshwara Mahadeva mandir"
+    },
+    "searchText": "Sarveshwara Mahadeva mandir Sarveshwara Mahadeva mandir Sarveshwara Mahadeva mandir Shiva hindu temple South Andaman AN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      92.7241551,
+      11.6387872
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14008296369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14008296369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "place-for-last-rituals-before-execution-south-andaman-an",
+    "name": {
+      "en": "Place for last rituals before execution",
+      "local": "Place for last rituals before execution"
+    },
+    "names": {
+      "en": "Place for last rituals before execution"
+    },
+    "searchText": "Place for last rituals before execution Place for last rituals before execution Place for last rituals before execution memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7481801,
+      11.6739703
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14008369414"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14008369414",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "martyr-s-column-south-andaman-an",
+    "name": {
+      "en": "Martyr's column",
+      "local": "Martyr's column"
+    },
+    "names": {
+      "en": "Martyr's column"
+    },
+    "searchText": "Martyr's column Martyr's column Martyr's column memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7473634,
+      11.6741829
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14008371626"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14008371626",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "tsunami-memorial-south-andaman-an",
+    "name": {
+      "en": "Tsunami memorial",
+      "local": "Tsunami memorial"
+    },
+    "names": {
+      "en": "Tsunami memorial"
+    },
+    "searchText": "Tsunami memorial Tsunami memorial Tsunami memorial memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7483741,
+      11.6724261
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14018218063"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14018218063",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "memorial-for-the-battle-of-aberdeen-south-andaman-an",
+    "name": {
+      "en": "Memorial for the battle of Aberdeen",
+      "local": "Memorial for the battle of Aberdeen"
+    },
+    "names": {
+      "en": "Memorial for the battle of Aberdeen"
+    },
+    "searchText": "Memorial for the battle of Aberdeen Memorial for the battle of Aberdeen Memorial for the battle of Aberdeen memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7486941,
+      11.6728016
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14018223388"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14018223388",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.764Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481256",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7476664,
+      11.6729933
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481256"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481256",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481257",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7475695,
+      11.6729449
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481257"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481257",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481258",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7474658,
+      11.6729235
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481258"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481258",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481259",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7477504,
+      11.6730696
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481259"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481259",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481260",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7477947,
+      11.6731354
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481260"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481260",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481261",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7478238,
+      11.6732052
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481261"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481261",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481262",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7478407,
+      11.6733011
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481262"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481262",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481288",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7480197,
+      11.6684507
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481288"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481288",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024481289",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7479513,
+      11.6686214
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024481289"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024481289",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-south-andaman-south-andaman-an-node-14024495201",
+    "name": {
+      "en": "Unnamed memorial near South Andaman",
+      "local": "Unnamed memorial near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed memorial near South Andaman"
+    },
+    "searchText": "Unnamed memorial near South Andaman Unnamed memorial near South Andaman memorial South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.7472258,
+      11.6703328
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14024495201"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14024495201",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-south-andaman-south-andaman-an",
+    "name": {
+      "en": "Unnamed waterfall near South Andaman",
+      "local": "Unnamed waterfall near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed waterfall near South Andaman"
+    },
+    "searchText": "Unnamed waterfall near South Andaman Unnamed waterfall near South Andaman waterfall South Andaman AN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9604754,
+      11.9875915
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14039156167"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14039156167",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  },
+  {
+    "slug": "unnamed-lighthouse-near-south-andaman-south-andaman-an-node-14109702410",
+    "name": {
+      "en": "Unnamed lighthouse near South Andaman",
+      "local": "Unnamed lighthouse near South Andaman"
+    },
+    "names": {
+      "en": "Unnamed lighthouse near South Andaman"
+    },
+    "searchText": "Unnamed lighthouse near South Andaman Unnamed lighthouse near South Andaman lighthouse South Andaman AN",
+    "type": "heritage",
+    "tags": [
+      "lighthouse",
+      "osm_import",
+      "south-andaman"
+    ],
+    "categories": [
+      "lighthouse"
+    ],
+    "stateCode": "AN",
+    "districtSlug": "south-andaman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.9564555,
+      12.1471431
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 5,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14109702410"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14109702410",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:27.765Z"
+  }
+]

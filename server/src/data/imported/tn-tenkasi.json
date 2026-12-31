@@ -1,0 +1,3447 @@
+[
+  {
+    "slug": "five-falls-tenkasi-tn",
+    "name": {
+      "en": "Five Falls",
+      "ta": "ஐந்தருவி",
+      "local": "Five Falls"
+    },
+    "names": {
+      "ml": "ഐന്തരുവി",
+      "ta": "ஐந்தருவி",
+      "en": "Five Falls"
+    },
+    "searchText": "Five Falls ஐந்தருவி Five Falls ഐന്തരുവി ஐந்தருவி Five Falls attraction Tenkasi TN",
+    "type": "waterfall",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi",
+      "waterfall"
+    ],
+    "categories": [
+      "attraction",
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2382226,
+      8.9310935
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/353064222"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/353064222",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "courtallam-falls-tenkasi-tn",
+    "name": {
+      "en": "Courtallam Falls",
+      "ta": "குற்றாலம் அருவி",
+      "local": "Courtallam Falls"
+    },
+    "names": {
+      "ml": "കുറ്റാലം വെള്ളച്ചാട്ടം",
+      "ta": "குற்றாலம் அருவி",
+      "en": "Courtallam Falls"
+    },
+    "searchText": "Courtallam Falls குற்றாலம் அருவி Courtallam Falls കുറ്റാലം വെള്ളച്ചാട്ടം குற்றாலம் அருவி Courtallam Falls attraction Tenkasi TN",
+    "type": "waterfall",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi",
+      "waterfall"
+    ],
+    "categories": [
+      "attraction",
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2692338,
+      8.9296643
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/353064223"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/353064223",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "unnamed-park-near-tenkasi-tenkasi-tn",
+    "name": {
+      "en": "Unnamed park near Tenkasi",
+      "local": "Unnamed park near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed park near Tenkasi"
+    },
+    "searchText": "Unnamed park near Tenkasi Unnamed park near Tenkasi park Tenkasi TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2741682,
+      8.9328165
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1354563414"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1354563414",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "parankunrapuram-church-tenkasi-tn",
+    "name": {
+      "en": "Parankunrapuram Church",
+      "local": "Parankunrapuram Church"
+    },
+    "names": {
+      "en": "Parankunrapuram Church"
+    },
+    "searchText": "Parankunrapuram Church Parankunrapuram Church Parankunrapuram Church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4564276,
+      8.9622744
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1922057652"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1922057652",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "mutharamman-temple-tenkasi-tn",
+    "name": {
+      "en": "Mutharamman Temple",
+      "local": "Mutharamman Temple"
+    },
+    "names": {
+      "en": "Mutharamman Temple"
+    },
+    "searchText": "Mutharamman Temple Mutharamman Temple Mutharamman Temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4566609,
+      8.962905
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1922058142"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1922058142",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "st-antony-s-church-tenkasi-tn",
+    "name": {
+      "en": "St. Antony's Church",
+      "local": "St. Antony's Church"
+    },
+    "names": {
+      "en": "St. Antony's Church"
+    },
+    "searchText": "St. Antony's Church St. Antony's Church St. Antony's Church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3814884,
+      8.9154563
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1985527619"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1985527619",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "unnamed-market-near-tenkasi-tenkasi-tn",
+    "name": {
+      "en": "Unnamed market near Tenkasi",
+      "local": "Unnamed market near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed market near Tenkasi"
+    },
+    "searchText": "Unnamed market near Tenkasi Unnamed market near Tenkasi market Tenkasi TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3799622,
+      8.9165321
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1985527620"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1985527620",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "c-s-i-christ-church-tenkasi-tn",
+    "name": {
+      "en": "C.S.I. Christ Church",
+      "local": "C.S.I. Christ Church"
+    },
+    "names": {
+      "en": "C.S.I. Christ Church"
+    },
+    "searchText": "C.S.I. Christ Church C.S.I. Christ Church C.S.I. Christ Church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.381247,
+      8.9162671
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1985527704"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1985527704",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "sivagiri-mala-tenkasi-tn",
+    "name": {
+      "en": "Sivagiri Mala",
+      "local": "Sivagiri Mala"
+    },
+    "names": {
+      "en": "Sivagiri Mala"
+    },
+    "searchText": "Sivagiri Mala Sivagiri Mala Sivagiri Mala peak Tenkasi TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3099601,
+      9.3370318
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2026224902"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2026224902",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "murugan-templa-tenkasi-tn",
+    "name": {
+      "en": "Murugan Templa",
+      "local": "Murugan Templa"
+    },
+    "names": {
+      "en": "Murugan Templa"
+    },
+    "searchText": "Murugan Templa Murugan Templa Murugan Templa Murugan hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      77.3487929,
+      8.9219986
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2080775454"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2080775454",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "arulmigu-valli-thevasena-sameda-sri-subramaniya-swamy-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Valli Thevasena Sameda Sri Subramaniya Swamy Temple",
+      "ta": "அருள்மிகு வள்ளி தேவசேனா சமேத ஶ்ரீ சுப்பிரமணிய சுவாமி கோவில்",
+      "local": "Arulmigu Valli Thevasena Sameda Sri Subramaniya Swamy Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு வள்ளி தேவசேனா சமேத ஶ்ரீ சுப்பிரமணிய சுவாமி கோவில்",
+      "en": "Arulmigu Valli Thevasena Sameda Sri Subramaniya Swamy Temple"
+    },
+    "searchText": "Arulmigu Valli Thevasena Sameda Sri Subramaniya Swamy Temple அருள்மிகு வள்ளி தேவசேனா சமேத ஶ்ரீ சுப்பிரமணிய சுவாமி கோவில் Arulmigu Valli Thevasena Sameda Sri Subramaniya Swamy Temple அருள்மிகு வள்ளி தேவசேனா சமேத ஶ்ரீ சுப்பிரமணிய சுவாமி கோவில் Arulmigu Valli Thevasena Sameda Sri Subramaniya Swamy Temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3852453,
+      8.9147945
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2085410255"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2085410255",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "muppidathi-amman-koil-tenkasi-tn",
+    "name": {
+      "en": "Muppidathi Amman Koil",
+      "local": "Muppidathi Amman Koil"
+    },
+    "names": {
+      "en": "Muppidathi Amman Koil"
+    },
+    "searchText": "Muppidathi Amman Koil Muppidathi Amman Koil Muppidathi Amman Koil Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.5490272,
+      9.3063954
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2436227616"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2436227616",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "piliyar-kovil-tenkasi-tn",
+    "name": {
+      "en": "Piliyar Kovil",
+      "local": "Piliyar Kovil"
+    },
+    "names": {
+      "en": "Piliyar Kovil"
+    },
+    "searchText": "Piliyar Kovil Piliyar Kovil Piliyar Kovil hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3850614,
+      8.9973114
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3010343758"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3010343758",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "kottavasal-view-point-tenkasi-tn",
+    "name": {
+      "en": "Kottavasal View Point",
+      "local": "Kottavasal View Point"
+    },
+    "names": {
+      "en": "Kottavasal View Point"
+    },
+    "searchText": "Kottavasal View Point Kottavasal View Point Kottavasal View Point viewpoint Tenkasi TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1691642,
+      9.0025539
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3501274834"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3501274834",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "nafees-tenkasi-tn",
+    "name": {
+      "en": "Nafees",
+      "local": "Nafees"
+    },
+    "names": {
+      "en": "Nafees"
+    },
+    "searchText": "Nafees Nafees Nafees garden Tenkasi TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2105247,
+      9.0696278
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3521140867"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3521140867",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "s-bend-tenkasi-tn",
+    "name": {
+      "en": "S Bend",
+      "ta": "எஸ்.வளைவு",
+      "local": "S Bend"
+    },
+    "names": {
+      "ml": "എസ്. വളവ്",
+      "ta": "எஸ்.வளைவு",
+      "en": "S Bend"
+    },
+    "searchText": "S Bend எஸ்.வளைவு S Bend എസ്. വളവ് எஸ்.வளைவு S Bend attraction Tenkasi TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.1674182,
+      9.0075045
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3541662189"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3541662189",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "varadaraja-perumal-kovil-tenkasi-tn",
+    "name": {
+      "en": "Varadaraja Perumal Kovil",
+      "local": "Varadaraja Perumal Kovil"
+    },
+    "names": {
+      "en": "Varadaraja Perumal Kovil"
+    },
+    "searchText": "Varadaraja Perumal Kovil Varadaraja Perumal Kovil Varadaraja Perumal Kovil Vishnu hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.2781135,
+      8.9580636
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5809643254"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5809643254",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "courtallam-boat-house-tenkasi-tn",
+    "name": {
+      "en": "Courtallam Boat House",
+      "local": "Courtallam Boat House"
+    },
+    "names": {
+      "en": "Courtallam Boat House"
+    },
+    "searchText": "Courtallam Boat House Courtallam Boat House Courtallam Boat House attraction Tenkasi TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.246844,
+      8.9326218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5809644654"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5809644654",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "sitraruvi-small-falls-tenkasi-tn",
+    "name": {
+      "en": "Sitraruvi (Small Falls)",
+      "local": "Sitraruvi (Small Falls)"
+    },
+    "names": {
+      "en": "Sitraruvi (Small Falls)"
+    },
+    "searchText": "Sitraruvi (Small Falls) Sitraruvi (Small Falls) Sitraruvi (Small Falls) attraction Tenkasi TN",
+    "type": "waterfall",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi",
+      "waterfall"
+    ],
+    "categories": [
+      "attraction",
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2679871,
+      8.9320527
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5809646455"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5809646455",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "mooligai-vanam-herbal-forest-tenkasi-tn",
+    "name": {
+      "en": "Mooligai Vanam (Herbal Forest)",
+      "local": "Mooligai Vanam (Herbal Forest)"
+    },
+    "names": {
+      "en": "Mooligai Vanam (Herbal Forest)"
+    },
+    "searchText": "Mooligai Vanam (Herbal Forest) Mooligai Vanam (Herbal Forest) Mooligai Vanam (Herbal Forest) attraction Tenkasi TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2682051,
+      8.9330404
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5809646554"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5809646554",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "jamia-masjid-and-islamic-center-tenkasi-tn",
+    "name": {
+      "en": "Jamia Masjid and Islamic Center",
+      "local": "Jamia Masjid and Islamic Center"
+    },
+    "names": {
+      "en": "Jamia Masjid and Islamic Center"
+    },
+    "searchText": "Jamia Masjid and Islamic Center Jamia Masjid and Islamic Center Jamia Masjid and Islamic Center mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2679537,
+      8.9332022
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5809646653"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5809646653",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "eco-park-tenkasi-tn",
+    "name": {
+      "en": "Eco Park",
+      "local": "Eco Park"
+    },
+    "names": {
+      "en": "Eco Park"
+    },
+    "searchText": "Eco Park Eco Park Eco Park attraction Tenkasi TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2389939,
+      8.9315167
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5809646754"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5809646754",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "arulmigu-thiruvilanji-kumarar-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Thiruvilanji Kumarar Temple",
+      "ta": "அருள்மிகு திருவிலஞ்சிக்குமாரர் திருக்கோயில்",
+      "local": "Arulmigu Thiruvilanji Kumarar Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு திருவிலஞ்சிக்குமாரர் திருக்கோயில்",
+      "en": "Arulmigu Thiruvilanji Kumarar Temple"
+    },
+    "searchText": "Arulmigu Thiruvilanji Kumarar Temple அருள்மிகு திருவிலஞ்சிக்குமாரர் திருக்கோயில் Arulmigu Thiruvilanji Kumarar Temple அருள்மிகு திருவிலஞ்சிக்குமாரர் திருக்கோயில் Arulmigu Thiruvilanji Kumarar Temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.27488,
+      8.9482552
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5810124757",
+      "wikidataId": "Q40192339"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5810124757",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "c-s-i-good-shepherd-church-tenkasi-tn",
+    "name": {
+      "en": "C.S.I. Good Shepherd Church",
+      "local": "C.S.I. Good Shepherd Church"
+    },
+    "names": {
+      "en": "C.S.I. Good Shepherd Church"
+    },
+    "searchText": "C.S.I. Good Shepherd Church C.S.I. Good Shepherd Church C.S.I. Good Shepherd Church 627851 church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:627851",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": "627851",
+    "deity": null,
+    "coordinates": [
+      77.4942695,
+      8.8678728
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5877920268"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5877920268",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "arulmigu-sri-mariyamman-kovil-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Mariyamman Kovil",
+      "ta": "அருள்மிகு ஶ்ரீ மாரியம்மன் திருக்கோவில்",
+      "local": "Arulmigu Sri Mariyamman Kovil"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ மாரியம்மன் திருக்கோவில்",
+      "en": "Arulmigu Sri Mariyamman Kovil"
+    },
+    "searchText": "Arulmigu Sri Mariyamman Kovil அருள்மிகு ஶ்ரீ மாரியம்மன் திருக்கோவில் Arulmigu Sri Mariyamman Kovil அருள்மிகு ஶ்ரீ மாரியம்மன் திருக்கோவில் Arulmigu Sri Mariyamman Kovil hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4967723,
+      8.8676844
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5877920282"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5877920282",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "tenkasi-tn",
+    "name": {
+      "en": "ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி",
+      "local": "ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி"
+    },
+    "names": {
+      "en": "ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி"
+    },
+    "searchText": "ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3508275,
+      9.0797074
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5928952835"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5928952835",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "kamarajar-market-tenkasi-tn",
+    "name": {
+      "en": "kamarajar market",
+      "local": "kamarajar market"
+    },
+    "names": {
+      "en": "kamarajar market"
+    },
+    "searchText": "kamarajar market kamarajar market kamarajar market market Tenkasi TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3937227,
+      8.9080746
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6105562630"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6105562630",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "old-falls-courtallam-tenkasi-tn",
+    "name": {
+      "en": "Old Falls, Courtallam",
+      "local": "Old Falls, Courtallam"
+    },
+    "names": {
+      "en": "Old Falls, Courtallam"
+    },
+    "searchText": "Old Falls, Courtallam Old Falls, Courtallam Old Falls, Courtallam waterfall Tenkasi TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2956778,
+      8.8998491
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7060404843"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7060404843",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-tenkasi-tenkasi-tn",
+    "name": {
+      "en": "Unnamed mosque near Tenkasi",
+      "local": "Unnamed mosque near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed mosque near Tenkasi"
+    },
+    "searchText": "Unnamed mosque near Tenkasi Unnamed mosque near Tenkasi mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4489716,
+      8.9373455
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880470636"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880470636",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "utchimahali-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Utchimahali Amman Temple",
+      "local": "Utchimahali Amman Temple"
+    },
+    "names": {
+      "en": "Utchimahali Amman Temple"
+    },
+    "searchText": "Utchimahali Amman Temple Utchimahali Amman Temple Utchimahali Amman Temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.4513877,
+      8.9355812
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880503848"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880503848",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "utchimahali-amman-temple-tenkasi-tn-node-7880507120",
+    "name": {
+      "en": "Utchimahali Amman Temple",
+      "local": "Utchimahali Amman Temple"
+    },
+    "names": {
+      "en": "Utchimahali Amman Temple"
+    },
+    "searchText": "Utchimahali Amman Temple Utchimahali Amman Temple Utchimahali Amman Temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.4489892,
+      8.9379847
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880507120"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880507120",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "esaki-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Esaki Amman Temple",
+      "local": "Esaki Amman Temple"
+    },
+    "names": {
+      "en": "Esaki Amman Temple"
+    },
+    "searchText": "Esaki Amman Temple Esaki Amman Temple Esaki Amman Temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.4501277,
+      8.9286546
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880510478"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880510478",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "r-c-church-tenkasi-tn",
+    "name": {
+      "en": "R C Church",
+      "local": "R C Church"
+    },
+    "names": {
+      "en": "R C Church"
+    },
+    "searchText": "R C Church R C Church R C Church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4474866,
+      8.9367926
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880522403"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880522403",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "sivan-temple-tenkasi-tn",
+    "name": {
+      "en": "Sivan temple",
+      "local": "Sivan temple"
+    },
+    "names": {
+      "en": "Sivan temple"
+    },
+    "searchText": "Sivan temple Sivan temple Sivan temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4484004,
+      8.9312943
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7880528525"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7880528525",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "church-tenkasi-tn",
+    "name": {
+      "en": "church",
+      "local": "church"
+    },
+    "names": {
+      "en": "church"
+    },
+    "searchText": "church church church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4336542,
+      8.9685108
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7881100632"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7881100632",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "vinayagar-temple-tenkasi-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "விநாயகர் கோவில்"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple விநாயகர் கோவில் Vinayagar Temple Ganesha hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.3919402,
+      8.8802981
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9503071819"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9503071819",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "ramar-temple-tenkasi-tn",
+    "name": {
+      "en": "Ramar Temple",
+      "local": "ராமர் கோவில்"
+    },
+    "names": {
+      "en": "Ramar Temple"
+    },
+    "searchText": "Ramar Temple ராமர் கோவில் Ramar Temple Vishnu hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.3924243,
+      8.8797757
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9503108617"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9503108617",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3825622,
+      8.8043323
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743027923"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743027923",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "arulmigu-sri-durga-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Durga Amman Temple",
+      "ta": "அருள்மிகு ஶ்ரீ துர்க்கை அம்மன் திருக்கோயில்",
+      "local": "Arulmigu Sri Durga Amman Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ துர்க்கை அம்மன் திருக்கோயில்",
+      "en": "Arulmigu Sri Durga Amman Temple"
+    },
+    "searchText": "Arulmigu Sri Durga Amman Temple அருள்மிகு ஶ்ரீ துர்க்கை அம்மன் திருக்கோயில் Arulmigu Sri Durga Amman Temple அருள்மிகு ஶ்ரீ துர்க்கை அம்மன் திருக்கோயில் Arulmigu Sri Durga Amman Temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.2097097,
+      8.9960679
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743030726"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743030726",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.469Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-9743030924",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.425391,
+      8.7833056
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743030924"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743030924",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "arulmigu-devi-shri-muthumari-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Devi Shri Muthumari Amman temple",
+      "ta": "அருள்மிகு தேவி ஶ்ரீ முத்துமாரி அம்மன் திருக்கோவில்",
+      "local": "Arulmigu Devi Shri Muthumari Amman temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு தேவி ஶ்ரீ முத்துமாரி அம்மன் திருக்கோவில்",
+      "en": "Arulmigu Devi Shri Muthumari Amman temple"
+    },
+    "searchText": "Arulmigu Devi Shri Muthumari Amman temple அருள்மிகு தேவி ஶ்ரீ முத்துமாரி அம்மன் திருக்கோவில் Arulmigu Devi Shri Muthumari Amman temple அருள்மிகு தேவி ஶ்ரீ முத்துமாரி அம்மன் திருக்கோவில் Arulmigu Devi Shri Muthumari Amman temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.2227076,
+      8.9903719
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743030927"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743030927",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "arulmigu-sri-muppidathi-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Muppidathi Amman temple",
+      "ta": "அருள்மிகு ஶ்ரீ முப்பிடாதி அம்மன் திருக்கோவில்",
+      "local": "Arulmigu Sri Muppidathi Amman temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ முப்பிடாதி அம்மன் திருக்கோவில்",
+      "en": "Arulmigu Sri Muppidathi Amman temple"
+    },
+    "searchText": "Arulmigu Sri Muppidathi Amman temple அருள்மிகு ஶ்ரீ முப்பிடாதி அம்மன் திருக்கோவில் Arulmigu Sri Muppidathi Amman temple அருள்மிகு ஶ்ரீ முப்பிடாதி அம்மன் திருக்கோவில் Arulmigu Sri Muppidathi Amman temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.4288054,
+      8.780684
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743031322"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743031322",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "arulmigu-sri-thiru-karuththeeswarar-sametha-alagammal-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Thiru Karuththeeswarar Sametha Alagammal temple",
+      "ta": "அருள்மிகு ஶ்ரீ திரு கருத்தீஸ்வரர் சமேத அழகம்மாள் திருக்கோவில்",
+      "local": "Arulmigu Sri Thiru Karuththeeswarar Sametha Alagammal temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ திரு கருத்தீஸ்வரர் சமேத அழகம்மாள் திருக்கோவில்",
+      "en": "Arulmigu Sri Thiru Karuththeeswarar Sametha Alagammal temple"
+    },
+    "searchText": "Arulmigu Sri Thiru Karuththeeswarar Sametha Alagammal temple அருள்மிகு ஶ்ரீ திரு கருத்தீஸ்வரர் சமேத அழகம்மாள் திருக்கோவில் Arulmigu Sri Thiru Karuththeeswarar Sametha Alagammal temple அருள்மிகு ஶ்ரீ திரு கருத்தீஸ்வரர் சமேத அழகம்மாள் திருக்கோவில் Arulmigu Sri Thiru Karuththeeswarar Sametha Alagammal temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4218773,
+      8.7860119
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "10:00-11:00,18:00-19:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743031323"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743031323",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-9743031324",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3919354,
+      8.7979489
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743031324"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743031324",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-9743031325",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3907787,
+      8.7983762
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743031325"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743031325",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "st-xavier-s-church-tenkasi-tn",
+    "name": {
+      "en": "St. Xavier's Church",
+      "local": "St. Xavier's Church"
+    },
+    "names": {
+      "en": "St. Xavier's Church"
+    },
+    "searchText": "St. Xavier's Church St. Xavier's Church St. Xavier's Church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3899083,
+      8.7984614
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743031326"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743031326",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-9743031327",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3870371,
+      8.798926
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9743031327"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9743031327",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "tiger-falls-tenkasi-tn",
+    "name": {
+      "en": "Tiger falls",
+      "ta": "புலியருவி",
+      "local": "Tiger falls"
+    },
+    "names": {
+      "ml": "പുലിയരുവി",
+      "ta": "புலியருவி",
+      "en": "Tiger falls"
+    },
+    "searchText": "Tiger falls புலியருவி Tiger falls പുലിയരുവി புலியருவி Tiger falls attraction Tenkasi TN",
+    "type": "waterfall",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "tenkasi",
+      "waterfall"
+    ],
+    "categories": [
+      "attraction",
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2778441,
+      8.9270403
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9983809253"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9983809253",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-9983809298",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2780922,
+      8.9270469
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9983809298"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9983809298",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "periyandavar-temple-tenkasi-tn",
+    "name": {
+      "en": "Periyandavar Temple",
+      "ta": "பெரியாண்டவர் ஆலயம்",
+      "local": "Periyandavar Temple"
+    },
+    "names": {
+      "ta": "பெரியாண்டவர் ஆலயம்",
+      "en": "Periyandavar Temple"
+    },
+    "searchText": "Periyandavar Temple பெரியாண்டவர் ஆலயம் Periyandavar Temple பெரியாண்டவர் ஆலயம் Periyandavar Temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.397268,
+      8.9210276
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10591167706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10591167706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "folk-arts-site-museum-courtallam-tenkasi-tn",
+    "name": {
+      "en": "Folk Arts Site Museum, Courtallam",
+      "local": "Folk Arts Site Museum, Courtallam"
+    },
+    "names": {
+      "en": "Folk Arts Site Museum, Courtallam"
+    },
+    "searchText": "Folk Arts Site Museum, Courtallam Folk Arts Site Museum, Courtallam Folk Arts Site Museum, Courtallam museum Tenkasi TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2720131,
+      8.9324821
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11070564360"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11070564360",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11809903623",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3917415,
+      8.9742097
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809903623"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809903623",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "sri-veerabagu-vinayagar-temple-tenkasi-tn",
+    "name": {
+      "en": "Sri Veerabagu Vinayagar temple",
+      "ta": "ஶ்ரீ வீரபாகு விநாயகர் திருக்கோவில்",
+      "local": "Sri Veerabagu Vinayagar temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ வீரபாகு விநாயகர் திருக்கோவில்",
+      "en": "Sri Veerabagu Vinayagar temple"
+    },
+    "searchText": "Sri Veerabagu Vinayagar temple ஶ்ரீ வீரபாகு விநாயகர் திருக்கோவில் Sri Veerabagu Vinayagar temple ஶ்ரீ வீரபாகு விநாயகர் திருக்கோவில் Sri Veerabagu Vinayagar temple Ganesha hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.3889767,
+      8.9721991
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809903626"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809903626",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "a-g-church-tenkasi-tn",
+    "name": {
+      "en": "A.G. Church",
+      "local": "A.G. Church"
+    },
+    "names": {
+      "en": "A.G. Church"
+    },
+    "searchText": "A.G. Church A.G. Church A.G. Church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2170385,
+      8.9929537
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809924747"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809924747",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "zion-a-g-church-tenkasi-tn",
+    "name": {
+      "en": "Zion A.G. Church",
+      "local": "Zion A.G. Church"
+    },
+    "names": {
+      "en": "Zion A.G. Church"
+    },
+    "searchText": "Zion A.G. Church Zion A.G. Church Zion A.G. Church church Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2353636,
+      8.9840937
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809924748"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809924748",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "sri-siddheshwari-peetham-tenkasi-tn",
+    "name": {
+      "en": "Sri Siddheshwari Peetham",
+      "ta": "ஶ்ரீ சித்தேஸ்வரி பீடம்",
+      "local": "Sri Siddheshwari Peetham"
+    },
+    "names": {
+      "ta": "ஶ்ரீ சித்தேஸ்வரி பீடம்",
+      "en": "Sri Siddheshwari Peetham"
+    },
+    "searchText": "Sri Siddheshwari Peetham ஶ்ரீ சித்தேஸ்வரி பீடம் Sri Siddheshwari Peetham ஶ்ரீ சித்தேஸ்வரி பீடம் Sri Siddheshwari Peetham hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2701952,
+      8.9366362
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809938681"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809938681",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "arulmigu-sri-veerapandi-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Veerapandi Amman temple",
+      "ta": "அருள்மிகு ஶ்ரீ வீரபாண்டி அம்மன் திருக்கோவில்",
+      "local": "Arulmigu Sri Veerapandi Amman temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ வீரபாண்டி அம்மன் திருக்கோவில்",
+      "en": "Arulmigu Sri Veerapandi Amman temple"
+    },
+    "searchText": "Arulmigu Sri Veerapandi Amman temple அருள்மிகு ஶ்ரீ வீரபாண்டி அம்மன் திருக்கோவில் Arulmigu Sri Veerapandi Amman temple அருள்மிகு ஶ்ரீ வீரபாண்டி அம்மன் திருக்கோவில் Arulmigu Sri Veerapandi Amman temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.2857508,
+      8.939944
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809938682"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809938682",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11809940540",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5017413,
+      8.8688891
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809940540"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809940540",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "arulmigu-sri-pathirakali-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Pathirakali Amman temple",
+      "ta": "அருள்மிகு ஶ்ரீ பத்திரகாளி அம்மன் திருக்கோவில்",
+      "local": "Arulmigu Sri Pathirakali Amman temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ பத்திரகாளி அம்மன் திருக்கோவில்",
+      "en": "Arulmigu Sri Pathirakali Amman temple"
+    },
+    "searchText": "Arulmigu Sri Pathirakali Amman temple அருள்மிகு ஶ்ரீ பத்திரகாளி அம்மன் திருக்கோவில் Arulmigu Sri Pathirakali Amman temple அருள்மிகு ஶ்ரீ பத்திரகாளி அம்மன் திருக்கோவில் Arulmigu Sri Pathirakali Amman temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.5027764,
+      8.8701471
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809940541"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809940541",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11809948975",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4219931,
+      8.7790408
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809948975"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809948975",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11809948977",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3998875,
+      8.7813596
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809948977"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809948977",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11809948978",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3992315,
+      8.7810558
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809948978"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809948978",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-tenkasi-tenkasi-tn-node-11809948982",
+    "name": {
+      "en": "Unnamed mosque near Tenkasi",
+      "local": "Unnamed mosque near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed mosque near Tenkasi"
+    },
+    "searchText": "Unnamed mosque near Tenkasi Unnamed mosque near Tenkasi mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3854683,
+      8.7987147
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809948982"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809948982",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "arulmigu-sri-muppudathi-amman-temple-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Muppudathi Amman temple",
+      "ta": "அருள்மிகு ஶ்ரீ முப்புடாதி அம்மன் திருக்கோவில்",
+      "local": "Arulmigu Sri Muppudathi Amman temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ முப்புடாதி அம்மன் திருக்கோவில்",
+      "en": "Arulmigu Sri Muppudathi Amman temple"
+    },
+    "searchText": "Arulmigu Sri Muppudathi Amman temple அருள்மிகு ஶ்ரீ முப்புடாதி அம்மன் திருக்கோவில் Arulmigu Sri Muppudathi Amman temple அருள்மிகு ஶ்ரீ முப்புடாதி அம்மன் திருக்கோவில் Arulmigu Sri Muppudathi Amman temple Local Goddess / Amman hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.3972174,
+      8.9207052
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809950178"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809950178",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11809950180",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3962103,
+      8.9214904
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11809950180"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11809950180",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11812301333",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3999664,
+      8.763115
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11812301333"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11812301333",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "aruldarum-vishalakshi-sametha-arulmigu-kashi-viswanathar-temple-tenkasi-tn",
+    "name": {
+      "en": "Aruldarum Vishalakshi Sametha Arulmigu Kashi Viswanathar Temple",
+      "ta": "அருள்தரும் விசாலாட்சி சமேத அருள்மிகு காசி விஸ்வநாதர் திருக்கோவில்",
+      "local": "Aruldarum Vishalakshi Sametha Arulmigu Kashi Viswanathar Temple"
+    },
+    "names": {
+      "ta": "அருள்தரும் விசாலாட்சி சமேத அருள்மிகு காசி விஸ்வநாதர் திருக்கோவில்",
+      "en": "Aruldarum Vishalakshi Sametha Arulmigu Kashi Viswanathar Temple"
+    },
+    "searchText": "Aruldarum Vishalakshi Sametha Arulmigu Kashi Viswanathar Temple அருள்தரும் விசாலாட்சி சமேத அருள்மிகு காசி விஸ்வநாதர் திருக்கோவில் Aruldarum Vishalakshi Sametha Arulmigu Kashi Viswanathar Temple அருள்தரும் விசாலாட்சி சமேத அருள்மிகு காசி விஸ்வநாதர் திருக்கோவில் Aruldarum Vishalakshi Sametha Arulmigu Kashi Viswanathar Temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3982282,
+      8.7633512
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11812301334"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11812301334",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "arulmigu-sri-uikkaattu-sudalai-thirukovil-tenkasi-tn",
+    "name": {
+      "en": "Arulmigu Sri Uikkaattu Sudalai Thirukovil",
+      "ta": "அருள்மிகு ஶ்ரீ ஊய்க்காட்டு சுடலை திருக்கோவில்",
+      "local": "Arulmigu Sri Uikkaattu Sudalai Thirukovil"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ ஊய்க்காட்டு சுடலை திருக்கோவில்",
+      "en": "Arulmigu Sri Uikkaattu Sudalai Thirukovil"
+    },
+    "searchText": "Arulmigu Sri Uikkaattu Sudalai Thirukovil அருள்மிகு ஶ்ரீ ஊய்க்காட்டு சுடலை திருக்கோவில் Arulmigu Sri Uikkaattu Sudalai Thirukovil அருள்மிகு ஶ்ரீ ஊய்க்காட்டு சுடலை திருக்கோவில் Arulmigu Sri Uikkaattu Sudalai Thirukovil Guardian Deity hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:guardian deity",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Guardian Deity Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Guardian Deity",
+    "coordinates": [
+      77.395151,
+      8.7541984
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11812301336"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11812301336",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-tenkasi-tenkasi-tn-node-11812301337",
+    "name": {
+      "en": "Unnamed hindu temple near Tenkasi",
+      "local": "Unnamed hindu temple near Tenkasi"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Tenkasi"
+    },
+    "searchText": "Unnamed hindu temple near Tenkasi Unnamed hindu temple near Tenkasi hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3969912,
+      8.7591795
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11812301337"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11812301337",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "shree-bhumi-neela-sametha-arulmigu-shree-venkatesh-perumal-shrine-tenkasi-tn",
+    "name": {
+      "en": "Shree Bhumi Neela Sametha Arulmigu Shree Venkatesh Perumal Shrine",
+      "ta": "ஶ்ரீ பூமி நீளா சமேத அருள்மிகு ஶ்ரீ வெங்கடேசப் பெருமாள் சன்னதி",
+      "local": "Shree Bhumi Neela Sametha Arulmigu Shree Venkatesh Perumal Shrine"
+    },
+    "names": {
+      "ta": "ஶ்ரீ பூமி நீளா சமேத அருள்மிகு ஶ்ரீ வெங்கடேசப் பெருமாள் சன்னதி",
+      "en": "Shree Bhumi Neela Sametha Arulmigu Shree Venkatesh Perumal Shrine"
+    },
+    "searchText": "Shree Bhumi Neela Sametha Arulmigu Shree Venkatesh Perumal Shrine ஶ்ரீ பூமி நீளா சமேத அருள்மிகு ஶ்ரீ வெங்கடேசப் பெருமாள் சன்னதி Shree Bhumi Neela Sametha Arulmigu Shree Venkatesh Perumal Shrine ஶ்ரீ பூமி நீளா சமேத அருள்மிகு ஶ்ரீ வெங்கடேசப் பெருமாள் சன்னதி Shree Bhumi Neela Sametha Arulmigu Shree Venkatesh Perumal Shrine Vishnu hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.3974764,
+      8.7600132
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11812301338"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11812301338",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "maipparai-hill-temple-tenkasi-tn",
+    "name": {
+      "en": "Maipparai Hill Temple",
+      "ta": "மைப்பாறை மலைக்கோயில்",
+      "local": "Maipparai Hill Temple"
+    },
+    "names": {
+      "ml": "മൈപ്പാറ മലക്കോവിൽ",
+      "ta": "மைப்பாறை மலைக்கோயில்",
+      "en": "Maipparai Hill Temple"
+    },
+    "searchText": "Maipparai Hill Temple மைப்பாறை மலைக்கோயில் Maipparai Hill Temple മൈപ്പാറ മലക്കോവിൽ மைப்பாறை மலைக்கோயில் Maipparai Hill Temple hindu temple Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.7274146,
+      9.2424623
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11980355660"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11980355660",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "sri-pampatti-sidhar-jeeva-samadhi-peedam-tenkasi-tn",
+    "name": {
+      "en": "Sri Pampatti Sidhar Jeeva Samadhi Peedam",
+      "ta": "ஸ்ரீ பாம்பாட்டி சித்தர் ஜீவ சமாதி பீடம்",
+      "local": "Sri Pampatti Sidhar Jeeva Samadhi Peedam"
+    },
+    "names": {
+      "ta": "ஸ்ரீ பாம்பாட்டி சித்தர் ஜீவ சமாதி பீடம்",
+      "en": "Sri Pampatti Sidhar Jeeva Samadhi Peedam"
+    },
+    "searchText": "Sri Pampatti Sidhar Jeeva Samadhi Peedam ஸ்ரீ பாம்பாட்டி சித்தர் ஜீவ சமாதி பீடம் Sri Pampatti Sidhar Jeeva Samadhi Peedam ஸ்ரீ பாம்பாட்டி சித்தர் ஜீவ சமாதி பீடம் Sri Pampatti Sidhar Jeeva Samadhi Peedam shrine Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5294113,
+      9.1704292
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 06:00-12:00; Mo-Su 15:00-20:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12860312795"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12860312795",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "tenkasi-tn-node-13265033239",
+    "name": {
+      "en": "மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல்",
+      "local": "மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல்"
+    },
+    "names": {
+      "en": "மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல்"
+    },
+    "searchText": "மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல் மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல் மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல் mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3460429,
+      9.0807683
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13265033239"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13265033239",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "masjid-al-aqsa-tenkasi-tn",
+    "name": {
+      "en": "Masjid Al Aqsa",
+      "ta": "மஸ்ஜித் அல் அக்ஸா",
+      "local": "Masjid Al Aqsa"
+    },
+    "names": {
+      "ta": "மஸ்ஜித் அல் அக்ஸா",
+      "en": "Masjid Al Aqsa"
+    },
+    "searchText": "Masjid Al Aqsa மஸ்ஜித் அல் அக்ஸா Masjid Al Aqsa மஸ்ஜித் அல் அக்ஸா Masjid Al Aqsa mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3420079,
+      9.0853773
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13265083036"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13265083036",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "tenkasi-tn-node-13265756701",
+    "name": {
+      "en": "சிராஜும் முனீர் மதரஸா",
+      "local": "சிராஜும் முனீர் மதரஸா"
+    },
+    "names": {
+      "en": "சிராஜும் முனீர் மதரஸா"
+    },
+    "searchText": "சிராஜும் முனீர் மதரஸா சிராஜும் முனீர் மதரஸா சிராஜும் முனீர் மதரஸா mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3503014,
+      9.0818117
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13265756701"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13265756701",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "nallur-jumma-masjid-tenkasi-tn",
+    "name": {
+      "en": "Nallur Jumma Masjid",
+      "local": "Nallur Jumma Masjid"
+    },
+    "names": {
+      "en": "Nallur Jumma Masjid"
+    },
+    "searchText": "Nallur Jumma Masjid Nallur Jumma Masjid Nallur Jumma Masjid mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3382664,
+      9.0877111
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13265806663"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13265806663",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "madina-nagar-pallivasal-tenkasi-tn",
+    "name": {
+      "en": "Madina nagar pallivasal",
+      "local": "Madina nagar pallivasal"
+    },
+    "names": {
+      "en": "Madina nagar pallivasal"
+    },
+    "searchText": "Madina nagar pallivasal Madina nagar pallivasal Madina nagar pallivasal mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.343923,
+      9.0816265
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13265816228"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13265816228",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "naina-muhammad-periya-kuthba-pallivasal-jumma-masjid-tenkasi-tn",
+    "name": {
+      "en": "Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid)",
+      "local": "Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid)"
+    },
+    "names": {
+      "en": "Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid)"
+    },
+    "searchText": "Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid) Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid) Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid) mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3477098,
+      9.0803734
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13266651777"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13266651777",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "ayyapuram-naina-muhammad-jumma-palli-tenkasi-tn",
+    "name": {
+      "en": "Ayyapuram Naina Muhammad  Jumma Palli",
+      "local": "Ayyapuram Naina Muhammad  Jumma Palli"
+    },
+    "names": {
+      "en": "Ayyapuram Naina Muhammad  Jumma Palli"
+    },
+    "searchText": "Ayyapuram Naina Muhammad  Jumma Palli Ayyapuram Naina Muhammad  Jumma Palli Ayyapuram Naina Muhammad  Jumma Palli mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3469991,
+      9.081923
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13266651798"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13266651798",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "vembadi-mosque-tenkasi-tn",
+    "name": {
+      "en": "Vembadi Mosque",
+      "ta": "வேம்படி மலுக்கர் ஷாஹ்னபி ஜும்ஆ பள்ளிவாசல்",
+      "local": "Vembadi Mosque"
+    },
+    "names": {
+      "ml": "വേമ്പടി മലുക്കർ ഷാഹനബി ജുമുഅ പള്ളി",
+      "ta": "வேம்படி மலுக்கர் ஷாஹ்னபி ஜும்ஆ பள்ளிவாசல்",
+      "en": "Vembadi Mosque"
+    },
+    "searchText": "Vembadi Mosque வேம்படி மலுக்கர் ஷாஹ்னபி ஜும்ஆ பள்ளிவாசல் Vembadi Mosque വേമ്പടി മലുക്കർ ഷാഹനബി ജുമുഅ പള്ളി வேம்படி மலுக்கர் ஷாஹ்னபி ஜும்ஆ பள்ளிவாசல் Vembadi Mosque mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3191286,
+      8.9560011
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13767308605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13767308605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "syed-suleiman-pirjade-mosque-tenkasi-tn",
+    "name": {
+      "en": "Syed Suleiman Pirjade Mosque",
+      "ta": "ஹஜ்ரத் செய்யது சுலைமான் பீர்ஸாதே பள்ளிவாசல்",
+      "local": "Syed Suleiman Pirjade Mosque"
+    },
+    "names": {
+      "ml": "ഹസ്രത്ത് സയ്യിദ് സുലൈമാൻ പിർസാദ മസ്ജിദ്",
+      "ta": "ஹஜ்ரத் செய்யது சுலைமான் பீர்ஸாதே பள்ளிவாசல்",
+      "en": "Syed Suleiman Pirjade Mosque"
+    },
+    "searchText": "Syed Suleiman Pirjade Mosque ஹஜ்ரத் செய்யது சுலைமான் பீர்ஸாதே பள்ளிவாசல் Syed Suleiman Pirjade Mosque ഹസ്രത്ത് സയ്യിദ് സുലൈമാൻ പിർസാദ മസ്ജിദ് ஹஜ்ரத் செய்யது சுலைமான் பீர்ஸாதே பள்ளிவாசல் Syed Suleiman Pirjade Mosque mosque Tenkasi TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3172846,
+      8.9563628
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13767308606"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13767308606",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  },
+  {
+    "slug": "ganesan-pcm-land-tenkasi-tn",
+    "name": {
+      "en": "Ganesan PCM Land",
+      "local": "Ganesan PCM Land"
+    },
+    "names": {
+      "en": "Ganesan PCM Land"
+    },
+    "searchText": "Ganesan PCM Land Ganesan PCM Land Ganesan PCM Land garden Tenkasi TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "tenkasi"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "tenkasi",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3314975,
+      8.8339237
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13901461705"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13901461705",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:23.470Z"
+  }
+]

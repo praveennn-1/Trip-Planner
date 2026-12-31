@@ -1,0 +1,47 @@
+import mongoose, { Schema } from "mongoose";
+const CuratedTripSchema = new Schema({
+    slug: { type: String, required: true, unique: true, lowercase: true },
+    title: { type: String, required: true },
+    stateCode: { type: String, required: true, uppercase: true, index: true },
+    stateName: { type: String, required: true },
+    durationBucket: {
+        type: String,
+        enum: [
+            "half_day",
+            "1_day",
+            "weekend",
+            "3_day",
+            "5_day",
+            "7_day",
+            "10_day",
+            "14_day",
+            "30_day",
+        ],
+        required: true,
+        index: true,
+    },
+    daysCount: { type: Number, required: true },
+    theme: {
+        type: String,
+        enum: [
+            "pilgrimage",
+            "road_trip",
+            "train_journey",
+            "wildlife",
+            "honeymoon",
+            "budget",
+            "family",
+            "senior",
+            "solo",
+            "heritage",
+            "nature",
+        ],
+        required: true,
+        index: true,
+    },
+    summary: { type: String, required: true },
+    days: { type: Schema.Types.Mixed, required: true },
+    costEstimate: { type: Schema.Types.Mixed, required: true },
+    isPublished: { type: Boolean, default: true, index: true },
+}, { timestamps: true });
+export const CuratedTripModel = mongoose.model("CuratedTrip", CuratedTripSchema);

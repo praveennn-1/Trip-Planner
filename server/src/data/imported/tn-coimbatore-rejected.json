@@ -1,0 +1,542 @@
+[
+  {
+    "osmId": "node/280183552",
+    "name": null,
+    "coordinates": [
+      76.8264907,
+      11.3346167
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/282461762",
+    "name": "St. Thomas church",
+    "coordinates": [
+      76.6942587,
+      11.4020284
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/354071090",
+    "name": "Green Valley",
+    "coordinates": [
+      77.1899384,
+      10.3030381
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/354071136",
+    "name": null,
+    "coordinates": [
+      77.2234251,
+      10.3508513
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/369475866",
+    "name": null,
+    "coordinates": [
+      76.692468,
+      11.3968368
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/393869450",
+    "name": "Arbetoreum",
+    "coordinates": [
+      76.6932147,
+      11.4002987
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/393869472",
+    "name": "Deer Park",
+    "coordinates": [
+      76.6898215,
+      11.4031401
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/472268731",
+    "name": null,
+    "coordinates": [
+      76.7247841,
+      11.3887697
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/472269723",
+    "name": "Doddabetta Viewpoint",
+    "coordinates": [
+      76.7351621,
+      11.4000723
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/660459135",
+    "name": "Doddabetta",
+    "coordinates": [
+      76.7356752,
+      11.4006926
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/1093529347",
+    "name": "Sithargundu View Point 2",
+    "coordinates": [
+      76.7094528,
+      10.5554579
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/1093529350",
+    "name": "Sithargundu View Point 1",
+    "coordinates": [
+      76.7152641,
+      10.5559466
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/1096830603",
+    "name": null,
+    "coordinates": [
+      76.7090725,
+      10.5085131
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/1165014824",
+    "name": "Telescope House",
+    "coordinates": [
+      76.7354975,
+      11.40091
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/1311589320",
+    "name": "குன்னூர் சந்தை",
+    "coordinates": [
+      76.7947233,
+      11.344906
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/1479194664",
+    "name": "Needle Chruch",
+    "coordinates": [
+      76.739423,
+      11.3800337
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2153183696",
+    "name": "Masjid-El-Bilhhal",
+    "coordinates": [
+      76.8000038,
+      11.3417609
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2153183974",
+    "name": null,
+    "coordinates": [
+      76.7353419,
+      11.3966893
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2153184295",
+    "name": "Shree Vijayshantishwar Jagathguru Jain Mandir",
+    "coordinates": [
+      76.701124,
+      11.4047317
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2153184296",
+    "name": "Sri Vasupujyaswami Jain SwetAmber Temple",
+    "coordinates": [
+      76.7002949,
+      11.4045385
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2376659493",
+    "name": "Sri Sathya Sai Vidya Vihar",
+    "coordinates": [
+      76.7181059,
+      11.4040819
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2481030143",
+    "name": "Thenari Sree rama theertham",
+    "coordinates": [
+      76.7604777,
+      10.7508895
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2504759795",
+    "name": "Thirumoorthy Temple",
+    "coordinates": [
+      77.1609137,
+      10.4572204
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/2564378891",
+    "name": "War Memorial",
+    "coordinates": [
+      76.7913645,
+      11.363742
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3010506166",
+    "name": "Waterfall View",
+    "coordinates": [
+      76.7072187,
+      10.5545096
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158128890",
+    "name": "Podu Mala",
+    "coordinates": [
+      77.091512,
+      10.3142566
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158128891",
+    "name": "Katradi Mala",
+    "coordinates": [
+      77.0979589,
+      10.2542646
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158128892",
+    "name": "Kumarikal Mala",
+    "coordinates": [
+      77.1151202,
+      10.2835388
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158128895",
+    "name": "Perattu Mala",
+    "coordinates": [
+      77.0923619,
+      10.2966954
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158128896",
+    "name": "Perumal Mala",
+    "coordinates": [
+      77.1104391,
+      10.241068
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158128901",
+    "name": "Siluva Mala",
+    "coordinates": [
+      77.0848262,
+      10.2805127
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158129888",
+    "name": null,
+    "coordinates": [
+      77.1025228,
+      10.3109505
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158129890",
+    "name": null,
+    "coordinates": [
+      77.1023247,
+      10.3244448
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3158129891",
+    "name": "Kaludaisutti Malai",
+    "coordinates": [
+      77.0892642,
+      10.3270589
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3302183143",
+    "name": "Abandoned House",
+    "coordinates": [
+      76.9216693,
+      10.9371202
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/3957894218",
+    "name": "Rasaathal temple",
+    "coordinates": [
+      77.2419613,
+      10.7574452
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/3957894236",
+    "name": "Vinayagar temple",
+    "coordinates": [
+      77.2433602,
+      10.7590961
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4184968391",
+    "name": "Thathamangalam Hanafi Juma Masjid",
+    "coordinates": [
+      76.7008689,
+      10.6824285
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4204258889",
+    "name": "Ralliya Dam",
+    "coordinates": [
+      76.8020289,
+      11.4013801
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4307639801",
+    "name": "Durgagoshtam",
+    "coordinates": [
+      76.7378031,
+      10.705099
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4331270453",
+    "name": "Thoovanam Falls",
+    "coordinates": [
+      77.1878027,
+      10.2870127
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4336519927",
+    "name": "Christ the King",
+    "coordinates": [
+      76.8395133,
+      10.8063959
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4446984293",
+    "name": null,
+    "coordinates": [
+      76.7424208,
+      11.3931529
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4446993691",
+    "name": null,
+    "coordinates": [
+      76.7339863,
+      11.3973591
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4447005291",
+    "name": null,
+    "coordinates": [
+      76.7264541,
+      11.4043789
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4599681393",
+    "name": null,
+    "coordinates": [
+      76.6939742,
+      11.4042416
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4601414092",
+    "name": null,
+    "coordinates": [
+      76.8384297,
+      11.3529829
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4601414093",
+    "name": null,
+    "coordinates": [
+      76.8384236,
+      11.3523776
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4601419290",
+    "name": "Lamb's Rock",
+    "coordinates": [
+      76.8368663,
+      11.3517443
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4601432390",
+    "name": null,
+    "coordinates": [
+      76.8384033,
+      11.3520392
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4601433789",
+    "name": null,
+    "coordinates": [
+      76.838388,
+      11.3534652
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/4639433489",
+    "name": "Mother Mary Shrine",
+    "coordinates": [
+      76.7768153,
+      11.3487847
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5068708624",
+    "name": "Thoovanam waterfalls view",
+    "coordinates": [
+      77.1820424,
+      10.2978297
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5224499172",
+    "name": "Eruma Mala",
+    "coordinates": [
+      77.0620526,
+      10.2405347
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5239018891",
+    "name": "Karimala Gopuram",
+    "coordinates": [
+      76.7465029,
+      10.3667622
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5300433024",
+    "name": "St Antony Church",
+    "coordinates": [
+      76.7266058,
+      10.6927891
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5300433025",
+    "name": "Holy Cross Roman Catholic Church",
+    "coordinates": [
+      76.8210985,
+      10.7751088
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5325119222",
+    "name": null,
+    "coordinates": [
+      76.8177766,
+      11.3686403
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5325129922",
+    "name": null,
+    "coordinates": [
+      76.8357593,
+      11.3816109
+    ],
+    "reason": "outside_coimbatore_polygon"
+  },
+  {
+    "osmId": "node/5325134323",
+    "name": null,
+    "coordinates": [
+      76.8321165,
+      11.3801432
+    ],
+    "reason": "outside_coimbatore_polygon"
+  }
+]

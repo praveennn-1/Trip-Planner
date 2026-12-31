@@ -1,0 +1,4634 @@
+[
+  {
+    "slug": "coronation-stone-gyalshing-sk",
+    "name": {
+      "en": "Coronation Stone",
+      "local": "Coronation Stone"
+    },
+    "names": {
+      "en": "Coronation Stone"
+    },
+    "searchText": "Coronation Stone Coronation Stone Coronation Stone yes Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "yes",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "yes"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2168249,
+      27.3700815
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/342098529"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/342098529",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-peak-near-gyalshing-gyalshing-sk",
+    "name": {
+      "en": "Unnamed peak near Gyalshing",
+      "local": "Unnamed peak near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed peak near Gyalshing"
+    },
+    "searchText": "Unnamed peak near Gyalshing Unnamed peak near Gyalshing peak Gyalshing SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3958609,
+      27.1847151
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1478055175"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1478055175",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "sculpture-shed-gyalshing-sk",
+    "name": {
+      "en": "Sculpture Shed",
+      "local": "Sculpture Shed"
+    },
+    "names": {
+      "en": "Sculpture Shed"
+    },
+    "searchText": "Sculpture Shed Sculpture Shed Sculpture Shed museum Gyalshing SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2560041,
+      27.3019401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2110910174"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2110910174",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "rimbi-waterfall-gyalshing-sk",
+    "name": {
+      "en": "Rimbi Waterfall",
+      "local": "Rimbi Waterfall"
+    },
+    "names": {
+      "zh": "林比瀑布",
+      "en": "Rimbi Waterfall"
+    },
+    "searchText": "Rimbi Waterfall Rimbi Waterfall 林比瀑布 Rimbi Waterfall waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1905497,
+      27.3132467
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2110915153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2110915153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "khecheopalri-lake-viewpoint-gyalshing-sk",
+    "name": {
+      "en": "Khecheopalri Lake Viewpoint",
+      "local": "Khecheopalri Lake Viewpoint"
+    },
+    "names": {
+      "en": "Khecheopalri Lake Viewpoint"
+    },
+    "searchText": "Khecheopalri Lake Viewpoint Khecheopalri Lake Viewpoint Khecheopalri Lake Viewpoint viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1883268,
+      27.3542041
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2110919713"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2110919713",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "kunchenjunga-waterfall-gyalshing-sk",
+    "name": {
+      "en": "Kunchenjunga Waterfall",
+      "local": "Kunchenjunga Waterfall"
+    },
+    "names": {
+      "en": "Kunchenjunga Waterfall"
+    },
+    "searchText": "Kunchenjunga Waterfall Kunchenjunga Waterfall Kunchenjunga Waterfall attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1979768,
+      27.3596842
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2110919714"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2110919714",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "coronation-throne-norbugang-gyalshing-sk",
+    "name": {
+      "en": "Coronation Throne Norbugang",
+      "local": "Coronation Throne Norbugang"
+    },
+    "names": {
+      "zh": "诺尔布冈加冕宝座",
+      "en": "Coronation Throne Norbugang"
+    },
+    "searchText": "Coronation Throne Norbugang Coronation Throne Norbugang 诺尔布冈加冕宝座 Coronation Throne Norbugang monastery Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.217093,
+      27.3700377
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3702044812"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3702044812",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-monastery-near-gyalshing-gyalshing-sk",
+    "name": {
+      "en": "Unnamed monastery near Gyalshing",
+      "local": "Unnamed monastery near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed monastery near Gyalshing"
+    },
+    "searchText": "Unnamed monastery near Gyalshing Unnamed monastery near Gyalshing monastery Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2684539,
+      27.2954086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4491383081"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4491383081",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "shirdi-sai-mandir-gyalshing-sk",
+    "name": {
+      "en": "Shirdi Sai Mandir",
+      "local": "Shirdi Sai Mandir"
+    },
+    "names": {
+      "en": "Shirdi Sai Mandir"
+    },
+    "searchText": "Shirdi Sai Mandir Shirdi Sai Mandir Shirdi Sai Mandir shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3287322,
+      27.1566528
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4559411390"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4559411390",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "siddheshwara-dham-solophok-namchi-gyalshing-sk",
+    "name": {
+      "en": "Siddheshwara Dham, solophok, namchi",
+      "local": "Siddheshwara Dham, solophok, namchi"
+    },
+    "names": {
+      "en": "Siddheshwara Dham, solophok, namchi"
+    },
+    "searchText": "Siddheshwara Dham, solophok, namchi Siddheshwara Dham, solophok, namchi Siddheshwara Dham, solophok, namchi hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3413348,
+      27.1526576
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4559873290"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4559873290",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "samdruptse-hill-gyalshing-sk",
+    "name": {
+      "en": "Samdruptse Hill",
+      "local": "Samdruptse Hill"
+    },
+    "names": {
+      "en": "Samdruptse Hill"
+    },
+    "searchText": "Samdruptse Hill Samdruptse Hill Samdruptse Hill peak Gyalshing SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3833145,
+      27.1818424
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4574489596"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4574489596",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "tashi-choling-monestry-gyalshing-sk",
+    "name": {
+      "en": "Tashi choling monestry",
+      "hi": "Tashi choling monestry",
+      "local": "Tashi choling monestry"
+    },
+    "names": {
+      "en": "Tashi choling monestry",
+      "hi": "Tashi choling monestry"
+    },
+    "searchText": "Tashi choling monestry Tashi choling monestry Tashi choling monestry Tashi choling monestry Tashi choling monestry monument Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1917123,
+      27.3495054
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4624936190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4624936190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "lake-temple-gyalshing-sk",
+    "name": {
+      "en": "Lake temple",
+      "local": "Lake temple"
+    },
+    "names": {
+      "en": "Lake temple"
+    },
+    "searchText": "Lake temple Lake temple Lake temple monument Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1896387,
+      27.3518447
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4624970589"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4624970589",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "ganesh-waterfall-gyalshing-sk",
+    "name": {
+      "en": "Ganesh Waterfall",
+      "hi": "Ganesh Waterfall",
+      "local": "Ganesh Waterfall"
+    },
+    "names": {
+      "hi": "Ganesh Waterfall",
+      "en": "Ganesh Waterfall"
+    },
+    "searchText": "Ganesh Waterfall Ganesh Waterfall Ganesh Waterfall Ganesh Waterfall Ganesh Waterfall waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2368301,
+      27.3716673
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4838267222"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4838267222",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "yuksom-gyalshing-sk",
+    "name": {
+      "en": "Yuksom",
+      "hi": "Yuksom",
+      "local": "Yuksom"
+    },
+    "names": {
+      "hi": "Yuksom",
+      "en": "Yuksom"
+    },
+    "searchText": "Yuksom Yuksom Yuksom Yuksom Yuksom viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2342303,
+      27.3716278
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4847093722"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4847093722",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gyalshing-gyalshing-sk",
+    "name": {
+      "en": "Unnamed waterfall near Gyalshing",
+      "local": "Unnamed waterfall near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gyalshing"
+    },
+    "searchText": "Unnamed waterfall near Gyalshing Unnamed waterfall near Gyalshing waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2247233,
+      27.3643037
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139502241"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139502241",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "viewpoint-gyalshing-sk",
+    "name": {
+      "en": "Viewpoint",
+      "local": "View over the valley STP"
+    },
+    "names": {
+      "en": "Viewpoint"
+    },
+    "searchText": "Viewpoint View over the valley STP Viewpoint viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2215549,
+      27.3657356
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139506233"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139506233",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2194473,
+      27.3823226
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139506237"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139506237",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-gyalshing-gyalshing-sk",
+    "name": {
+      "en": "Unnamed shrine near Gyalshing",
+      "local": "Unnamed shrine near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed shrine near Gyalshing"
+    },
+    "searchText": "Unnamed shrine near Gyalshing Unnamed shrine near Gyalshing shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2215021,
+      27.3654453
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139519942"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139519942",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-5139519944",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2298861,
+      27.3665549
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139519944"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139519944",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gyalshing-gyalshing-sk-node-5139519945",
+    "name": {
+      "en": "Unnamed waterfall near Gyalshing",
+      "local": "Unnamed waterfall near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gyalshing"
+    },
+    "searchText": "Unnamed waterfall near Gyalshing Unnamed waterfall near Gyalshing waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2446375,
+      27.3596971
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139519945"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139519945",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "dubdi-monastery-gyalshing-sk",
+    "name": {
+      "en": "dubdi monastery",
+      "local": "dubdi monastery"
+    },
+    "names": {
+      "en": "dubdi monastery"
+    },
+    "searchText": "dubdi monastery dubdi monastery dubdi monastery shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2298462,
+      27.3666145
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139519946"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139519946",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "waiting-shed-memorial-gyalshing-sk",
+    "name": {
+      "en": "Waiting shed memorial",
+      "local": "Waiting shed memorial"
+    },
+    "names": {
+      "en": "Waiting shed memorial"
+    },
+    "searchText": "Waiting shed memorial Waiting shed memorial Waiting shed memorial memorial Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2195873,
+      27.3819946
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139519947"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139519947",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-5139519948",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2194954,
+      27.3841636
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139519948"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139519948",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "viewpoint-stp-gyalshing-sk",
+    "name": {
+      "en": "Viewpoint STP",
+      "local": "Viewpoint STP"
+    },
+    "names": {
+      "en": "Viewpoint STP"
+    },
+    "searchText": "Viewpoint STP Viewpoint STP Viewpoint STP viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2327004,
+      27.3700348
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521125"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521125",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gyalshing-gyalshing-sk-node-5139521126",
+    "name": {
+      "en": "Unnamed waterfall near Gyalshing",
+      "local": "Unnamed waterfall near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gyalshing"
+    },
+    "searchText": "Unnamed waterfall near Gyalshing Unnamed waterfall near Gyalshing waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2464148,
+      27.3580984
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521126"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521126",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "valley-view-stp-gyalshing-sk",
+    "name": {
+      "en": "Valley view stp",
+      "local": "Valley view stp"
+    },
+    "names": {
+      "en": "Valley view stp"
+    },
+    "searchText": "Valley view stp Valley view stp Valley view stp viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2445026,
+      27.3549589
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521231"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521231",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gyalshing-gyalshing-sk-node-5139521232",
+    "name": {
+      "en": "Unnamed waterfall near Gyalshing",
+      "local": "Unnamed waterfall near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gyalshing"
+    },
+    "searchText": "Unnamed waterfall near Gyalshing Unnamed waterfall near Gyalshing waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2307609,
+      27.3748545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521232"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521232",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "river-view-gyalshing-sk",
+    "name": {
+      "en": "River view",
+      "local": "River view"
+    },
+    "names": {
+      "en": "River view"
+    },
+    "searchText": "River view River view River view viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2193424,
+      27.3828149
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521233"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521233",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-5139521235",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2303862,
+      27.2995083
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521235"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521235",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-5139521322",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2443978,
+      27.3558677
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521322"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521322",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "darap-gyalshing-sk",
+    "name": {
+      "en": "Darap",
+      "local": "Darap"
+    },
+    "names": {
+      "en": "Darap"
+    },
+    "searchText": "Darap Darap Darap viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1871093,
+      27.3046283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5546921623"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5546921623",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.554Z"
+  },
+  {
+    "slug": "omk-resvar-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Omkāresvar Jyotirlinga",
+      "local": "Omkāresvar Jyotirlinga"
+    },
+    "names": {
+      "en": "Omkāresvar Jyotirlinga"
+    },
+    "searchText": "Omkāresvar Jyotirlinga Omkāresvar Jyotirlinga Omkāresvar Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3408906,
+      27.1526046
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786043156"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786043156",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "dwarka-mai-temple-gyalshing-sk",
+    "name": {
+      "en": "Dwarka Mai Temple",
+      "local": "Dwarka Mai Temple"
+    },
+    "names": {
+      "en": "Dwarka Mai Temple"
+    },
+    "searchText": "Dwarka Mai Temple Dwarka Mai Temple Dwarka Mai Temple hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3413025,
+      27.1521877
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786063054"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786063054",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "sai-temple-gyalshing-sk",
+    "name": {
+      "en": "Sai Temple",
+      "local": "Sai Temple"
+    },
+    "names": {
+      "en": "Sai Temple"
+    },
+    "searchText": "Sai Temple Sai Temple Sai Temple hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3411585,
+      27.1522365
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "setubandha-r-mesvaram-gyalshing-sk",
+    "name": {
+      "en": "Setubandha Rāmesvaram",
+      "local": "Setubandha Rāmesvaram"
+    },
+    "names": {
+      "en": "Setubandha Rāmesvaram"
+    },
+    "searchText": "Setubandha Rāmesvaram Setubandha Rāmesvaram Setubandha Rāmesvaram hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3407645,
+      27.1530452
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064154"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064154",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "sri-tryambakesvara-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Sri Tryambakesvara Jyotirlinga",
+      "local": "Sri Tryambakesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Sri Tryambakesvara Jyotirlinga"
+    },
+    "searchText": "Sri Tryambakesvara Jyotirlinga Sri Tryambakesvara Jyotirlinga Sri Tryambakesvara Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3413375,
+      27.1529063
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064155"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064155",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "ghusmesvara-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Ghusmesvara Jyotirlinga",
+      "local": "Ghusmesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Ghusmesvara Jyotirlinga"
+    },
+    "searchText": "Ghusmesvara Jyotirlinga Ghusmesvara Jyotirlinga Ghusmesvara Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3414733,
+      27.1526667
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064156"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064156",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "baidyan-tha-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Baidyanātha Jyotirlinga",
+      "local": "Baidyanātha Jyotirlinga"
+    },
+    "names": {
+      "en": "Baidyanātha Jyotirlinga"
+    },
+    "searchText": "Baidyanātha Jyotirlinga Baidyanātha Jyotirlinga Baidyanātha Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3407026,
+      27.1527564
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064353"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064353",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "bh-masankara-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Bhīmasankara Jyotirlinga",
+      "local": "Bhīmasankara Jyotirlinga"
+    },
+    "names": {
+      "en": "Bhīmasankara Jyotirlinga"
+    },
+    "searchText": "Bhīmasankara Jyotirlinga Bhīmasankara Jyotirlinga Bhīmasankara Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.340682,
+      27.1529057
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064354"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064354",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "sri-n-gesvara-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Sri Nāgesvara Jyotirlinga",
+      "local": "Sri Nāgesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Sri Nāgesvara Jyotirlinga"
+    },
+    "searchText": "Sri Nāgesvara Jyotirlinga Sri Nāgesvara Jyotirlinga Sri Nāgesvara Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3409506,
+      27.1531071
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064355"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064355",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "visvesvara-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Visvesvara Jyotirlinga",
+      "local": "Visvesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Visvesvara Jyotirlinga"
+    },
+    "searchText": "Visvesvara Jyotirlinga Visvesvara Jyotirlinga Visvesvara Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3412266,
+      27.1531346
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064356"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064356",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "kirateshvara-mangkhim-gyalshing-sk",
+    "name": {
+      "en": "Kirateshvara Mangkhim",
+      "local": "Kirateshvara Mangkhim"
+    },
+    "names": {
+      "en": "Kirateshvara Mangkhim"
+    },
+    "searchText": "Kirateshvara Mangkhim Kirateshvara Mangkhim Kirateshvara Mangkhim hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3421814,
+      27.1520336
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064357"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064357",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "ked-resvara-jyotirlinga-gyalshing-sk",
+    "name": {
+      "en": "Kedāresvara Jyotirlinga",
+      "local": "Kedāresvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Kedāresvara Jyotirlinga"
+    },
+    "searchText": "Kedāresvara Jyotirlinga Kedāresvara Jyotirlinga Kedāresvara Jyotirlinga hindu temple Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3415503,
+      27.1527907
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064653"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064653",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "kathok-cumpa-gyalshing-sk",
+    "name": {
+      "en": "Kathok Cumpa",
+      "local": "Kathok Cumpa"
+    },
+    "names": {
+      "en": "Kathok Cumpa"
+    },
+    "searchText": "Kathok Cumpa Kathok Cumpa Kathok Cumpa shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2235404,
+      27.3704329
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153595086"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153595086",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "tashi-tenka-gyalshing-sk",
+    "name": {
+      "en": "Tashi Tenka",
+      "local": "Tashi Tenka"
+    },
+    "names": {
+      "en": "Tashi Tenka"
+    },
+    "searchText": "Tashi Tenka Tashi Tenka Tashi Tenka viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2195824,
+      27.3610841
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6153595190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6153595190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "phamrong-falls-gyalshing-sk",
+    "name": {
+      "en": "Phamrong falls",
+      "local": "Phamrong falls"
+    },
+    "names": {
+      "en": "Phamrong falls"
+    },
+    "searchText": "Phamrong falls Phamrong falls Phamrong falls waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2349565,
+      27.3570766
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6314252585"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6314252585",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "rani-dhunga-gyalshing-sk",
+    "name": {
+      "en": "Rani Dhunga",
+      "local": "Rani Dhunga"
+    },
+    "names": {
+      "en": "Rani Dhunga"
+    },
+    "searchText": "Rani Dhunga Rani Dhunga Rani Dhunga monastery Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.170693,
+      27.2908179
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6421633176"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6421633176",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "brige-gyalshing-sk",
+    "name": {
+      "en": "Brige",
+      "local": "Brige"
+    },
+    "names": {
+      "en": "Brige"
+    },
+    "searchText": "Brige Brige Brige attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1955267,
+      27.3607702
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7076984886"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7076984886",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "viliage-gyalshing-sk",
+    "name": {
+      "en": "viliage",
+      "local": "viliage"
+    },
+    "names": {
+      "en": "viliage"
+    },
+    "searchText": "viliage viliage viliage attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1994033,
+      27.362663
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7076984887"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7076984887",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "viliage-gyalshing-sk-node-7076984888",
+    "name": {
+      "en": "viliage",
+      "local": "viliage"
+    },
+    "names": {
+      "en": "viliage"
+    },
+    "searchText": "viliage viliage viliage attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2025409,
+      27.3663609
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7076984888"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7076984888",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "tathang-gyalshing-sk",
+    "name": {
+      "en": "Tathang",
+      "local": "Tathang"
+    },
+    "names": {
+      "en": "Tathang"
+    },
+    "searchText": "Tathang Tathang Tathang attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2149476,
+      27.3327132
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7077020385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7077020385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "tikjuk-viewpoint-slynter-gyalshing-sk",
+    "name": {
+      "en": "Tikjuk Viewpoint (SlynteR)",
+      "local": "Tikjuk Viewpoint (SlynteR)"
+    },
+    "names": {
+      "ru": "Тикджук Вьюпоинт (А.Слунтер)",
+      "en": "Tikjuk Viewpoint (SlynteR)"
+    },
+    "searchText": "Tikjuk Viewpoint (SlynteR) Tikjuk Viewpoint (SlynteR) Тикджук Вьюпоинт (А.Слунтер) Tikjuk Viewpoint (SlynteR) viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2533479,
+      27.2989575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8597573417"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8597573417",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "resum-gyalshing-sk",
+    "name": {
+      "en": "Resum",
+      "local": "Resum"
+    },
+    "names": {
+      "en": "Resum"
+    },
+    "searchText": "Resum Resum Resum peak Gyalshing SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2704697,
+      27.2291588
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9351622453"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9351622453",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-9726151017",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2574303,
+      27.2763719
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9726151017"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9726151017",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-9726151117",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2566749,
+      27.2836086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9726151117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9726151117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-9727316517",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2503799,
+      27.3019345
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9727316517"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9727316517",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-9728744717",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2207693,
+      27.3309278
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9728744717"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9728744717",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-9728744917",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.202806,
+      27.3561173
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9728744917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9728744917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "orange-grove-gyalshing-sk",
+    "name": {
+      "en": "Orange Grove",
+      "local": "Orange Grove"
+    },
+    "names": {
+      "en": "Orange Grove"
+    },
+    "searchText": "Orange Grove Orange Grove Orange Grove attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1963107,
+      27.3166476
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9728837117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9728837117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "darap-tribal-village-gyalshing-sk",
+    "name": {
+      "en": "Darap Tribal Village",
+      "local": "Darap Cultural Village"
+    },
+    "names": {
+      "en": "Darap Tribal Village"
+    },
+    "searchText": "Darap Tribal Village Darap Cultural Village Darap Tribal Village attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1834928,
+      27.3040999
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9729019717"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9729019717",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "trail-entrance-to-viewpoint-gyalshing-sk",
+    "name": {
+      "en": "Trail entrance to viewpoint",
+      "local": "Trail entrance to viewpoint"
+    },
+    "names": {
+      "en": "Trail entrance to viewpoint"
+    },
+    "searchText": "Trail entrance to viewpoint Trail entrance to viewpoint Trail entrance to viewpoint attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2214448,
+      27.3652613
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9731678117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9731678117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "tibetan-buddhist-temple-gyalshing-sk",
+    "name": {
+      "en": "Tibetan Buddhist temple",
+      "local": "Tibetan Buddhist temple"
+    },
+    "names": {
+      "en": "Tibetan Buddhist temple"
+    },
+    "searchText": "Tibetan Buddhist temple Tibetan Buddhist temple Tibetan Buddhist temple shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3916136,
+      27.1952048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10833453505"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10833453505",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "tibetan-settlement-and-monastery-gyalshing-sk",
+    "name": {
+      "en": "Tibetan settlement and monastery",
+      "local": "Tibetan settlement and monastery"
+    },
+    "names": {
+      "en": "Tibetan settlement and monastery"
+    },
+    "searchText": "Tibetan settlement and monastery Tibetan settlement and monastery Tibetan settlement and monastery shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3640371,
+      27.2973085
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10833540305"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10833540305",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "stupa-gyalshing-sk",
+    "name": {
+      "en": "Stupa",
+      "local": "Stupa"
+    },
+    "names": {
+      "en": "Stupa"
+    },
+    "searchText": "Stupa Stupa Stupa monastery Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3641765,
+      27.3098276
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836230705"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836230705",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "doling-monastery-gyalshing-sk",
+    "name": {
+      "en": "Doling monastery",
+      "local": "Doling monastery"
+    },
+    "names": {
+      "en": "Doling monastery"
+    },
+    "searchText": "Doling monastery Doling monastery Doling monastery monastery Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3452804,
+      27.287636
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836230805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836230805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "seven-mirror-lake-and-it-s-gompa-gyalshing-sk",
+    "name": {
+      "en": "Seven mirror lake and it's gompa",
+      "local": "Seven mirror lake and it's gompa"
+    },
+    "names": {
+      "en": "Seven mirror lake and it's gompa"
+    },
+    "searchText": "Seven mirror lake and it's gompa Seven mirror lake and it's gompa Seven mirror lake and it's gompa monastery Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3459204,
+      27.2875216
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836240508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836240508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "buddhist-gate-gyalshing-sk",
+    "name": {
+      "en": "Buddhist gate",
+      "local": "Buddhist gate"
+    },
+    "names": {
+      "en": "Buddhist gate"
+    },
+    "searchText": "Buddhist gate Buddhist gate Buddhist gate shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2842665,
+      27.278809
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "buddhist-temple-gyalshing-sk",
+    "name": {
+      "en": "Buddhist temple",
+      "local": "Buddhist temple"
+    },
+    "names": {
+      "en": "Buddhist temple"
+    },
+    "searchText": "Buddhist temple Buddhist temple Buddhist temple shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2575972,
+      27.2881552
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658707"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658707",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "museum-on-third-floor-gyalshing-sk",
+    "name": {
+      "en": "Museum on third floor",
+      "local": "Museum on third floor"
+    },
+    "names": {
+      "en": "Museum on third floor"
+    },
+    "searchText": "Museum on third floor Museum on third floor Museum on third floor museum Gyalshing SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2516561,
+      27.3053317
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658708"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658708",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "kanchendzonga-view-from-the-skywalk-gyalshing-sk",
+    "name": {
+      "en": "Kanchendzonga view from the skywalk",
+      "local": "Kanchendzonga view from the skywalk"
+    },
+    "names": {
+      "en": "Kanchendzonga view from the skywalk"
+    },
+    "searchText": "Kanchendzonga view from the skywalk Kanchendzonga view from the skywalk Kanchendzonga view from the skywalk viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2195775,
+      27.296911
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658709"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658709",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "bird-park-gyalshing-sk",
+    "name": {
+      "en": "Bird park",
+      "local": "Bird park"
+    },
+    "names": {
+      "en": "Bird park"
+    },
+    "searchText": "Bird park Bird park Bird park attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2514273,
+      27.3018949
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836659605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836659605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "kanchenjunga-view-gyalshing-sk",
+    "name": {
+      "en": "Kanchenjunga view",
+      "local": "Kanchenjunga view"
+    },
+    "names": {
+      "en": "Kanchenjunga view"
+    },
+    "searchText": "Kanchenjunga view Kanchenjunga view Kanchenjunga view viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2181363,
+      27.2966547
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836661007"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836661007",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "kanchenjunga-view-gyalshing-sk-node-10836720805",
+    "name": {
+      "en": "Kanchenjunga view",
+      "local": "Kanchenjunga view"
+    },
+    "names": {
+      "en": "Kanchenjunga view"
+    },
+    "searchText": "Kanchenjunga view Kanchenjunga view Kanchenjunga view viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2333521,
+      27.3001754
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836720805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836720805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "kanchenjunga-view-from-the-gas-station-gyalshing-sk",
+    "name": {
+      "en": "Kanchenjunga view from the gas station",
+      "local": "Kanchenjunga view from the gas station"
+    },
+    "names": {
+      "en": "Kanchenjunga view from the gas station"
+    },
+    "searchText": "Kanchenjunga view from the gas station Kanchenjunga view from the gas station Kanchenjunga view from the gas station viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2374585,
+      27.3019189
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836720806"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836720806",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "gate-for-ngadak-monastery-gyalshing-sk",
+    "name": {
+      "en": "Gate for Ngadak monastery",
+      "local": "Gate for Ngadak monastery"
+    },
+    "names": {
+      "en": "Gate for Ngadak monastery"
+    },
+    "searchText": "Gate for Ngadak monastery Gate for Ngadak monastery Gate for Ngadak monastery shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2223483,
+      27.3672091
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420905"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420905",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "view-of-kanchenjunga-from-the-ridge-best-view-in-yuksom-gyalshing-sk",
+    "name": {
+      "en": "View of Kanchenjunga from the ridge (best view in Yuksom)",
+      "local": "View of Kanchenjunga from the ridge (best view in Yuksom)"
+    },
+    "names": {
+      "en": "View of Kanchenjunga from the ridge (best view in Yuksom)"
+    },
+    "searchText": "View of Kanchenjunga from the ridge (best view in Yuksom) View of Kanchenjunga from the ridge (best view in Yuksom) View of Kanchenjunga from the ridge (best view in Yuksom) viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2204053,
+      27.3626203
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420906"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420906",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "welcome-to-yuksum-gate-gyalshing-sk",
+    "name": {
+      "en": "Welcome to Yuksum gate",
+      "local": "Welcome to Yuksum gate"
+    },
+    "names": {
+      "en": "Welcome to Yuksum gate"
+    },
+    "searchText": "Welcome to Yuksum gate Welcome to Yuksum gate Welcome to Yuksum gate attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2213005,
+      27.3710293
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420907"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420907",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "farming-village-just-below-hongri-monastery-gyalshing-sk",
+    "name": {
+      "en": "Farming Village just below Hongri monastery",
+      "local": "Farming Village just below Hongri monastery"
+    },
+    "names": {
+      "en": "Farming Village just below Hongri monastery"
+    },
+    "searchText": "Farming Village just below Hongri monastery Farming Village just below Hongri monastery Farming Village just below Hongri monastery attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.251893,
+      27.3535584
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420910"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420910",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "first-view-of-hongri-monastery-from-the-long-climb-up-gyalshing-sk",
+    "name": {
+      "en": "First view of Hongri monastery from the long climb up",
+      "local": "First view of Hongri monastery from the long climb up"
+    },
+    "names": {
+      "en": "First view of Hongri monastery from the long climb up"
+    },
+    "searchText": "First view of Hongri monastery from the long climb up First view of Hongri monastery from the long climb up First view of Hongri monastery from the long climb up viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2535048,
+      27.3535095
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420911"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420911",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "view-of-tashiding-from-the-steps-down-gyalshing-sk",
+    "name": {
+      "en": "View of tashiding from the steps down",
+      "local": "View of tashiding from the steps down"
+    },
+    "names": {
+      "en": "View of tashiding from the steps down"
+    },
+    "searchText": "View of tashiding from the steps down View of tashiding from the steps down View of tashiding from the steps down viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2883409,
+      27.3419135
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420914"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420914",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "prayer-flags-gyalshing-sk",
+    "name": {
+      "en": "Prayer flags",
+      "local": "Prayer flags"
+    },
+    "names": {
+      "en": "Prayer flags"
+    },
+    "searchText": "Prayer flags Prayer flags Prayer flags attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2823431,
+      27.3386456
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420918"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420918",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "ngadak-monastery-gyalshing-sk",
+    "name": {
+      "en": "Ngadak monastery",
+      "local": "Ngadak monastery"
+    },
+    "names": {
+      "en": "Ngadak monastery"
+    },
+    "searchText": "Ngadak monastery Ngadak monastery Ngadak monastery shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2196622,
+      27.3660999
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421105"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421105",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "gupha-dara-village-accessed-by-steps-from-the-school-gyalshing-sk",
+    "name": {
+      "en": "Gupha dara village, accessed by steps from the school",
+      "local": "Gupha dara village, accessed by steps from the school"
+    },
+    "names": {
+      "en": "Gupha dara village, accessed by steps from the school"
+    },
+    "searchText": "Gupha dara village, accessed by steps from the school Gupha dara village, accessed by steps from the school Gupha dara village, accessed by steps from the school attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2211674,
+      27.3640827
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "hongri-monastery-gyalshing-sk",
+    "name": {
+      "en": "Hongri monastery",
+      "local": "Hongri monastery"
+    },
+    "names": {
+      "en": "Hongri monastery"
+    },
+    "searchText": "Hongri monastery Hongri monastery Hongri monastery shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2535157,
+      27.3526184
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421114"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421114",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "village-gyalshing-sk",
+    "name": {
+      "en": "Village",
+      "local": "Village"
+    },
+    "names": {
+      "en": "Village"
+    },
+    "searchText": "Village Village Village attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2328131,
+      27.3699258
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421609"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421609",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "tsong-village-gyalshing-sk",
+    "name": {
+      "en": "Tsong village",
+      "local": "Tsong village"
+    },
+    "names": {
+      "en": "Tsong village"
+    },
+    "searchText": "Tsong village Tsong village Tsong village attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2398545,
+      27.3623956
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421610"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421610",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "pokhari-dara-village-gyalshing-sk",
+    "name": {
+      "en": "Pokhari Dara village",
+      "local": "Pokhari Dara village"
+    },
+    "names": {
+      "en": "Pokhari Dara village"
+    },
+    "searchText": "Pokhari Dara village Pokhari Dara village Pokhari Dara village attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2743059,
+      27.3579752
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421611"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421611",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "gurung-gompa-on-the-way-to-tashi-tenka-gyalshing-sk",
+    "name": {
+      "en": "Gurung gompa (on the way to Tashi tenka)",
+      "local": "Gurung gompa (on the way to Tashi Takht)"
+    },
+    "names": {
+      "en": "Gurung gompa (on the way to Tashi tenka)"
+    },
+    "searchText": "Gurung gompa (on the way to Tashi tenka) Gurung gompa (on the way to Tashi Takht) Gurung gompa (on the way to Tashi tenka) shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2197297,
+      27.3613542
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-10839421905",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2196024,
+      27.3611446
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839421905"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839421905",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "yangthang-rimpoche-tsamkang-gyalshing-sk",
+    "name": {
+      "en": "Yangthang Rimpoche Tsamkang",
+      "local": "Yangthang Rimpoche Tsamkang"
+    },
+    "names": {
+      "zh": "扬唐仁波切修行处",
+      "en": "Yangthang Rimpoche Tsamkang"
+    },
+    "searchText": "Yangthang Rimpoche Tsamkang Yangthang Rimpoche Tsamkang 扬唐仁波切修行处 Yangthang Rimpoche Tsamkang shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2179403,
+      27.3690893
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839422005"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839422005",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "gompa-plus-path-up-to-kathok-monastery-gyalshing-sk",
+    "name": {
+      "en": "Gompa plus path up to Kathok monastery",
+      "local": "Gompa plus path up to Kathok monastery"
+    },
+    "names": {
+      "en": "Gompa plus path up to Kathok monastery"
+    },
+    "searchText": "Gompa plus path up to Kathok monastery Gompa plus path up to Kathok monastery Gompa plus path up to Kathok monastery shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2227633,
+      27.3705302
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839422006"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839422006",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "statue-of-thangtong-gyalpo-gyalshing-sk",
+    "name": {
+      "en": "Statue of Thangtong Gyalpo",
+      "local": "Statue of Thangtal Gyalpo"
+    },
+    "names": {
+      "en": "Statue of Thangtong Gyalpo",
+      "zh": "汤东杰布雕像"
+    },
+    "searchText": "Statue of Thangtong Gyalpo Statue of Thangtal Gyalpo Statue of Thangtong Gyalpo 汤东杰布雕像 shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2172739,
+      27.369402
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839422105"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839422105",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "nessa-hamlet-gyalshing-sk",
+    "name": {
+      "en": "Nessa hamlet",
+      "local": "Nessa hamlet"
+    },
+    "names": {
+      "en": "Nessa hamlet"
+    },
+    "searchText": "Nessa hamlet Nessa hamlet Nessa hamlet attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2586834,
+      27.3533333
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839422113"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839422113",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-gyalshing-gyalshing-sk-node-10839637605",
+    "name": {
+      "en": "Unnamed waterfall near Gyalshing",
+      "local": "Unnamed waterfall near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Gyalshing"
+    },
+    "searchText": "Unnamed waterfall near Gyalshing Unnamed waterfall near Gyalshing waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3003009,
+      27.2928076
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839637605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839637605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-10839637606",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3010729,
+      27.288993
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839637606"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839637606",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "view-of-kanchenjunga-gyalshing-sk",
+    "name": {
+      "en": "View of Kanchenjunga",
+      "local": "View of Kanchenjunga"
+    },
+    "names": {
+      "en": "View of Kanchenjunga"
+    },
+    "searchText": "View of Kanchenjunga View of Kanchenjunga View of Kanchenjunga viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3015765,
+      27.2843275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839646106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839646106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-10839646405",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.300122,
+      27.28753
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839646405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839646405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-10839654805",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2941034,
+      27.2813448
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839654805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839654805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-10841341205",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3205335,
+      27.2800441
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10841341205"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10841341205",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "painted-rock-steps-to-the-left-go-up-to-the-monastery-gyalshing-sk",
+    "name": {
+      "en": "Painted rock, steps to the left go up to the monastery",
+      "local": "Painted rock, steps to the left go up to the monastery"
+    },
+    "names": {
+      "en": "Painted rock, steps to the left go up to the monastery"
+    },
+    "searchText": "Painted rock, steps to the left go up to the monastery Painted rock, steps to the left go up to the monastery Painted rock, steps to the left go up to the monastery attraction Gyalshing SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2936394,
+      27.3105308
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761040"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761040",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "ngadak-thupten-monastery-gyalshing-sk",
+    "name": {
+      "en": "Ngadak Thupten Monastery",
+      "local": "Ngadak Thupten Monastery"
+    },
+    "names": {
+      "en": "Ngadak Thupten Monastery"
+    },
+    "searchText": "Ngadak Thupten Monastery Ngadak Thupten Monastery Ngadak Thupten Monastery monastery Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3708492,
+      27.1739868
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11373097379"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11373097379",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "viewpoint-kachenjangua-gyalshing-sk",
+    "name": {
+      "en": "Viewpoint Kachenjangua",
+      "local": "Viewpoint Kachenjangua"
+    },
+    "names": {
+      "en": "Viewpoint Kachenjangua"
+    },
+    "searchText": "Viewpoint Kachenjangua Viewpoint Kachenjangua Viewpoint Kachenjangua viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3578683,
+      27.1665838
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11373105969"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11373105969",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "small-shrine-gyalshing-sk",
+    "name": {
+      "en": "Small shrine",
+      "local": "Small shrine"
+    },
+    "names": {
+      "en": "Small shrine"
+    },
+    "searchText": "Small shrine Small shrine Small shrine shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3583373,
+      27.1667546
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11373106069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11373106069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "organic-vegetable-market-gyalshing-sk",
+    "name": {
+      "en": "Organic Vegetable market",
+      "local": "Organic Vegetable market"
+    },
+    "names": {
+      "en": "Organic Vegetable market"
+    },
+    "searchText": "Organic Vegetable market Organic Vegetable market Organic Vegetable market market Gyalshing SK",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3635577,
+      27.1660966
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11377270069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11377270069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-museum-near-gyalshing-gyalshing-sk",
+    "name": {
+      "en": "Unnamed museum near Gyalshing",
+      "local": "Unnamed museum near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed museum near Gyalshing"
+    },
+    "searchText": "Unnamed museum near Gyalshing Unnamed museum near Gyalshing museum Gyalshing SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3628065,
+      27.3136317
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11570474248"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11570474248",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "sorek-church-gyalshing-sk",
+    "name": {
+      "en": "Sorek Church",
+      "local": "Sorek Church"
+    },
+    "names": {
+      "en": "Sorek Church"
+    },
+    "searchText": "Sorek Church Sorek Church Sorek Church shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3251131,
+      27.1715412
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11611433059"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11611433059",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "narvadeshwar-shiv-mandir-gyalshing-sk",
+    "name": {
+      "en": "Narvadeshwar shiv mandir",
+      "local": "Narvadeshwar shiv mandir"
+    },
+    "names": {
+      "en": "Narvadeshwar shiv mandir"
+    },
+    "searchText": "Narvadeshwar shiv mandir Narvadeshwar shiv mandir Narvadeshwar shiv mandir shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3244559,
+      27.1704136
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11611454905"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11611454905",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "namchi-rock-garden-gyalshing-sk",
+    "name": {
+      "en": "Namchi Rock Garden",
+      "local": "Namchi Rock Garden"
+    },
+    "names": {
+      "en": "Namchi Rock Garden"
+    },
+    "searchText": "Namchi Rock Garden Namchi Rock Garden Namchi Rock Garden Namchi Damthang park Gyalshing SK",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:namchi damthang",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": "Namchi Damthang",
+    "deity": null,
+    "coordinates": [
+      88.374195,
+      27.1806911
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": "Unkown",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11821149364"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11821149364",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "hilley-gyalshing-sk",
+    "name": {
+      "en": "Hilley",
+      "local": "Hilley"
+    },
+    "names": {
+      "en": "Hilley"
+    },
+    "searchText": "Hilley Hilley Hilley viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1217901,
+      27.1859545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11873784369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11873784369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "changey-waterfalls-sikkim-gyalshing-sk",
+    "name": {
+      "en": "Changey Waterfalls, Sikkim",
+      "local": "Changey Waterfalls, Sikkim"
+    },
+    "names": {
+      "en": "Changey Waterfalls, Sikkim"
+    },
+    "searchText": "Changey Waterfalls, Sikkim Changey Waterfalls, Sikkim Changey Waterfalls, Sikkim waterfall Gyalshing SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1674613,
+      27.2786175
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11936539169"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11936539169",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "pelling-ropeway-gyalshing-sk",
+    "name": {
+      "en": "Pelling Ropeway",
+      "local": "Pelling Ropeway"
+    },
+    "names": {
+      "en": "Pelling Ropeway"
+    },
+    "searchText": "Pelling Ropeway Pelling Ropeway Pelling Ropeway viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2308067,
+      27.3010574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11937239069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11937239069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "netham-gyalshing-sk",
+    "name": {
+      "en": "Netham",
+      "local": "Netham"
+    },
+    "names": {
+      "en": "Netham"
+    },
+    "searchText": "Netham Netham Netham peak Gyalshing SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1028206,
+      27.3267572
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11972473683"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11972473683",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "maenam-gumpa-gyalshing-sk",
+    "name": {
+      "en": "Maenam Gumpa",
+      "local": "Maenam Gumpa"
+    },
+    "names": {
+      "en": "Maenam Gumpa"
+    },
+    "searchText": "Maenam Gumpa Maenam Gumpa Maenam Gumpa shrine Gyalshing SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3934147,
+      27.3333733
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12777781501"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12777781501",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-gyalshing-gyalshing-sk-node-12874683957",
+    "name": {
+      "en": "Unnamed viewpoint near Gyalshing",
+      "local": "Unnamed viewpoint near Gyalshing"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Gyalshing"
+    },
+    "searchText": "Unnamed viewpoint near Gyalshing Unnamed viewpoint near Gyalshing viewpoint Gyalshing SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "gyalshing"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "gyalshing",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.339887,
+      27.1531666
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12874683957"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12874683957",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:31.555Z"
+  }
+]

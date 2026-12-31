@@ -1,0 +1,3043 @@
+[
+  {
+    "slug": "gombu-rock-soreng-sk",
+    "name": {
+      "en": "Gombu Rock",
+      "local": "Gombu Rock"
+    },
+    "names": {
+      "en": "Gombu Rock"
+    },
+    "searchText": "Gombu Rock Gombu Rock Gombu Rock viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2562427,
+      27.0579554
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2084522598"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2084522598",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "himalayan-mountaineering-institute-soreng-sk",
+    "name": {
+      "en": "Himalayan Mountaineering Institute",
+      "local": "Himalayan Mountaineering Institute"
+    },
+    "names": {
+      "en": "Himalayan Mountaineering Institute"
+    },
+    "searchText": "Himalayan Mountaineering Institute Himalayan Mountaineering Institute Himalayan Mountaineering Institute museum Soreng SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2539385,
+      27.0583704
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2084522600",
+      "wikidataId": "Q5765015"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2084522600",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Himalayan_Mountaineering_Institute_campus_in_Darjeeling_03.jpg/960px-Himalayan_Mountaineering_Institute_campus_in_Darjeeling_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Himalayan Mountaineering Institute campus in Darjeeling 03",
+      "attribution": "Pinakpani",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5765015"
+    }
+  },
+  {
+    "slug": "tenzing-rock-soreng-sk",
+    "name": {
+      "en": "Tenzing Rock",
+      "local": "Tenzing Rock"
+    },
+    "names": {
+      "en": "Tenzing Rock"
+    },
+    "searchText": "Tenzing Rock Tenzing Rock Tenzing Rock viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2565645,
+      27.0579363
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2084522609"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2084522609",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "sculpture-shed-soreng-sk",
+    "name": {
+      "en": "Sculpture Shed",
+      "local": "Sculpture Shed"
+    },
+    "names": {
+      "en": "Sculpture Shed"
+    },
+    "searchText": "Sculpture Shed Sculpture Shed Sculpture Shed museum Soreng SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2560041,
+      27.3019401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2110910174"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2110910174",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "rimbi-waterfall-soreng-sk",
+    "name": {
+      "en": "Rimbi Waterfall",
+      "local": "Rimbi Waterfall"
+    },
+    "names": {
+      "zh": "林比瀑布",
+      "en": "Rimbi Waterfall"
+    },
+    "searchText": "Rimbi Waterfall Rimbi Waterfall 林比瀑布 Rimbi Waterfall waterfall Soreng SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1905497,
+      27.3132467
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2110915153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2110915153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "bhutia-busty-monastery-soreng-sk",
+    "name": {
+      "en": "Bhutia Busty monastery",
+      "local": "Bhutia Busty monastery"
+    },
+    "names": {
+      "en": "Bhutia Busty monastery"
+    },
+    "searchText": "Bhutia Busty monastery Bhutia Busty monastery Bhutia Busty monastery monastery Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2699537,
+      27.0502642
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4048657704",
+      "wikidataId": "Q4902278"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4048657704",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bhutia_Busty_monastery_or_Karma_Dorjee_Chyoling_monastery_01.jpg/960px-Bhutia_Busty_monastery_or_Karma_Dorjee_Chyoling_monastery_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Bhutia Busty monastery or Karma Dorjee Chyoling monastery 01",
+      "attribution": "Amitabha Gupta",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4902278"
+    }
+  },
+  {
+    "slug": "tomb-of-general-lloyd-soreng-sk",
+    "name": {
+      "en": "Tomb of General Lloyd",
+      "local": "Tomb of General Lloyd"
+    },
+    "names": {
+      "en": "Tomb of General Lloyd"
+    },
+    "searchText": "Tomb of General Lloyd Tomb of General Lloyd Tomb of General Lloyd monument Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2586762,
+      27.0526757
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4056075533"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4056075533",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2587812,
+      27.0523464
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4172613091"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4172613091",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-monastery-near-soreng-soreng-sk",
+    "name": {
+      "en": "Unnamed monastery near Soreng",
+      "local": "Unnamed monastery near Soreng"
+    },
+    "names": {
+      "en": "Unnamed monastery near Soreng"
+    },
+    "searchText": "Unnamed monastery near Soreng Unnamed monastery near Soreng monastery Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2684539,
+      27.2954086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4491383081"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4491383081",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "shirdi-sai-mandir-soreng-sk",
+    "name": {
+      "en": "Shirdi Sai Mandir",
+      "local": "Shirdi Sai Mandir"
+    },
+    "names": {
+      "en": "Shirdi Sai Mandir"
+    },
+    "searchText": "Shirdi Sai Mandir Shirdi Sai Mandir Shirdi Sai Mandir shrine Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3287322,
+      27.1566528
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4559411390"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4559411390",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "siddheshwara-dham-solophok-namchi-soreng-sk",
+    "name": {
+      "en": "Siddheshwara Dham, solophok, namchi",
+      "local": "Siddheshwara Dham, solophok, namchi"
+    },
+    "names": {
+      "en": "Siddheshwara Dham, solophok, namchi"
+    },
+    "searchText": "Siddheshwara Dham, solophok, namchi Siddheshwara Dham, solophok, namchi Siddheshwara Dham, solophok, namchi hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3413348,
+      27.1526576
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4559873290"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4559873290",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "tashi-choling-monestry-soreng-sk",
+    "name": {
+      "en": "Tashi choling monestry",
+      "hi": "Tashi choling monestry",
+      "local": "Tashi choling monestry"
+    },
+    "names": {
+      "en": "Tashi choling monestry",
+      "hi": "Tashi choling monestry"
+    },
+    "searchText": "Tashi choling monestry Tashi choling monestry Tashi choling monestry Tashi choling monestry Tashi choling monestry monument Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1917123,
+      27.3495054
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4624936190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4624936190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "tomb-of-alexander-csoma-de-koros-soreng-sk",
+    "name": {
+      "en": "Tomb of Alexander Csoma de Koros",
+      "local": "Tomb of Alexander Csoma de Koros"
+    },
+    "names": {
+      "en": "Tomb of Alexander Csoma de Koros",
+      "hu": "Kőrösi Csoma Sándor sírja"
+    },
+    "searchText": "Tomb of Alexander Csoma de Koros Tomb of Alexander Csoma de Koros Tomb of Alexander Csoma de Koros Kőrösi Csoma Sándor sírja monument Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2590252,
+      27.0522793
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4787587221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4787587221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-soreng-soreng-sk",
+    "name": {
+      "en": "Unnamed shrine near Soreng",
+      "local": "Unnamed shrine near Soreng"
+    },
+    "names": {
+      "en": "Unnamed shrine near Soreng"
+    },
+    "searchText": "Unnamed shrine near Soreng Unnamed shrine near Soreng shrine Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1014031,
+      27.1163948
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4881128021"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4881128021",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-5139521235",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2303862,
+      27.2995083
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5139521235"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5139521235",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "darap-soreng-sk",
+    "name": {
+      "en": "Darap",
+      "local": "Darap"
+    },
+    "names": {
+      "en": "Darap"
+    },
+    "searchText": "Darap Darap Darap viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1871093,
+      27.3046283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5546921623"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5546921623",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "omk-resvar-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Omkāresvar Jyotirlinga",
+      "local": "Omkāresvar Jyotirlinga"
+    },
+    "names": {
+      "en": "Omkāresvar Jyotirlinga"
+    },
+    "searchText": "Omkāresvar Jyotirlinga Omkāresvar Jyotirlinga Omkāresvar Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3408906,
+      27.1526046
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786043156"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786043156",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "dwarka-mai-temple-soreng-sk",
+    "name": {
+      "en": "Dwarka Mai Temple",
+      "local": "Dwarka Mai Temple"
+    },
+    "names": {
+      "en": "Dwarka Mai Temple"
+    },
+    "searchText": "Dwarka Mai Temple Dwarka Mai Temple Dwarka Mai Temple hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3413025,
+      27.1521877
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786063054"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786063054",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "sai-temple-soreng-sk",
+    "name": {
+      "en": "Sai Temple",
+      "local": "Sai Temple"
+    },
+    "names": {
+      "en": "Sai Temple"
+    },
+    "searchText": "Sai Temple Sai Temple Sai Temple hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3411585,
+      27.1522365
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "setubandha-r-mesvaram-soreng-sk",
+    "name": {
+      "en": "Setubandha Rāmesvaram",
+      "local": "Setubandha Rāmesvaram"
+    },
+    "names": {
+      "en": "Setubandha Rāmesvaram"
+    },
+    "searchText": "Setubandha Rāmesvaram Setubandha Rāmesvaram Setubandha Rāmesvaram hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3407645,
+      27.1530452
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064154"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064154",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "sri-tryambakesvara-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Sri Tryambakesvara Jyotirlinga",
+      "local": "Sri Tryambakesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Sri Tryambakesvara Jyotirlinga"
+    },
+    "searchText": "Sri Tryambakesvara Jyotirlinga Sri Tryambakesvara Jyotirlinga Sri Tryambakesvara Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3413375,
+      27.1529063
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064155"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064155",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "ghusmesvara-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Ghusmesvara Jyotirlinga",
+      "local": "Ghusmesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Ghusmesvara Jyotirlinga"
+    },
+    "searchText": "Ghusmesvara Jyotirlinga Ghusmesvara Jyotirlinga Ghusmesvara Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3414733,
+      27.1526667
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064156"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064156",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "baidyan-tha-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Baidyanātha Jyotirlinga",
+      "local": "Baidyanātha Jyotirlinga"
+    },
+    "names": {
+      "en": "Baidyanātha Jyotirlinga"
+    },
+    "searchText": "Baidyanātha Jyotirlinga Baidyanātha Jyotirlinga Baidyanātha Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3407026,
+      27.1527564
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064353"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064353",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "bh-masankara-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Bhīmasankara Jyotirlinga",
+      "local": "Bhīmasankara Jyotirlinga"
+    },
+    "names": {
+      "en": "Bhīmasankara Jyotirlinga"
+    },
+    "searchText": "Bhīmasankara Jyotirlinga Bhīmasankara Jyotirlinga Bhīmasankara Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.340682,
+      27.1529057
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064354"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064354",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "sri-n-gesvara-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Sri Nāgesvara Jyotirlinga",
+      "local": "Sri Nāgesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Sri Nāgesvara Jyotirlinga"
+    },
+    "searchText": "Sri Nāgesvara Jyotirlinga Sri Nāgesvara Jyotirlinga Sri Nāgesvara Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3409506,
+      27.1531071
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064355"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064355",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "visvesvara-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Visvesvara Jyotirlinga",
+      "local": "Visvesvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Visvesvara Jyotirlinga"
+    },
+    "searchText": "Visvesvara Jyotirlinga Visvesvara Jyotirlinga Visvesvara Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3412266,
+      27.1531346
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064356"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064356",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "kirateshvara-mangkhim-soreng-sk",
+    "name": {
+      "en": "Kirateshvara Mangkhim",
+      "local": "Kirateshvara Mangkhim"
+    },
+    "names": {
+      "en": "Kirateshvara Mangkhim"
+    },
+    "searchText": "Kirateshvara Mangkhim Kirateshvara Mangkhim Kirateshvara Mangkhim hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3421814,
+      27.1520336
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064357"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064357",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "ked-resvara-jyotirlinga-soreng-sk",
+    "name": {
+      "en": "Kedāresvara Jyotirlinga",
+      "local": "Kedāresvara Jyotirlinga"
+    },
+    "names": {
+      "en": "Kedāresvara Jyotirlinga"
+    },
+    "searchText": "Kedāresvara Jyotirlinga Kedāresvara Jyotirlinga Kedāresvara Jyotirlinga hindu temple Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3415503,
+      27.1527907
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5786064653"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5786064653",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "rani-dhunga-soreng-sk",
+    "name": {
+      "en": "Rani Dhunga",
+      "local": "Rani Dhunga"
+    },
+    "names": {
+      "en": "Rani Dhunga"
+    },
+    "searchText": "Rani Dhunga Rani Dhunga Rani Dhunga monastery Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.170693,
+      27.2908179
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6421633176"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6421633176",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "stunning-views-soreng-sk",
+    "name": {
+      "en": "Stunning views!",
+      "local": "Stunning views!"
+    },
+    "names": {
+      "ru": "Чумачечие виды!",
+      "en": "Stunning views!"
+    },
+    "searchText": "Stunning views! Stunning views! Чумачечие виды! Stunning views! viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2576875,
+      27.0536313
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6594068186"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6594068186",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "nightingale-park-soreng-sk",
+    "name": {
+      "en": "Nightingale Park",
+      "local": "Nightingale Park"
+    },
+    "names": {
+      "en": "Nightingale Park"
+    },
+    "searchText": "Nightingale Park Nightingale Park Nightingale Park park Soreng SK",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.259824,
+      27.0537171
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6660775813"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6660775813",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "old-hotel-overlooking-city-and-tea-soreng-sk",
+    "name": {
+      "en": "old hotel overlooking city and tea",
+      "local": "old hotel overlooking city and tea"
+    },
+    "names": {
+      "en": "old hotel overlooking city and tea"
+    },
+    "searchText": "old hotel overlooking city and tea old hotel overlooking city and tea old hotel overlooking city and tea viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.262275,
+      27.05019
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6907508187"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6907508187",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "tathang-soreng-sk",
+    "name": {
+      "en": "Tathang",
+      "local": "Tathang"
+    },
+    "names": {
+      "en": "Tathang"
+    },
+    "searchText": "Tathang Tathang Tathang attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2149476,
+      27.3327132
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7077020385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7077020385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "tikjuk-viewpoint-slynter-soreng-sk",
+    "name": {
+      "en": "Tikjuk Viewpoint (SlynteR)",
+      "local": "Tikjuk Viewpoint (SlynteR)"
+    },
+    "names": {
+      "ru": "Тикджук Вьюпоинт (А.Слунтер)",
+      "en": "Tikjuk Viewpoint (SlynteR)"
+    },
+    "searchText": "Tikjuk Viewpoint (SlynteR) Tikjuk Viewpoint (SlynteR) Тикджук Вьюпоинт (А.Слунтер) Tikjuk Viewpoint (SlynteR) viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2533479,
+      27.2989575
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8597573417"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8597573417",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "resum-soreng-sk",
+    "name": {
+      "en": "Resum",
+      "local": "Resum"
+    },
+    "names": {
+      "en": "Resum"
+    },
+    "searchText": "Resum Resum Resum peak Soreng SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2704697,
+      27.2291588
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9351622453"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9351622453",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-9726151017",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2574303,
+      27.2763719
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9726151017"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9726151017",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-9726151117",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2566749,
+      27.2836086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9726151117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9726151117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-9727316517",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2503799,
+      27.3019345
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9727316517"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9727316517",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-9728744717",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2207693,
+      27.3309278
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9728744717"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9728744717",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "orange-grove-soreng-sk",
+    "name": {
+      "en": "Orange Grove",
+      "local": "Orange Grove"
+    },
+    "names": {
+      "en": "Orange Grove"
+    },
+    "searchText": "Orange Grove Orange Grove Orange Grove attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1963107,
+      27.3166476
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9728837117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9728837117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "darap-tribal-village-soreng-sk",
+    "name": {
+      "en": "Darap Tribal Village",
+      "local": "Darap Cultural Village"
+    },
+    "names": {
+      "en": "Darap Tribal Village"
+    },
+    "searchText": "Darap Tribal Village Darap Cultural Village Darap Tribal Village attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1834928,
+      27.3040999
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9729019717"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9729019717",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "tomb-of-tenzing-norgay-soreng-sk",
+    "name": {
+      "en": "Tomb of Tenzing Norgay",
+      "local": "Tomb of Tenzing Norgay"
+    },
+    "names": {
+      "en": "Tomb of Tenzing Norgay"
+    },
+    "searchText": "Tomb of Tenzing Norgay Tomb of Tenzing Norgay Tomb of Tenzing Norgay attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2539094,
+      27.0585708
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10829575006"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10829575006",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "we-love-sikkim-sign-soreng-sk",
+    "name": {
+      "en": "We love Sikkim sign",
+      "local": "We love Sikkim sign"
+    },
+    "names": {
+      "en": "We love Sikkim sign"
+    },
+    "searchText": "We love Sikkim sign We love Sikkim sign We love Sikkim sign attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2817905,
+      27.1320176
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10831428807"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10831428807",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "gandhi-statue-soreng-sk",
+    "name": {
+      "en": "Gandhi statue",
+      "local": "Gandhi statue"
+    },
+    "names": {
+      "en": "Gandhi statue"
+    },
+    "searchText": "Gandhi statue Gandhi statue Gandhi statue attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2817159,
+      27.1316157
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10831428808"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10831428808",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "sikkim-entry-soreng-sk",
+    "name": {
+      "en": "Sikkim entry",
+      "local": "Sikkim entry"
+    },
+    "names": {
+      "en": "Sikkim entry"
+    },
+    "searchText": "Sikkim entry Sikkim entry Sikkim entry attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2726545,
+      27.1280428
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10831439705"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10831439705",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "doling-monastery-soreng-sk",
+    "name": {
+      "en": "Doling monastery",
+      "local": "Doling monastery"
+    },
+    "names": {
+      "en": "Doling monastery"
+    },
+    "searchText": "Doling monastery Doling monastery Doling monastery monastery Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3452804,
+      27.287636
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836230805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836230805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "seven-mirror-lake-and-it-s-gompa-soreng-sk",
+    "name": {
+      "en": "Seven mirror lake and it's gompa",
+      "local": "Seven mirror lake and it's gompa"
+    },
+    "names": {
+      "en": "Seven mirror lake and it's gompa"
+    },
+    "searchText": "Seven mirror lake and it's gompa Seven mirror lake and it's gompa Seven mirror lake and it's gompa monastery Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3459204,
+      27.2875216
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836240508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836240508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "buddhist-gate-soreng-sk",
+    "name": {
+      "en": "Buddhist gate",
+      "local": "Buddhist gate"
+    },
+    "names": {
+      "en": "Buddhist gate"
+    },
+    "searchText": "Buddhist gate Buddhist gate Buddhist gate shrine Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2842665,
+      27.278809
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "buddhist-temple-soreng-sk",
+    "name": {
+      "en": "Buddhist temple",
+      "local": "Buddhist temple"
+    },
+    "names": {
+      "en": "Buddhist temple"
+    },
+    "searchText": "Buddhist temple Buddhist temple Buddhist temple shrine Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2575972,
+      27.2881552
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658707"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658707",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "museum-on-third-floor-soreng-sk",
+    "name": {
+      "en": "Museum on third floor",
+      "local": "Museum on third floor"
+    },
+    "names": {
+      "en": "Museum on third floor"
+    },
+    "searchText": "Museum on third floor Museum on third floor Museum on third floor museum Soreng SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2516561,
+      27.3053317
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658708"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658708",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "kanchendzonga-view-from-the-skywalk-soreng-sk",
+    "name": {
+      "en": "Kanchendzonga view from the skywalk",
+      "local": "Kanchendzonga view from the skywalk"
+    },
+    "names": {
+      "en": "Kanchendzonga view from the skywalk"
+    },
+    "searchText": "Kanchendzonga view from the skywalk Kanchendzonga view from the skywalk Kanchendzonga view from the skywalk viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2195775,
+      27.296911
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836658709"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836658709",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "bird-park-soreng-sk",
+    "name": {
+      "en": "Bird park",
+      "local": "Bird park"
+    },
+    "names": {
+      "en": "Bird park"
+    },
+    "searchText": "Bird park Bird park Bird park attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2514273,
+      27.3018949
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836659605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836659605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "kanchenjunga-view-soreng-sk",
+    "name": {
+      "en": "Kanchenjunga view",
+      "local": "Kanchenjunga view"
+    },
+    "names": {
+      "en": "Kanchenjunga view"
+    },
+    "searchText": "Kanchenjunga view Kanchenjunga view Kanchenjunga view viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2181363,
+      27.2966547
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836661007"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836661007",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "kanchenjunga-view-soreng-sk-node-10836720805",
+    "name": {
+      "en": "Kanchenjunga view",
+      "local": "Kanchenjunga view"
+    },
+    "names": {
+      "en": "Kanchenjunga view"
+    },
+    "searchText": "Kanchenjunga view Kanchenjunga view Kanchenjunga view viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2333521,
+      27.3001754
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836720805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836720805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "kanchenjunga-view-from-the-gas-station-soreng-sk",
+    "name": {
+      "en": "Kanchenjunga view from the gas station",
+      "local": "Kanchenjunga view from the gas station"
+    },
+    "names": {
+      "en": "Kanchenjunga view from the gas station"
+    },
+    "searchText": "Kanchenjunga view from the gas station Kanchenjunga view from the gas station Kanchenjunga view from the gas station viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2374585,
+      27.3019189
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836720806"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836720806",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "view-of-tashiding-from-the-steps-down-soreng-sk",
+    "name": {
+      "en": "View of tashiding from the steps down",
+      "local": "View of tashiding from the steps down"
+    },
+    "names": {
+      "en": "View of tashiding from the steps down"
+    },
+    "searchText": "View of tashiding from the steps down View of tashiding from the steps down View of tashiding from the steps down viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2883409,
+      27.3419135
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420914"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420914",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "prayer-flags-soreng-sk",
+    "name": {
+      "en": "Prayer flags",
+      "local": "Prayer flags"
+    },
+    "names": {
+      "en": "Prayer flags"
+    },
+    "searchText": "Prayer flags Prayer flags Prayer flags attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2823431,
+      27.3386456
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839420918"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839420918",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-soreng-soreng-sk",
+    "name": {
+      "en": "Unnamed waterfall near Soreng",
+      "local": "Unnamed waterfall near Soreng"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Soreng"
+    },
+    "searchText": "Unnamed waterfall near Soreng Unnamed waterfall near Soreng waterfall Soreng SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3003009,
+      27.2928076
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839637605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839637605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-10839637606",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3010729,
+      27.288993
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839637606"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839637606",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "view-of-kanchenjunga-soreng-sk",
+    "name": {
+      "en": "View of Kanchenjunga",
+      "local": "View of Kanchenjunga"
+    },
+    "names": {
+      "en": "View of Kanchenjunga"
+    },
+    "searchText": "View of Kanchenjunga View of Kanchenjunga View of Kanchenjunga viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3015765,
+      27.2843275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839646106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839646106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-10839646405",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.300122,
+      27.28753
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839646405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839646405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-10839654805",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2941034,
+      27.2813448
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10839654805"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10839654805",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-10841341205",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3205335,
+      27.2800441
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10841341205"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10841341205",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "painted-rock-steps-to-the-left-go-up-to-the-monastery-soreng-sk",
+    "name": {
+      "en": "Painted rock, steps to the left go up to the monastery",
+      "local": "Painted rock, steps to the left go up to the monastery"
+    },
+    "names": {
+      "en": "Painted rock, steps to the left go up to the monastery"
+    },
+    "searchText": "Painted rock, steps to the left go up to the monastery Painted rock, steps to the left go up to the monastery Painted rock, steps to the left go up to the monastery attraction Soreng SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2936394,
+      27.3105308
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761040"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761040",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "natural-history-museum-soreng-sk",
+    "name": {
+      "en": "Natural history museum",
+      "local": "Natural history museum"
+    },
+    "names": {
+      "en": "Natural history museum"
+    },
+    "searchText": "Natural history museum Natural history museum Natural history museum museum Soreng SK",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2546742,
+      27.057635
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11175761143"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11175761143",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "sorek-church-soreng-sk",
+    "name": {
+      "en": "Sorek Church",
+      "local": "Sorek Church"
+    },
+    "names": {
+      "en": "Sorek Church"
+    },
+    "searchText": "Sorek Church Sorek Church Sorek Church shrine Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3251131,
+      27.1715412
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11611433059"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11611433059",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "narvadeshwar-shiv-mandir-soreng-sk",
+    "name": {
+      "en": "Narvadeshwar shiv mandir",
+      "local": "Narvadeshwar shiv mandir"
+    },
+    "names": {
+      "en": "Narvadeshwar shiv mandir"
+    },
+    "searchText": "Narvadeshwar shiv mandir Narvadeshwar shiv mandir Narvadeshwar shiv mandir shrine Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3244559,
+      27.1704136
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11611454905"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11611454905",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "hilley-soreng-sk",
+    "name": {
+      "en": "Hilley",
+      "local": "Hilley"
+    },
+    "names": {
+      "en": "Hilley"
+    },
+    "searchText": "Hilley Hilley Hilley viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1217901,
+      27.1859545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11873784369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11873784369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "changey-waterfalls-sikkim-soreng-sk",
+    "name": {
+      "en": "Changey Waterfalls, Sikkim",
+      "local": "Changey Waterfalls, Sikkim"
+    },
+    "names": {
+      "en": "Changey Waterfalls, Sikkim"
+    },
+    "searchText": "Changey Waterfalls, Sikkim Changey Waterfalls, Sikkim Changey Waterfalls, Sikkim waterfall Soreng SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1674613,
+      27.2786175
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11936539169"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11936539169",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "pelling-ropeway-soreng-sk",
+    "name": {
+      "en": "Pelling Ropeway",
+      "local": "Pelling Ropeway"
+    },
+    "names": {
+      "en": "Pelling Ropeway"
+    },
+    "searchText": "Pelling Ropeway Pelling Ropeway Pelling Ropeway viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2308067,
+      27.3010574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11937239069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11937239069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "netham-soreng-sk",
+    "name": {
+      "en": "Netham",
+      "local": "Netham"
+    },
+    "names": {
+      "en": "Netham"
+    },
+    "searchText": "Netham Netham Netham peak Soreng SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.1028206,
+      27.3267572
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11972473683"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11972473683",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-soreng-soreng-sk-node-12874683957",
+    "name": {
+      "en": "Unnamed viewpoint near Soreng",
+      "local": "Unnamed viewpoint near Soreng"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Soreng"
+    },
+    "searchText": "Unnamed viewpoint near Soreng Unnamed viewpoint near Soreng viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.339887,
+      27.1531666
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12874683957"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12874683957",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "dhotrey-view-point-soreng-sk",
+    "name": {
+      "en": "Dhotrey View Point",
+      "local": "Dhotrey View Point"
+    },
+    "names": {
+      "en": "Dhotrey View Point"
+    },
+    "searchText": "Dhotrey View Point Dhotrey View Point Dhotrey View Point viewpoint Soreng SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.110564,
+      27.0511135
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13876846501"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13876846501",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "unnamed-peak-near-soreng-soreng-sk",
+    "name": {
+      "en": "Unnamed peak near Soreng",
+      "local": "Unnamed peak near Soreng"
+    },
+    "names": {
+      "en": "Unnamed peak near Soreng"
+    },
+    "searchText": "Unnamed peak near Soreng Unnamed peak near Soreng peak Soreng SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.0666695,
+      27.3359109
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13980962677"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13980962677",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.659Z"
+  },
+  {
+    "slug": "devi-puja-limbu-busty-soreng-sk",
+    "name": {
+      "en": "Devi Puja Limbu Busty",
+      "local": "Devi Puja Limbu Busty"
+    },
+    "names": {
+      "en": "Devi Puja Limbu Busty"
+    },
+    "searchText": "Devi Puja Limbu Busty Devi Puja Limbu Busty Devi Puja Limbu Busty shrine Soreng SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "spiritualist",
+      "osm_import",
+      "soreng"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "soreng",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.2700115,
+      27.1018255
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14165508037"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14165508037",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:08:27.660Z"
+  }
+]

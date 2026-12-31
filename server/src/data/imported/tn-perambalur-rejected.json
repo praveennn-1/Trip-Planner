@@ -1,0 +1,200 @@
+[
+  {
+    "osmId": "node/7602388767",
+    "name": "Manmadan templa",
+    "coordinates": [
+      78.6571692,
+      11.4967136
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/9238836913",
+    "name": null,
+    "coordinates": [
+      78.6827086,
+      11.2819524
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/9238836914",
+    "name": null,
+    "coordinates": [
+      78.6522388,
+      11.1629083
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/10197719339",
+    "name": null,
+    "coordinates": [
+      78.8173884,
+      11.064457
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12078460496",
+    "name": "Sri Kanaga Durgai Amman Aalayam Temple",
+    "coordinates": [
+      78.8254709,
+      11.0863248
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072392",
+    "name": null,
+    "coordinates": [
+      79.1038385,
+      11.5121819
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072393",
+    "name": null,
+    "coordinates": [
+      79.1036408,
+      11.5123339
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072394",
+    "name": null,
+    "coordinates": [
+      79.0953888,
+      11.508816
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072396",
+    "name": null,
+    "coordinates": [
+      79.0949525,
+      11.5059595
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072397",
+    "name": null,
+    "coordinates": [
+      79.0909045,
+      11.5072288
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072398",
+    "name": null,
+    "coordinates": [
+      79.0918349,
+      11.5069392
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072399",
+    "name": null,
+    "coordinates": [
+      79.0905147,
+      11.507954
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310072400",
+    "name": null,
+    "coordinates": [
+      79.0913185,
+      11.5081561
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112714",
+    "name": null,
+    "coordinates": [
+      79.0286813,
+      11.4462422
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112715",
+    "name": null,
+    "coordinates": [
+      79.0277011,
+      11.4440239
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112717",
+    "name": null,
+    "coordinates": [
+      79.0288321,
+      11.4436893
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112718",
+    "name": null,
+    "coordinates": [
+      79.0124412,
+      11.4382131
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112719",
+    "name": null,
+    "coordinates": [
+      79.0126148,
+      11.4387235
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112723",
+    "name": null,
+    "coordinates": [
+      79.0075726,
+      11.4098219
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112724",
+    "name": null,
+    "coordinates": [
+      79.0076018,
+      11.4099828
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12310112725",
+    "name": null,
+    "coordinates": [
+      78.996847,
+      11.4016253
+    ],
+    "reason": "outside_perambalur_polygon"
+  },
+  {
+    "osmId": "node/12558578701",
+    "name": "Suthrathneswar Panjanathanar Stone Natarajar Temple Oottathur",
+    "coordinates": [
+      78.855885,
+      11.0745034
+    ],
+    "reason": "outside_perambalur_polygon"
+  }
+]

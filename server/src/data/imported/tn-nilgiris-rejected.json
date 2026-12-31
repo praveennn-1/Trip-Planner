@@ -1,0 +1,11 @@
+[
+  {
+    "osmId": "node/5873390185",
+    "name": "Temple",
+    "coordinates": [
+      76.845822,
+      11.4359167
+    ],
+    "reason": "duplicate_100m"
+  }
+]

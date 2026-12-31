@@ -1,0 +1,31 @@
+ONLY WEBSITE CODE CLEANUP - paste in Antigravity inside AI TRAVEL TRACKER (new conversation)
+
+I only want website code in this repo. Everything else must go.
+
+KEEP ONLY (website cannot run/deploy without these)
+- client/ source, server/ source, shared/src/
+- package.json + package-lock.json (root, client, server, shared)
+- Essential configs: next/tsconfig/tailwind/postcss configs, vercel.json, docker-compose.yml, .env.example, .gitignore
+- design-system/goindia/tokens.css if imported by code (prove it; if not imported, delete)
+- README.md (short, updated)
+
+DELETE EVERYTHING ELSE
+- Tool/agent folders: .gravitas, .agents
+- Prompt/reference files: reference-demo.html, *-PROMPT.txt, GOINDIA-*.md, *.md notes except README
+- Tests: e2e/, *.spec.*, *.test.*, playwright.config.mjs, vitest config/results, coverage
+- Formatters/linters: .prettierrc, eslint.config.mjs (and remove their deps/scripts from package.json)
+- Caches/build: node_modules everywhere, .next, dist, test-results, playwright-report, *.log, .DS_Store
+- Old-name leftovers: anything bharatyatra
+- Dead code, unused components/imports, unused images/fonts/icons, unused dependencies (prove unused by search)
+- Stray docs/images/zips/pdfs not used by website
+
+SAFETY PROCESS - FOLLOW EXACTLY
+1. First show full delete list with size + proof unused. Wait for my approval.
+2. Create git branch cleanup/only-website-code before deleting (backup, do not push).
+3. Delete in batches. After each batch: npm install if needed, build client + server, run site, screenshot homepage + search/map. If anything breaks, restore that batch and report.
+4. Update .gitignore: node_modules, .next, .env, caches, tool folders, prompt files.
+5. Final: git status, total files/size removed, build proof, screenshots. No commit/push without my approval. Show staged list first.
+6. Never print .env values or secrets. .env stays local, gitignored, not deleted (site needs it locally).
+
+DEPLOY REQUIREMENT
+Keep all run/deploy code: start/build scripts in package.json, vercel.json, docker-compose.yml + Dockerfiles, server entry/start files, env example, deployment docs in README (how to run locally + deploy). After cleanup, prove: local run works and production build passes. List exact run and deploy commands in final report.

@@ -1,0 +1,839 @@
+[
+  {
+    "osmId": "node/522685811",
+    "name": "Muthumariamman Kovil",
+    "coordinates": [
+      78.8095469,
+      10.2496636
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/980692185",
+    "name": null,
+    "coordinates": [
+      79.4241977,
+      10.7233667
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2124178612",
+    "name": null,
+    "coordinates": [
+      79.0226098,
+      10.6532662
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2535183853",
+    "name": "Melappalli Mosque",
+    "coordinates": [
+      79.5181096,
+      10.7089173
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2536015319",
+    "name": "Kalyana Sundarasar (Siva) Temple",
+    "coordinates": [
+      79.5144593,
+      10.7141462
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2536021970",
+    "name": "Fathimiya Masjid",
+    "coordinates": [
+      79.5147241,
+      10.7130893
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2536059048",
+    "name": "Chinnappalli Mosque",
+    "coordinates": [
+      79.5207571,
+      10.7058982
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2536061901",
+    "name": "Rashidiya Mosque",
+    "coordinates": [
+      79.5232271,
+      10.7084479
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2536079417",
+    "name": "Thaikkal Masjid",
+    "coordinates": [
+      79.5159934,
+      10.7134632
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2547069830",
+    "name": "Malekondazhi Noor Palli",
+    "coordinates": [
+      79.5168859,
+      10.708417
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2550660766",
+    "name": "Sebastier Church",
+    "coordinates": [
+      79.5128356,
+      10.7162312
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2550851082",
+    "name": "Rahimiya Mosque",
+    "coordinates": [
+      79.5135215,
+      10.720022
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2554296794",
+    "name": null,
+    "coordinates": [
+      79.521756,
+      10.7109625
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2554296797",
+    "name": null,
+    "coordinates": [
+      79.5171906,
+      10.7116807
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2779599008",
+    "name": "Masjidul Huda",
+    "coordinates": [
+      79.5221751,
+      10.7152073
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2859571325",
+    "name": "Government Museum",
+    "coordinates": [
+      78.7998193,
+      10.3889261
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2924273277",
+    "name": "Amman Temple",
+    "coordinates": [
+      78.863605,
+      10.873685
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/2924376048",
+    "name": "Paniyadi Karuppu",
+    "coordinates": [
+      78.8532341,
+      10.8743565
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3110448199",
+    "name": "Mohideen Masjid",
+    "coordinates": [
+      79.492617,
+      10.3954836
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3110448772",
+    "name": "JAMIA MASJID",
+    "coordinates": [
+      79.4948915,
+      10.3954124
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3110451881",
+    "name": "KUTTIYAR JUMMA MASJID",
+    "coordinates": [
+      79.4932649,
+      10.3935439
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3541175220",
+    "name": null,
+    "coordinates": [
+      79.5086382,
+      10.7338315
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3541175221",
+    "name": "Daruga",
+    "coordinates": [
+      79.5082517,
+      10.7338159
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3666719275",
+    "name": null,
+    "coordinates": [
+      78.8349326,
+      10.7607938
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3677098149",
+    "name": "Farmers Market",
+    "coordinates": [
+      78.7978126,
+      10.7694538
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3677098166",
+    "name": null,
+    "coordinates": [
+      78.80113,
+      10.7717383
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3677098209",
+    "name": "Om Shakthi Temple",
+    "coordinates": [
+      78.799283,
+      10.7782505
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3702177341",
+    "name": null,
+    "coordinates": [
+      78.8240291,
+      10.7680326
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3708840803",
+    "name": "Mary",
+    "coordinates": [
+      78.8209267,
+      10.7717235
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3708840804",
+    "name": "Ponmuthu Mariamman Alayam",
+    "coordinates": [
+      78.8218354,
+      10.7738593
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3708840935",
+    "name": null,
+    "coordinates": [
+      78.8195717,
+      10.7765694
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3708840937",
+    "name": null,
+    "coordinates": [
+      78.819211,
+      10.7773165
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3708840938",
+    "name": null,
+    "coordinates": [
+      78.8178029,
+      10.7782343
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3708840947",
+    "name": "small shrine",
+    "coordinates": [
+      78.8226681,
+      10.7726126
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3730057429",
+    "name": null,
+    "coordinates": [
+      78.8044786,
+      10.7528154
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3730057438",
+    "name": null,
+    "coordinates": [
+      78.7965687,
+      10.7619518
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/3864859957",
+    "name": null,
+    "coordinates": [
+      78.8385842,
+      10.7632878
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/4003657811",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      79.3849358,
+      11.0905936
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/4385078257",
+    "name": "Maa Pillayar Koil",
+    "coordinates": [
+      79.4242087,
+      10.5978798
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/4442171796",
+    "name": null,
+    "coordinates": [
+      78.8105421,
+      10.8307964
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/4448662465",
+    "name": "Sree Rajaganapathi Temple",
+    "coordinates": [
+      78.822867,
+      10.7852861
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/4717358899",
+    "name": null,
+    "coordinates": [
+      79.4177449,
+      10.7457947
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/4855285423",
+    "name": null,
+    "coordinates": [
+      79.5269921,
+      10.8299053
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/4855313221",
+    "name": null,
+    "coordinates": [
+      79.5268815,
+      10.8298908
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/5224414460",
+    "name": null,
+    "coordinates": [
+      78.8187899,
+      10.8329821
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/5432131359",
+    "name": "Kallakotta",
+    "coordinates": [
+      79.1223872,
+      10.5143957
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/5579210006",
+    "name": null,
+    "coordinates": [
+      78.7945065,
+      10.2646118
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/5595069657",
+    "name": "Puram",
+    "coordinates": [
+      78.8743686,
+      10.273117
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/6126092460",
+    "name": "Jain Monument",
+    "coordinates": [
+      78.8252767,
+      10.6654898
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/6126093129",
+    "name": "Jain temple ruins",
+    "coordinates": [
+      78.8166678,
+      10.6627858
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/6227534406",
+    "name": null,
+    "coordinates": [
+      78.8986582,
+      10.2016191
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/6231660310",
+    "name": "Water Body",
+    "coordinates": [
+      78.8715396,
+      10.2858253
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/7344631422",
+    "name": "Shri Jayamkonda Nathar Temple",
+    "coordinates": [
+      79.4540055,
+      10.6740849
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/8463403139",
+    "name": "NITT Mosque",
+    "coordinates": [
+      78.8184765,
+      10.7653482
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/8826429756",
+    "name": "Ayya nursery Garden",
+    "coordinates": [
+      79.3313772,
+      10.9050143
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/9238702955",
+    "name": null,
+    "coordinates": [
+      79.3073201,
+      11.0824164
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/10116747284",
+    "name": "Al Ameen Masjid",
+    "coordinates": [
+      79.5036274,
+      10.7536191
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/10116747285",
+    "name": "Big Masjid",
+    "coordinates": [
+      79.5037238,
+      10.7495146
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/10116747286",
+    "name": "West Masjid",
+    "coordinates": [
+      79.5000473,
+      10.7502265
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/10116747287",
+    "name": "VKM Habula Masjid",
+    "coordinates": [
+      79.5010512,
+      10.7568569
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/10116747288",
+    "name": "Thawheed Marcus",
+    "coordinates": [
+      79.5077097,
+      10.7499187
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/10197719339",
+    "name": null,
+    "coordinates": [
+      78.8173884,
+      11.064457
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/11243225621",
+    "name": "Arasumugam Temple Alappiranthan",
+    "coordinates": [
+      78.9526843,
+      10.1839468
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/11473199025",
+    "name": "Arulmigu Sri Vidya Rajagopalaswamy Temple, Mannargudi",
+    "coordinates": [
+      79.4422345,
+      10.666976
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/11782297031",
+    "name": null,
+    "coordinates": [
+      79.3361466,
+      10.9104147
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/11782297032",
+    "name": null,
+    "coordinates": [
+      79.3347981,
+      10.909021
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/11782297034",
+    "name": null,
+    "coordinates": [
+      79.3294266,
+      10.9017546
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/11782297044",
+    "name": null,
+    "coordinates": [
+      79.3221358,
+      10.8963462
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12078431209",
+    "name": "Punitha Vanattha Chinnappar Aalayam",
+    "coordinates": [
+      79.0782741,
+      10.9193587
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12078460494",
+    "name": null,
+    "coordinates": [
+      78.8327081,
+      11.1166728
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12078460496",
+    "name": "Sri Kanaga Durgai Amman Aalayam Temple",
+    "coordinates": [
+      78.8254709,
+      11.0863248
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12139856610",
+    "name": "Nurul Hudha Masjid",
+    "coordinates": [
+      79.4174552,
+      10.767944
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12139886411",
+    "name": "Hussainiya",
+    "coordinates": [
+      79.4132501,
+      10.771216
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12139896997",
+    "name": "Jamia Masjid",
+    "coordinates": [
+      79.4247995,
+      10.7713092
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12187065834",
+    "name": null,
+    "coordinates": [
+      79.4535007,
+      11.1414054
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12187065835",
+    "name": null,
+    "coordinates": [
+      79.4521392,
+      11.1409574
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12187065838",
+    "name": "St. John De Britto Third Centenary Memorial Church",
+    "coordinates": [
+      79.454331,
+      11.1265873
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12187065840",
+    "name": null,
+    "coordinates": [
+      79.4542657,
+      11.1218039
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12187065866",
+    "name": null,
+    "coordinates": [
+      79.4543849,
+      11.1334233
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12187065867",
+    "name": null,
+    "coordinates": [
+      79.4511028,
+      11.1522337
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12558578701",
+    "name": "Suthrathneswar Panjanathanar Stone Natarajar Temple Oottathur",
+    "coordinates": [
+      78.855885,
+      11.0745034
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12705213301",
+    "name": "Dargha",
+    "coordinates": [
+      79.5082735,
+      10.3989483
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12705215006",
+    "name": "சந்தை",
+    "coordinates": [
+      79.497295,
+      10.4001277
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12705216603",
+    "name": "Hindu Temple",
+    "coordinates": [
+      79.498355,
+      10.4004209
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/12705216801",
+    "name": null,
+    "coordinates": [
+      79.4969845,
+      10.4003832
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/13014629302",
+    "name": null,
+    "coordinates": [
+      79.3429699,
+      10.9048561
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/13991663757",
+    "name": null,
+    "coordinates": [
+      78.7986049,
+      10.7781068
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/14040911382",
+    "name": null,
+    "coordinates": [
+      78.9581669,
+      10.1786582
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/14040911383",
+    "name": null,
+    "coordinates": [
+      78.9649041,
+      10.1811962
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/14040911384",
+    "name": null,
+    "coordinates": [
+      78.9730509,
+      10.1695836
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/14122379131",
+    "name": "Cycle Parking",
+    "coordinates": [
+      78.8139813,
+      10.7615857
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/14288712200",
+    "name": "TNTJ Masjid",
+    "coordinates": [
+      79.3466175,
+      10.9041565
+    ],
+    "reason": "outside_thanjavur_polygon"
+  },
+  {
+    "osmId": "node/14340556401",
+    "name": "Thiru kalliiyamman Temple",
+    "coordinates": [
+      79.0482522,
+      10.5696072
+    ],
+    "reason": "outside_thanjavur_polygon"
+  }
+]

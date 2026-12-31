@@ -1,143 +1,159 @@
-/* GoIndia Editorial Dispatch Tokens
- * Light: Warm uncoated paper #F8F6F0, stone well #EFECE3, printed ink #1B1C22,
- * reading charcoal #3D3F47, printer's green #1F7A4C (<5% for links, verified markers & focus).
- * Dark: Ink slate #14151A canvas, #1E2027 panels, warm paper #F5F2EA, emerald #34A86B accent.
+/* GoIndia AI — Editorial Copper & Warm Cream Design System
+ * Light: Warm cream #FAF6F0, surface #FFFDF9, warm stone #F2ECE3,
+ * deep navy-ink #141D2B, soft slate-navy #424D5E, single accent copper #B8532B.
+ * Dark: Deep night-navy #101620 canvas, #17202E surface, warm cream #FAF6F0, copper #D97752.
  */
 
 :root {
   color-scheme: light;
 
-  /* Core Paper & Ink Surfaces */
-  --color-background: #f8f6f0;
-  --color-surface: #fdfcf9;
-  --color-surface-muted: #efece3;
-  --color-foreground: #1b1c22;
-  --color-muted-foreground: #3d3f47;
-  --color-border: #1b1c22;
-  --color-rule: #cfc9bc;
+  /* 12-Col Desktop / 4-Col Phone Grid & Spacing Scale (4/8/16/24/48/96) */
+  --grid-cols-desktop: 12;
+  --grid-cols-mobile: 4;
+  --grid-gap: 24px;
+  --grid-margin-desktop: 72px;
+  --grid-margin-mobile: 20px;
 
-  /* Primary Printer's Green & Ink Plate Actions */
-  --color-primary: #1f7a4c;
-  --color-primary-hover: #175d3a;
-  --color-primary-foreground: #f8f6f0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 48px;
+  --space-6: 96px;
 
-  --color-secondary: #efece3;
-  --color-secondary-foreground: #1b1c22;
+  /* First-Screen 3-Size Clamp Type Scale */
+  --type-hero: clamp(2.85rem, 6.4vw, 5.75rem);
+  --type-body: clamp(1.0625rem, 1.35vw, 1.25rem);
+  --type-label: clamp(0.8125rem, 0.9vw, 0.875rem);
 
-  --color-accent: #1b1c22;
-  --color-accent-hover: #2d2f38;
-  --color-accent-foreground: #f8f6f0;
-  --color-accent-text: #1f7a4c;
-  --color-link: #1f7a4c;
+  /* Shared Motion Timing Tokens */
+  --duration-fast: 150ms;
+  --duration-press: 90ms;
+  --duration-reveal: 1200ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Warm Cream & Deep Ink Neutrals (locked to reference-demo.html) */
+  --color-background: #f7f0e3;
+  --color-surface: #efe4d0;
+  --color-surface-muted: #efe4d0;
+  --color-foreground: #211a13;
+  --color-muted-foreground: #55483a;
+  --color-border: #d9c9ac;
+  --color-rule: #d9c9ac;
+
+  /* Single Accent: Copper / Terracotta */
+  --color-primary: #b4552d;
+  --color-primary-hover: #8f3d1a;
+  --color-primary-foreground: #fdf6ea;
+
+  --color-secondary: #efe4d0;
+  --color-secondary-foreground: #211a13;
+
+  --color-accent: #0f1b2c;
+  --color-accent-hover: #211a13;
+  --color-accent-foreground: #f7f0e3;
+  --color-accent-text: #8f3d1a;
+  --color-link: #8f3d1a;
 
   /* Focus Ring */
-  --color-ring: #1f7a4c;
-  --color-ring-offset: #f8f6f0;
+  --color-ring: #b4552d;
+  --color-ring-offset: #f7f0e3;
 
-  /* Dark Photo Stage & Cover Plates */
-  --color-hero-bg: #14151a;
-  --color-hero-surface: #1e2027;
-  --color-hero-fg: #f5f2ea;
-  --color-hero-muted: #cfcbc0;
-  --color-hero-accent: #34a86b;
-  --color-hero-accent-fg: #14151a;
-  --color-hero-border: #3d404d;
+  /* Dusk Photo Stage Plates */
+  --color-hero-bg: #101620;
+  --color-hero-surface: #17202e;
+  --color-hero-fg: #faf6f0;
+  --color-hero-muted: #d8d1c7;
+  --color-hero-accent: #d97752;
+  --color-hero-accent-fg: #101620;
+  --color-hero-border: rgba(250, 246, 240, 0.22);
 
   /* Semantic Status Tokens (>= 4.5:1 contrast) */
-  --color-success: #1f7a4c;
-  --color-success-surface: #e6f4ec;
-  --color-success-foreground: #145333;
-  --color-success-border: #1f7a4c;
+  --color-success: #2a6049;
+  --color-success-surface: #eaf3ee;
+  --color-success-foreground: #1b4332;
+  --color-success-border: #2a6049;
 
-  --color-info: #2c4a7c;
-  --color-info-surface: #eaedf5;
-  --color-info-foreground: #1e3357;
-  --color-info-border: #2c4a7c;
+  --color-info: #253d5b;
+  --color-info-surface: #ecf0f6;
+  --color-info-foreground: #182b42;
+  --color-info-border: #253d5b;
 
-  --color-warning: #8a5310;
-  --color-warning-surface: #f7efe0;
-  --color-warning-foreground: #663d0b;
-  --color-warning-border: #8a5310;
+  --color-warning: #8f4e18;
+  --color-warning-surface: #f8efe6;
+  --color-warning-foreground: #6b380e;
+  --color-warning-border: #8f4e18;
 
-  --color-destructive: #a82020;
-  --color-destructive-hover: #881818;
-  --color-destructive-surface: #fae9e9;
-  --color-destructive-foreground: #fdfcf9;
-  --color-destructive-text: #881818;
-  --color-destructive-border: #a82020;
+  --color-destructive: #9f2929;
+  --color-destructive-hover: #801e1e;
+  --color-destructive-surface: #fbeaea;
+  --color-destructive-foreground: #fffdf9;
+  --color-destructive-text: #801e1e;
+  --color-destructive-border: #9f2929;
 
-  /* Elevation & Overlay (zero cluttered card shadows) */
-  --color-scrim: rgba(20, 21, 26, 0.72);
+  --color-scrim: rgba(16, 22, 32, 0.68);
   --shadow-card: none;
-  --shadow-popup: 0 8px 18px -10px rgba(27, 28, 34, 0.25);
-
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-popup: 0 12px 28px -12px rgba(20, 29, 43, 0.22);
 }
 
 .dark {
   color-scheme: dark;
 
-  /* Ink Slate Canvas & Warm Paper Ink */
-  --color-background: #14151a;
-  --color-surface: #1e2027;
-  --color-surface-muted: #262932;
-  --color-foreground: #f5f2ea;
-  --color-muted-foreground: #bab6ab;
-  --color-border: #6e7180;
-  --color-rule: #343742;
+  --color-background: #101620;
+  --color-surface: #17202e;
+  --color-surface-muted: #1f2a3b;
+  --color-foreground: #faf6f0;
+  --color-muted-foreground: #c4bdb2;
+  --color-border: #5a6577;
+  --color-rule: #2a364a;
 
-  /* Crisp Emerald & Warm Paper Actions */
-  --color-primary: #34a86b;
-  --color-primary-hover: #42ba7a;
-  --color-primary-foreground: #14151a;
+  --color-primary: #d97752;
+  --color-primary-hover: #e58a68;
+  --color-primary-foreground: #101620;
 
-  --color-secondary: #262932;
-  --color-secondary-foreground: #f5f2ea;
+  --color-secondary: #1f2a3b;
+  --color-secondary-foreground: #faf6f0;
 
-  --color-accent: #f5f2ea;
-  --color-accent-hover: #e2ded3;
-  --color-accent-foreground: #14151a;
-  --color-accent-text: #34a86b;
-  --color-link: #34a86b;
+  --color-accent: #faf6f0;
+  --color-accent-hover: #e6dfd4;
+  --color-accent-foreground: #101620;
+  --color-accent-text: #d97752;
+  --color-link: #d97752;
 
-  /* Focus Ring */
-  --color-ring: #34a86b;
-  --color-ring-offset: #14151a;
+  --color-ring: #d97752;
+  --color-ring-offset: #101620;
 
-  /* Photo Stage Plates */
-  --color-hero-bg: #0f1014;
-  --color-hero-surface: #1b1c22;
-  --color-hero-fg: #f5f2ea;
-  --color-hero-muted: #c2beb3;
-  --color-hero-accent: #34a86b;
-  --color-hero-accent-fg: #14151a;
-  --color-hero-border: #4a4d5c;
+  --color-hero-bg: #0c1119;
+  --color-hero-surface: #141d2b;
+  --color-hero-fg: #faf6f0;
+  --color-hero-muted: #ccc5ba;
+  --color-hero-accent: #d97752;
+  --color-hero-accent-fg: #101620;
+  --color-hero-border: rgba(250, 246, 240, 0.2);
 
-  /* Semantic Status Tokens (>= 4.5:1 contrast) */
-  --color-success: #34a86b;
-  --color-success-surface: #142c20;
-  --color-success-foreground: #8be0b1;
-  --color-success-border: #34a86b;
+  --color-success: #5ba883;
+  --color-success-surface: #152b21;
+  --color-success-foreground: #a8dec2;
+  --color-success-border: #5ba883;
 
-  --color-info: #85a6e0;
-  --color-info-surface: #1c2436;
-  --color-info-foreground: #cfe0ff;
-  --color-info-border: #6284bf;
+  --color-info: #89a8d6;
+  --color-info-surface: #192436;
+  --color-info-foreground: #cfe0f9;
+  --color-info-border: #6383b4;
 
-  --color-warning: #e0a848;
-  --color-warning-surface: #2d2415;
-  --color-warning-foreground: #f7d999;
-  --color-warning-border: #e0a848;
+  --color-warning: #e09c5c;
+  --color-warning-surface: #2d2115;
+  --color-warning-foreground: #f5d3b0;
+  --color-warning-border: #e09c5c;
 
-  --color-destructive: #dc4c4c;
-  --color-destructive-hover: #ea6565;
-  --color-destructive-surface: #33181a;
+  --color-destructive: #df5b5b;
+  --color-destructive-hover: #ec7575;
+  --color-destructive-surface: #33191b;
   --color-destructive-foreground: #ffffff;
-  --color-destructive-text: #f7baba;
-  --color-destructive-border: #dc4c4c;
+  --color-destructive-text: #f7c0c0;
+  --color-destructive-border: #df5b5b;
 
-  /* Elevation & Overlay */
-  --color-scrim: rgba(10, 11, 15, 0.8);
+  --color-scrim: rgba(10, 14, 22, 0.78);
   --shadow-card: none;
-  --shadow-popup: 0 12px 24px rgba(0, 0, 0, 0.55);
+  --shadow-popup: 0 14px 28px rgba(0, 0, 0, 0.55);
 }

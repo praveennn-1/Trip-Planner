@@ -1,0 +1,1171 @@
+[
+  {
+    "slug": "lachen-monastery-mangan-sk",
+    "name": {
+      "en": "Lachen Monastery",
+      "local": "Lachen Monastery"
+    },
+    "names": {
+      "en": "Lachen Monastery"
+    },
+    "searchText": "Lachen Monastery Lachen Monastery Lachen Monastery monastery Mangan SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "monastery",
+      "buddhist",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "monastery"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5469054,
+      27.7305455
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4571035961"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4571035961",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "pemikangchen-mangan-sk",
+    "name": {
+      "en": "Pemikangchen",
+      "local": "Pemikangchen"
+    },
+    "names": {
+      "en": "Pemikangchen"
+    },
+    "searchText": "Pemikangchen Pemikangchen Pemikangchen peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5679119,
+      27.5923156
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4571036073"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4571036073",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "nanga-waterfalls-mangan-sk",
+    "name": {
+      "en": "Nanga waterfalls",
+      "local": "Nanga waterfalls"
+    },
+    "names": {
+      "en": "Nanga waterfalls"
+    },
+    "searchText": "Nanga waterfalls Nanga waterfalls Nanga waterfalls waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6318742,
+      27.5462134
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4925330147"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4925330147",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "dzongu-mangan-sk",
+    "name": {
+      "en": "Dzongu",
+      "local": "Dzongu"
+    },
+    "names": {
+      "en": "Dzongu"
+    },
+    "searchText": "Dzongu Dzongu Dzongu attraction Mangan SK",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4891033,
+      27.5347504
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5249914221"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5249914221",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "lingdem-hot-spring-mangan-sk",
+    "name": {
+      "en": "Lingdem hot spring",
+      "local": "Lingdem hot spring"
+    },
+    "names": {
+      "en": "Lingdem hot spring"
+    },
+    "searchText": "Lingdem hot spring Lingdem hot spring Lingdem hot spring spring Mangan SK",
+    "type": "nature",
+    "tags": [
+      "spring",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "spring"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4696281,
+      27.5329731
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6542691422"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6542691422",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-peak-near-mangan-mangan-sk",
+    "name": {
+      "en": "Unnamed peak near Mangan",
+      "local": "Unnamed peak near Mangan"
+    },
+    "names": {
+      "en": "Unnamed peak near Mangan"
+    },
+    "searchText": "Unnamed peak near Mangan Unnamed peak near Mangan peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6089419,
+      27.762773
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6617281086"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6617281086",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "lama-angden-mangan-sk",
+    "name": {
+      "en": "Lama Angden",
+      "local": "Lama Angden"
+    },
+    "names": {
+      "en": "Lama Angden"
+    },
+    "searchText": "Lama Angden Lama Angden Lama Angden peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4936713,
+      27.7335283
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6617281480",
+      "wikidataId": "Q109802025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6617281480",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lamo_Angdang.jpg/960px-Lamo_Angdang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Lamo Angdang",
+      "attribution": "Jeetpswiki",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q109802025"
+    }
+  },
+  {
+    "slug": "unnamed-peak-near-mangan-mangan-sk-node-6617281481",
+    "name": {
+      "en": "Unnamed peak near Mangan",
+      "local": "Unnamed peak near Mangan"
+    },
+    "names": {
+      "en": "Unnamed peak near Mangan"
+    },
+    "searchText": "Unnamed peak near Mangan Unnamed peak near Mangan peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.568344,
+      27.6055948
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6617281481"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6617281481",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-peak-near-mangan-mangan-sk-node-6617281482",
+    "name": {
+      "en": "Unnamed peak near Mangan",
+      "local": "Unnamed peak near Mangan"
+    },
+    "names": {
+      "en": "Unnamed peak near Mangan"
+    },
+    "searchText": "Unnamed peak near Mangan Unnamed peak near Mangan peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5305621,
+      27.651067
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6617281482"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6617281482",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-peak-near-mangan-mangan-sk-node-6617281483",
+    "name": {
+      "en": "Unnamed peak near Mangan",
+      "local": "Unnamed peak near Mangan"
+    },
+    "names": {
+      "en": "Unnamed peak near Mangan"
+    },
+    "searchText": "Unnamed peak near Mangan Unnamed peak near Mangan peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5215663,
+      27.6712146
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6617281483"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6617281483",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "damp-mangan-sk",
+    "name": {
+      "en": "Damp",
+      "local": "Damp"
+    },
+    "names": {
+      "en": "Damp"
+    },
+    "searchText": "Damp Damp Damp viewpoint Mangan SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6488142,
+      27.5974336
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6987552585"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6987552585",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-mangan-mangan-sk",
+    "name": {
+      "en": "Unnamed waterfall near Mangan",
+      "local": "Unnamed waterfall near Mangan"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Mangan"
+    },
+    "searchText": "Unnamed waterfall near Mangan Unnamed waterfall near Mangan waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6349619,
+      27.5533996
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852677106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852677106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-mangan-mangan-sk",
+    "name": {
+      "en": "Unnamed viewpoint near Mangan",
+      "local": "Unnamed viewpoint near Mangan"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Mangan"
+    },
+    "searchText": "Unnamed viewpoint near Mangan Unnamed viewpoint near Mangan viewpoint Mangan SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6481947,
+      27.597536
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852677109"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852677109",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-mangan-mangan-sk-node-10852707505",
+    "name": {
+      "en": "Unnamed waterfall near Mangan",
+      "local": "Unnamed waterfall near Mangan"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Mangan"
+    },
+    "searchText": "Unnamed waterfall near Mangan Unnamed waterfall near Mangan waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6175993,
+      27.5461152
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707505"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707505",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-mangan-mangan-sk-node-10852707506",
+    "name": {
+      "en": "Unnamed waterfall near Mangan",
+      "local": "Unnamed waterfall near Mangan"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Mangan"
+    },
+    "searchText": "Unnamed waterfall near Mangan Unnamed waterfall near Mangan waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6064634,
+      27.546412
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707506"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707506",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "big-waterfall-mangan-sk",
+    "name": {
+      "en": "Big waterfall",
+      "local": "Big waterfall"
+    },
+    "names": {
+      "en": "Big waterfall"
+    },
+    "searchText": "Big waterfall Big waterfall Big waterfall waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.606775,
+      27.5270642
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707507"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707507",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-mangan-mangan-sk-node-10852707509",
+    "name": {
+      "en": "Unnamed waterfall near Mangan",
+      "local": "Unnamed waterfall near Mangan"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Mangan"
+    },
+    "searchText": "Unnamed waterfall near Mangan Unnamed waterfall near Mangan waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5372593,
+      27.5285978
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707509"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707509",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-mangan-mangan-sk-node-10852707605",
+    "name": {
+      "en": "Unnamed waterfall near Mangan",
+      "local": "Unnamed waterfall near Mangan"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Mangan"
+    },
+    "searchText": "Unnamed waterfall near Mangan Unnamed waterfall near Mangan waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6046956,
+      27.528336
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707605"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707605",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-mangan-mangan-sk-node-10852707608",
+    "name": {
+      "en": "Unnamed viewpoint near Mangan",
+      "local": "Unnamed viewpoint near Mangan"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Mangan"
+    },
+    "searchText": "Unnamed viewpoint near Mangan Unnamed viewpoint near Mangan viewpoint Mangan SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6477325,
+      27.5998488
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707608"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707608",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "gurudwara-mangan-sk",
+    "name": {
+      "en": "Gurudwara",
+      "local": "Gurudwara"
+    },
+    "names": {
+      "en": "Gurudwara"
+    },
+    "searchText": "Gurudwara Gurudwara Gurudwara shrine Mangan SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6460961,
+      27.6038848
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852707609"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852707609",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-mangan-mangan-sk-node-10852708106",
+    "name": {
+      "en": "Unnamed waterfall near Mangan",
+      "local": "Unnamed waterfall near Mangan"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Mangan"
+    },
+    "searchText": "Unnamed waterfall near Mangan Unnamed waterfall near Mangan waterfall Mangan SK",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.551568,
+      27.531977
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852708106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852708106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "rinchen-gompa-mangan-sk",
+    "name": {
+      "en": "Rinchen gompa",
+      "local": "Rinchen"
+    },
+    "names": {
+      "en": "Rinchen gompa"
+    },
+    "searchText": "Rinchen gompa Rinchen Rinchen gompa shrine Mangan SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6442327,
+      27.606205
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852708207"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852708207",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-mangan-mangan-sk-node-10852710207",
+    "name": {
+      "en": "Unnamed viewpoint near Mangan",
+      "local": "Unnamed viewpoint near Mangan"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Mangan"
+    },
+    "searchText": "Unnamed viewpoint near Mangan Unnamed viewpoint near Mangan viewpoint Mangan SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6478995,
+      27.5990681
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852710207"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852710207",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "shrine-mangan-sk",
+    "name": {
+      "en": "Shrine",
+      "local": "Shrine"
+    },
+    "names": {
+      "en": "Shrine"
+    },
+    "searchText": "Shrine Shrine Shrine shrine Mangan SK",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6467103,
+      27.6021398
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10852710208"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10852710208",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "paki-lhu-mangan-sk",
+    "name": {
+      "en": "Paki Lhu",
+      "local": "Paki Lhu"
+    },
+    "names": {
+      "en": "Paki Lhu"
+    },
+    "searchText": "Paki Lhu Paki Lhu Paki Lhu peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3511986,
+      27.5284566
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11697600916"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11697600916",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "yakyuknamtang-mangan-sk",
+    "name": {
+      "en": "Yakyuknamtang",
+      "local": "Yakyuknamtang"
+    },
+    "names": {
+      "en": "Yakyuknamtang"
+    },
+    "searchText": "Yakyuknamtang Yakyuknamtang Yakyuknamtang peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.3884466,
+      27.717671
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12258040620"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12258040620",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-peak-near-mangan-mangan-sk-node-12498161829",
+    "name": {
+      "en": "Unnamed peak near Mangan",
+      "local": "Unnamed peak near Mangan"
+    },
+    "names": {
+      "en": "Unnamed peak near Mangan"
+    },
+    "searchText": "Unnamed peak near Mangan Unnamed peak near Mangan peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.5932821,
+      27.7606142
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12498161829"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12498161829",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-peak-near-mangan-mangan-sk-node-12498173321",
+    "name": {
+      "en": "Unnamed peak near Mangan",
+      "local": "Unnamed peak near Mangan"
+    },
+    "names": {
+      "en": "Unnamed peak near Mangan"
+    },
+    "searchText": "Unnamed peak near Mangan Unnamed peak near Mangan peak Mangan SK",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.6465565,
+      27.7841136
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12498173321"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12498173321",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-mangan-mangan-sk-node-13421397840",
+    "name": {
+      "en": "Unnamed viewpoint near Mangan",
+      "local": "Unnamed viewpoint near Mangan"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Mangan"
+    },
+    "searchText": "Unnamed viewpoint near Mangan Unnamed viewpoint near Mangan viewpoint Mangan SK",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "mangan"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "SK",
+    "districtSlug": "mangan",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      88.4795006,
+      27.5341025
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13421397840"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13421397840",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:32.935Z"
+  }
+]

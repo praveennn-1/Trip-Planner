@@ -1,0 +1,128 @@
+[
+  {
+    "osmId": "node/985508597",
+    "name": "Silappathikara Art Gallery",
+    "coordinates": [
+      79.8545509,
+      11.1437074
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/4224831894",
+    "name": "Thowheed Markash",
+    "coordinates": [
+      79.550903,
+      11.29941
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/4636816665",
+    "name": "Varasithi Vinayagar",
+    "coordinates": [
+      79.8261061,
+      10.9847919
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/4636819152",
+    "name": "Vinayagayar Kovil",
+    "coordinates": [
+      79.8209723,
+      10.9789728
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/4636819880",
+    "name": null,
+    "coordinates": [
+      79.8394259,
+      10.9828487
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/4851437262",
+    "name": "Temple6",
+    "coordinates": [
+      79.8253833,
+      10.9791842
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/5336877633",
+    "name": "Sivan koil (சிவன் கோயில்)",
+    "coordinates": [
+      79.5534584,
+      11.2989446
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/5658255972",
+    "name": null,
+    "coordinates": [
+      79.8489999,
+      11.1446864
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/6008010070",
+    "name": "Hindu Temple",
+    "coordinates": [
+      79.7462976,
+      11.3804843
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/6009508785",
+    "name": null,
+    "coordinates": [
+      79.5548908,
+      11.3017795
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/6033485399",
+    "name": "Sri Veera Narayana Perumal Temple",
+    "coordinates": [
+      79.5504359,
+      11.2724267
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/6113204219",
+    "name": "Sokkai Amman Temple",
+    "coordinates": [
+      79.6274365,
+      11.3328089
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/6320821668",
+    "name": null,
+    "coordinates": [
+      79.6258358,
+      11.3208853
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  },
+  {
+    "osmId": "node/9135034258",
+    "name": "MASJID-E-MAHMOOD MOSQUE",
+    "coordinates": [
+      79.546422,
+      11.2744212
+    ],
+    "reason": "outside_mayiladuthurai_polygon"
+  }
+]

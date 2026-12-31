@@ -1,0 +1,389 @@
+[
+  {
+    "osmId": "node/2436227616",
+    "name": "Muppidathi Amman Koil",
+    "coordinates": [
+      77.5490272,
+      9.3063954
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/3272798564",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      77.8320114,
+      9.6525494
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/3272831369",
+    "name": "Kaliamman Temple",
+    "coordinates": [
+      77.8324359,
+      9.650883
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/3272831370",
+    "name": "Senammal Temple",
+    "coordinates": [
+      77.8321579,
+      9.6509845
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/3272831371",
+    "name": "Temple",
+    "coordinates": [
+      77.832114,
+      9.6507681
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/5038250844",
+    "name": "Thirumallakam paarai",
+    "coordinates": [
+      77.352918,
+      9.4123566
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/5227885758",
+    "name": "Kotta Malai",
+    "coordinates": [
+      77.4015009,
+      9.5205989
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/5494134321",
+    "name": "பாமயன் இயற்கை விவசாய பண்ணை",
+    "coordinates": [
+      77.874922,
+      9.7420758
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/5500129821",
+    "name": "சுரபட்டி",
+    "coordinates": [
+      78.1447492,
+      9.2042327
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/6816089469",
+    "name": null,
+    "coordinates": [
+      78.3307975,
+      9.7450689
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/7022442284",
+    "name": null,
+    "coordinates": [
+      77.9685116,
+      9.7585505
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/7232738451",
+    "name": null,
+    "coordinates": [
+      77.3439109,
+      9.6394653
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/7232738452",
+    "name": null,
+    "coordinates": [
+      77.3446011,
+      9.6393249
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/8260284915",
+    "name": null,
+    "coordinates": [
+      78.0797458,
+      9.2236662
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/8513147217",
+    "name": null,
+    "coordinates": [
+      78.3780955,
+      9.4843975
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/9602121218",
+    "name": "Veyilukatha Amman Kovil",
+    "coordinates": [
+      78.3652429,
+      9.552506
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/10197678647",
+    "name": null,
+    "coordinates": [
+      78.0502288,
+      9.2535462
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/11980355660",
+    "name": "Maipparai Hill Temple",
+    "coordinates": [
+      77.7274146,
+      9.2424623
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/12121948117",
+    "name": "Kamudi Kottai",
+    "coordinates": [
+      78.3752504,
+      9.4153122
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/12144444411",
+    "name": "Arulmigu Sri Perumal Thirukkovil",
+    "coordinates": [
+      78.0919831,
+      9.767348
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/12876507584",
+    "name": null,
+    "coordinates": [
+      78.0358799,
+      9.2267385
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/13588886451",
+    "name": "TNTJ AL Hidaya Islamic Call and Guidance Center for Men",
+    "coordinates": [
+      77.9837839,
+      9.7623797
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/13588886470",
+    "name": "Maranatha Church kallikudi",
+    "coordinates": [
+      77.9710721,
+      9.6988173
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/13588886482",
+    "name": "Kamarajar Manimandapam",
+    "coordinates": [
+      77.9673282,
+      9.6666679
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333325788",
+    "name": "Arulmigu Sri Muthaiya Swami Temple",
+    "coordinates": [
+      78.1349241,
+      9.2493124
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333325793",
+    "name": "Arulmigu Sri Pethalamman Temple",
+    "coordinates": [
+      78.1367531,
+      9.2490765
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333325800",
+    "name": "Varatharaja Perumal Temple",
+    "coordinates": [
+      78.1398004,
+      9.2452955
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399602",
+    "name": null,
+    "coordinates": [
+      78.1421982,
+      9.2470325
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399603",
+    "name": null,
+    "coordinates": [
+      78.1375732,
+      9.2456605
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399612",
+    "name": null,
+    "coordinates": [
+      78.1369802,
+      9.2527846
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399613",
+    "name": null,
+    "coordinates": [
+      78.1371547,
+      9.2545925
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399624",
+    "name": null,
+    "coordinates": [
+      78.1370409,
+      9.2552742
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399630",
+    "name": null,
+    "coordinates": [
+      78.1335961,
+      9.2547648
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399637",
+    "name": null,
+    "coordinates": [
+      78.1355193,
+      9.2564204
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399638",
+    "name": null,
+    "coordinates": [
+      78.13696,
+      9.2560372
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399639",
+    "name": null,
+    "coordinates": [
+      78.1399307,
+      9.2605796
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399640",
+    "name": "Sri Sathurappa Swami Temple",
+    "coordinates": [
+      78.1394137,
+      9.2651307
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399641",
+    "name": null,
+    "coordinates": [
+      78.1441578,
+      9.2689985
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399643",
+    "name": null,
+    "coordinates": [
+      78.1390659,
+      9.26195
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399644",
+    "name": null,
+    "coordinates": [
+      78.138794,
+      9.2618562
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399673",
+    "name": null,
+    "coordinates": [
+      78.1400394,
+      9.2800975
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399674",
+    "name": null,
+    "coordinates": [
+      78.1370545,
+      9.2390175
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  },
+  {
+    "osmId": "node/14333399689",
+    "name": null,
+    "coordinates": [
+      78.1155418,
+      9.2520818
+    ],
+    "reason": "outside_virudhunagar_polygon"
+  }
+]

@@ -1,0 +1,1499 @@
+[
+  {
+    "slug": "top-station-theni-tn",
+    "name": {
+      "en": "Top Station",
+      "local": "Top Station"
+    },
+    "names": {
+      "en": "Top Station"
+    },
+    "searchText": "Top Station Top Station Top Station viewpoint Theni TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.244705,
+      10.1182935
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1172853274"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1172853274",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "suruli-falls-theni-tn",
+    "name": {
+      "en": "Suruli Falls",
+      "ta": "சுருளி அருவி",
+      "local": "Suruli Falls"
+    },
+    "names": {
+      "ml": "സുരുളി വെള്ളച്ചാട്ടം",
+      "ta": "சுருளி அருவி",
+      "en": "Suruli Falls"
+    },
+    "searchText": "Suruli Falls சுருளி அருவி Suruli Falls സുരുളി വെള്ളച്ചാട്ടം சுருளி அருவி Suruli Falls attraction Theni TN",
+    "type": "waterfall",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "theni",
+      "waterfall"
+    ],
+    "categories": [
+      "attraction",
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3063398,
+      9.6570241
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1878382662"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1878382662",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "ram-rock-theni-tn",
+    "name": {
+      "en": "Ram Rock",
+      "ta": "ராமக்கல்",
+      "local": "Ram Rock"
+    },
+    "names": {
+      "ml": "രാമക്കൽ",
+      "ta": "ராமக்கல்",
+      "en": "Ram Rock"
+    },
+    "searchText": "Ram Rock ராமக்கல் Ram Rock രാമക്കൽ ராமக்கல் Ram Rock peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2460256,
+      9.8163053
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4345664042"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4345664042",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "unnamed-attraction-near-theni-theni-tn",
+    "name": {
+      "en": "Unnamed attraction near Theni",
+      "local": "Unnamed attraction near Theni"
+    },
+    "names": {
+      "en": "Unnamed attraction near Theni"
+    },
+    "searchText": "Unnamed attraction near Theni Unnamed attraction near Theni attraction Theni TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4837251,
+      9.9822519
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4398734692"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4398734692",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-theni-theni-tn",
+    "name": {
+      "en": "Unnamed waterfall near Theni",
+      "local": "Unnamed waterfall near Theni"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Theni"
+    },
+    "searchText": "Unnamed waterfall near Theni Unnamed waterfall near Theni waterfall Theni TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2650085,
+      10.0349591
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5271646122"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5271646122",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "sivan-kovil-theni-tn",
+    "name": {
+      "en": "Sivan Kovil",
+      "local": "Sivan Kovil"
+    },
+    "names": {
+      "en": "Sivan Kovil"
+    },
+    "searchText": "Sivan Kovil Sivan Kovil Sivan Kovil hindu temple Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6296089,
+      9.9442993
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5645202043"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5645202043",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "brooks-peak-theni-tn",
+    "name": {
+      "en": "Brooks Peak",
+      "local": "Brooks Peak"
+    },
+    "names": {
+      "en": "Brooks Peak"
+    },
+    "searchText": "Brooks Peak Brooks Peak Brooks Peak peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3306046,
+      9.5990705
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5927999026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5927999026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "chinnamanur-vegetable-market-theni-tn",
+    "name": {
+      "en": "chinnamanur vegetable market",
+      "ta": "சின்னமனூர் காய்கறி சந்தை",
+      "local": "chinnamanur vegetable market"
+    },
+    "names": {
+      "ta": "சின்னமனூர் காய்கறி சந்தை",
+      "en": "chinnamanur vegetable market"
+    },
+    "searchText": "chinnamanur vegetable market சின்னமனூர் காய்கறி சந்தை chinnamanur vegetable market சின்னமனூர் காய்கறி சந்தை chinnamanur vegetable market market Theni TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3832592,
+      9.8489371
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6763653418"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6763653418",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-theni-theni-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Theni",
+      "local": "Unnamed hindu temple near Theni"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Theni"
+    },
+    "searchText": "Unnamed hindu temple near Theni Unnamed hindu temple near Theni hindu temple Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2518092,
+      9.6889868
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7109538656"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7109538656",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-theni-theni-tn-node-7232738451",
+    "name": {
+      "en": "Unnamed waterfall near Theni",
+      "local": "Unnamed waterfall near Theni"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Theni"
+    },
+    "searchText": "Unnamed waterfall near Theni Unnamed waterfall near Theni waterfall Theni TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3439109,
+      9.6394653
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7232738451"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7232738451",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-theni-theni-tn-node-7232738452",
+    "name": {
+      "en": "Unnamed waterfall near Theni",
+      "local": "Unnamed waterfall near Theni"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Theni"
+    },
+    "searchText": "Unnamed waterfall near Theni Unnamed waterfall near Theni waterfall Theni TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3446011,
+      9.6393249
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7232738452"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7232738452",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "ancestral-temple-theni-tn",
+    "name": {
+      "en": "Ancestral Temple",
+      "local": "Ancestral Temple"
+    },
+    "names": {
+      "en": "Ancestral Temple"
+    },
+    "searchText": "Ancestral Temple Ancestral Temple Ancestral Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.3525716,
+      9.9509321
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8261162576"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8261162576",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "pambadi-shola-malai-theni-tn",
+    "name": {
+      "en": "Pambadi Shola Malai",
+      "local": "Pambadi Shola Malai"
+    },
+    "names": {
+      "en": "Pambadi Shola Malai"
+    },
+    "searchText": "Pambadi Shola Malai Pambadi Shola Malai Pambadi Shola Malai peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2666096,
+      10.1191821
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9873984929"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9873984929",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.777Z"
+  },
+  {
+    "slug": "unnamed-peak-near-theni-theni-tn",
+    "name": {
+      "en": "Unnamed peak near Theni",
+      "local": "Unnamed peak near Theni"
+    },
+    "names": {
+      "en": "Unnamed peak near Theni"
+    },
+    "searchText": "Unnamed peak near Theni Unnamed peak near Theni peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4947047,
+      10.0249558
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10028004709"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10028004709",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "unnamed-peak-near-theni-theni-tn-node-10028004710",
+    "name": {
+      "en": "Unnamed peak near Theni",
+      "local": "Unnamed peak near Theni"
+    },
+    "names": {
+      "en": "Unnamed peak near Theni"
+    },
+    "searchText": "Unnamed peak near Theni Unnamed peak near Theni peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4912822,
+      10.0086746
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10028004710"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10028004710",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "turtle-rock-theni-tn",
+    "name": {
+      "en": "Turtle Rock",
+      "ta": "ஆமைப்பாறை",
+      "local": "Turtle Rock"
+    },
+    "names": {
+      "ml": "ആമപ്പാറ",
+      "ta": "ஆமைப்பாறை",
+      "en": "Turtle Rock"
+    },
+    "searchText": "Turtle Rock ஆமைப்பாறை Turtle Rock ആമപ്പാറ ஆமைப்பாறை Turtle Rock viewpoint Theni TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2345285,
+      9.8163656
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10166349817"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10166349817",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "maharaja-mettu-theni-tn",
+    "name": {
+      "en": "Maharaja Mettu",
+      "local": "Maharaja Mettu"
+    },
+    "names": {
+      "en": "Maharaja Mettu"
+    },
+    "searchText": "Maharaja Mettu Maharaja Mettu Maharaja Mettu viewpoint Theni TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2968901,
+      9.6151676
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10731097364"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10731097364",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "camel-ride-theni-tn",
+    "name": {
+      "en": "Camel Ride",
+      "local": "Camel Ride"
+    },
+    "names": {
+      "en": "Camel Ride"
+    },
+    "searchText": "Camel Ride Camel Ride Camel Ride attraction Theni TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2466104,
+      9.8086457
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10873078024"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10873078024",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "ramakkalmedu-view-theni-tn",
+    "name": {
+      "en": "Ramakkalmedu View",
+      "local": "Ramakkalmedu View"
+    },
+    "names": {
+      "en": "Ramakkalmedu View"
+    },
+    "searchText": "Ramakkalmedu View Ramakkalmedu View Ramakkalmedu View viewpoint Theni TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2471543,
+      9.8096005
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10873078025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10873078025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "hornbill-tower-theni-tn",
+    "name": {
+      "en": "Hornbill tower",
+      "local": "Hornbill tower"
+    },
+    "names": {
+      "en": "Hornbill tower"
+    },
+    "searchText": "Hornbill tower Hornbill tower Hornbill tower attraction Theni TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.24607,
+      9.8091063
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": false,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10873078069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10873078069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "kolukkamalai-sunrise-viewing-point-theni-tn",
+    "name": {
+      "en": "Kolukkamalai sunrise viewing point",
+      "local": "Kolukkamalai sunrise viewing point"
+    },
+    "names": {
+      "en": "Kolukkamalai sunrise viewing point"
+    },
+    "searchText": "Kolukkamalai sunrise viewing point Kolukkamalai sunrise viewing point Kolukkamalai sunrise viewing point viewpoint Theni TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2236992,
+      10.080743
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11664114069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11664114069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6343494,
+      10.192368
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816626554"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816626554",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "perumal-temple-theni-tn",
+    "name": {
+      "en": "Perumal temple",
+      "local": "Perumal temple"
+    },
+    "names": {
+      "en": "Perumal temple"
+    },
+    "searchText": "Perumal temple Perumal temple Perumal temple Vishnu shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:vishnu",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      77.6209424,
+      10.1673678
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816636686"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816636686",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816651681",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6886076,
+      10.1640012
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816651681"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816651681",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816651683",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4691676,
+      10.132244
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816651683"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816651683",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816660802",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6491289,
+      10.1697256
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816660802"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816660802",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816661997",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.54514,
+      10.134335
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816661997"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816661997",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816672440",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6893092,
+      10.1696106
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816672440"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816672440",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816675721",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.4123418,
+      10.1109489
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816675721"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816675721",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816677574",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6511647,
+      10.1747712
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816677574"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816677574",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816677875",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6919108,
+      10.164382
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816677875"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816677875",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "temple-theni-tn-node-11816682069",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Theni TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.6533809,
+      10.1691551
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11816682069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11816682069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "njandarmettu-theni-tn",
+    "name": {
+      "en": "Njandarmettu",
+      "local": "Njandarmettu"
+    },
+    "names": {
+      "en": "Njandarmettu"
+    },
+    "searchText": "Njandarmettu Njandarmettu Njandarmettu viewpoint Theni TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2709428,
+      9.9753634
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13593501992"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13593501992",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "uchilakuth-theni-tn",
+    "name": {
+      "en": "Uchilakuth",
+      "local": "Uchilakuth"
+    },
+    "names": {
+      "en": "Uchilakuth"
+    },
+    "searchText": "Uchilakuth Uchilakuth Uchilakuth viewpoint Theni TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.2600383,
+      9.9503792
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13594625981"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13594625981",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "anjukal-mottai-theni-tn",
+    "name": {
+      "en": "Anjukal Mottai",
+      "local": "Anjukal Mottai"
+    },
+    "names": {
+      "en": "Anjukal Mottai"
+    },
+    "searchText": "Anjukal Mottai Anjukal Mottai Anjukal Mottai peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5522327,
+      9.856992
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14422860468"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14422860468",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "konakka-mottai-theni-tn",
+    "name": {
+      "en": "Konakka Mottai",
+      "local": "Konakka Mottai"
+    },
+    "names": {
+      "en": "Konakka Mottai"
+    },
+    "searchText": "Konakka Mottai Konakka Mottai Konakka Mottai peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.585535,
+      9.8304379
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14422860469"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14422860469",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  },
+  {
+    "slug": "manjakkal-mottai-theni-tn",
+    "name": {
+      "en": "Manjakkal Mottai",
+      "local": "Manjakkal Mottai"
+    },
+    "names": {
+      "en": "Manjakkal Mottai"
+    },
+    "searchText": "Manjakkal Mottai Manjakkal Mottai Manjakkal Mottai peak Theni TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "theni"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "theni",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.5582838,
+      9.8318333
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14422860470"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14422860470",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:35.778Z"
+  }
+]

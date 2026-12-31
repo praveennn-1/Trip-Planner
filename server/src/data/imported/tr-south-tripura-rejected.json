@@ -1,0 +1,488 @@
+[
+  {
+    "osmId": "node/1848936691",
+    "name": "Selonia River Link Canal",
+    "coordinates": [
+      91.4395611,
+      23.0564623
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/2813483036",
+    "name": "Feni Boro Jame Mosjid",
+    "coordinates": [
+      91.400203,
+      23.0081443
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/2813483663",
+    "name": "ফেনী কোর্ট মসজিদ",
+    "coordinates": [
+      91.3988221,
+      23.0107581
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/2813486108",
+    "name": "Pathabari Mosjid",
+    "coordinates": [
+      91.3943863,
+      23.0135852
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/3448167924",
+    "name": "Tomizia Masjid",
+    "coordinates": [
+      91.4003128,
+      23.0139218
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/3448764853",
+    "name": "শহীদ মিনার",
+    "coordinates": [
+      91.3992992,
+      23.0102557
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/3451504879",
+    "name": null,
+    "coordinates": [
+      91.3995778,
+      23.008094
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/4829545427",
+    "name": null,
+    "coordinates": [
+      91.3869662,
+      23.0134864
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/5127788140",
+    "name": "Hazi Zafar Market হাজী জাফর বাজার",
+    "coordinates": [
+      91.38392,
+      23.0236018
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/5127812453",
+    "name": "Celonia Bazaar",
+    "coordinates": [
+      91.4178647,
+      22.9802305
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/6274356618",
+    "name": "Mohammad Ali Bazar মোহাম্মদ আলী বাজার",
+    "coordinates": [
+      91.3609314,
+      23.0621149
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/6840189628",
+    "name": "Amin Market আমিন বাজার",
+    "coordinates": [
+      91.3326162,
+      23.1129519
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/6887874628",
+    "name": null,
+    "coordinates": [
+      91.3240658,
+      23.1222664
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/6888117072",
+    "name": "কাককরা বায়তুল মোকারম জামে মসজিদ",
+    "coordinates": [
+      91.3304318,
+      23.1216411
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/7641274031",
+    "name": "ছেরাজ উদ্দিন মাস্টার বাড়ি",
+    "coordinates": [
+      91.4719957,
+      23.0192845
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/7641274032",
+    "name": "শীল পাথর শিলুয়া",
+    "coordinates": [
+      91.4601602,
+      23.0223163
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/8091131790",
+    "name": "Fort of Shamsher Gazi",
+    "coordinates": [
+      91.5712707,
+      22.9650251
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/9574640603",
+    "name": null,
+    "coordinates": [
+      91.3999789,
+      23.01439
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10220706199",
+    "name": "Fazilpur-Chhanua Sahapara Sri Sri Durga Temple",
+    "coordinates": [
+      91.471598,
+      22.9556633
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10220727750",
+    "name": "Al-haz Abul Khayer market",
+    "coordinates": [
+      91.4853638,
+      22.9496116
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10222710758",
+    "name": "Star Line Mosque",
+    "coordinates": [
+      91.4479939,
+      22.9593807
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10232544040",
+    "name": "শ্রীশ্রী মহাপ্রভূর আশ্রম",
+    "coordinates": [
+      91.4062208,
+      22.9953451
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10235208736",
+    "name": "Water Development Board",
+    "coordinates": [
+      91.3833123,
+      23.0092131
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10239463479",
+    "name": "Sri Sri Radha Gobind Sevashram Sarvajanin, Mandir, Devipur, Feni",
+    "coordinates": [
+      91.3624445,
+      23.0273832
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10250265778",
+    "name": "Sujatpur Mahila Madrasa Road",
+    "coordinates": [
+      91.3211326,
+      23.1626886
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10250305639",
+    "name": "Kaliksar Kazi Market",
+    "coordinates": [
+      91.3190243,
+      23.1678574
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10252207883",
+    "name": "Middle Nankara Jame Mosque",
+    "coordinates": [
+      91.3178507,
+      23.1808823
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10252230685",
+    "name": "Morkata pochim para jame moshjid",
+    "coordinates": [
+      91.319599,
+      23.1859041
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10252238173",
+    "name": "Basantpur road head Baitul Noor Masjid",
+    "coordinates": [
+      91.3189371,
+      23.1897624
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10260278287",
+    "name": "Orphanage Market",
+    "coordinates": [
+      91.3151987,
+      23.1982357
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10268910025",
+    "name": "Kamol Pur Central Eidgha Ground, Kamol Pur, Chauddagram, Comilla",
+    "coordinates": [
+      91.312173,
+      23.237129
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/10268924865",
+    "name": "Kalir bazar",
+    "coordinates": [
+      91.3128697,
+      23.2379583
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/11138799732",
+    "name": "বাইতুল করীম জামে মসজিদ, ফেনী জামিয়া ইসলামিয়া",
+    "coordinates": [
+      91.3834203,
+      23.0226033
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/11598273672",
+    "name": null,
+    "coordinates": [
+      91.4005101,
+      23.0077619
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13638864196",
+    "name": "Ariful's Home",
+    "coordinates": [
+      91.7458744,
+      23.0058704
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13638907472",
+    "name": "Islampur Jame Mosjid",
+    "coordinates": [
+      91.7441693,
+      23.0061727
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13654243674",
+    "name": "Aftabbibir Hat",
+    "coordinates": [
+      91.3697938,
+      22.969686
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668686321",
+    "name": "Dhakaiya Market",
+    "coordinates": [
+      91.3856635,
+      23.0093748
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668686324",
+    "name": "Feniyan Market",
+    "coordinates": [
+      91.385782,
+      23.0093944
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668686325",
+    "name": "China-Bangla Market",
+    "coordinates": [
+      91.3855467,
+      23.0093993
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668751905",
+    "name": "Bitorer Bazar",
+    "coordinates": [
+      91.3986268,
+      23.0089717
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668767251",
+    "name": "Jamea Amena Hosainia Madrasah Masjid",
+    "coordinates": [
+      91.3854068,
+      23.0068382
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668769698",
+    "name": "Aftabbibi Eid Gah Moydan",
+    "coordinates": [
+      91.3699349,
+      22.9691264
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668769699",
+    "name": "Aftabbibi Jame Masjid",
+    "coordinates": [
+      91.3693903,
+      22.9690702
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668795999",
+    "name": "Shah Fir Chishti Jame Masjid",
+    "coordinates": [
+      91.3595241,
+      22.9883545
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668796000",
+    "name": "Dighir Pard",
+    "coordinates": [
+      91.3599486,
+      22.9880776
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668798951",
+    "name": "Barahiguni Darbar Sharif",
+    "coordinates": [
+      91.3594819,
+      22.9893742
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668818419",
+    "name": "Mollaghata Bazar",
+    "coordinates": [
+      91.3459316,
+      22.9889729
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668844945",
+    "name": "Baytul Falah Jame Masjid",
+    "coordinates": [
+      91.3588065,
+      22.9906424
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13668864865",
+    "name": "Barahiguni Eid Gah Moydan",
+    "coordinates": [
+      91.3539261,
+      22.9900822
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13671428005",
+    "name": "Suzat Ali Mia Barir Jame Masjid",
+    "coordinates": [
+      91.3645345,
+      22.9645654
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13671445682",
+    "name": "Sadar Uddin Bhuiyan Barir Jame Masjid",
+    "coordinates": [
+      91.3619147,
+      22.9663934
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13671445683",
+    "name": "Abdul Latif Mia Barir Jame Masjid",
+    "coordinates": [
+      91.3632148,
+      22.9689027
+    ],
+    "reason": "outside_south-tripura_polygon"
+  },
+  {
+    "osmId": "node/13710476470",
+    "name": "Gazaria Kandi Jame Mosque",
+    "coordinates": [
+      91.3432422,
+      23.0509024
+    ],
+    "reason": "outside_south-tripura_polygon"
+  }
+]

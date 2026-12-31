@@ -1,0 +1,596 @@
+[
+  {
+    "osmId": "node/370877929",
+    "name": null,
+    "coordinates": [
+      78.4014816,
+      11.2668338
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/1891147694",
+    "name": null,
+    "coordinates": [
+      78.3938198,
+      11.2674306
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/2859571325",
+    "name": "Government Museum",
+    "coordinates": [
+      78.7998193,
+      10.3889261
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3237468774",
+    "name": "murugan temple, viralimalai",
+    "coordinates": [
+      78.5453816,
+      10.603155
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3536064109",
+    "name": "Ayyapaswamy Temple",
+    "coordinates": [
+      78.1677367,
+      11.2121141
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3681863682",
+    "name": "Thalamalai hills",
+    "coordinates": [
+      78.3217469,
+      11.0785387
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3688301041",
+    "name": "Karikal Chozhan Mandapam",
+    "coordinates": [
+      78.8199818,
+      10.8331021
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3688301046",
+    "name": "Sri Muthu Mariamman Shrine",
+    "coordinates": [
+      78.8198855,
+      10.8329841
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3688302878",
+    "name": null,
+    "coordinates": [
+      78.8223777,
+      10.8326766
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3688302879",
+    "name": null,
+    "coordinates": [
+      78.820229,
+      10.8330181
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/3866558046",
+    "name": null,
+    "coordinates": [
+      78.8616405,
+      10.7867263
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4081466286",
+    "name": null,
+    "coordinates": [
+      78.8412092,
+      10.8209097
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4283061863",
+    "name": "Sittanavasal Cave",
+    "coordinates": [
+      78.7248312,
+      10.4548539
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4416236894",
+    "name": null,
+    "coordinates": [
+      78.1773421,
+      11.101388
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4416267889",
+    "name": "Bhagavathi Amman Temple",
+    "coordinates": [
+      78.1708311,
+      11.0934494
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4436572248",
+    "name": "Nainamalai Perumal Temple",
+    "coordinates": [
+      78.2032741,
+      11.3202734
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4436573587",
+    "name": "Nainamalai Perumal Temple",
+    "coordinates": [
+      78.2030225,
+      11.3118212
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4442171796",
+    "name": null,
+    "coordinates": [
+      78.8105421,
+      10.8307964
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4754901629",
+    "name": "Eswaran Kovil Thirumukkoodalur",
+    "coordinates": [
+      78.1780577,
+      10.9627074
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4754913024",
+    "name": "Mariyamman Kovil",
+    "coordinates": [
+      78.1772161,
+      10.9640797
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4796064421",
+    "name": null,
+    "coordinates": [
+      78.2714961,
+      11.374739
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4801784602",
+    "name": "anna statue",
+    "coordinates": [
+      78.7429315,
+      10.6578713
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4951079647",
+    "name": "Arulmigu Kadambavanaesuvarar Thirukovil",
+    "coordinates": [
+      78.4179237,
+      10.9424389
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4977767153",
+    "name": "Sri Rathinagireeswarar Temple",
+    "coordinates": [
+      78.3833031,
+      10.8783931
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/4977767199",
+    "name": null,
+    "coordinates": [
+      78.3875558,
+      10.8794902
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/5003291553",
+    "name": "Valaukuparai",
+    "coordinates": [
+      78.3086958,
+      11.0799254
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/5224414460",
+    "name": null,
+    "coordinates": [
+      78.8187899,
+      10.8329821
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/5308366373",
+    "name": "Paiyal",
+    "coordinates": [
+      78.5889816,
+      10.4443445
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/5370878856",
+    "name": "Annavasal",
+    "coordinates": [
+      78.7241649,
+      10.4505907
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/5387171007",
+    "name": "Mariyamman Kovil",
+    "coordinates": [
+      78.774054,
+      10.5095592
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/5905986283",
+    "name": "Varagur Sri Venkatesha Perumal Koil",
+    "coordinates": [
+      78.9978796,
+      10.8432382
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/6126092460",
+    "name": "Jain Monument",
+    "coordinates": [
+      78.8252767,
+      10.6654898
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/6126093129",
+    "name": "Jain temple ruins",
+    "coordinates": [
+      78.8166678,
+      10.6627858
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/6388837485",
+    "name": "கொல்லிமலை அருவி",
+    "coordinates": [
+      78.389022,
+      11.264605
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/9079477552",
+    "name": "Sri Karumalai Murugan Temple",
+    "coordinates": [
+      78.1663608,
+      11.2828843
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/9235729233",
+    "name": null,
+    "coordinates": [
+      78.7668657,
+      11.1928423
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/9235729234",
+    "name": null,
+    "coordinates": [
+      78.8024425,
+      11.1625293
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/11264043964",
+    "name": "Thethukkadu Mariamman temple",
+    "coordinates": [
+      78.247007,
+      11.3500213
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/12078410430",
+    "name": null,
+    "coordinates": [
+      78.9727941,
+      11.3812438
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/12078410432",
+    "name": null,
+    "coordinates": [
+      78.95854,
+      11.3613599
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/12078460065",
+    "name": null,
+    "coordinates": [
+      78.9341199,
+      11.3278342
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/12078460494",
+    "name": null,
+    "coordinates": [
+      78.8327081,
+      11.1166728
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/12139886788",
+    "name": "MIET Masjid",
+    "coordinates": [
+      78.7092001,
+      10.7286445
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/13140655101",
+    "name": "Boat house",
+    "coordinates": [
+      78.3170049,
+      11.2637381
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/13851193953",
+    "name": "Arulmigu Mariyamman Temple",
+    "coordinates": [
+      78.4247596,
+      10.9352448
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/13851193957",
+    "name": "Arulmigu Maththiyasuneshwarar Temple",
+    "coordinates": [
+      78.4448511,
+      10.9203588
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/13851193958",
+    "name": null,
+    "coordinates": [
+      78.4447998,
+      10.9215324
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852954",
+    "name": "Adi Boominadha Lingeswarar Temple",
+    "coordinates": [
+      78.6632694,
+      10.6094693
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852955",
+    "name": null,
+    "coordinates": [
+      78.6508821,
+      10.6061399
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852977",
+    "name": null,
+    "coordinates": [
+      78.6522792,
+      10.6275485
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852978",
+    "name": null,
+    "coordinates": [
+      78.666003,
+      10.6306345
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852984",
+    "name": null,
+    "coordinates": [
+      78.6730479,
+      10.6402553
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852989",
+    "name": null,
+    "coordinates": [
+      78.6793323,
+      10.6515224
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852990",
+    "name": null,
+    "coordinates": [
+      78.6793784,
+      10.6512372
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852991",
+    "name": null,
+    "coordinates": [
+      78.6759964,
+      10.6543176
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852995",
+    "name": null,
+    "coordinates": [
+      78.6798399,
+      10.6706979
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852996",
+    "name": "Sri Singamuthu Mariyamman Temple",
+    "coordinates": [
+      78.688696,
+      10.6758886
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14341852997",
+    "name": null,
+    "coordinates": [
+      78.6883237,
+      10.6776202
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530800856",
+    "name": "Laddivadi Mosque",
+    "coordinates": [
+      78.1730549,
+      11.1627558
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530800859",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      78.1746833,
+      11.1641269
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530800860",
+    "name": "Chelliamman Temple",
+    "coordinates": [
+      78.1782885,
+      11.1646644
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530800861",
+    "name": "Muneeswaran Temple",
+    "coordinates": [
+      78.1751895,
+      11.1633829
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530800862",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      78.1750008,
+      11.1634367
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530829052",
+    "name": "Mariamman Temple",
+    "coordinates": [
+      78.1749861,
+      11.1624194
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530831405",
+    "name": "Murugan Temple",
+    "coordinates": [
+      78.1731196,
+      11.1668627
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  },
+  {
+    "osmId": "node/14530831406",
+    "name": "Vinayagar Temple",
+    "coordinates": [
+      78.1728058,
+      11.1671107
+    ],
+    "reason": "outside_tiruchirappalli_polygon"
+  }
+]

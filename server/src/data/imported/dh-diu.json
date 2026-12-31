@@ -1,0 +1,367 @@
+[
+  {
+    "slug": "nirmala-mata-english-school-diu-dh",
+    "name": {
+      "en": "Nirmala Mata English School",
+      "local": "Nirmala Mata English School"
+    },
+    "names": {
+      "en": "Nirmala Mata English School"
+    },
+    "searchText": "Nirmala Mata English School Nirmala Mata English School Nirmala Mata English School church Diu DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.8770913,
+      20.7180141
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/745570760"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/745570760",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.549Z"
+  },
+  {
+    "slug": "hospital-st-francis-of-assisi-diu-dh",
+    "name": {
+      "en": "Hospital St Francis of Assisi",
+      "local": "Hospital St Francis of Assisi"
+    },
+    "names": {
+      "en": "Hospital St Francis of Assisi"
+    },
+    "searchText": "Hospital St Francis of Assisi Hospital St Francis of Assisi Hospital St Francis of Assisi church Diu DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.9891118,
+      20.7125108
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/745607449"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/745607449",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  },
+  {
+    "slug": "naida-caves-diu-dh",
+    "name": {
+      "en": "Naida caves",
+      "local": "Naida caves"
+    },
+    "names": {
+      "en": "Naida caves"
+    },
+    "searchText": "Naida caves Naida caves Naida caves cave entrance Diu DH",
+    "type": "nature",
+    "tags": [
+      "cave_entrance",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "cave entrance"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.980783,
+      20.7109607
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1984820418"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1984820418",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  },
+  {
+    "slug": "sea-shell-museum-diu-dh",
+    "name": {
+      "en": "Sea Shell Museum",
+      "local": "Sea Shell Museum"
+    },
+    "names": {
+      "en": "Sea Shell Museum"
+    },
+    "searchText": "Sea Shell Museum Sea Shell Museum Sea Shell Museum museum Diu DH",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.9280944,
+      20.7137502
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3181892590"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3181892590",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  },
+  {
+    "slug": "gangeshwar-temple-diu-dh",
+    "name": {
+      "en": "Gangeshwar Temple",
+      "local": "Gangeshwar Temple"
+    },
+    "names": {
+      "en": "Gangeshwar Temple"
+    },
+    "searchText": "Gangeshwar Temple Gangeshwar Temple Gangeshwar Temple hindu temple Diu DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.966674,
+      20.7075235
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3296282226"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3296282226",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-diu-diu-dh",
+    "name": {
+      "en": "Unnamed viewpoint near Diu",
+      "local": "Unnamed viewpoint near Diu"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Diu"
+    },
+    "searchText": "Unnamed viewpoint near Diu Unnamed viewpoint near Diu viewpoint Diu DH",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.986271,
+      20.7096088
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3296282231"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3296282231",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  },
+  {
+    "slug": "unnamed-church-near-diu-diu-dh",
+    "name": {
+      "en": "Unnamed church near Diu",
+      "local": "Unnamed church near Diu"
+    },
+    "names": {
+      "en": "Unnamed church near Diu"
+    },
+    "searchText": "Unnamed church near Diu Unnamed church near Diu church Diu DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.9889509,
+      20.7161731
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3296362227"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3296362227",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  },
+  {
+    "slug": "kalikamala-temple-diu-dh",
+    "name": {
+      "en": "Kalikamala Temple",
+      "local": "Kalikamala Temple"
+    },
+    "names": {
+      "en": "Kalikamala Temple"
+    },
+    "searchText": "Kalikamala Temple Kalikamala Temple Kalikamala Temple hindu temple Diu DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.9121417,
+      20.731119
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3670935498"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3670935498",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  },
+  {
+    "slug": "unnamed-park-near-diu-diu-dh",
+    "name": {
+      "en": "Unnamed park near Diu",
+      "local": "Unnamed park near Diu"
+    },
+    "names": {
+      "en": "Unnamed park near Diu"
+    },
+    "searchText": "Unnamed park near Diu Unnamed park near Diu park Diu DH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "diu"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "diu",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      70.9105797,
+      20.7161111
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5563810575"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5563810575",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:22.550Z"
+  }
+]

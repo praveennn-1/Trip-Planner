@@ -1,0 +1,542 @@
+[
+  {
+    "osmId": "node/2713529728",
+    "name": "Mystic Meadows - A conservatory for Bees , Birds & Butterflies",
+    "coordinates": [
+      74.012586,
+      15.4297676
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/2713549261",
+    "name": null,
+    "coordinates": [
+      74.0374462,
+      14.9837837
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/2997326053",
+    "name": "Ponso",
+    "coordinates": [
+      73.9186701,
+      15.4422791
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/3734348073",
+    "name": "Ancient Cross",
+    "coordinates": [
+      73.786133,
+      15.4110807
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/3766863251",
+    "name": "maruti temple",
+    "coordinates": [
+      74.0032155,
+      15.4046078
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/3766863256",
+    "name": "Zareshwar Temple",
+    "coordinates": [
+      74.0036071,
+      15.4000644
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/3766893571",
+    "name": "Masjid-e-Noorani",
+    "coordinates": [
+      74.006815,
+      15.4068627
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/3766893592",
+    "name": null,
+    "coordinates": [
+      74.0038724,
+      15.3986793
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/3766893608",
+    "name": "Saraswati Temple",
+    "coordinates": [
+      74.0027556,
+      15.3933437
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4259954489",
+    "name": "Dona Paula Chapel",
+    "coordinates": [
+      73.80335,
+      15.455168
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4260616594",
+    "name": null,
+    "coordinates": [
+      73.896148,
+      15.434541
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4263083222",
+    "name": "Mahalaxmi",
+    "coordinates": [
+      73.9799582,
+      15.406133
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4286097195",
+    "name": "Old Church Sancoale",
+    "coordinates": [
+      73.89294,
+      15.4064
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4290704790",
+    "name": "Our Lady of Fatima Chapel",
+    "coordinates": [
+      74.07317,
+      15.324767
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4294057390",
+    "name": "Holy Cross Chapel",
+    "coordinates": [
+      73.9388928,
+      15.3880235
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4294142691",
+    "name": "Our Lady of Fatima Chapel",
+    "coordinates": [
+      74.053314,
+      15.421549
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4294144990",
+    "name": "St Anthony Chapel",
+    "coordinates": [
+      74.04991,
+      15.425055
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4294194789",
+    "name": "Sonia Shirsat",
+    "coordinates": [
+      73.996923,
+      15.391854
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4296725108",
+    "name": "Goa Velha Church",
+    "coordinates": [
+      73.87073,
+      15.440109
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4297404191",
+    "name": "Bridge to Mansher",
+    "coordinates": [
+      73.9325517,
+      15.445798
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4300549191",
+    "name": "St.Francis Xavier Chapel",
+    "coordinates": [
+      74.050224,
+      15.30494
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4300581189",
+    "name": "St.Anthony Church",
+    "coordinates": [
+      74.066105,
+      15.30078
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4307352693",
+    "name": "Our Lady of Candeleria Chapel",
+    "coordinates": [
+      73.99722,
+      15.336439
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4321057590",
+    "name": "Crocodile Station Kamat Kingfisher",
+    "coordinates": [
+      73.9085,
+      15.408196
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4535189402",
+    "name": null,
+    "coordinates": [
+      73.9221671,
+      15.4459282
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4535189594",
+    "name": null,
+    "coordinates": [
+      73.9195502,
+      15.4442794
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4535189896",
+    "name": null,
+    "coordinates": [
+      73.92499,
+      15.4532504
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/4623120590",
+    "name": null,
+    "coordinates": [
+      74.0128103,
+      15.0109319
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/5079152621",
+    "name": "Siridao Beach",
+    "coordinates": [
+      73.8620418,
+      15.4309011
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/5488811821",
+    "name": null,
+    "coordinates": [
+      74.0126619,
+      15.0102689
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/5866107112",
+    "name": null,
+    "coordinates": [
+      74.0471173,
+      15.3548361
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/5866107232",
+    "name": "Mannawaall Waterfall",
+    "coordinates": [
+      74.0429699,
+      15.3616745
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/5868808275",
+    "name": "Rawalnath Temple",
+    "coordinates": [
+      73.9839868,
+      15.4051458
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/6452529785",
+    "name": "Sahakari Spice Farms",
+    "coordinates": [
+      74.0238233,
+      15.4081501
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/8745544217",
+    "name": "elephant ferm",
+    "coordinates": [
+      74.0234672,
+      15.4070934
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/9057606885",
+    "name": null,
+    "coordinates": [
+      73.9686727,
+      15.4248063
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/9413228214",
+    "name": null,
+    "coordinates": [
+      74.0926551,
+      15.2932096
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/9415710817",
+    "name": null,
+    "coordinates": [
+      74.0423154,
+      15.3164313
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/10177952591",
+    "name": "Vithoba Temple",
+    "coordinates": [
+      74.011867,
+      15.4012666
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/10757900691",
+    "name": "Bomma Gudda",
+    "coordinates": [
+      74.1619282,
+      14.9127102
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/10965882140",
+    "name": "Datta Math",
+    "coordinates": [
+      74.0143572,
+      15.3367111
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/11009611774",
+    "name": "Kundai Cave",
+    "coordinates": [
+      73.9660388,
+      15.4549289
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/11009626679",
+    "name": null,
+    "coordinates": [
+      74.0175381,
+      15.4425658
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/11961165904",
+    "name": "Khadpabandh Church",
+    "coordinates": [
+      74.0005558,
+      15.3999071
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/12802107931",
+    "name": "Our Lady Of Bethlehem Church",
+    "coordinates": [
+      73.8598661,
+      15.4567267
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/12851257194",
+    "name": null,
+    "coordinates": [
+      74.283328,
+      15.2759055
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/12851270231",
+    "name": null,
+    "coordinates": [
+      74.2973613,
+      15.3859567
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13207279084",
+    "name": null,
+    "coordinates": [
+      74.2744875,
+      14.9994686
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13230031046",
+    "name": null,
+    "coordinates": [
+      74.3021411,
+      15.1960216
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13230031047",
+    "name": "Kadri Dongar",
+    "coordinates": [
+      74.3082642,
+      15.1854402
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13230031060",
+    "name": null,
+    "coordinates": [
+      74.2861384,
+      15.1243743
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13232146698",
+    "name": null,
+    "coordinates": [
+      74.3189907,
+      15.0892372
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13232996670",
+    "name": "Mitmati Maddi",
+    "coordinates": [
+      74.3221879,
+      15.131311
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13232996671",
+    "name": "Durga Gudda",
+    "coordinates": [
+      74.2834568,
+      15.0306183
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13232996696",
+    "name": "Pate Gudda",
+    "coordinates": [
+      74.2177963,
+      14.9460288
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13233002716",
+    "name": null,
+    "coordinates": [
+      74.2627501,
+      14.9816015
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13250394755",
+    "name": "Ishwarbhat Cave",
+    "coordinates": [
+      74.0408215,
+      15.4435691
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13327610485",
+    "name": null,
+    "coordinates": [
+      74.3222093,
+      15.3671706
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13456297803",
+    "name": null,
+    "coordinates": [
+      74.0836,
+      15.3420508
+    ],
+    "reason": "outside_south-goa_polygon"
+  },
+  {
+    "osmId": "node/13470348801",
+    "name": null,
+    "coordinates": [
+      73.9541092,
+      15.0711022
+    ],
+    "reason": "outside_south-goa_polygon"
+  }
+]

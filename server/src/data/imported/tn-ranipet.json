@@ -1,0 +1,3314 @@
+[
+  {
+    "slug": "maitreya-soul-searchers-ranipet-tn",
+    "name": {
+      "en": "Maitreya Soul Searchers",
+      "local": "Maitreya Soul Searchers"
+    },
+    "names": {
+      "en": "Maitreya Soul Searchers"
+    },
+    "searchText": "Maitreya Soul Searchers Maitreya Soul Searchers Maitreya Soul Searchers PAnniyur, Kaveripakkam shrine Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "Dharmakshetra",
+      "village:panniyur, kaveripakkam",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": "PAnniyur, Kaveripakkam",
+    "deity": null,
+    "coordinates": [
+      79.46526,
+      12.9599911
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2706919619"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2706919619",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "temple-complex-ranipet-tn",
+    "name": {
+      "en": "Temple complex",
+      "local": "Temple complex"
+    },
+    "names": {
+      "en": "Temple complex"
+    },
+    "searchText": "Temple complex Temple complex Temple complex hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2920878,
+      12.969873
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3480882968"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3480882968",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "mosque-ranipet-tn",
+    "name": {
+      "en": "Mosque",
+      "local": "Mosque"
+    },
+    "names": {
+      "en": "Mosque"
+    },
+    "searchText": "Mosque Mosque Mosque mosque Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2943788,
+      12.9726373
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3480954382"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3480954382",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "nehru-park-ranipet-tn",
+    "name": {
+      "en": "Nehru Park",
+      "local": "Nehru Park"
+    },
+    "names": {
+      "en": "Nehru Park"
+    },
+    "searchText": "Nehru Park Nehru Park Nehru Park park Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2914167,
+      12.9758437
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3480959953"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3480959953",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "cycle-park-ranipet-tn",
+    "name": {
+      "en": "Cycle Park",
+      "local": "Cycle Park"
+    },
+    "names": {
+      "en": "Cycle Park"
+    },
+    "searchText": "Cycle Park Cycle Park Cycle Park park Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2898839,
+      12.9708358
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3480967425"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3480967425",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "lord-murugan-ranipet-tn",
+    "name": {
+      "en": "Lord Murugan",
+      "local": "Lord Murugan"
+    },
+    "names": {
+      "en": "Lord Murugan"
+    },
+    "searchText": "Lord Murugan Lord Murugan Lord Murugan Murugan hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      79.3050757,
+      12.9751516
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3480979045"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3480979045",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "vinayagar-temple-ranipet-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Arakkonam Ganesha hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "village:arakkonam",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": "Arakkonam",
+    "deity": "Ganesha",
+    "coordinates": [
+      79.6588522,
+      13.0944083
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4748952918"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4748952918",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "masjid-mosque-ranipet-tn",
+    "name": {
+      "en": "Masjid Mosque",
+      "local": "Masjid Mosque"
+    },
+    "names": {
+      "en": "Masjid Mosque"
+    },
+    "searchText": "Masjid Mosque Masjid Mosque Masjid Mosque Arakkonam mosque Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:arakkonam",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": "Arakkonam",
+    "deity": null,
+    "coordinates": [
+      79.6600433,
+      13.0900355
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4748988036"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4748988036",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "arakkonam-jamia-masjid-ranipet-tn",
+    "name": {
+      "en": "Arakkonam Jamia Masjid",
+      "local": "Arakkonam Jamia Masjid"
+    },
+    "names": {
+      "en": "Arakkonam Jamia Masjid"
+    },
+    "searchText": "Arakkonam Jamia Masjid Arakkonam Jamia Masjid Arakkonam Jamia Masjid Arakkonam mosque Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:arakkonam",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": "Arakkonam",
+    "deity": null,
+    "coordinates": [
+      79.6682353,
+      13.0844728
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4748988044"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4748988044",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "lord-siva-ranipet-tn",
+    "name": {
+      "en": "Lord Siva",
+      "local": "Lord Siva"
+    },
+    "names": {
+      "en": "Lord Siva"
+    },
+    "searchText": "Lord Siva Lord Siva Lord Siva Arakkonam Shiva hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "village:arakkonam",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": "Arakkonam",
+    "deity": "Shiva",
+    "coordinates": [
+      79.6724947,
+      13.0884684
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4749011935"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4749011935",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "bajanai-koil-ranipet-tn",
+    "name": {
+      "en": "Bajanai Koil",
+      "local": "Bajanai Koil"
+    },
+    "names": {
+      "en": "Bajanai Koil"
+    },
+    "searchText": "Bajanai Koil Bajanai Koil Bajanai Koil hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6747898,
+      13.1103445
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4749018645"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4749018645",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "pilayar-koil-ranipet-tn",
+    "name": {
+      "en": "Pilayar Koil",
+      "local": "Pilayar Koil"
+    },
+    "names": {
+      "en": "Pilayar Koil"
+    },
+    "searchText": "Pilayar Koil Pilayar Koil Pilayar Koil Arakkonam hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:arakkonam",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": "Arakkonam",
+    "deity": null,
+    "coordinates": [
+      79.6623649,
+      13.0862661
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4749162025"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4749162025",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.243Z"
+  },
+  {
+    "slug": "hanuman-temple-ranipet-tn",
+    "name": {
+      "en": "Hanuman Temple",
+      "local": "Hanuman Temple"
+    },
+    "names": {
+      "en": "Hanuman Temple"
+    },
+    "searchText": "Hanuman Temple Hanuman Temple Hanuman Temple Hanuman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.6605364,
+      13.0862854
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4749162026"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4749162026",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.244Z"
+  },
+  {
+    "slug": "vinayagar-temple-ranipet-tn-node-4766414965",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.5984502,
+      13.0725621
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4766414965"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4766414965",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.244Z"
+  },
+  {
+    "slug": "ellai-amman-temple-ranipet-tn",
+    "name": {
+      "en": "Ellai Amman temple",
+      "local": "Ellai Amman temple"
+    },
+    "names": {
+      "en": "Ellai Amman temple"
+    },
+    "searchText": "Ellai Amman temple Ellai Amman temple Ellai Amman temple Local Goddess / Amman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.5984288,
+      13.0731265
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4766429921"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4766429921",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.244Z"
+  },
+  {
+    "slug": "mel-kandigai-perumal-koil-ranipet-tn",
+    "name": {
+      "en": "Mel Kandigai Perumal Koil",
+      "local": "Mel Kandigai Perumal Koil"
+    },
+    "names": {
+      "en": "Mel Kandigai Perumal Koil"
+    },
+    "searchText": "Mel Kandigai Perumal Koil Mel Kandigai Perumal Koil Mel Kandigai Perumal Koil Vishnu hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.5992388,
+      13.0726039
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4766435405"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4766435405",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.244Z"
+  },
+  {
+    "slug": "sri-santha-anjaneyar-temple-ranipet-tn",
+    "name": {
+      "en": "Sri Santha Anjaneyar Temple",
+      "ta": "ஶ்ரீ சாந்த ஆஞ்சநேயர் ஆலயம்",
+      "local": "Sri Santha Anjaneyar Temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ சாந்த ஆஞ்சநேயர் ஆலயம்",
+      "en": "Sri Santha Anjaneyar Temple"
+    },
+    "searchText": "Sri Santha Anjaneyar Temple ஶ்ரீ சாந்த ஆஞ்சநேயர் ஆலயம் Sri Santha Anjaneyar Temple ஶ்ரீ சாந்த ஆஞ்சநேயர் ஆலயம் Sri Santha Anjaneyar Temple Hanuman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.3311333,
+      12.9323435
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6158530880"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6158530880",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "usman-pet-masjid-ranipet-tn",
+    "name": {
+      "en": "Usman pet Masjid",
+      "local": "Usman pet Masjid"
+    },
+    "names": {
+      "en": "Usman pet Masjid"
+    },
+    "searchText": "Usman pet Masjid Usman pet Masjid Usman pet Masjid mosque Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2787524,
+      12.9165592
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7792287786"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7792287786",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "saleem-nagar-masjid-ranipet-tn",
+    "name": {
+      "en": "Saleem Nagar Masjid",
+      "local": "Saleem Nagar Masjid"
+    },
+    "names": {
+      "en": "Saleem Nagar Masjid"
+    },
+    "searchText": "Saleem Nagar Masjid Saleem Nagar Masjid Saleem Nagar Masjid mosque Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2848943,
+      12.9131397
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7792287985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7792287985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "kanchanagiri-peak-ranipet-tn",
+    "name": {
+      "en": "Kanchanagiri Peak",
+      "local": "Kanchanagiri Peak"
+    },
+    "names": {
+      "en": "Kanchanagiri Peak"
+    },
+    "searchText": "Kanchanagiri Peak Kanchanagiri Peak Kanchanagiri Peak peak Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3181643,
+      12.9998084
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7981625362"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7981625362",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "sri-muthumariamman-temple-ranipet-tn",
+    "name": {
+      "en": "Sri Muthumariamman Temple",
+      "ta": "ஶ்ரீ முத்துமாரியம்மன் கோயில்",
+      "local": "Sri Muthumariamman Temple"
+    },
+    "names": {
+      "ta": "ஶ்ரீ முத்துமாரியம்மன் கோயில்",
+      "en": "Sri Muthumariamman Temple"
+    },
+    "searchText": "Sri Muthumariamman Temple ஶ்ரீ முத்துமாரியம்மன் கோயில் Sri Muthumariamman Temple ஶ்ரீ முத்துமாரியம்மன் கோயில் Sri Muthumariamman Temple hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2088092,
+      13.0318388
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10268821469"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10268821469",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "st-peters-church-ranipet-tn",
+    "name": {
+      "en": "St. Peters Church",
+      "ta": "ஸ்ட. பீட்டர்ஸ் சர்ச்",
+      "local": "St. Peters Church"
+    },
+    "names": {
+      "ta": "ஸ்ட. பீட்டர்ஸ் சர்ச்",
+      "en": "St. Peters Church"
+    },
+    "searchText": "St. Peters Church ஸ்ட. பீட்டர்ஸ் சர்ச் St. Peters Church ஸ்ட. பீட்டர்ஸ் சர்ச் St. Peters Church church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1949444,
+      13.0407886
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10268821543"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10268821543",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-church-near-ranipet-ranipet-tn",
+    "name": {
+      "en": "Unnamed church near Ranipet",
+      "local": "Unnamed church near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed church near Ranipet"
+    },
+    "searchText": "Unnamed church near Ranipet Unnamed church near Ranipet church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.1919189,
+      13.0423475
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10268821544"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10268821544",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-market-near-ranipet-ranipet-tn",
+    "name": {
+      "en": "Unnamed market near Ranipet",
+      "local": "Unnamed market near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed market near Ranipet"
+    },
+    "searchText": "Unnamed market near Ranipet Unnamed market near Ranipet market Ranipet TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3307631,
+      12.9288753
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Fr 06:00-21:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10759952459"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10759952459",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "sri-varadharaja-perumal-temple-ranipet-tn",
+    "name": {
+      "en": "Sri Varadharaja Perumal Temple",
+      "local": "Sri Varadharaja Perumal Temple"
+    },
+    "names": {
+      "en": "Sri Varadharaja Perumal Temple"
+    },
+    "searchText": "Sri Varadharaja Perumal Temple Sri Varadharaja Perumal Temple Sri Varadharaja Perumal Temple Vishnu hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.3282217,
+      12.9112615
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10831353715"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10831353715",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "arcot-market-ranipet-tn",
+    "name": {
+      "en": "Arcot Market",
+      "local": "Arcot Market"
+    },
+    "names": {
+      "en": "Arcot Market"
+    },
+    "searchText": "Arcot Market Arcot Market Arcot Market market Ranipet TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3279162,
+      12.9124574
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10831353716"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10831353716",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-church-near-ranipet-ranipet-tn-node-10833903838",
+    "name": {
+      "en": "Unnamed church near Ranipet",
+      "local": "Unnamed church near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed church near Ranipet"
+    },
+    "searchText": "Unnamed church near Ranipet Unnamed church near Ranipet church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3242775,
+      12.9114596
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10833903838"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10833903838",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "ஶ்ரீ வேம்புலி அம்மன் ஆலயம்",
+      "local": "ஶ்ரீ வேம்புலி அம்மன் ஆலயம்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ வேம்புலி அம்மன் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet ஶ்ரீ வேம்புலி அம்மன் ஆலயம் ஶ்ரீ வேம்புலி அம்மன் ஆலயம் ஶ்ரீ வேம்புலி அம்மன் ஆலயம் Unnamed hindu temple near Ranipet Local Goddess / Amman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.3350712,
+      12.9314174
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10836525248"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10836525248",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "dakshinamoorthy-temple-ranipet-tn",
+    "name": {
+      "en": "Dakshinamoorthy Temple",
+      "local": "Dakshinamoorthy Temple"
+    },
+    "names": {
+      "en": "Dakshinamoorthy Temple"
+    },
+    "searchText": "Dakshinamoorthy Temple Dakshinamoorthy Temple Dakshinamoorthy Temple hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3222886,
+      12.9401656
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10848440840"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10848440840",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-10848440851",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "ஆஞ்சநேயர் ஆலயம்",
+      "local": "ஆஞ்சநேயர் ஆலயம்"
+    },
+    "names": {
+      "ta": "ஆஞ்சநேயர் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet ஆஞ்சநேயர் ஆலயம் ஆஞ்சநேயர் ஆலயம் ஆஞ்சநேயர் ஆலயம் Unnamed hindu temple near Ranipet Hanuman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.3164988,
+      12.9533154
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10848440851"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10848440851",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "new-life-prince-of-peace-church-ranipet-tn",
+    "name": {
+      "en": "New Life Prince Of Peace Church",
+      "local": "New Life Prince Of Peace Church"
+    },
+    "names": {
+      "en": "New Life Prince Of Peace Church"
+    },
+    "searchText": "New Life Prince Of Peace Church New Life Prince Of Peace Church New Life Prince Of Peace Church church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3212468,
+      12.945602
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10848949856"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10848949856",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-10879398730",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "ஶ்ரீ தேவி கருமாரியம்மன் ஆலயம்",
+      "local": "ஶ்ரீ தேவி கருமாரியம்மன் ஆலயம்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ தேவி கருமாரியம்மன் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet ஶ்ரீ தேவி கருமாரியம்மன் ஆலயம் ஶ்ரீ தேவி கருமாரியம்மன் ஆலயம் ஶ்ரீ தேவி கருமாரியம்மன் ஆலயம் Unnamed hindu temple near Ranipet Local Goddess / Amman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.3342961,
+      12.9277104
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10879398730"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10879398730",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-10880799751",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "local": "Unnamed hindu temple near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4175713,
+      12.9046224
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10880799751"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10880799751",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-market-near-ranipet-ranipet-tn-node-10926155838",
+    "name": {
+      "en": "Unnamed market near Ranipet",
+      "local": "Unnamed market near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed market near Ranipet"
+    },
+    "searchText": "Unnamed market near Ranipet Unnamed market near Ranipet market Ranipet TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3309894,
+      12.9274306
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10926155838"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10926155838",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-market-near-ranipet-ranipet-tn-node-10926155845",
+    "name": {
+      "en": "Unnamed market near Ranipet",
+      "local": "Unnamed market near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed market near Ranipet"
+    },
+    "searchText": "Unnamed market near Ranipet Unnamed market near Ranipet market Ranipet TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.303856,
+      12.9557274
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Su",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10926155845"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10926155845",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "ayyappan-temple-ranipet-tn",
+    "name": {
+      "en": "Ayyappan Temple",
+      "ta": "ஸ்ரீ சுவாமி ஐயப்பன் ஆலயம்",
+      "local": "Ayyappan Temple"
+    },
+    "names": {
+      "ta": "ஸ்ரீ சுவாமி ஐயப்பன் ஆலயம்",
+      "en": "Ayyappan Temple"
+    },
+    "searchText": "Ayyappan Temple ஸ்ரீ சுவாமி ஐயப்பன் ஆலயம் Ayyappan Temple ஸ்ரீ சுவாமி ஐயப்பன் ஆலயம் Ayyappan Temple hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3341007,
+      12.9243244
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10942485470"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10942485470",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "dr-silas-scudder-ranipet-tn",
+    "name": {
+      "en": "Dr.SIlas Scudder",
+      "local": "Dr.SIlas Scudder"
+    },
+    "names": {
+      "en": "Dr.SIlas Scudder"
+    },
+    "searchText": "Dr.SIlas Scudder Dr.SIlas Scudder Dr.SIlas Scudder memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3262311,
+      12.9335369
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10943766876"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10943766876",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-ranipet-ranipet-tn",
+    "name": {
+      "en": "Unnamed memorial near Ranipet",
+      "local": "Unnamed memorial near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed memorial near Ranipet"
+    },
+    "searchText": "Unnamed memorial near Ranipet Unnamed memorial near Ranipet memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3262808,
+      12.9335413
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10943766877"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10943766877",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-ranipet-ranipet-tn-node-10943766878",
+    "name": {
+      "en": "Unnamed memorial near Ranipet",
+      "local": "Unnamed memorial near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed memorial near Ranipet"
+    },
+    "searchText": "Unnamed memorial near Ranipet Unnamed memorial near Ranipet memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.326314,
+      12.9335382
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10943766878"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10943766878",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-ranipet-ranipet-tn-node-10943766879",
+    "name": {
+      "en": "Unnamed memorial near Ranipet",
+      "local": "Unnamed memorial near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed memorial near Ranipet"
+    },
+    "searchText": "Unnamed memorial near Ranipet Unnamed memorial near Ranipet memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.326301,
+      12.9335551
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10943766879"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10943766879",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-ranipet-ranipet-tn-node-10943766880",
+    "name": {
+      "en": "Unnamed memorial near Ranipet",
+      "local": "Unnamed memorial near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed memorial near Ranipet"
+    },
+    "searchText": "Unnamed memorial near Ranipet Unnamed memorial near Ranipet memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3262969,
+      12.9335242
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10943766880"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10943766880",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "sri-kubera-veera-anjaneyar-temple-ranipet-tn",
+    "name": {
+      "en": "Sri Kubera Veera Anjaneyar Temple",
+      "local": "Sri Kubera Veera Anjaneyar Temple"
+    },
+    "names": {
+      "en": "Sri Kubera Veera Anjaneyar Temple"
+    },
+    "searchText": "Sri Kubera Veera Anjaneyar Temple Sri Kubera Veera Anjaneyar Temple Sri Kubera Veera Anjaneyar Temple Walajapet Hanuman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "village:walajapet",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": "Walajapet",
+    "deity": "Hanuman",
+    "coordinates": [
+      79.3663708,
+      12.9315733
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11211785356"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11211785356",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "arulmigu-vallimalai-murugan-temple-ranipet-tn",
+    "name": {
+      "en": "Arulmigu Vallimalai Murugan Temple",
+      "local": "Arulmigu Vallimalai Murugan Temple"
+    },
+    "names": {
+      "en": "Arulmigu Vallimalai Murugan Temple"
+    },
+    "searchText": "Arulmigu Vallimalai Murugan Temple Arulmigu Vallimalai Murugan Temple Arulmigu Vallimalai Murugan Temple Murugan hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      79.2630231,
+      13.0733055
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11471955973"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11471955973",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-peak-near-ranipet-ranipet-tn",
+    "name": {
+      "en": "Unnamed peak near Ranipet",
+      "local": "Unnamed peak near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed peak near Ranipet"
+    },
+    "searchText": "Unnamed peak near Ranipet Unnamed peak near Ranipet peak Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.300573,
+      12.9800717
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12012440021"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12012440021",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-peak-near-ranipet-ranipet-tn-node-12012440022",
+    "name": {
+      "en": "Unnamed peak near Ranipet",
+      "local": "Unnamed peak near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed peak near Ranipet"
+    },
+    "searchText": "Unnamed peak near Ranipet Unnamed peak near Ranipet peak Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.305131,
+      12.9753366
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12012440022"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12012440022",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-peak-near-ranipet-ranipet-tn-node-12120352139",
+    "name": {
+      "en": "Unnamed peak near Ranipet",
+      "local": "Unnamed peak near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed peak near Ranipet"
+    },
+    "searchText": "Unnamed peak near Ranipet Unnamed peak near Ranipet peak Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2311474,
+      12.9337462
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12120352139"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12120352139",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "chapel-ranipet-tn",
+    "name": {
+      "en": "Chapel",
+      "local": "Chapel"
+    },
+    "names": {
+      "en": "Chapel"
+    },
+    "searchText": "Chapel Chapel Chapel church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2376004,
+      12.9381002
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12120370478"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12120370478",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633430",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "அருள்மிகு ஶ்ரீ முத்தாலம்மன் ஆலயம்",
+      "local": "அருள்மிகு ஶ்ரீ முத்தாலம்மன் ஆலயம்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ முத்தாலம்மன் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet அருள்மிகு ஶ்ரீ முத்தாலம்மன் ஆலயம் அருள்மிகு ஶ்ரீ முத்தாலம்மன் ஆலயம் அருள்மிகு ஶ்ரீ முத்தாலம்மன் ஆலயம் Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3325981,
+      12.9240723
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633430"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633430",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633438",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "local": "Unnamed hindu temple near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3428683,
+      12.9385669
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633438"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633438",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633439",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "அருள்மிகு கஜவீர ஆஞ்சநேயர் ஆலயம்",
+      "local": "அருள்மிகு கஜவீர ஆஞ்சநேயர் ஆலயம்"
+    },
+    "names": {
+      "ta": "அருள்மிகு கஜவீர ஆஞ்சநேயர் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet அருள்மிகு கஜவீர ஆஞ்சநேயர் ஆலயம் அருள்மிகு கஜவீர ஆஞ்சநேயர் ஆலயம் அருள்மிகு கஜவீர ஆஞ்சநேயர் ஆலயம் Unnamed hindu temple near Ranipet Hanuman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      79.3375427,
+      12.9325295
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633439"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633439",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633441",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "local": "Unnamed hindu temple near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3363013,
+      12.9276686
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633441"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633441",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "seventh-day-adventist-church-ranipet-tn",
+    "name": {
+      "en": "Seventh-Day Adventist Church",
+      "local": "Seventh-Day Adventist Church"
+    },
+    "names": {
+      "en": "Seventh-Day Adventist Church"
+    },
+    "searchText": "Seventh-Day Adventist Church Seventh-Day Adventist Church Seventh-Day Adventist Church church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3374587,
+      12.9271779
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633442"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633442",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633449",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "அருள்மிகு ஶ்ரீ எக்கியரூபிணி அம்மன் ஆலயம்",
+      "local": "அருள்மிகு ஶ்ரீ எக்கியரூபிணி அம்மன் ஆலயம்"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ எக்கியரூபிணி அம்மன் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet அருள்மிகு ஶ்ரீ எக்கியரூபிணி அம்மன் ஆலயம் அருள்மிகு ஶ்ரீ எக்கியரூபிணி அம்மன் ஆலயம் அருள்மிகு ஶ்ரீ எக்கியரூபிணி அம்மன் ஆலயம் Unnamed hindu temple near Ranipet Local Goddess / Amman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.3324124,
+      12.9330243
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633449"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633449",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633450",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "அருள்மிகு வரசித்தி விநாயகர் ஆலயம்",
+      "local": "அருள்மிகு வரசித்தி விநாயகர் ஆலயம்"
+    },
+    "names": {
+      "ta": "அருள்மிகு வரசித்தி விநாயகர் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet அருள்மிகு வரசித்தி விநாயகர் ஆலயம் அருள்மிகு வரசித்தி விநாயகர் ஆலயம் அருள்மிகு வரசித்தி விநாயகர் ஆலயம் Unnamed hindu temple near Ranipet Ganesha hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.3328228,
+      12.9336443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633450"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633450",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633451",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "ஶ்ரீ ஆனகுந்தி அம்மன் ஆலயம்",
+      "local": "ஶ்ரீ ஆனகுந்தி அம்மன் ஆலயம்"
+    },
+    "names": {
+      "ta": "ஶ்ரீ ஆனகுந்தி அம்மன் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet ஶ்ரீ ஆனகுந்தி அம்மன் ஆலயம் ஶ்ரீ ஆனகுந்தி அம்மன் ஆலயம் ஶ்ரீ ஆனகுந்தி அம்மன் ஆலயம் Unnamed hindu temple near Ranipet Local Goddess / Amman hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      79.3328553,
+      12.934251
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633451"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633451",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633452",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "ta": "அரச மரத்தடி ஶ்ரீ சந்தன விநாயகர் ஆலயம்",
+      "local": "அரச மரத்தடி ஶ்ரீ சந்தன விநாயகர் ஆலயம்"
+    },
+    "names": {
+      "ta": "அரச மரத்தடி ஶ்ரீ சந்தன விநாயகர் ஆலயம்",
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet அரச மரத்தடி ஶ்ரீ சந்தன விநாயகர் ஆலயம் அரச மரத்தடி ஶ்ரீ சந்தன விநாயகர் ஆலயம் அரச மரத்தடி ஶ்ரீ சந்தன விநாயகர் ஆலயம் Unnamed hindu temple near Ranipet Ganesha hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      79.3321866,
+      12.9341327
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633452"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633452",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "navalpur-jamiya-masjid-ranipet-ranipet-tn",
+    "name": {
+      "en": "Navalpur Jamiya Masjid, Ranipet",
+      "local": "Navalpur Jamiya Masjid, Ranipet"
+    },
+    "names": {
+      "en": "Navalpur Jamiya Masjid, Ranipet"
+    },
+    "searchText": "Navalpur Jamiya Masjid, Ranipet Navalpur Jamiya Masjid, Ranipet Navalpur Jamiya Masjid, Ranipet mosque Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3328211,
+      12.9355028
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633454"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633454",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633457",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "local": "Unnamed hindu temple near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3266217,
+      12.929434
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633457"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633457",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-church-near-ranipet-ranipet-tn-node-12291633460",
+    "name": {
+      "en": "Unnamed church near Ranipet",
+      "ta": "புனித ஆரோக்கிய அன்னை ஆலயம்",
+      "local": "புனித ஆரோக்கிய அன்னை ஆலயம்"
+    },
+    "names": {
+      "ta": "புனித ஆரோக்கிய அன்னை ஆலயம்",
+      "en": "Unnamed church near Ranipet"
+    },
+    "searchText": "Unnamed church near Ranipet புனித ஆரோக்கிய அன்னை ஆலயம் புனித ஆரோக்கிய அன்னை ஆலயம் புனித ஆரோக்கிய அன்னை ஆலயம் Unnamed church near Ranipet church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3289219,
+      12.9268821
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633460"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633460",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-ranipet-ranipet-tn",
+    "name": {
+      "en": "Unnamed mosque near Ranipet",
+      "local": "Unnamed mosque near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed mosque near Ranipet"
+    },
+    "searchText": "Unnamed mosque near Ranipet Unnamed mosque near Ranipet mosque Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3306765,
+      12.9269305
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633461"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633461",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12291633462",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "local": "Unnamed hindu temple near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3315382,
+      12.9282299
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12291633462"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12291633462",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-12488436937",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "local": "Unnamed hindu temple near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.33593,
+      12.9209798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12488436937"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12488436937",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "renukeeswarar-ranipet-tn",
+    "name": {
+      "en": "Renukeeswarar",
+      "ta": "ரேணுகேஸ்வரர்",
+      "local": "Renukeeswarar"
+    },
+    "names": {
+      "ta": "ரேணுகேஸ்வரர்",
+      "en": "Renukeeswarar"
+    },
+    "searchText": "Renukeeswarar ரேணுகேஸ்வரர் Renukeeswarar ரேணுகேஸ்வரர் Renukeeswarar hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6690458,
+      12.956981
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12582519971"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12582519971",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "manikanteeswarar-ranipet-tn",
+    "name": {
+      "en": "Manikanteeswarar",
+      "ta": "மணிகண்டீஸ்வரர்",
+      "local": "Manikanteeswarar"
+    },
+    "names": {
+      "ta": "மணிகண்டீஸ்வரர்",
+      "en": "Manikanteeswarar"
+    },
+    "searchText": "Manikanteeswarar மணிகண்டீஸ்வரர் Manikanteeswarar மணிகண்டீஸ்வரர் Manikanteeswarar hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6404948,
+      12.9375071
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12598485141"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12598485141",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "parasurameswarar-ranipet-tn",
+    "name": {
+      "en": "Parasurameswarar",
+      "ta": "பரசுராமேஸ்வரர்",
+      "local": "Parasurameswarar"
+    },
+    "names": {
+      "ta": "பரசுராமேஸ்வரர்",
+      "en": "Parasurameswarar"
+    },
+    "searchText": "Parasurameswarar பரசுராமேஸ்வரர் Parasurameswarar பரசுராமேஸ்வரர் Parasurameswarar hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.6693289,
+      12.9572491
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12598747920"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12598747920",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-ranipet-ranipet-tn-node-12805667608",
+    "name": {
+      "en": "Unnamed memorial near Ranipet",
+      "local": "Unnamed memorial near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed memorial near Ranipet"
+    },
+    "searchText": "Unnamed memorial near Ranipet Unnamed memorial near Ranipet memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3262978,
+      12.9335402
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12805667608"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12805667608",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-park-near-ranipet-ranipet-tn",
+    "name": {
+      "en": "Unnamed park near Ranipet",
+      "local": "Unnamed park near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed park near Ranipet"
+    },
+    "searchText": "Unnamed park near Ranipet Unnamed park near Ranipet park Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3261025,
+      12.9345726
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12812244925"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12812244925",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "doddacarya-mandapam-ranipet-tn",
+    "name": {
+      "en": "Doddacarya Mandapam",
+      "local": "Doddacarya Mandapam"
+    },
+    "names": {
+      "en": "Doddacarya Mandapam"
+    },
+    "searchText": "Doddacarya Mandapam Doddacarya Mandapam Doddacarya Mandapam hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4259165,
+      13.1040359
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12866818161"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12866818161",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "varadaraja-swamy-ranipet-tn",
+    "name": {
+      "en": "Varadaraja Swamy",
+      "ta": "வரதராஜ ஸ்வாமி",
+      "local": "Varadaraja Swamy"
+    },
+    "names": {
+      "ta": "வரதராஜ ஸ்வாமி",
+      "en": "Varadaraja Swamy"
+    },
+    "searchText": "Varadaraja Swamy வரதராஜ ஸ்வாமி Varadaraja Swamy வரதராஜ ஸ்வாமி Varadaraja Swamy hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4256646,
+      13.1039629
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12866821369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12866821369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "ghatkacala-ranipet-tn",
+    "name": {
+      "en": "Ghatkacala",
+      "local": "Ghatkacala"
+    },
+    "names": {
+      "en": "Ghatkacala"
+    },
+    "searchText": "Ghatkacala Ghatkacala Ghatkacala hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.425781,
+      13.0916785
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12866846359"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12866846359",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "nallamali-murugan-temple-ranipet-tn",
+    "name": {
+      "en": "Nallamali Murugan Temple",
+      "local": "Nallamali Murugan Temple"
+    },
+    "names": {
+      "en": "Nallamali Murugan Temple"
+    },
+    "searchText": "Nallamali Murugan Temple Nallamali Murugan Temple Nallamali Murugan Temple Murugan hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      79.289878,
+      13.114778
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13018711522"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13018711522",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "ranganatha-perumal-atti-ranganatha-ranipet-tn",
+    "name": {
+      "en": "Ranganatha Perumal, Atti Ranganatha",
+      "ta": "ரங்கநாத ஸ்வாமி",
+      "local": "Ranganatha Perumal, Atti Ranganatha"
+    },
+    "names": {
+      "ta": "ரங்கநாத ஸ்வாமி",
+      "en": "Ranganatha Perumal, Atti Ranganatha"
+    },
+    "searchText": "Ranganatha Perumal, Atti Ranganatha ரங்கநாத ஸ்வாமி Ranganatha Perumal, Atti Ranganatha ரங்கநாத ஸ்வாமி Ranganatha Perumal, Atti Ranganatha Vishnu hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.4455571,
+      12.8859418
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13131309802"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13131309802",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "prasanna-venkatesa-perumal-ranipet-tn",
+    "name": {
+      "en": "Prasanna Venkatesa Perumal",
+      "ta": "பிரசன்ன வெங்கடேச பெருமாள்",
+      "local": "Prasanna Venkatesa Perumal"
+    },
+    "names": {
+      "ta": "பிரசன்ன வெங்கடேச பெருமாள்",
+      "en": "Prasanna Venkatesa Perumal"
+    },
+    "searchText": "Prasanna Venkatesa Perumal பிரசன்ன வெங்கடேச பெருமாள் Prasanna Venkatesa Perumal பிரசன்ன வெங்கடேச பெருமாள் Prasanna Venkatesa Perumal Vishnu hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      79.4456736,
+      12.8854093
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13165311031"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13165311031",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-ranipet-ranipet-tn-node-13355907939",
+    "name": {
+      "en": "Unnamed hindu temple near Ranipet",
+      "local": "Unnamed hindu temple near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Ranipet"
+    },
+    "searchText": "Unnamed hindu temple near Ranipet Unnamed hindu temple near Ranipet hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.2901656,
+      12.978069
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13355907939"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13355907939",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-ranipet-ranipet-tn-node-13355916662",
+    "name": {
+      "en": "Unnamed memorial near Ranipet",
+      "local": "Unnamed memorial near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed memorial near Ranipet"
+    },
+    "searchText": "Unnamed memorial near Ranipet Unnamed memorial near Ranipet memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3337898,
+      12.9302077
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13355916662"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13355916662",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-ranipet-ranipet-tn-node-13355916663",
+    "name": {
+      "en": "Unnamed memorial near Ranipet",
+      "local": "Unnamed memorial near Ranipet"
+    },
+    "names": {
+      "en": "Unnamed memorial near Ranipet"
+    },
+    "searchText": "Unnamed memorial near Ranipet Unnamed memorial near Ranipet memorial Ranipet TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.3337904,
+      12.930242
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13355916663"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13355916663",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "harvesters-bible-church-ranipet-tn",
+    "name": {
+      "en": "Harvesters Bible Church",
+      "local": "Harvesters Bible Church"
+    },
+    "names": {
+      "en": "Harvesters Bible Church"
+    },
+    "searchText": "Harvesters Bible Church Harvesters Bible Church Harvesters Bible Church church Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.292195,
+      13.1081791
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13930916925"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13930916925",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "sri-gnanamalai-subramaniaswamy-temple-ranipet-tn",
+    "name": {
+      "en": "Sri Gnanamalai Subramaniaswamy Temple",
+      "local": "Sri Gnanamalai Subramaniaswamy Temple"
+    },
+    "names": {
+      "en": "Sri Gnanamalai Subramaniaswamy Temple"
+    },
+    "searchText": "Sri Gnanamalai Subramaniaswamy Temple Sri Gnanamalai Subramaniaswamy Temple Sri Gnanamalai Subramaniaswamy Temple hindu temple Ranipet TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4559836,
+      13.0009934
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14342295190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14342295190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  },
+  {
+    "slug": "ghatikachala-hill-ranipet-tn",
+    "name": {
+      "en": "Ghatikachala Hill",
+      "ta": "கடிகாச்சலா",
+      "local": "Ghatikachala Hill"
+    },
+    "names": {
+      "ta": "கடிகாச்சலா",
+      "en": "Ghatikachala Hill"
+    },
+    "searchText": "Ghatikachala Hill கடிகாச்சலா Ghatikachala Hill கடிகாச்சலா Ghatikachala Hill peak Ranipet TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "ranipet"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "ranipet",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      79.4285666,
+      13.0992113
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14377984050"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14377984050",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:59:19.245Z"
+  }
+]

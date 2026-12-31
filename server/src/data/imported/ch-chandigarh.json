@@ -1,0 +1,3063 @@
+[
+  {
+    "slug": "gurudwara-chandigarh-ch",
+    "name": {
+      "en": "Gurudwara",
+      "local": "Gurudwara"
+    },
+    "names": {
+      "en": "Gurudwara"
+    },
+    "searchText": "Gurudwara Gurudwara Gurudwara shrine Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7925552,
+      30.7698046
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/441044142"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/441044142",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.474Z"
+  },
+  {
+    "slug": "gurudwara-shri-guru-teg-bahadur-sahib-chandigarh-ch",
+    "name": {
+      "en": "Gurudwara Shri Guru Teg Bahadur Sahib",
+      "local": "Gurudwara Shri Guru Teg Bahadur Sahib"
+    },
+    "names": {
+      "en": "Gurudwara Shri Guru Teg Bahadur Sahib"
+    },
+    "searchText": "Gurudwara Shri Guru Teg Bahadur Sahib Gurudwara Shri Guru Teg Bahadur Sahib Gurudwara Shri Guru Teg Bahadur Sahib gurudwara Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7653265,
+      30.719436
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/465815475"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/465815475",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z"
+  },
+  {
+    "slug": "mandir-sector-22-c-chandigarh-ch",
+    "name": {
+      "en": "Mandir, Sector 22-C",
+      "local": "Mandir, Sector 22-C"
+    },
+    "names": {
+      "en": "Mandir, Sector 22-C"
+    },
+    "searchText": "Mandir, Sector 22-C Mandir, Sector 22-C Mandir, Sector 22-C shrine Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7673683,
+      30.7300711
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1041061080"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1041061080",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z"
+  },
+  {
+    "slug": "gurudwara-sri-guru-singh-sabha-chandigarh-ch",
+    "name": {
+      "en": "Gurudwara Sri Guru Singh Sabha",
+      "local": "Gurudwara Sri Guru Singh Sabha"
+    },
+    "names": {
+      "en": "Gurudwara Sri Guru Singh Sabha"
+    },
+    "searchText": "Gurudwara Sri Guru Singh Sabha Gurudwara Sri Guru Singh Sabha Gurudwara Sri Guru Singh Sabha gurudwara Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7909872,
+      30.729058
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1329314568"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1329314568",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z"
+  },
+  {
+    "slug": "furniture-market-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Furniture Market Chandigarh",
+      "local": "Furniture Market Chandigarh"
+    },
+    "names": {
+      "en": "Furniture Market Chandigarh"
+    },
+    "searchText": "Furniture Market Chandigarh Furniture Market Chandigarh Furniture Market Chandigarh market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7319336,
+      30.7259118
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1425386472"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1425386472",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z"
+  },
+  {
+    "slug": "maszid-chandigarh-ch",
+    "name": {
+      "en": "Maszid",
+      "local": "Maszid"
+    },
+    "names": {
+      "ar": "مسجد",
+      "ur": "مسجد",
+      "en": "Maszid"
+    },
+    "searchText": "Maszid Maszid مسجد مسجد Maszid mosque Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7863517,
+      30.7244664
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1429262253"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1429262253",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z"
+  },
+  {
+    "slug": "open-hand-monument-chandigarh-ch",
+    "name": {
+      "en": "Open Hand Monument",
+      "local": "Open Hand"
+    },
+    "names": {
+      "en": "Open Hand Monument"
+    },
+    "searchText": "Open Hand Monument Open Hand Open Hand Monument attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.807404,
+      30.7590932
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1431104888",
+      "wikidataId": "Q16854086"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1431104888",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Open_Hand_Monument_in_Chandigarh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Open Hand Monument in Chandigarh",
+      "attribution": "Ravjot Singh Uploaded to wiki by user:nikkul",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q16854086"
+    }
+  },
+  {
+    "slug": "sai-baba-temple-chandigarh-ch",
+    "name": {
+      "en": "Sai Baba Temple",
+      "local": "Sai Baba Temple"
+    },
+    "names": {
+      "en": "Sai Baba Temple"
+    },
+    "searchText": "Sai Baba Temple Sai Baba Temple Sai Baba Temple hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.791435,
+      30.7118132
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1819784687"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1819784687",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z"
+  },
+  {
+    "slug": "unnamed-market-near-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Unnamed market near Chandigarh",
+      "local": "Unnamed market near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed market near Chandigarh"
+    },
+    "searchText": "Unnamed market near Chandigarh Unnamed market near Chandigarh market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7901931,
+      30.71209
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1819784688"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1819784688",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.475Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Unnamed hindu temple near Chandigarh",
+      "local": "Unnamed hindu temple near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Chandigarh"
+    },
+    "searchText": "Unnamed hindu temple near Chandigarh Unnamed hindu temple near Chandigarh hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7918668,
+      30.7177626
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1819791196"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1819791196",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Unnamed shrine near Chandigarh",
+      "local": "Unnamed shrine near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed shrine near Chandigarh"
+    },
+    "searchText": "Unnamed shrine near Chandigarh Unnamed shrine near Chandigarh shrine Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8255624,
+      30.7196714
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1819814411"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1819814411",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "eiffel-tower-chandigarh-ch",
+    "name": {
+      "en": "Eiffel Tower",
+      "local": "Eiffel Tower"
+    },
+    "names": {
+      "en": "Eiffel Tower"
+    },
+    "searchText": "Eiffel Tower Eiffel Tower Eiffel Tower viewpoint Chandigarh CH",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7853286,
+      30.7489907
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1822526019"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1822526019",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-market-near-chandigarh-chandigarh-ch-node-1828334875",
+    "name": {
+      "en": "Unnamed market near Chandigarh",
+      "local": "Unnamed market near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed market near Chandigarh"
+    },
+    "searchText": "Unnamed market near Chandigarh Unnamed market near Chandigarh market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8032373,
+      30.7329145
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1828334875"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1828334875",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-market-near-chandigarh-chandigarh-ch-node-1828337666",
+    "name": {
+      "en": "Unnamed market near Chandigarh",
+      "local": "Unnamed market near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed market near Chandigarh"
+    },
+    "searchText": "Unnamed market near Chandigarh Unnamed market near Chandigarh market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8032861,
+      30.7282429
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1828337666"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1828337666",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-market-near-chandigarh-chandigarh-ch-node-1828337667",
+    "name": {
+      "en": "Unnamed market near Chandigarh",
+      "local": "Unnamed market near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed market near Chandigarh"
+    },
+    "searchText": "Unnamed market near Chandigarh Unnamed market near Chandigarh market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8056893,
+      30.7256426
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1828337667"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1828337667",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-market-near-chandigarh-chandigarh-ch-node-1843557563",
+    "name": {
+      "en": "Unnamed market near Chandigarh",
+      "local": "Unnamed market near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed market near Chandigarh"
+    },
+    "searchText": "Unnamed market near Chandigarh Unnamed market near Chandigarh market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7728708,
+      30.730867
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1843557563"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1843557563",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Unnamed viewpoint near Chandigarh",
+      "local": "Unnamed viewpoint near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Chandigarh"
+    },
+    "searchText": "Unnamed viewpoint near Chandigarh Unnamed viewpoint near Chandigarh viewpoint Chandigarh CH",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8119985,
+      30.7419499
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1846558866"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1846558866",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "shiv-mandir-sector-39-chandigarh-ch",
+    "name": {
+      "en": "Shiv Mandir, Sector 39",
+      "local": "Shiv Mandir, Sector 39"
+    },
+    "names": {
+      "en": "Shiv Mandir, Sector 39"
+    },
+    "searchText": "Shiv Mandir, Sector 39 Shiv Mandir, Sector 39 Shiv Mandir, Sector 39 hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.726682,
+      30.7434582
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2210744748"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2210744748",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "high-court-museum-chandigarh-ch",
+    "name": {
+      "en": "High Court Museum",
+      "local": "High Court Museum"
+    },
+    "names": {
+      "en": "High Court Museum"
+    },
+    "searchText": "High Court Museum High Court Museum High Court Museum museum Chandigarh CH",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8052643,
+      30.7559057
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2338505557"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2338505557",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "mandir-chandigarh-ch",
+    "name": {
+      "en": "Mandir",
+      "local": "Mandir"
+    },
+    "names": {
+      "en": "Mandir"
+    },
+    "searchText": "Mandir Mandir Mandir shrine Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8005161,
+      30.677504
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2457764865"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2457764865",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "gurudwara-chandigarh-ch-node-2457764866",
+    "name": {
+      "en": "Gurudwara",
+      "local": "Gurudwara"
+    },
+    "names": {
+      "en": "Gurudwara"
+    },
+    "searchText": "Gurudwara Gurudwara Gurudwara shrine Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8006931,
+      30.6778604
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2457764866"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2457764866",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "santoshi-mata-mandir-chandigarh-ch",
+    "name": {
+      "en": "Santoshi Mata Mandir",
+      "local": "Santoshi Mata Mandir"
+    },
+    "names": {
+      "en": "Santoshi Mata Mandir"
+    },
+    "searchText": "Santoshi Mata Mandir Santoshi Mata Mandir Santoshi Mata Mandir hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.757991,
+      30.6976554
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3615211796"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3615211796",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "buddha-statue-chandigarh-ch",
+    "name": {
+      "en": "Buddha statue",
+      "local": "Buddha statue"
+    },
+    "names": {
+      "en": "Buddha statue"
+    },
+    "searchText": "Buddha statue Buddha statue Buddha statue attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8301369,
+      30.7384137
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3649893943"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3649893943",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "electronic-market-chandigarh-ch",
+    "name": {
+      "en": "Electronic Market",
+      "local": "Electronic Market"
+    },
+    "names": {
+      "en": "Electronic Market"
+    },
+    "searchText": "Electronic Market Electronic Market Electronic Market market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.78722,
+      30.7339558
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3810078046"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3810078046",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "shiv-mandir-chandigarh-ch",
+    "name": {
+      "en": "Shiv mandir",
+      "hi": "Shiv mandir",
+      "local": "Shiv mandir"
+    },
+    "names": {
+      "en": "Shiv mandir",
+      "hi": "Shiv mandir"
+    },
+    "searchText": "Shiv mandir Shiv mandir Shiv mandir Shiv mandir Shiv mandir shrine Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7920841,
+      30.769811
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4361124789"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4361124789",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "dewsun-chandigarh-ch",
+    "name": {
+      "en": "Dewsun",
+      "local": "Dewsun"
+    },
+    "names": {
+      "en": "Dewsun"
+    },
+    "searchText": "Dewsun Dewsun Dewsun attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7825261,
+      30.7599505
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4414976289"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4414976289",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "sco-22-sector-33-d-chandigarh-ch",
+    "name": {
+      "en": "SCO-22, Sector 33-D",
+      "local": "SCO-22, Sector 33-D"
+    },
+    "names": {
+      "en": "SCO-22, Sector 33-D"
+    },
+    "searchText": "SCO-22, Sector 33-D SCO-22, Sector 33-D SCO-22, Sector 33-D attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7687024,
+      30.7134135
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4433593590"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4433593590",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "2620-chandigarh-ch",
+    "name": {
+      "en": "2620",
+      "local": "2620"
+    },
+    "names": {
+      "en": "2620"
+    },
+    "searchText": "2620 2620 2620 attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7688072,
+      30.7292339
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4456365893"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4456365893",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "3131-chandigarh-ch",
+    "name": {
+      "en": "3131",
+      "local": "3131"
+    },
+    "names": {
+      "en": "3131"
+    },
+    "searchText": "3131 3131 3131 attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7651536,
+      30.7323539
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4456526091"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4456526091",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "park-chandigarh-ch",
+    "name": {
+      "en": "Park",
+      "local": "Park"
+    },
+    "names": {
+      "en": "Park"
+    },
+    "searchText": "Park Park Park attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7677765,
+      30.7296328
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4456535589"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4456535589",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "2624-chandigarh-ch",
+    "name": {
+      "en": "2624",
+      "local": "2624"
+    },
+    "names": {
+      "en": "2624"
+    },
+    "searchText": "2624 2624 2624 attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7691104,
+      30.7292093
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4456540889"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4456540889",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "garden-of-springs-chandigarh-ch",
+    "name": {
+      "en": "Garden of springs",
+      "local": "Garden of springs"
+    },
+    "names": {
+      "en": "Garden of springs"
+    },
+    "searchText": "Garden of springs Garden of springs Garden of springs attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7362306,
+      30.7236921
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4461158889"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4461158889",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "sco-21-chandigarh-ch",
+    "name": {
+      "en": "SCO-21",
+      "local": "SCO-21"
+    },
+    "names": {
+      "en": "SCO-21"
+    },
+    "searchText": "SCO-21 SCO-21 SCO-21 attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7688512,
+      30.7134964
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4461165609"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4461165609",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "sco-22-chandigarh-ch",
+    "name": {
+      "en": "SCO-22",
+      "local": "SCO-22"
+    },
+    "names": {
+      "en": "SCO-22"
+    },
+    "searchText": "SCO-22 SCO-22 SCO-22 attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7687524,
+      30.7134564
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4461165703"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4461165703",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "neem-tree-chandigarh-ch",
+    "name": {
+      "en": "Neem tree",
+      "local": "Neem tree"
+    },
+    "names": {
+      "en": "Neem tree"
+    },
+    "searchText": "Neem tree Neem tree Neem tree hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7550573,
+      30.7135916
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4720111034"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4720111034",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "garden-of-annuals-chandigarh-ch",
+    "name": {
+      "en": "Garden of Annuals",
+      "local": "Garden of Annuals"
+    },
+    "names": {
+      "en": "Garden of Annuals"
+    },
+    "searchText": "Garden of Annuals Garden of Annuals Garden of Annuals park Chandigarh CH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7548696,
+      30.7133979
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4720111035"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4720111035",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "rbi-park-chandigarh-ch",
+    "name": {
+      "en": "RBI park",
+      "local": "RBI park"
+    },
+    "names": {
+      "en": "RBI park"
+    },
+    "searchText": "RBI park RBI park RBI park park Chandigarh CH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7549125,
+      30.7132226
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4720111036"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4720111036",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "dlf-chandigarh-ch",
+    "name": {
+      "en": "DLF",
+      "local": "DLF"
+    },
+    "names": {
+      "en": "DLF"
+    },
+    "searchText": "DLF DLF DLF attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7962179,
+      30.7354516
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4723898891"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4723898891",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "park-chandigarh-ch-node-4952624322",
+    "name": {
+      "en": "Park",
+      "local": "Park"
+    },
+    "names": {
+      "en": "Park"
+    },
+    "searchText": "Park Park Park attraction Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7724679,
+      30.717885
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4952624322"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4952624322",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "math-mandir-chandigarh-ch",
+    "name": {
+      "en": "math mandir",
+      "local": "math mandir"
+    },
+    "names": {
+      "en": "math mandir"
+    },
+    "searchText": "math mandir math mandir math mandir hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7823889,
+      30.7214356
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5365402008"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5365402008",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "vally-of-animal-park-chandigarh-ch",
+    "name": {
+      "en": "vally of animal park",
+      "local": "vally of animal park"
+    },
+    "names": {
+      "en": "vally of animal park"
+    },
+    "searchText": "vally of animal park vally of animal park vally of animal park park Chandigarh CH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7511898,
+      30.6928849
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5372054466"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5372054466",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "maison-jeanneret-museum-chandigarh-ch",
+    "name": {
+      "en": "Maison Jeanneret Museum",
+      "local": "Maison Jeanneret Museum"
+    },
+    "names": {
+      "en": "Maison Jeanneret Museum"
+    },
+    "searchText": "Maison Jeanneret Museum Maison Jeanneret Museum Maison Jeanneret Museum museum Chandigarh CH",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.807566,
+      30.7448179
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5607340321"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5607340321",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "tower-of-shadows-chandigarh-ch",
+    "name": {
+      "en": "Tower of Shadows",
+      "local": "Tower of Shadows"
+    },
+    "names": {
+      "en": "Tower of Shadows"
+    },
+    "searchText": "Tower of Shadows Tower of Shadows Tower of Shadows monument Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8040942,
+      30.7596107
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5790192353"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5790192353",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "sukhna-lake-viewpoint-chandigarh-ch",
+    "name": {
+      "en": "Sukhna Lake viewpoint",
+      "hi": "सुखना झील",
+      "local": "Sukhna Lake viewpoint"
+    },
+    "names": {
+      "en": "Sukhna Lake viewpoint",
+      "hi": "सुखना झील"
+    },
+    "searchText": "Sukhna Lake viewpoint सुखना झील Sukhna Lake viewpoint Sukhna Lake viewpoint सुखना झील viewpoint Chandigarh CH",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8104866,
+      30.7446553
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5839948187"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5839948187",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "international-dolls-museum-chandigarh-ch",
+    "name": {
+      "en": "International Dolls Museum",
+      "local": "International Dolls Museum"
+    },
+    "names": {
+      "en": "International Dolls Museum"
+    },
+    "searchText": "International Dolls Museum International Dolls Museum International Dolls Museum museum Chandigarh CH",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.770962,
+      30.7413426
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5839948188"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5839948188",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "geometric-hill-chandigarh-ch",
+    "name": {
+      "en": "Geometric Hill",
+      "local": "Geometric Hill"
+    },
+    "names": {
+      "en": "Geometric Hill"
+    },
+    "searchText": "Geometric Hill Geometric Hill Geometric Hill monument Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8037743,
+      30.7589661
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5846373585"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5846373585",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-garden-near-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Unnamed garden near Chandigarh",
+      "local": "Unnamed garden near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed garden near Chandigarh"
+    },
+    "searchText": "Unnamed garden near Chandigarh Unnamed garden near Chandigarh garden Chandigarh CH",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7348008,
+      30.7435274
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6031405978"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6031405978",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "park-no-2-chandigarh-ch",
+    "name": {
+      "en": "park no 2",
+      "local": "park no 2"
+    },
+    "names": {
+      "en": "park no 2"
+    },
+    "searchText": "park no 2 park no 2 park no 2 Chandigarh park Chandigarh CH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7882335,
+      30.6924657
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7647524157"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7647524157",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "cactus-park-chandigarh-ch",
+    "name": {
+      "en": "Cactus Park",
+      "local": "Cactus Park"
+    },
+    "names": {
+      "en": "Cactus Park"
+    },
+    "searchText": "Cactus Park Cactus Park Cactus Park Chandigarh park Chandigarh CH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7876978,
+      30.6933119
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7647535453"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7647535453",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "mat-makers-market-bamboo-chandigarh-ch",
+    "name": {
+      "en": "Mat makers Market Bamboo",
+      "local": "Mat makers Market Bamboo"
+    },
+    "names": {
+      "en": "Mat makers Market Bamboo"
+    },
+    "searchText": "Mat makers Market Bamboo Mat makers Market Bamboo Mat makers Market Bamboo market Chandigarh CH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.771363,
+      30.7304359
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8940414325"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8940414325",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "dr-br-ambedkar-stadium-chandigarh-ch",
+    "name": {
+      "en": "Dr. BR Ambedkar Stadium",
+      "local": "Dr. BR Ambedkar Stadium"
+    },
+    "names": {
+      "etymology:wikidata": "Q231690",
+      "en": "Dr. BR Ambedkar Stadium"
+    },
+    "searchText": "Dr. BR Ambedkar Stadium Dr. BR Ambedkar Stadium Q231690 Dr. BR Ambedkar Stadium park Chandigarh CH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8104003,
+      30.7726514
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9306783889"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9306783889",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "gurudwara-dukh-niwaran-sahib-chandigarh-ch",
+    "name": {
+      "en": "Gurudwara Dukh Niwaran Sahib",
+      "local": "Gurudwara Dukh Niwaran Sahib"
+    },
+    "names": {
+      "en": "Gurudwara Dukh Niwaran Sahib"
+    },
+    "searchText": "Gurudwara Dukh Niwaran Sahib Gurudwara Dukh Niwaran Sahib Gurudwara Dukh Niwaran Sahib gurudwara Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.810461,
+      30.7751401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9306783891"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9306783891",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "bhawani-mata-mandir-chandigarh-ch",
+    "name": {
+      "en": "Bhawani Mata Mandir",
+      "local": "Bhawani Mata Mandir"
+    },
+    "names": {
+      "en": "Bhawani Mata Mandir"
+    },
+    "searchText": "Bhawani Mata Mandir Bhawani Mata Mandir Bhawani Mata Mandir hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8128707,
+      30.7763753
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9306783892"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9306783892",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "martyrs-memorial-chandigarh-ch",
+    "name": {
+      "en": "Martyrs Memorial",
+      "local": "Martyrs Memorial"
+    },
+    "names": {
+      "en": "Martyrs Memorial"
+    },
+    "searchText": "Martyrs Memorial Martyrs Memorial Martyrs Memorial monument Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8048905,
+      30.7594636
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10593797001"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10593797001",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "sanatan-dharm-mandir-chandigarh-ch",
+    "name": {
+      "en": "Sanatan Dharm Mandir",
+      "local": "Sanatan Dharm Mandir"
+    },
+    "names": {
+      "en": "Sanatan Dharm Mandir"
+    },
+    "searchText": "Sanatan Dharm Mandir Sanatan Dharm Mandir Sanatan Dharm Mandir Chandigarh, Punjab hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh, punjab",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh, Punjab",
+    "deity": null,
+    "coordinates": [
+      76.7727825,
+      30.7466493
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10596069285"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10596069285",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "shri-dera-thakur-dwara-chandigarh-ch",
+    "name": {
+      "en": "Shri Dera Thakur Dwara",
+      "local": "Shri Dera Thakur Dwara"
+    },
+    "names": {
+      "en": "Shri Dera Thakur Dwara"
+    },
+    "searchText": "Shri Dera Thakur Dwara Shri Dera Thakur Dwara Shri Dera Thakur Dwara Chandigarh, Punjab hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh, punjab",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh, Punjab",
+    "deity": null,
+    "coordinates": [
+      76.7959192,
+      30.6803615
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10596160568"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10596160568",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "prachin-hanuman-mandir-chandigarh-ch",
+    "name": {
+      "en": "Prachin Hanuman Mandir",
+      "local": "Prachin Hanuman Mandir"
+    },
+    "names": {
+      "en": "Prachin Hanuman Mandir"
+    },
+    "searchText": "Prachin Hanuman Mandir Prachin Hanuman Mandir Prachin Hanuman Mandir Hanuman hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      76.7788455,
+      30.7132514
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11064290971"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11064290971",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "gurudwara-sahib-chandigarh-ch",
+    "name": {
+      "en": "Gurudwara Sahib",
+      "local": "Gurudwara Sahib"
+    },
+    "names": {
+      "en": "Gurudwara Sahib"
+    },
+    "searchText": "Gurudwara Sahib Gurudwara Sahib Gurudwara Sahib gurudwara Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7679227,
+      30.7336827
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11143976892"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11143976892",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "gurdwara-shri-bagh-shaheedan-chandigarh-ch",
+    "name": {
+      "en": "Gurdwara Shri Bagh Shaheedan",
+      "local": "Gurdwara Shri Bagh Shaheedan"
+    },
+    "names": {
+      "en": "Gurdwara Shri Bagh Shaheedan"
+    },
+    "searchText": "Gurdwara Shri Bagh Shaheedan Gurdwara Shri Bagh Shaheedan Gurdwara Shri Bagh Shaheedan gurudwara Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7536436,
+      30.7161867
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11143992565"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11143992565",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "shri-radha-krishna-mandir-chandigarh-ch",
+    "name": {
+      "en": "shri Radha Krishna mandir",
+      "local": "shri Radha Krishna mandir"
+    },
+    "names": {
+      "en": "shri Radha Krishna mandir"
+    },
+    "searchText": "shri Radha Krishna mandir shri Radha Krishna mandir shri Radha Krishna mandir shrine Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "sanatan_dharma",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.76482,
+      30.7189756
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11691617171"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11691617171",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "indian-air-force-heritage-center-chandigarh-ch",
+    "name": {
+      "en": "Indian Air Force Heritage Center",
+      "local": "Indian Air Force Heritage Center"
+    },
+    "names": {
+      "en": "Indian Air Force Heritage Center"
+    },
+    "searchText": "Indian Air Force Heritage Center Indian Air Force Heritage Center Indian Air Force Heritage Center museum Chandigarh CH",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7911412,
+      30.7394552
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11897121927"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11897121927",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "puppet-museum-chandigarh-ch",
+    "name": {
+      "en": "Puppet Museum",
+      "local": "Puppet Museum"
+    },
+    "names": {
+      "en": "Puppet Museum"
+    },
+    "searchText": "Puppet Museum Puppet Museum Puppet Museum museum Chandigarh CH",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8083677,
+      30.7527692
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11905918056"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11905918056",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-aquarium-near-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Unnamed aquarium near Chandigarh",
+      "local": "Unnamed aquarium near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed aquarium near Chandigarh"
+    },
+    "searchText": "Unnamed aquarium near Chandigarh Unnamed aquarium near Chandigarh aquarium Chandigarh CH",
+    "type": "adventure",
+    "tags": [
+      "aquarium",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "aquarium"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8075288,
+      30.7519722
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11905918058"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11905918058",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "jai-shiv-triveni-temple-chandigarh-ch",
+    "name": {
+      "en": "Jai Shiv Triveni Temple",
+      "local": "Jai Shiv Triveni Temple"
+    },
+    "names": {
+      "en": "Jai Shiv Triveni Temple"
+    },
+    "searchText": "Jai Shiv Triveni Temple Jai Shiv Triveni Temple Jai Shiv Triveni Temple Chandigarh hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7691523,
+      30.7349002
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12596982040"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12596982040",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "first-baptist-church-chandigarh-ch",
+    "name": {
+      "en": "First Baptist Church",
+      "local": "First Baptist Church"
+    },
+    "names": {
+      "en": "First Baptist Church"
+    },
+    "searchText": "First Baptist Church First Baptist Church First Baptist Church Chandigarh church Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7515713,
+      30.7097395
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597008665"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597008665",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "isckon-temple-chandigarh-ch",
+    "name": {
+      "en": "Isckon temple",
+      "local": "Isckon temple"
+    },
+    "names": {
+      "en": "Isckon temple"
+    },
+    "searchText": "Isckon temple Isckon temple Isckon temple Chandigarh hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7607789,
+      30.7343478
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597032795"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597032795",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "gurudwara-shri-santsar-sahib-chandigarh-ch",
+    "name": {
+      "en": "Gurudwara Shri Santsar Sahib",
+      "local": "Gurudwara Shri Santsar Sahib"
+    },
+    "names": {
+      "en": "Gurudwara Shri Santsar Sahib"
+    },
+    "searchText": "Gurudwara Shri Santsar Sahib Gurudwara Shri Santsar Sahib Gurudwara Shri Santsar Sahib CHANDIGARH gurudwara Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "gurudwara",
+      "sikh",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "gurudwara"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "CHANDIGARH",
+    "deity": null,
+    "coordinates": [
+      76.7387587,
+      30.7458218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597039125"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597039125",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "sri-jagannath-mandir-chandigarh-ch",
+    "name": {
+      "en": "Sri Jagannath Mandir",
+      "local": "Sri Jagannath Mandir"
+    },
+    "names": {
+      "en": "Sri Jagannath Mandir"
+    },
+    "searchText": "Sri Jagannath Mandir Sri Jagannath Mandir Sri Jagannath Mandir Chandigarh hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7763343,
+      30.7040375
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597187788"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597187788",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "karthik-mandir-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Karthik Mandir, Chandigarh",
+      "local": "Karthik Mandir, Chandigarh"
+    },
+    "names": {
+      "en": "Karthik Mandir, Chandigarh"
+    },
+    "searchText": "Karthik Mandir, Chandigarh Karthik Mandir, Chandigarh Karthik Mandir, Chandigarh Chandigarh hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7767945,
+      30.7034833
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597190274"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597190274",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "shree-gugga-madi-sankat-mochan-hanuman-temple-20c-chandigarh-chandigarh-ch",
+    "name": {
+      "en": "Shree Gugga Madi Sankat Mochan Hanuman Temple, 20C Chandigarh",
+      "local": "Shree Gugga Madi Sankat Mochan Hanuman Temple, 20C Chandigarh"
+    },
+    "names": {
+      "en": "Shree Gugga Madi Sankat Mochan Hanuman Temple, 20C Chandigarh"
+    },
+    "searchText": "Shree Gugga Madi Sankat Mochan Hanuman Temple, 20C Chandigarh Shree Gugga Madi Sankat Mochan Hanuman Temple, 20C Chandigarh Shree Gugga Madi Sankat Mochan Hanuman Temple, 20C Chandigarh CHANDIGARH Hanuman hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "CHANDIGARH",
+    "deity": "Hanuman",
+    "coordinates": [
+      76.7814837,
+      30.7208358
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597194460"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597194460",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "shri-laxmi-narayan-temple-chandigarh-ch",
+    "name": {
+      "en": "Shri Laxmi Narayan Temple",
+      "local": "Shri Laxmi Narayan Temple"
+    },
+    "names": {
+      "en": "Shri Laxmi Narayan Temple"
+    },
+    "searchText": "Shri Laxmi Narayan Temple Shri Laxmi Narayan Temple Shri Laxmi Narayan Temple CHANDIGARH hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "CHANDIGARH",
+    "deity": null,
+    "coordinates": [
+      76.7807146,
+      30.7209948
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597194461"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597194461",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "shiv-mandir-chandigarh-ch-node-12597200153",
+    "name": {
+      "en": "Shiv Mandir",
+      "local": "Shiv Mandir"
+    },
+    "names": {
+      "en": "Shiv Mandir"
+    },
+    "searchText": "Shiv Mandir Shiv Mandir Shiv Mandir Chandigarh hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.776579,
+      30.7037805
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597200153"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597200153",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "bangle-waali-masjid-chandigarh-ch",
+    "name": {
+      "en": "Bangle Waali Masjid",
+      "local": "Bangle Waali Masjid"
+    },
+    "names": {
+      "en": "Bangle Waali Masjid"
+    },
+    "searchText": "Bangle Waali Masjid Bangle Waali Masjid Bangle Waali Masjid Chandigarh mosque Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:chandigarh",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": "Chandigarh",
+    "deity": null,
+    "coordinates": [
+      76.7784538,
+      30.7013175
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12597205435"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12597205435",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-chandigarh-chandigarh-ch-node-12749607203",
+    "name": {
+      "en": "Unnamed hindu temple near Chandigarh",
+      "local": "Unnamed hindu temple near Chandigarh"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Chandigarh"
+    },
+    "searchText": "Unnamed hindu temple near Chandigarh Unnamed hindu temple near Chandigarh hindu temple Chandigarh CH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7766698,
+      30.7035356
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12749607203"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12749607203",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  },
+  {
+    "slug": "chandigarh-war-memorial-chandigarh-ch",
+    "name": {
+      "en": "Chandigarh War Memorial",
+      "local": "Chandigarh War Memorial"
+    },
+    "names": {
+      "en": "Chandigarh War Memorial"
+    },
+    "searchText": "Chandigarh War Memorial Chandigarh War Memorial Chandigarh War Memorial memorial Chandigarh CH",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "chandigarh"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "CH",
+    "districtSlug": "chandigarh",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7966388,
+      30.7586256
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 3,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14527596706"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14527596706",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:06:11.476Z"
+  }
+]

@@ -1,0 +1,1334 @@
+[
+  {
+    "osmId": "node/353011250",
+    "name": "Boathouse",
+    "coordinates": [
+      77.1475507,
+      8.5353942
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/360376513",
+    "name": "Watch Tower",
+    "coordinates": [
+      77.1471728,
+      8.5354979
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/1053621184",
+    "name": "Sunset Point",
+    "coordinates": [
+      77.5557978,
+      8.0778131
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/1207709813",
+    "name": "View Tower",
+    "coordinates": [
+      77.5462271,
+      8.0780036
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/2592708044",
+    "name": "Sanguthurai Beach",
+    "coordinates": [
+      77.4252729,
+      8.100211
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/2592708079",
+    "name": null,
+    "coordinates": [
+      77.4245921,
+      8.1004879
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/4005985061",
+    "name": "Sunset viewpoint",
+    "coordinates": [
+      77.5316171,
+      8.0781052
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/4005985062",
+    "name": "Sunset Viewpoint",
+    "coordinates": [
+      77.5318259,
+      8.0781806
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/4679946991",
+    "name": "Dhyan mandapam",
+    "coordinates": [
+      77.5558429,
+      8.0779078
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/5312448106",
+    "name": "കൊണ്ടകെട്ടി മല",
+    "coordinates": [
+      77.2153795,
+      8.4719797
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7045927502",
+    "name": "Irumbil Puliyinkeezh Sree Bhadrakali Temple",
+    "coordinates": [
+      77.0970608,
+      8.3995833
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7045927503",
+    "name": "Kuthiravachaan Kovil",
+    "coordinates": [
+      77.0967939,
+      8.3978843
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7082024970",
+    "name": "Mutharamman Temple",
+    "coordinates": [
+      77.1093502,
+      8.3884965
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7082055416",
+    "name": "Amaravila Town Masjid",
+    "coordinates": [
+      77.1103075,
+      8.3881582
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7087768088",
+    "name": "Sree Bhadrakaali Devi Temple, Anavoor",
+    "coordinates": [
+      77.1352748,
+      8.4442321
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7118814643",
+    "name": "Mannoor Mannadi Nagarkavu Bhagavathi Temple",
+    "coordinates": [
+      77.1213188,
+      8.4222965
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7118947250",
+    "name": "Sree Neelakeshi Temple",
+    "coordinates": [
+      77.1099755,
+      8.4229069
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7118947251",
+    "name": null,
+    "coordinates": [
+      77.1087599,
+      8.4229968
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7119328954",
+    "name": "Aruvikkara Siva Bhagavathi Temple",
+    "coordinates": [
+      77.1257043,
+      8.4211775
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7119328955",
+    "name": "Yakshiamman Temple",
+    "coordinates": [
+      77.1256741,
+      8.4212673
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7119386371",
+    "name": "Sree Bhadrakali Temple,Thathiyoor",
+    "coordinates": [
+      77.1305571,
+      8.4204763
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7121666445",
+    "name": "csi amaravila",
+    "coordinates": [
+      77.115382,
+      8.3863559
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7124437192",
+    "name": null,
+    "coordinates": [
+      77.1214272,
+      8.4260072
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7128119130",
+    "name": "MCYM",
+    "coordinates": [
+      77.1452706,
+      8.4801243
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7128128656",
+    "name": "udiyankulangara public market",
+    "coordinates": [
+      77.1200114,
+      8.379576
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7130166716",
+    "name": "Mahadeva Temple",
+    "coordinates": [
+      77.1349128,
+      8.4790157
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7130166726",
+    "name": "Muslim",
+    "coordinates": [
+      77.1104319,
+      8.4960529
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7130214549",
+    "name": "st.Aibert church",
+    "coordinates": [
+      77.0970218,
+      8.5076509
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7130386647",
+    "name": "koil",
+    "coordinates": [
+      77.1143957,
+      8.4134232
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7389579575",
+    "name": "St .Paul's Loutheran Church",
+    "coordinates": [
+      77.1017046,
+      8.5677916
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7389579578",
+    "name": "Sree Narayana Guru mandhiram",
+    "coordinates": [
+      77.1005692,
+      8.5668457
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7390324485",
+    "name": "Church Of God",
+    "coordinates": [
+      77.1002955,
+      8.5602344
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570699",
+    "name": "Kuttichal Sree Dharmashastha Temple",
+    "coordinates": [
+      77.1001614,
+      8.5647191
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570716",
+    "name": "Prarthana Koodaram",
+    "coordinates": [
+      77.1029305,
+      8.5591225
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570736",
+    "name": "Lourdes Matha Church",
+    "coordinates": [
+      77.1013379,
+      8.5590871
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570752",
+    "name": "Durga Devi Temple ,Thozhuthinkara",
+    "coordinates": [
+      77.1032273,
+      8.5611951
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570759",
+    "name": "C.S.I. Church Paruthippally",
+    "coordinates": [
+      77.1035067,
+      8.5646422
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570768",
+    "name": "Kuttichal Market",
+    "coordinates": [
+      77.1029737,
+      8.5654554
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570770",
+    "name": "Juma Masjid",
+    "coordinates": [
+      77.1022315,
+      8.5669066
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7391570796",
+    "name": "Juma Masjid Kallod",
+    "coordinates": [
+      77.0969558,
+      8.5582956
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7444170085",
+    "name": null,
+    "coordinates": [
+      77.14296,
+      8.3558059
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7444256463",
+    "name": "sree dharma shastha temple",
+    "coordinates": [
+      77.147888,
+      8.3496772
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7476309376",
+    "name": "kottamom market",
+    "coordinates": [
+      77.1304307,
+      8.3711945
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7478400133",
+    "name": "Lady Of Health Shrine",
+    "coordinates": [
+      77.5725591,
+      8.2957141
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7632407120",
+    "name": "Anchumaramkaala, CSI church",
+    "coordinates": [
+      77.1847551,
+      8.4419047
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7632551525",
+    "name": "kiliyoor sree subramanya skshetram, kiliyoor",
+    "coordinates": [
+      77.1757329,
+      8.4542296
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7632946955",
+    "name": "yakshiamman temple",
+    "coordinates": [
+      77.0979985,
+      8.3717834
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7632946961",
+    "name": null,
+    "coordinates": [
+      77.1079557,
+      8.3753442
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7632946968",
+    "name": "Maheswaram sree shiva parvathy temple",
+    "coordinates": [
+      77.0977306,
+      8.3679602
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7633019326",
+    "name": "Parayal Devi Kshetram",
+    "coordinates": [
+      77.1350442,
+      8.4741712
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7633124792",
+    "name": "CSI",
+    "coordinates": [
+      77.1314418,
+      8.4738678
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7634809455",
+    "name": "Parassala Juma Masjid",
+    "coordinates": [
+      77.1537622,
+      8.3424852
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7634809482",
+    "name": null,
+    "coordinates": [
+      77.1525048,
+      8.3502747
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7636135468",
+    "name": null,
+    "coordinates": [
+      77.1962341,
+      8.440312
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7640384556",
+    "name": "Major Sree Bhagavathi Temple",
+    "coordinates": [
+      77.200176,
+      8.4467458
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7654963466",
+    "name": "JNAG church",
+    "coordinates": [
+      77.1515597,
+      8.3348316
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7655196302",
+    "name": "AMC church",
+    "coordinates": [
+      77.1502722,
+      8.3309693
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7713181546",
+    "name": "Thrikannapuram madadhevan and vishnu temple",
+    "coordinates": [
+      77.1065699,
+      8.3810568
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7726163577",
+    "name": "Yogheeshapuram Mahadeva Temple",
+    "coordinates": [
+      77.107242,
+      8.3809425
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7765646198",
+    "name": "New India Church Of God",
+    "coordinates": [
+      77.1984665,
+      8.4727278
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7765648629",
+    "name": "Sasthampara Temple",
+    "coordinates": [
+      77.1359774,
+      8.4334795
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7803265528",
+    "name": "Alanada Market",
+    "coordinates": [
+      77.098694,
+      8.5285207
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813748853",
+    "name": null,
+    "coordinates": [
+      77.1857356,
+      8.5098937
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813748856",
+    "name": null,
+    "coordinates": [
+      77.2083949,
+      8.5543712
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813748860",
+    "name": null,
+    "coordinates": [
+      77.2114848,
+      8.5153263
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787889",
+    "name": null,
+    "coordinates": [
+      77.324438,
+      8.5581057
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787895",
+    "name": null,
+    "coordinates": [
+      77.399454,
+      8.5574267
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787896",
+    "name": null,
+    "coordinates": [
+      77.1821307,
+      8.5362074
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787901",
+    "name": null,
+    "coordinates": [
+      77.3364543,
+      8.5530981
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787902",
+    "name": null,
+    "coordinates": [
+      77.1817874,
+      8.4890112
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787909",
+    "name": null,
+    "coordinates": [
+      77.2856855,
+      8.5676965
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787916",
+    "name": null,
+    "coordinates": [
+      77.1426057,
+      8.5255972
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7813787919",
+    "name": null,
+    "coordinates": [
+      77.3164558,
+      8.5612461
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/7832068609",
+    "name": "Vazhichal junction",
+    "coordinates": [
+      77.1699844,
+      8.4940762
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8074130187",
+    "name": "CSI Anappara",
+    "coordinates": [
+      77.1951804,
+      8.4539739
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8078221262",
+    "name": "CSI Manakkala",
+    "coordinates": [
+      77.1398264,
+      8.498073
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8078221263",
+    "name": "ECI Manakkala",
+    "coordinates": [
+      77.1408538,
+      8.4993043
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8313695432",
+    "name": "workship place",
+    "coordinates": [
+      77.0997692,
+      8.5106833
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8320963034",
+    "name": "mylottumuzhi market",
+    "coordinates": [
+      77.0987616,
+      8.5106321
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8533326707",
+    "name": "fish and birds Aquarium",
+    "coordinates": [
+      77.1016996,
+      8.3887552
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8573999754",
+    "name": null,
+    "coordinates": [
+      77.1326034,
+      8.493414
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8574022721",
+    "name": null,
+    "coordinates": [
+      77.1199653,
+      8.4923937
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8574023108",
+    "name": null,
+    "coordinates": [
+      77.1157274,
+      8.4933452
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8574094779",
+    "name": null,
+    "coordinates": [
+      77.105879,
+      8.4740678
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8574133339",
+    "name": "Kizhakkathil Devi Kshethram",
+    "coordinates": [
+      77.1058723,
+      8.4740907
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8574249260",
+    "name": null,
+    "coordinates": [
+      77.1028072,
+      8.4794855
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8574258301",
+    "name": "Sree Sidhi vinayaka temple",
+    "coordinates": [
+      77.1031724,
+      8.4718188
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8843848410",
+    "name": "Ayyapa Temple,Thattittambalam",
+    "coordinates": [
+      77.1820221,
+      8.4006883
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/8986528005",
+    "name": "Sri Bhadrakali Amman Koil",
+    "coordinates": [
+      77.5619424,
+      8.4677158
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9036637967",
+    "name": "kuravara market",
+    "coordinates": [
+      77.1267504,
+      8.4897043
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9038526440",
+    "name": "Thamburan Temple",
+    "coordinates": [
+      77.1246291,
+      8.4911813
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9042551237",
+    "name": "St Joseph Church Vattaparambu",
+    "coordinates": [
+      77.1461112,
+      8.4849012
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9043766915",
+    "name": "St Mary's Church Kuravara",
+    "coordinates": [
+      77.1322239,
+      8.484722
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9043782918",
+    "name": "St Thomas Church",
+    "coordinates": [
+      77.1252854,
+      8.4821985
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9043872005",
+    "name": "St.Joseph Syro malankara catholic church Neerazhikonam poozhanadu",
+    "coordinates": [
+      77.1342934,
+      8.5131933
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9044734721",
+    "name": "Thamburam Ayyapa Temple",
+    "coordinates": [
+      77.1742954,
+      8.4857839
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9044777745",
+    "name": "CSI Church Chettikkunnu",
+    "coordinates": [
+      77.1442615,
+      8.5076613
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9044969622",
+    "name": "Marayavila Devi Temple",
+    "coordinates": [
+      77.1641365,
+      8.4998735
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9048713721",
+    "name": "Brothern Church",
+    "coordinates": [
+      77.1390908,
+      8.496792
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9048737403",
+    "name": "Panayarathala Sri Chamundi Devi Temple",
+    "coordinates": [
+      77.1382731,
+      8.5033532
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9083572386",
+    "name": "Keezharoor Market",
+    "coordinates": [
+      77.1142669,
+      8.4599337
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9094980297",
+    "name": "All saints market",
+    "coordinates": [
+      77.3172461,
+      8.1242489
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9094990537",
+    "name": "St. Helen's Shrine",
+    "coordinates": [
+      77.3177071,
+      8.1228155
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9099963728",
+    "name": "St Peters Worship Center",
+    "coordinates": [
+      77.1073329,
+      8.4577293
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9230038836",
+    "name": null,
+    "coordinates": [
+      77.4086233,
+      8.5690147
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9362989439",
+    "name": "IPC BERSHEBA CHIRAKONAM",
+    "coordinates": [
+      77.1524451,
+      8.3606158
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9362989936",
+    "name": "salom penthacostal church",
+    "coordinates": [
+      77.1520078,
+      8.3589182
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9517210257",
+    "name": null,
+    "coordinates": [
+      77.4705648,
+      8.4566242
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9634629656",
+    "name": "Puliyara Bagavathi temple",
+    "coordinates": [
+      77.1599431,
+      8.4659669
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/9875854761",
+    "name": "Public Market, Parassala",
+    "coordinates": [
+      77.1604115,
+      8.3465676
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10131900359",
+    "name": null,
+    "coordinates": [
+      77.5371604,
+      8.5133136
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10131900361",
+    "name": null,
+    "coordinates": [
+      77.5425896,
+      8.5141272
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10131900362",
+    "name": null,
+    "coordinates": [
+      77.5462775,
+      8.5148581
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10131900365",
+    "name": null,
+    "coordinates": [
+      77.5574358,
+      8.5144192
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10131900369",
+    "name": null,
+    "coordinates": [
+      77.5616879,
+      8.5077319
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10131900370",
+    "name": null,
+    "coordinates": [
+      77.5730678,
+      8.5093301
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10713139417",
+    "name": null,
+    "coordinates": [
+      77.4757523,
+      8.419997
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10713139420",
+    "name": null,
+    "coordinates": [
+      77.4724017,
+      8.4510733
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10713139421",
+    "name": null,
+    "coordinates": [
+      77.5076911,
+      8.386394
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10715793555",
+    "name": null,
+    "coordinates": [
+      77.45514,
+      8.5669266
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10715793558",
+    "name": null,
+    "coordinates": [
+      77.4674577,
+      8.4658798
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10715793560",
+    "name": null,
+    "coordinates": [
+      77.4794595,
+      8.4979303
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10715793561",
+    "name": null,
+    "coordinates": [
+      77.4574772,
+      8.4941819
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10715793562",
+    "name": null,
+    "coordinates": [
+      77.4369478,
+      8.5051773
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/10715793566",
+    "name": null,
+    "coordinates": [
+      77.4961989,
+      8.4791877
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11043962505",
+    "name": "Neyyar Wildlife Sanctuary",
+    "coordinates": [
+      77.1727415,
+      8.5609971
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11064654712",
+    "name": "Aquarium",
+    "coordinates": [
+      77.1470993,
+      8.5335297
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11064803908",
+    "name": null,
+    "coordinates": [
+      77.1441765,
+      8.5350144
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11115773634",
+    "name": "Kalavara Margin Free Market",
+    "coordinates": [
+      77.1893232,
+      8.4117132
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11115773635",
+    "name": "Panachamoodu Public Market",
+    "coordinates": [
+      77.1942894,
+      8.4284175
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11345335206",
+    "name": "Anakulam Waterfalls",
+    "coordinates": [
+      77.2013593,
+      8.5059491
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11394466621",
+    "name": "shiva temple",
+    "coordinates": [
+      77.1344316,
+      8.3378003
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535630617",
+    "name": "Sriman Narayanaswami Temple",
+    "coordinates": [
+      77.5643392,
+      8.0929592
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535634826",
+    "name": null,
+    "coordinates": [
+      77.5350124,
+      8.4400978
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657092",
+    "name": null,
+    "coordinates": [
+      77.5584297,
+      8.4657669
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657094",
+    "name": null,
+    "coordinates": [
+      77.5588617,
+      8.4517085
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657096",
+    "name": null,
+    "coordinates": [
+      77.5599115,
+      8.461876
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657097",
+    "name": null,
+    "coordinates": [
+      77.5598565,
+      8.4886068
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657098",
+    "name": null,
+    "coordinates": [
+      77.559518,
+      8.4920166
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657099",
+    "name": null,
+    "coordinates": [
+      77.5593741,
+      8.4928199
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657100",
+    "name": null,
+    "coordinates": [
+      77.5578565,
+      8.5087447
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535657101",
+    "name": null,
+    "coordinates": [
+      77.5580865,
+      8.5116817
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/11535753771",
+    "name": null,
+    "coordinates": [
+      77.57473,
+      8.1954645
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/13059761232",
+    "name": null,
+    "coordinates": [
+      77.572817,
+      8.236679
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/13678016199",
+    "name": "Thirunivasam Church",
+    "coordinates": [
+      77.1556114,
+      8.475697
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/13715907301",
+    "name": "കൂനിച്ചി മല",
+    "coordinates": [
+      77.2096685,
+      8.4700687
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/13913504194",
+    "name": "Crocodile Rehabilitation and Research Centre",
+    "coordinates": [
+      77.1495696,
+      8.5341694
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  },
+  {
+    "osmId": "node/14419988201",
+    "name": "പൊഴിയല്ലൂർ ശ്രീ മഹാവിഷ്ണു ക്ഷേത്രം",
+    "coordinates": [
+      77.115489,
+      8.4734885
+    ],
+    "reason": "outside_kanniyakumari_polygon"
+  }
+]

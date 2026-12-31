@@ -2,17 +2,15 @@
   "name": "@bharatyatra/shared",
   "version": "1.0.0",
   "type": "module",
-  "main": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "main": "./src/index.js",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "import": "./src/index.js"
     }
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "node -e \"console.log('shared JS ready')\"",
+    "typecheck": "node -e \"console.log('JavaScript workspace — no tsc needed')\"",
     "test": "vitest run"
   },
   "dependencies": {

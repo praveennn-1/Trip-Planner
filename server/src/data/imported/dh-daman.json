@@ -1,0 +1,608 @@
+[
+  {
+    "slug": "unnamed-attraction-near-daman-daman-dh",
+    "name": {
+      "en": "Unnamed attraction near Daman",
+      "local": "Unnamed attraction near Daman"
+    },
+    "names": {
+      "en": "Unnamed attraction near Daman"
+    },
+    "searchText": "Unnamed attraction near Daman Unnamed attraction near Daman attraction Daman DH",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8558916,
+      20.373273
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1519122471"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1519122471",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.300Z"
+  },
+  {
+    "slug": "samudra-dev-mandir-daman-dh",
+    "name": {
+      "en": "samudra dev mandir",
+      "local": "samudra dev mandir"
+    },
+    "names": {
+      "en": "samudra dev mandir"
+    },
+    "searchText": "samudra dev mandir samudra dev mandir samudra dev mandir hindu temple Daman DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8316267,
+      20.4126742
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600579322"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600579322",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.313Z"
+  },
+  {
+    "slug": "dubai-market-nani-daman-daman-dh",
+    "name": {
+      "en": "Dubai Market,Nani Daman",
+      "local": "Dubai Market,Nani Daman"
+    },
+    "names": {
+      "en": "Dubai Market,Nani Daman"
+    },
+    "searchText": "Dubai Market,Nani Daman Dubai Market,Nani Daman Dubai Market,Nani Daman market Daman DH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8337407,
+      20.4172042
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": "Mo-Su 08:00-18:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600579325"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600579325",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.313Z"
+  },
+  {
+    "slug": "satyanarayan-temple-daman-dh",
+    "name": {
+      "en": "SatyaNarayan Temple",
+      "local": "SatyaNarayan Temple"
+    },
+    "names": {
+      "en": "SatyaNarayan Temple"
+    },
+    "searchText": "SatyaNarayan Temple SatyaNarayan Temple SatyaNarayan Temple hindu temple Daman DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8318712,
+      20.4185666
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600579328"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600579328",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.314Z"
+  },
+  {
+    "slug": "jalaram-temple-nani-daman-daman-dh",
+    "name": {
+      "en": "Jalaram temple, Nani Daman",
+      "local": "Jalaram temple, Nani Daman"
+    },
+    "names": {
+      "en": "Jalaram temple, Nani Daman"
+    },
+    "searchText": "Jalaram temple, Nani Daman Jalaram temple, Nani Daman Jalaram temple, Nani Daman hindu temple Daman DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8326624,
+      20.4207057
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600579330"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600579330",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.314Z"
+  },
+  {
+    "slug": "devka-beach-nani-daman-daman-dh",
+    "name": {
+      "en": "Devka beach ,Nani Daman",
+      "local": "Devka beach ,Nani Daman"
+    },
+    "names": {
+      "en": "Devka beach ,Nani Daman"
+    },
+    "searchText": "Devka beach ,Nani Daman Devka beach ,Nani Daman Devka beach ,Nani Daman park Daman DH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8330755,
+      20.4458879
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600579333"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600579333",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.314Z"
+  },
+  {
+    "slug": "mahalakshmi-temple-daman-dh",
+    "name": {
+      "en": "Mahalakshmi Temple",
+      "local": "Mahalakshmi Temple"
+    },
+    "names": {
+      "en": "Mahalakshmi Temple"
+    },
+    "searchText": "Mahalakshmi Temple Mahalakshmi Temple Mahalakshmi Temple hindu temple Daman DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8342656,
+      20.4151078
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600601959"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600601959",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.314Z"
+  },
+  {
+    "slug": "vishwakarma-temple-daman-dh",
+    "name": {
+      "en": "vishwakarma temple",
+      "local": "vishwakarma temple"
+    },
+    "names": {
+      "en": "vishwakarma temple"
+    },
+    "searchText": "vishwakarma temple vishwakarma temple vishwakarma temple hindu temple Daman DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8335521,
+      20.4182147
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600601960"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600601960",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  },
+  {
+    "slug": "vegetable-market-daman-dh",
+    "name": {
+      "en": "Vegetable Market",
+      "local": "Vegetable Market"
+    },
+    "names": {
+      "en": "Vegetable Market"
+    },
+    "searchText": "Vegetable Market Vegetable Market Vegetable Market market Daman DH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8353009,
+      20.4167517
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": "Mo-Su 08:00-17:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600609736"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600609736",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  },
+  {
+    "slug": "bhidbhanjan-mahadev-temple-daman-dh",
+    "name": {
+      "en": "Bhidbhanjan Mahadev Temple",
+      "local": "Bhidbhanjan Mahadev Temple"
+    },
+    "names": {
+      "en": "Bhidbhanjan Mahadev Temple"
+    },
+    "searchText": "Bhidbhanjan Mahadev Temple Bhidbhanjan Mahadev Temple Bhidbhanjan Mahadev Temple hindu temple Daman DH",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8356764,
+      20.4164953
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600617264"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600617264",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  },
+  {
+    "slug": "moti-daman-jetty-park-daman-dh",
+    "name": {
+      "en": "Moti Daman Jetty Park",
+      "local": "Moti Daman Jetty Park"
+    },
+    "names": {
+      "en": "Moti Daman Jetty Park"
+    },
+    "searchText": "Moti Daman Jetty Park Moti Daman Jetty Park Moti Daman Jetty Park park Daman DH",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8350273,
+      20.4102562
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600653810"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600653810",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  },
+  {
+    "slug": "moti-daman-market-daman-dh",
+    "name": {
+      "en": "Moti Daman Market",
+      "local": "Moti Daman Market"
+    },
+    "names": {
+      "en": "Moti Daman Market"
+    },
+    "searchText": "Moti Daman Market Moti Daman Market Moti Daman Market market Daman DH",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8318784,
+      20.3997078
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600653811"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600653811",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  },
+  {
+    "slug": "mashal-chowk-daman-dh",
+    "name": {
+      "en": "Mashal Chowk",
+      "local": "Mashal Chowk"
+    },
+    "names": {
+      "en": "Mashal Chowk"
+    },
+    "searchText": "Mashal Chowk Mashal Chowk Mashal Chowk memorial Daman DH",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8410623,
+      20.4216836
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3600653816"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3600653816",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  },
+  {
+    "slug": "arjungad-fort-daman-dh",
+    "name": {
+      "en": "Arjungad Fort",
+      "local": "Arjungad Fort"
+    },
+    "names": {
+      "en": "Arjungad Fort"
+    },
+    "searchText": "Arjungad Fort Arjungad Fort Arjungad Fort fort Daman DH",
+    "type": "fort_palace",
+    "tags": [
+      "fort",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "fort"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.9119131,
+      20.4318273
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9196813671"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9196813671",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  },
+  {
+    "slug": "fort-indragad-daman-dh",
+    "name": {
+      "en": "Fort Indragad",
+      "local": "Fort Indragad"
+    },
+    "names": {
+      "en": "Fort Indragad"
+    },
+    "searchText": "Fort Indragad Fort Indragad Fort Indragad fort Daman DH",
+    "type": "fort_palace",
+    "tags": [
+      "fort",
+      "osm_import",
+      "daman"
+    ],
+    "categories": [
+      "fort"
+    ],
+    "stateCode": "DH",
+    "districtSlug": "daman",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      72.8471949,
+      20.3621764
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 2,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9196813673"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9196813673",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:07:20.315Z"
+  }
+]

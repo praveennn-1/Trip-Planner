@@ -1,0 +1,443 @@
+[
+  {
+    "osmId": "node/2191995168",
+    "name": "Mattaparai Subramaniyaswamy Temple",
+    "coordinates": [
+      78.2912924,
+      10.6647012
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/2214183742",
+    "name": null,
+    "coordinates": [
+      78.5497848,
+      10.7058998
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/3237468774",
+    "name": "murugan temple, viralimalai",
+    "coordinates": [
+      78.5453816,
+      10.603155
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/3484966125",
+    "name": "Thursday Market",
+    "coordinates": [
+      78.1369653,
+      11.063138
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/3485010302",
+    "name": "Murugan Temple",
+    "coordinates": [
+      78.1432838,
+      11.0665415
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/3494666367",
+    "name": "Kurukkara Karupannasany Temple",
+    "coordinates": [
+      78.138664,
+      11.063469
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/3544722162",
+    "name": "Maariamman Kovil",
+    "coordinates": [
+      78.140084,
+      11.056892
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/3681174239",
+    "name": "Vedanarayana Perumal Thirukovil",
+    "coordinates": [
+      78.3181935,
+      10.9724627
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/3681863682",
+    "name": "Thalamalai hills",
+    "coordinates": [
+      78.3217469,
+      11.0785387
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/4409903547",
+    "name": "St.Santhana Matha",
+    "coordinates": [
+      78.3990201,
+      10.6004511
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/4416267989",
+    "name": "Eswaran Temple",
+    "coordinates": [
+      78.1624707,
+      11.0318595
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/4436428816",
+    "name": "Thalamalai Temple",
+    "coordinates": [
+      78.32545,
+      11.0764484
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/4535183597",
+    "name": null,
+    "coordinates": [
+      77.9299929,
+      11.0618397
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/4535183598",
+    "name": null,
+    "coordinates": [
+      77.9129609,
+      11.0703004
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/4535200489",
+    "name": null,
+    "coordinates": [
+      77.9325289,
+      11.0676065
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5003291553",
+    "name": "Valaukuparai",
+    "coordinates": [
+      78.3086958,
+      11.0799254
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5338397718",
+    "name": null,
+    "coordinates": [
+      78.3863341,
+      11.0285365
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5338398751",
+    "name": null,
+    "coordinates": [
+      78.4217672,
+      10.6078397
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5338398821",
+    "name": "Sri selca vinayaga Aalayam",
+    "coordinates": [
+      78.3856078,
+      11.0787891
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5713785406",
+    "name": null,
+    "coordinates": [
+      78.2833495,
+      11.0583934
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5713785411",
+    "name": null,
+    "coordinates": [
+      78.3308082,
+      10.990652
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5713785412",
+    "name": null,
+    "coordinates": [
+      78.4031627,
+      10.9740257
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5713786228",
+    "name": null,
+    "coordinates": [
+      78.2832417,
+      11.0381672
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/5713786229",
+    "name": null,
+    "coordinates": [
+      78.281847,
+      11.0339346
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6006978086",
+    "name": "Sri Mahamariyamman - Vellur",
+    "coordinates": [
+      78.4865193,
+      10.9349547
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6007052166",
+    "name": "Sri Thirukkameswarar Temple (Ishwarya Mahalakshmi)- Vellur",
+    "coordinates": [
+      78.4870502,
+      10.9367738
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6007057840",
+    "name": "Sri Chelliamman Temple",
+    "coordinates": [
+      78.4824089,
+      10.9417054
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6007063554",
+    "name": "Sri Sadainagamman Temple",
+    "coordinates": [
+      78.4936094,
+      10.9410602
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6007066397",
+    "name": "Chandippu Kovil",
+    "coordinates": [
+      78.4892291,
+      10.9413964
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6007096254",
+    "name": "Bhagavathi Amman Temple - Vellur",
+    "coordinates": [
+      78.4863965,
+      10.9351994
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6007154458",
+    "name": "Sri Mudiyaalamman Temple",
+    "coordinates": [
+      78.5130671,
+      10.9800635
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6140600025",
+    "name": "Pillaiyar Kovil",
+    "coordinates": [
+      77.9526913,
+      11.0770081
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6140600026",
+    "name": "Selva Vinayakar Kovil",
+    "coordinates": [
+      77.9521589,
+      11.078604
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6140600028",
+    "name": "Thangayi amman kovil",
+    "coordinates": [
+      77.9523722,
+      11.079599
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6140600031",
+    "name": "Om shakthi Temple",
+    "coordinates": [
+      77.9524164,
+      11.080794
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6149635249",
+    "name": "Arasamara pillaiyar",
+    "coordinates": [
+      77.9521204,
+      11.0740217
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/6367893425",
+    "name": "Angala Paremeshwari Temple",
+    "coordinates": [
+      78.4789062,
+      11.0488918
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/7690502939",
+    "name": null,
+    "coordinates": [
+      77.8737974,
+      10.5886496
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/9443651544",
+    "name": null,
+    "coordinates": [
+      78.5721374,
+      10.8788198
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/10246681889",
+    "name": null,
+    "coordinates": [
+      78.4175453,
+      10.5822722
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12078436541",
+    "name": null,
+    "coordinates": [
+      78.3643661,
+      10.5826441
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12078443597",
+    "name": "Sugajeeva God's Assembly",
+    "coordinates": [
+      78.5759329,
+      10.7388314
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12078443598",
+    "name": null,
+    "coordinates": [
+      78.5659829,
+      10.728631
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12078443607",
+    "name": null,
+    "coordinates": [
+      78.5164495,
+      10.6871187
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12078444902",
+    "name": null,
+    "coordinates": [
+      78.4021868,
+      10.6026239
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12078444904",
+    "name": null,
+    "coordinates": [
+      78.4247361,
+      10.6149163
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12078444905",
+    "name": null,
+    "coordinates": [
+      78.4293489,
+      10.6167293
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/12658198293",
+    "name": "Sri Sivaselvi Amman Temple",
+    "coordinates": [
+      77.7784096,
+      10.8700272
+    ],
+    "reason": "outside_karur_polygon"
+  },
+  {
+    "osmId": "node/13528394436",
+    "name": "Sri Pagavathi Amman Temple",
+    "coordinates": [
+      78.0828976,
+      11.0856295
+    ],
+    "reason": "outside_karur_polygon"
+  }
+]

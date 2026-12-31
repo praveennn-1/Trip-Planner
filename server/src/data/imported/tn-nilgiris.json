@@ -1,0 +1,5146 @@
+[
+  {
+    "slug": "honeymoon-boat-house-nilgiris-tn",
+    "name": {
+      "en": "Honeymoon Boat House",
+      "local": "Honeymoon Boat House"
+    },
+    "names": {
+      "en": "Honeymoon Boat House"
+    },
+    "searchText": "Honeymoon Boat House Honeymoon Boat House Honeymoon Boat House attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6803739,
+      11.4041834
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/249965733"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/249965733",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "kandal-cross-shrine-nilgiris-tn",
+    "name": {
+      "en": "Kandal Cross Shrine",
+      "local": "Kandal Cross Shrine"
+    },
+    "names": {
+      "en": "Kandal Cross Shrine"
+    },
+    "searchText": "Kandal Cross Shrine Kandal Cross Shrine Kandal Cross Shrine church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6755182,
+      11.4075289
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/278662401"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/278662401",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "saint-stephens-nilgiris-tn",
+    "name": {
+      "en": "Saint Stephens",
+      "local": "Saint Stephens"
+    },
+    "names": {
+      "en": "Saint Stephens"
+    },
+    "searchText": "Saint Stephens Saint Stephens Saint Stephens church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7022396,
+      11.4141684
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/280171898"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/280171898",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "c-s-i-holy-trinity-church-nilgiris-tn",
+    "name": {
+      "en": "C.S.I. Holy Trinity Church",
+      "ta": "புனித திரித்துவ தேவாலயம்",
+      "local": "C.S.I. Holy Trinity Church"
+    },
+    "names": {
+      "ta": "புனித திரித்துவ தேவாலயம்",
+      "en": "C.S.I. Holy Trinity Church"
+    },
+    "searchText": "C.S.I. Holy Trinity Church புனித திரித்துவ தேவாலயம் C.S.I. Holy Trinity Church புனித திரித்துவ தேவாலயம் C.S.I. Holy Trinity Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7022256,
+      11.4134446
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/280172048"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/280172048",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "local": "Unnamed hindu temple near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8264907,
+      11.3346167
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/280183552"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/280183552",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "st-thomas-church-nilgiris-tn",
+    "name": {
+      "en": "St. Thomas church",
+      "local": "St. Thomas church"
+    },
+    "names": {
+      "en": "St. Thomas church"
+    },
+    "searchText": "St. Thomas church St. Thomas church St. Thomas church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6942587,
+      11.4020284
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/282461762"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/282461762",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "st-mary-s-church-nilgiris-tn",
+    "name": {
+      "en": "St Mary's Church",
+      "local": "St Mary's Church"
+    },
+    "names": {
+      "en": "St Mary's Church"
+    },
+    "searchText": "St Mary's Church St Mary's Church St Mary's Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.693954,
+      11.4086752
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/283625183"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/283625183",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "bison-point-nilgiris-tn",
+    "name": {
+      "en": "Bison Point",
+      "local": "Bison Point"
+    },
+    "names": {
+      "en": "Bison Point"
+    },
+    "searchText": "Bison Point Bison Point Bison Point viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6893907,
+      11.4967864
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/321416009"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/321416009",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "ag-church-nilgiris-tn",
+    "name": {
+      "en": "AG Church",
+      "local": "AG Church"
+    },
+    "names": {
+      "en": "AG Church"
+    },
+    "searchText": "AG Church AG Church AG Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6927746,
+      11.4124507
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/368480395"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/368480395",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn-node-369475866",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "local": "Unnamed hindu temple near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.692468,
+      11.3968368
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/369475866"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/369475866",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "obc-nilgiris-tn",
+    "name": {
+      "en": "OBC",
+      "local": "OBC"
+    },
+    "names": {
+      "en": "OBC"
+    },
+    "searchText": "OBC OBC OBC church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6909253,
+      11.4139162
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/371433196"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/371433196",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "kandal-mariamman-temple-nilgiris-tn",
+    "name": {
+      "en": "Kandal Mariamman Temple",
+      "local": "Kandal Mariamman Temple"
+    },
+    "names": {
+      "en": "Kandal Mariamman Temple"
+    },
+    "searchText": "Kandal Mariamman Temple Kandal Mariamman Temple Kandal Mariamman Temple Local Goddess / Amman hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      76.6879635,
+      11.4117839
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/371433361"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/371433361",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "mosque-nilgiris-tn",
+    "name": {
+      "en": "Mosque",
+      "local": "Mosque"
+    },
+    "names": {
+      "en": "Mosque"
+    },
+    "searchText": "Mosque Mosque Mosque mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6854946,
+      11.4118798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/371433368"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/371433368",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "telc-nilgiris-tn",
+    "name": {
+      "en": "TELC",
+      "local": "TELC"
+    },
+    "names": {
+      "en": "TELC"
+    },
+    "searchText": "TELC TELC TELC church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6970967,
+      11.4072533
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/373110800"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/373110800",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "baha-i-centre-nilgiris-tn",
+    "name": {
+      "en": "Baha'i Centre",
+      "local": "Baha'i Centre"
+    },
+    "names": {
+      "en": "Baha'i Centre"
+    },
+    "searchText": "Baha'i Centre Baha'i Centre Baha'i Centre shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "spiritualist",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7039518,
+      11.4155998
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/378180985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/378180985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "hanuman-temple-nilgiris-tn",
+    "name": {
+      "en": "Hanuman Temple",
+      "ta": "ஹனுமான் கோயில்",
+      "local": "Hanuman Temple"
+    },
+    "names": {
+      "kn": "ಹನುಮಂತ ದೇವಸ್ಥಾನ",
+      "ta": "ஹனுமான் கோயில்",
+      "en": "Hanuman Temple"
+    },
+    "searchText": "Hanuman Temple ஹனுமான் கோயில் Hanuman Temple ಹನುಮಂತ ದೇವಸ್ಥಾನ ஹனுமான் கோயில் Hanuman Temple Hanuman hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      76.7053556,
+      11.4266374
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/378183800"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/378183800",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "arbetoreum-nilgiris-tn",
+    "name": {
+      "en": "Arbetoreum",
+      "local": "Arbetoreum"
+    },
+    "names": {
+      "en": "Arbetoreum"
+    },
+    "searchText": "Arbetoreum Arbetoreum Arbetoreum park Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6932147,
+      11.4002987
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/393869450"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/393869450",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "deer-park-nilgiris-tn",
+    "name": {
+      "en": "Deer Park",
+      "local": "Deer Park"
+    },
+    "names": {
+      "en": "Deer Park"
+    },
+    "searchText": "Deer Park Deer Park Deer Park attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6898215,
+      11.4031401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Defunct",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/393869472"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/393869472",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "tigers-rock-nilgiris-tn",
+    "name": {
+      "en": "Tigers Rock",
+      "local": "Tigers Rock"
+    },
+    "names": {
+      "en": "Tigers Rock"
+    },
+    "searchText": "Tigers Rock Tigers Rock Tigers Rock viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.653024,
+      11.5180699
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/398990396"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/398990396",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7247841,
+      11.3887697
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/472268731"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/472268731",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "doddabetta-viewpoint-nilgiris-tn",
+    "name": {
+      "en": "Doddabetta Viewpoint",
+      "local": "Doddabetta Viewpoint"
+    },
+    "names": {
+      "en": "Doddabetta Viewpoint"
+    },
+    "searchText": "Doddabetta Viewpoint Doddabetta Viewpoint Doddabetta Viewpoint viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7351621,
+      11.4000723
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/472269723"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/472269723",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "doddabetta-nilgiris-tn",
+    "name": {
+      "en": "Doddabetta",
+      "ta": "தொட்டபெட்டா",
+      "local": "Doddabetta"
+    },
+    "names": {
+      "en": "Doddabetta",
+      "kn": "ದೊಡ್ಡಬೆಟ್ಟ",
+      "ml": "ദൊഡ്ഡബെട്ട",
+      "ta": "தொட்டபெட்டா",
+      "te": "దొడ్డబెట్ట"
+    },
+    "searchText": "Doddabetta தொட்டபெட்டா Doddabetta Doddabetta ದೊಡ್ಡಬೆಟ್ಟ ദൊഡ്ഡബെട്ട தொட்டபெட்டா దొడ్డబెట్ట peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7356752,
+      11.4006926
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/660459135",
+      "wikidataId": "Q336749"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/660459135",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ooty_Town_East_Nilgiris_Aug21_R16_04849dt.jpg/960px-Ooty_Town_East_Nilgiris_Aug21_R16_04849dt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Ooty Town East Nilgiris Aug21 R16 04849dt",
+      "attribution": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q336749"
+    }
+  },
+  {
+    "slug": "telescope-house-nilgiris-tn",
+    "name": {
+      "en": "Telescope House",
+      "local": "Telescope House"
+    },
+    "names": {
+      "en": "Telescope House"
+    },
+    "searchText": "Telescope House Telescope House Telescope House viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7354975,
+      11.40091
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1165014824"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1165014824",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "thread-garden-nilgiris-tn",
+    "name": {
+      "en": "Thread Garden",
+      "local": "Thread Garden"
+    },
+    "names": {
+      "en": "Thread Garden"
+    },
+    "searchText": "Thread Garden Thread Garden Thread Garden attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6879831,
+      11.4067875
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1166262780"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1166262780",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed mosque near Nilgiris",
+      "local": "Unnamed mosque near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed mosque near Nilgiris"
+    },
+    "searchText": "Unnamed mosque near Nilgiris Unnamed mosque near Nilgiris mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7058292,
+      11.4099672
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1166263037"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1166263037",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "coonoor-market-nilgiris-tn",
+    "name": {
+      "en": "Coonoor Market",
+      "local": "குன்னூர் சந்தை"
+    },
+    "names": {
+      "en": "Coonoor Market"
+    },
+    "searchText": "Coonoor Market குன்னூர் சந்தை Coonoor Market market Nilgiris TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7947233,
+      11.344906
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1311589320"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1311589320",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "needle-chruch-nilgiris-tn",
+    "name": {
+      "en": "Needle Chruch",
+      "local": "Needle Chruch"
+    },
+    "names": {
+      "en": "Needle Chruch"
+    },
+    "searchText": "Needle Chruch Needle Chruch Needle Chruch church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.739423,
+      11.3800337
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1479194664"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1479194664",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-1664483452",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6234,
+      11.443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1664483452"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1664483452",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "nirmala-convent-nilgiris-tn",
+    "name": {
+      "en": "Nirmala convent",
+      "local": "Nirmala convent"
+    },
+    "names": {
+      "en": "Nirmala convent"
+    },
+    "searchText": "Nirmala convent Nirmala convent Nirmala convent church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6805772,
+      11.4149584
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1702302978"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1702302978",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "masjid-el-bilhhal-nilgiris-tn",
+    "name": {
+      "en": "Masjid-El-Bilhhal",
+      "local": "Masjid-El-Bilhhal"
+    },
+    "names": {
+      "en": "Masjid-El-Bilhhal"
+    },
+    "searchText": "Masjid-El-Bilhhal Masjid-El-Bilhhal Masjid-El-Bilhhal mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8000038,
+      11.3417609
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2153183696"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2153183696",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "de": "Anbetungs stelle unter Laub Dach",
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Anbetungs stelle unter Laub Dach Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7353419,
+      11.3966893
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2153183974"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2153183974",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "shree-vijayshantishwar-jagathguru-jain-mandir-nilgiris-tn",
+    "name": {
+      "en": "Shree Vijayshantishwar Jagathguru Jain Mandir",
+      "local": "Shree Vijayshantishwar Jagathguru Jain Mandir"
+    },
+    "names": {
+      "en": "Shree Vijayshantishwar Jagathguru Jain Mandir"
+    },
+    "searchText": "Shree Vijayshantishwar Jagathguru Jain Mandir Shree Vijayshantishwar Jagathguru Jain Mandir Shree Vijayshantishwar Jagathguru Jain Mandir jain temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "jain_temple",
+      "jain",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "jain temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.701124,
+      11.4047317
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2153184295"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2153184295",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "sri-vasupujyaswami-jain-swetamber-temple-nilgiris-tn",
+    "name": {
+      "en": "Sri Vasupujyaswami Jain SwetAmber Temple",
+      "local": "Sri Vasupujyaswami Jain SwetAmber Temple"
+    },
+    "names": {
+      "en": "Sri Vasupujyaswami Jain SwetAmber Temple"
+    },
+    "searchText": "Sri Vasupujyaswami Jain SwetAmber Temple Sri Vasupujyaswami Jain SwetAmber Temple Sri Vasupujyaswami Jain SwetAmber Temple Ooty jain temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "jain_temple",
+      "jain",
+      "village:ooty",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "jain temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": "Ooty",
+    "deity": null,
+    "coordinates": [
+      76.7002949,
+      11.4045385
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2153184296"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2153184296",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "sri-sathya-sai-vidya-vihar-nilgiris-tn",
+    "name": {
+      "en": "Sri Sathya Sai Vidya Vihar",
+      "local": "Sri Sathya Sai Vidya Vihar"
+    },
+    "names": {
+      "en": "Sri Sathya Sai Vidya Vihar"
+    },
+    "searchText": "Sri Sathya Sai Vidya Vihar Sri Sathya Sai Vidya Vihar Sri Sathya Sai Vidya Vihar hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7181059,
+      11.4040819
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2376659493"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2376659493",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "government-museum-nilgiris-tn",
+    "name": {
+      "en": "Government Museum",
+      "local": "Government Museum"
+    },
+    "names": {
+      "en": "Government Museum"
+    },
+    "searchText": "Government Museum Government Museum Government Museum museum Nilgiris TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6914353,
+      11.413229
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2376662703"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2376662703",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "war-memorial-nilgiris-tn",
+    "name": {
+      "en": "War Memorial",
+      "local": "War Memorial"
+    },
+    "names": {
+      "en": "War Memorial"
+    },
+    "searchText": "War Memorial War Memorial War Memorial memorial Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7913645,
+      11.363742
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2564378891"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2564378891",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "devar-betta-nilgiris-tn",
+    "name": {
+      "en": "Devar Betta",
+      "local": "Devar Betta"
+    },
+    "names": {
+      "kn": "ದೇವರಬೆಟ್ಟ",
+      "en": "Devar Betta"
+    },
+    "searchText": "Devar Betta Devar Betta ದೇವರಬೆಟ್ಟ Devar Betta peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.5819463,
+      11.2637521
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3304668764"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3304668764",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "kolaribetta-nilgiris-tn",
+    "name": {
+      "en": "Kolaribetta",
+      "local": "Kolaribetta"
+    },
+    "names": {
+      "en": "Kolaribetta"
+    },
+    "searchText": "Kolaribetta Kolaribetta Kolaribetta peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.5572213,
+      11.291241
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3304668891"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3304668891",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "seven-cascades-nilgiris-tn",
+    "name": {
+      "en": "Seven Cascades",
+      "local": "Seven Cascades"
+    },
+    "names": {
+      "en": "Seven Cascades"
+    },
+    "searchText": "Seven Cascades Seven Cascades Seven Cascades waterfall Nilgiris TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.5765306,
+      11.3095696
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3304671978"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3304671978",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "bee-museum-nilgiris-tn",
+    "name": {
+      "en": "Bee Museum",
+      "local": "தேனீ அருங்காட்சியகம், ஊட்டி"
+    },
+    "names": {
+      "en": "Bee Museum"
+    },
+    "searchText": "Bee Museum தேனீ அருங்காட்சியகம், ஊட்டி Bee Museum Ooty museum Nilgiris TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "village:ooty",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": "Ooty",
+    "deity": null,
+    "coordinates": [
+      76.6968956,
+      11.4131715
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3725644175"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3725644175",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "ralliya-dam-nilgiris-tn",
+    "name": {
+      "en": "Ralliya Dam",
+      "local": "Ralliya Dam"
+    },
+    "names": {
+      "en": "Ralliya Dam"
+    },
+    "searchText": "Ralliya Dam Ralliya Dam Ralliya Dam viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8020289,
+      11.4013801
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4204258889"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4204258889",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-4446984293",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "de": "Lage Besprechung",
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Lage Besprechung Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7424208,
+      11.3931529
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4446984293"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4446984293",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "jon-snoop-dog-nilgiris-tn",
+    "name": {
+      "en": "Jon (Snoop Dog)",
+      "local": "Jon (Snoop Dog)"
+    },
+    "names": {
+      "de": "Jon (Snoop Dog)",
+      "en": "Jon (Snoop Dog)"
+    },
+    "searchText": "Jon (Snoop Dog) Jon (Snoop Dog) Jon (Snoop Dog) Jon (Snoop Dog) memorial Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7339863,
+      11.3973591
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4446993691"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4446993691",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-4447005291",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "de": "Oopy Aussichtspunkt , Wanderweg einstieg",
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Oopy Aussichtspunkt , Wanderweg einstieg Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7264541,
+      11.4043789
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4447005291"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4447005291",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-4574708790",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7292265,
+      11.4168134
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4574708790"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4574708790",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-attraction-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed attraction near Nilgiris",
+      "local": "Unnamed attraction near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed attraction near Nilgiris"
+    },
+    "searchText": "Unnamed attraction near Nilgiris Unnamed attraction near Nilgiris attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7290145,
+      11.4115914
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4574713989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4574713989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "thunder-world-nilgiris-tn",
+    "name": {
+      "en": "Thunder World",
+      "local": "Thunder World"
+    },
+    "names": {
+      "en": "Thunder World"
+    },
+    "searchText": "Thunder World Thunder World Thunder World attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6939742,
+      11.4042416
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4599681393"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4599681393",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-4601414092",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8384297,
+      11.3529829
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4601414092"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4601414092",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-4601414093",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8384236,
+      11.3523776
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4601414093"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4601414093",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "lamb-s-rock-entrance-nilgiris-tn",
+    "name": {
+      "en": "Lamb's Rock entrance",
+      "local": "Lamb's Rock"
+    },
+    "names": {
+      "en": "Lamb's Rock entrance"
+    },
+    "searchText": "Lamb's Rock entrance Lamb's Rock Lamb's Rock entrance viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8368663,
+      11.3517443
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4601419290"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4601419290",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-4601432390",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8384033,
+      11.3520392
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4601432390"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4601432390",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-4601433789",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.838388,
+      11.3534652
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4601433789"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4601433789",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "government-botanical-garden-entrance-nilgiris-tn",
+    "name": {
+      "en": "Government Botanical Garden Entrance",
+      "local": "Government Botanical Garden Entrance"
+    },
+    "names": {
+      "en": "Government Botanical Garden Entrance"
+    },
+    "searchText": "Government Botanical Garden Entrance Government Botanical Garden Entrance Government Botanical Garden Entrance attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7105539,
+      11.4175169
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 07:00-18:30",
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4603111790"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4603111790",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "mother-mary-shrine-nilgiris-tn",
+    "name": {
+      "en": "Mother Mary Shrine",
+      "local": "Mother Mary Shrine"
+    },
+    "names": {
+      "en": "Mother Mary Shrine"
+    },
+    "searchText": "Mother Mary Shrine Mother Mary Shrine Mother Mary Shrine coonoor church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:coonoor",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": "coonoor",
+    "deity": null,
+    "coordinates": [
+      76.7768153,
+      11.3487847
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4639433489"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4639433489",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "pine-forest-nilgiris-tn",
+    "name": {
+      "en": "Pine forest",
+      "local": "Pine forest"
+    },
+    "names": {
+      "en": "Pine forest"
+    },
+    "searchText": "Pine forest Pine forest Pine forest attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6600105,
+      11.439855
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4934871031"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4934871031",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "csi-wesley-church-pastorate-nilgiris-tn",
+    "name": {
+      "en": "CSI Wesley Church Pastorate",
+      "local": "CSI Wesley Church Pastorate"
+    },
+    "names": {
+      "en": "CSI Wesley Church Pastorate"
+    },
+    "searchText": "CSI Wesley Church Pastorate CSI Wesley Church Pastorate CSI Wesley Church Pastorate church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7082896,
+      11.4115864
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4989011425"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4989011425",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-peak-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed peak near Nilgiris",
+      "local": "Unnamed peak near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed peak near Nilgiris"
+    },
+    "searchText": "Unnamed peak near Nilgiris Unnamed peak near Nilgiris peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7244601,
+      11.4939609
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5294526688"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5294526688",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-peak-near-nilgiris-nilgiris-tn-node-5294526689",
+    "name": {
+      "en": "Unnamed peak near Nilgiris",
+      "local": "Unnamed peak near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed peak near Nilgiris"
+    },
+    "searchText": "Unnamed peak near Nilgiris Unnamed peak near Nilgiris peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7078572,
+      11.4794411
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5294526689"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5294526689",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-peak-near-nilgiris-nilgiris-tn-node-5294526690",
+    "name": {
+      "en": "Unnamed peak near Nilgiris",
+      "local": "Unnamed peak near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed peak near Nilgiris"
+    },
+    "searchText": "Unnamed peak near Nilgiris Unnamed peak near Nilgiris peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6738361,
+      11.4539798
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5294526690"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5294526690",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "kalhatti-falls-nilgiris-tn",
+    "name": {
+      "en": "Kalhatti Falls",
+      "local": "Kalhatti Falls"
+    },
+    "names": {
+      "en": "Kalhatti Falls"
+    },
+    "searchText": "Kalhatti Falls Kalhatti Falls Kalhatti Falls waterfall Nilgiris TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6790141,
+      11.4794937
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5294528427"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5294528427",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "sri-chinna-tirupathi-balaji-temple-nilgiris-tn",
+    "name": {
+      "en": "Sri Chinna Tirupathi Balaji Temple",
+      "local": "Sri Chinna Tirupathi Balaji Temple"
+    },
+    "names": {
+      "en": "Sri Chinna Tirupathi Balaji Temple"
+    },
+    "searchText": "Sri Chinna Tirupathi Balaji Temple Sri Chinna Tirupathi Balaji Temple Sri Chinna Tirupathi Balaji Temple shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8177766,
+      11.3686403
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5325119222"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5325119222",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed shrine near Nilgiris",
+      "local": "Unnamed shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed shrine near Nilgiris"
+    },
+    "searchText": "Unnamed shrine near Nilgiris Unnamed shrine near Nilgiris shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8357593,
+      11.3816109
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5325129922"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5325129922",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-5325134323",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8321165,
+      11.3801432
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5325134323"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5325134323",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "temple-nilgiris-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8290199,
+      11.3745966
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5325134421"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5325134421",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "louis-pasteur-statue-nilgiris-tn",
+    "name": {
+      "en": "Louis Pasteur Statue",
+      "local": "Louis Pasteur Statue"
+    },
+    "names": {
+      "en": "Louis Pasteur Statue"
+    },
+    "searchText": "Louis Pasteur Statue Louis Pasteur Statue Louis Pasteur Statue memorial Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8009326,
+      11.3551884
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5327496042"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5327496042",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "bakasura-malai-nilgiris-tn",
+    "name": {
+      "en": "Bakasura Malai",
+      "local": "Bakasura Malai"
+    },
+    "names": {
+      "en": "Bakasura Malai"
+    },
+    "searchText": "Bakasura Malai Bakasura Malai Bakasura Malai peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8370056,
+      11.3166658
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5359488229"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5359488229",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "pykara-waterfalls-nilgiris-tn",
+    "name": {
+      "en": "Pykara Waterfalls",
+      "local": "Pykara Waterfalls"
+    },
+    "names": {
+      "en": "Pykara Waterfalls"
+    },
+    "searchText": "Pykara Waterfalls Pykara Waterfalls Pykara Waterfalls attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6047378,
+      11.4724972
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5521784028"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5521784028",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn-node-5521803407",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "local": "Unnamed hindu temple near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.603058,
+      11.470128
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5521803407"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5521803407",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "temple-nilgiris-tn-node-5873385387",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8456283,
+      11.4352165
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5873385387"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5873385387",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "church-nilgiris-tn",
+    "name": {
+      "en": "Church",
+      "local": "Church"
+    },
+    "names": {
+      "en": "Church"
+    },
+    "searchText": "Church Church Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8489799,
+      11.4265599
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5873446789"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5873446789",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-5878875616",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.603691,
+      11.471742
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5878875616"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5878875616",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-peak-near-nilgiris-nilgiris-tn-node-5879603769",
+    "name": {
+      "en": "Unnamed peak near Nilgiris",
+      "local": "Unnamed peak near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed peak near Nilgiris"
+    },
+    "searchText": "Unnamed peak near Nilgiris Unnamed peak near Nilgiris peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7905497,
+      11.4816439
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5879603769"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5879603769",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "unnamed-peak-near-nilgiris-nilgiris-tn-node-5879603770",
+    "name": {
+      "en": "Unnamed peak near Nilgiris",
+      "local": "Unnamed peak near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed peak near Nilgiris"
+    },
+    "searchText": "Unnamed peak near Nilgiris Unnamed peak near Nilgiris peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8171626,
+      11.4207368
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5879603770"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5879603770",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "karnataka-siri-horticulture-garden-nilgiris-tn",
+    "name": {
+      "en": "Karnataka Siri Horticulture Garden",
+      "local": "Karnataka Siri Horticulture Garden"
+    },
+    "names": {
+      "en": "Karnataka Siri Horticulture Garden"
+    },
+    "searchText": "Karnataka Siri Horticulture Garden Karnataka Siri Horticulture Garden Karnataka Siri Horticulture Garden attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6827677,
+      11.4016246
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6239495085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6239495085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "15-36-nilgiris-tn",
+    "name": {
+      "en": "15 | 36",
+      "local": "15 | 36"
+    },
+    "names": {
+      "en": "15 | 36"
+    },
+    "searchText": "15 | 36 15 | 36 15 | 36 attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6817784,
+      11.4736974
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367812196"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367812196",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "17-36-hair-pin-bend-nilgiris-tn",
+    "name": {
+      "en": "17 | 36 Hair pin bend",
+      "local": "17 | 36 Hair pin bend"
+    },
+    "names": {
+      "en": "17 | 36 Hair pin bend"
+    },
+    "searchText": "17 | 36 Hair pin bend 17 | 36 Hair pin bend 17 | 36 Hair pin bend attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6831182,
+      11.4762287
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890786"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890786",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "benchmark-tea-factory-nilgiris-tn",
+    "name": {
+      "en": "Benchmark Tea Factory",
+      "local": "Benchmark Tea Factory"
+    },
+    "names": {
+      "en": "Benchmark Tea Factory"
+    },
+    "searchText": "Benchmark Tea Factory Benchmark Tea Factory Benchmark Tea Factory attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7220811,
+      11.4139944
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367892657"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367892657",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "pykara-boat-house-nilgiris-tn",
+    "name": {
+      "en": "Pykara Boat House",
+      "local": "Pykara Boat House"
+    },
+    "names": {
+      "en": "Pykara Boat House"
+    },
+    "searchText": "Pykara Boat House Pykara Boat House Pykara Boat House attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.5974643,
+      11.4544393
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367893429"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367893429",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "thummanathy-tea-graden-nilgiris-tn",
+    "name": {
+      "en": "Thummanathy Tea graden",
+      "local": "Thummanathy Tea graden"
+    },
+    "names": {
+      "en": "Thummanathy Tea graden"
+    },
+    "searchText": "Thummanathy Tea graden Thummanathy Tea graden Thummanathy Tea graden garden Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7531236,
+      11.4221208
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7067982812"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7067982812",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.307Z"
+  },
+  {
+    "slug": "ketti-heathai-amman-madimanai-nilgiris-tn",
+    "name": {
+      "en": "Ketti Heathai amman madimanai கேத்தி ஹெத்தை அம்மான் மடிமனை",
+      "local": "Ketti Heathai amman madimanai கேத்தி ஹெத்தை அம்மான் மடிமனை"
+    },
+    "names": {
+      "en": "Ketti Heathai amman madimanai கேத்தி ஹெத்தை அம்மான் மடிமனை"
+    },
+    "searchText": "Ketti Heathai amman madimanai கேத்தி ஹெத்தை அம்மான் மடிமனை Ketti Heathai amman madimanai கேத்தி ஹெத்தை அம்மான் மடிமனை Ketti Heathai amman madimanai கேத்தி ஹெத்தை அம்மான் மடிமனை Local Goddess / Amman hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      76.73206,
+      11.3830767
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7069737542"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7069737542",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn-node-7069737543",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "ta": "கேத்தி மாறி அம்மாள் கோயில் பாதை",
+      "local": "கேத்தி மாறி அம்மாள் கோயில் பாதை"
+    },
+    "names": {
+      "ta": "கேத்தி மாறி அம்மாள் கோயில் பாதை",
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris கேத்தி மாறி அம்மாள் கோயில் பாதை கேத்தி மாறி அம்மாள் கோயில் பாதை கேத்தி மாறி அம்மாள் கோயில் பாதை Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.731322,
+      11.3814116
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7069737543"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7069737543",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "elk-hill-murugan-temple-nilgiris-tn",
+    "name": {
+      "en": "Elk Hill Murugan Temple",
+      "local": "Elk Hill Murugan Temple"
+    },
+    "names": {
+      "en": "Elk Hill Murugan Temple"
+    },
+    "searchText": "Elk Hill Murugan Temple Elk Hill Murugan Temple Elk Hill Murugan Temple Murugan shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:murugan",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      76.7093833,
+      11.3984679
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7121769187"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7121769187",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "elk-hill-murugan-temple-nilgiris-tn-node-7229738585",
+    "name": {
+      "en": "Elk hill Murugan Temple",
+      "local": "Elk hill Murugan Temple"
+    },
+    "names": {
+      "en": "Elk hill Murugan Temple"
+    },
+    "searchText": "Elk hill Murugan Temple Elk hill Murugan Temple Elk hill Murugan Temple Murugan shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:murugan",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      76.7099859,
+      11.3994256
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7229738585"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7229738585",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "st-michael-s-catholic-church-nilgiris-tn",
+    "name": {
+      "en": "St.Michael's Catholic Church",
+      "local": "St.Michael's Catholic Church"
+    },
+    "names": {
+      "en": "St.Michael's Catholic Church"
+    },
+    "searchText": "St.Michael's Catholic Church St.Michael's Catholic Church St.Michael's Catholic Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7195529,
+      11.3771876
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7701748455"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7701748455",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "kamarajar-dam-nilgiris-tn",
+    "name": {
+      "en": "Kamarajar Dam",
+      "local": "Kamarajar Dam"
+    },
+    "names": {
+      "en": "Kamarajar Dam"
+    },
+    "searchText": "Kamarajar Dam Kamarajar Dam Kamarajar Dam dam Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6526402,
+      11.4435256
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7814714444"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7814714444",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "dhavani-hethai-madimanai-nilgiris-tn",
+    "name": {
+      "en": "Dhavani hethai madimanai",
+      "local": "Dhavani hethai madimanai"
+    },
+    "names": {
+      "en": "Dhavani hethai madimanai"
+    },
+    "searchText": "Dhavani hethai madimanai Dhavani hethai madimanai Dhavani hethai madimanai hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.698414,
+      11.4512426
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7814785669"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7814785669",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "sivan-kovil-valley-view-nilgiris-tn",
+    "name": {
+      "en": "Sivan Kovil Valley view",
+      "local": "Sivan Kovil Valley view"
+    },
+    "names": {
+      "en": "Sivan Kovil Valley view"
+    },
+    "searchText": "Sivan Kovil Valley view Sivan Kovil Valley view Sivan Kovil Valley view hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7187201,
+      11.3895224
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7816916185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7816916185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "sree-jai-anjinaya-kovil-nilgiris-tn",
+    "name": {
+      "en": "Sree Jai Anjinaya kovil",
+      "local": "Sree Jai Anjinaya kovil"
+    },
+    "names": {
+      "en": "Sree Jai Anjinaya kovil"
+    },
+    "searchText": "Sree Jai Anjinaya kovil Sree Jai Anjinaya kovil Sree Jai Anjinaya kovil hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7197976,
+      11.3901915
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7816916186"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7816916186",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "hethai-amman-madimalai-nilgiris-tn",
+    "name": {
+      "en": "Hethai Amman Madimalai",
+      "local": "Hethai Amman Madimalai"
+    },
+    "names": {
+      "en": "Hethai Amman Madimalai"
+    },
+    "searchText": "Hethai Amman Madimalai Hethai Amman Madimalai Hethai Amman Madimalai Local Goddess / Amman hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      76.7215316,
+      11.3913485
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7816916187"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7816916187",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "silver-bettu-murugan-temple-nilgiris-tn",
+    "name": {
+      "en": "Silver Bettu Murugan Temple",
+      "local": "Silver Bettu Murugan Temple"
+    },
+    "names": {
+      "en": "Silver Bettu Murugan Temple"
+    },
+    "searchText": "Silver Bettu Murugan Temple Silver Bettu Murugan Temple Silver Bettu Murugan Temple Murugan hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      76.7598898,
+      11.4161373
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8076625253"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8076625253",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "coonoor-chinna-palivasal-masjid-nilgiris-tn",
+    "name": {
+      "en": "Coonoor Chinna Palivasal(Masjid)",
+      "local": "Coonoor Chinna Palivasal(Masjid)"
+    },
+    "names": {
+      "en": "Coonoor Chinna Palivasal(Masjid)"
+    },
+    "searchText": "Coonoor Chinna Palivasal(Masjid) Coonoor Chinna Palivasal(Masjid) Coonoor Chinna Palivasal(Masjid) mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7955531,
+      11.3454378
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8765090628"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8765090628",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "big-masjid-nilgiris-tn",
+    "name": {
+      "en": "Big Masjid",
+      "local": "Big Masjid"
+    },
+    "names": {
+      "en": "Big Masjid"
+    },
+    "searchText": "Big Masjid Big Masjid Big Masjid mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7944244,
+      11.3468666
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8765179960"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8765179960",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "thaandi-mariamman-temple-nilgiris-tn",
+    "name": {
+      "en": "Thaandi Mariamman Temple",
+      "local": "Thaandi Mariamman Temple"
+    },
+    "names": {
+      "en": "Thaandi Mariamman Temple"
+    },
+    "searchText": "Thaandi Mariamman Temple Thaandi Mariamman Temple Thaandi Mariamman Temple Local Goddess / Amman hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      76.7947954,
+      11.3468436
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8765180942"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8765180942",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "st-antony-s-church-nilgiris-tn",
+    "name": {
+      "en": "St. Antony's Church",
+      "local": "St. Antony's Church"
+    },
+    "names": {
+      "en": "St. Antony's Church"
+    },
+    "searchText": "St. Antony's Church St. Antony's Church St. Antony's Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7952012,
+      11.3483047
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8765305430"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8765305430",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "wellington-masjid-nilgiris-tn",
+    "name": {
+      "en": "Wellington Masjid",
+      "local": "Wellington Masjid"
+    },
+    "names": {
+      "en": "Wellington Masjid"
+    },
+    "searchText": "Wellington Masjid Wellington Masjid Wellington Masjid mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7843723,
+      11.3554326
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8766960531"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8766960531",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "masjid-nilgiris-tn",
+    "name": {
+      "en": "Masjid",
+      "local": "Masjid"
+    },
+    "names": {
+      "en": "Masjid"
+    },
+    "searchText": "Masjid Masjid Masjid mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.793101,
+      11.34322
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8770992392"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8770992392",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "siddhagiri-shirdi-sai-baba-ashram-nilgiris-tn",
+    "name": {
+      "en": "Siddhagiri Shirdi Sai Baba Ashram",
+      "local": "Siddhagiri Shirdi Sai Baba Ashram"
+    },
+    "names": {
+      "en": "Siddhagiri Shirdi Sai Baba Ashram"
+    },
+    "searchText": "Siddhagiri Shirdi Sai Baba Ashram Siddhagiri Shirdi Sai Baba Ashram Siddhagiri Shirdi Sai Baba Ashram shrine Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "multifaith",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8065411,
+      11.3756415
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10727162478"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10727162478",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "tribal-research-centre-museum-nilgiris-tn",
+    "name": {
+      "en": "Tribal research centre museum",
+      "local": "Tribal research centre museum"
+    },
+    "names": {
+      "en": "Tribal research centre museum"
+    },
+    "searchText": "Tribal research centre museum Tribal research centre museum Tribal research centre museum museum Nilgiris TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6625853,
+      11.3685578
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11488217582"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11488217582",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "tribal-museum-nilgiris-tn",
+    "name": {
+      "en": "Tribal museum",
+      "local": "Tribal museum"
+    },
+    "names": {
+      "en": "Tribal museum"
+    },
+    "searchText": "Tribal museum Tribal museum Tribal museum museum Nilgiris TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6635507,
+      11.3673218
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12012801136"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12012801136",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "street-to-tribal-museum-nilgiris-tn",
+    "name": {
+      "en": "Street to Tribal museum",
+      "local": "Street to Tribal museum"
+    },
+    "names": {
+      "en": "Street to Tribal museum"
+    },
+    "searchText": "Street to Tribal museum Street to Tribal museum Street to Tribal museum museum Nilgiris TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6609184,
+      11.3674184
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12012857074"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12012857074",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "snowdon-peak-nilgiris-tn",
+    "name": {
+      "en": "Snowdon Peak",
+      "local": "Snowdon Peak"
+    },
+    "names": {
+      "en": "Snowdon Peak"
+    },
+    "searchText": "Snowdon Peak Snowdon Peak Snowdon Peak peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7193993,
+      11.4287228
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12964433346"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12964433346",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "club-hill-nilgiris-tn",
+    "name": {
+      "en": "Club Hill",
+      "local": "Club Hill"
+    },
+    "names": {
+      "en": "Club Hill"
+    },
+    "searchText": "Club Hill Club Hill Club Hill peak Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6977604,
+      11.4217375
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13075347178"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13075347178",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-13284763475",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7196319,
+      11.4055196
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13284763475"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13284763475",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "karnataka-agriculture-garden-nilgiris-tn",
+    "name": {
+      "en": "Karnataka Agriculture Garden",
+      "local": "Karnataka Agriculture Garden"
+    },
+    "names": {
+      "en": "Karnataka Agriculture Garden"
+    },
+    "searchText": "Karnataka Agriculture Garden Karnataka Agriculture Garden Karnataka Agriculture Garden garden Nilgiris TN",
+    "type": "nature",
+    "tags": [
+      "garden",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "garden"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6831071,
+      11.4026637
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938017952"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938017952",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "parish-hall-nilgiris-tn",
+    "name": {
+      "en": "Parish Hall",
+      "local": "Parish Hall"
+    },
+    "names": {
+      "en": "Parish Hall"
+    },
+    "searchText": "Parish Hall Parish Hall Parish Hall church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7056043,
+      11.3821771
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13938114139"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13938114139",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-church-near-nilgiris-nilgiris-tn",
+    "name": {
+      "en": "Unnamed church near Nilgiris",
+      "local": "Unnamed church near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed church near Nilgiris"
+    },
+    "searchText": "Unnamed church near Nilgiris Unnamed church near Nilgiris church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7518914,
+      11.3772548
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14307195473"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14307195473",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-church-near-nilgiris-nilgiris-tn-node-14307195636",
+    "name": {
+      "en": "Unnamed church near Nilgiris",
+      "local": "Unnamed church near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed church near Nilgiris"
+    },
+    "searchText": "Unnamed church near Nilgiris Unnamed church near Nilgiris church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7192914,
+      11.3902967
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14307195636"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14307195636",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn-node-14307195682",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "local": "Unnamed hindu temple near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7262842,
+      11.3891442
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14307195682"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14307195682",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "holy-spirit-ac-church-nilgiris-tn",
+    "name": {
+      "en": "Holy Spirit (AC) Church",
+      "local": "Holy Spirit (AC) Church"
+    },
+    "names": {
+      "en": "Holy Spirit (AC) Church"
+    },
+    "searchText": "Holy Spirit (AC) Church Holy Spirit (AC) Church Holy Spirit (AC) Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7588427,
+      11.3722462
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14307195798"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14307195798",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn-node-14310408664",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7237792,
+      11.4152629
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14310408664"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14310408664",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn-node-14310408701",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7102498,
+      11.4137915
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14310408701"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14310408701",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "st-joseph-s-church-nilgiris-tn",
+    "name": {
+      "en": "St. Joseph's Church",
+      "local": "St. Joseph's Church"
+    },
+    "names": {
+      "en": "St. Joseph's Church"
+    },
+    "searchText": "St. Joseph's Church St. Joseph's Church St. Joseph's Church church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6966011,
+      11.4100633
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14310408705"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14310408705",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "the-chocolate-factory-nilgiris-tn",
+    "name": {
+      "en": "The Chocolate Factory",
+      "local": "The Chocolate Factory"
+    },
+    "names": {
+      "en": "The Chocolate Factory"
+    },
+    "searchText": "The Chocolate Factory The Chocolate Factory The Chocolate Factory attraction Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7206934,
+      11.4114617
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14310408720"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14310408720",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "the-tea-museum-nilgiris-tn",
+    "name": {
+      "en": "The Tea Museum",
+      "ta": "தேயிலை அருங்காட்சியகம், ஊட்டி",
+      "local": "The Tea Museum"
+    },
+    "names": {
+      "ta": "தேயிலை அருங்காட்சியகம், ஊட்டி",
+      "en": "The Tea Museum"
+    },
+    "searchText": "The Tea Museum தேயிலை அருங்காட்சியகம், ஊட்டி The Tea Museum தேயிலை அருங்காட்சியகம், ஊட்டி The Tea Museum museum Nilgiris TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7207951,
+      11.4117407
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14310408838"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14310408838",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-viewpoint-near-nilgiris-nilgiris-tn-node-14310409093",
+    "name": {
+      "en": "Unnamed viewpoint near Nilgiris",
+      "local": "Unnamed viewpoint near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed viewpoint near Nilgiris"
+    },
+    "searchText": "Unnamed viewpoint near Nilgiris Unnamed viewpoint near Nilgiris viewpoint Nilgiris TN",
+    "type": "hill_station",
+    "tags": [
+      "viewpoint",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "viewpoint"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.712829,
+      11.4200807
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14310409093"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14310409093",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn-node-14315904032",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "local": "Unnamed hindu temple near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6419512,
+      11.4366756
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904032"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904032",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn-node-14315904078",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.8020287,
+      11.3297736
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904078"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904078",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-nilgiris-nilgiris-tn-node-14315904185",
+    "name": {
+      "en": "Unnamed mosque near Nilgiris",
+      "local": "Unnamed mosque near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed mosque near Nilgiris"
+    },
+    "searchText": "Unnamed mosque near Nilgiris Unnamed mosque near Nilgiris mosque Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6833922,
+      11.4155181
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn-node-14315904420",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "local": "Unnamed hindu temple near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6731453,
+      11.4449593
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904420"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904420",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-nilgiris-nilgiris-tn-node-14315904429",
+    "name": {
+      "en": "Unnamed hindu temple near Nilgiris",
+      "local": "Unnamed hindu temple near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Nilgiris"
+    },
+    "searchText": "Unnamed hindu temple near Nilgiris Unnamed hindu temple near Nilgiris hindu temple Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6695739,
+      11.4298451
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904429"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904429",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn-node-14315904440",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6501241,
+      11.4480915
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904440"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904440",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn-node-14315904518",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.7915107,
+      11.3350695
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904518"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904518",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "heritage-museum-nilgiris-tn",
+    "name": {
+      "en": "Heritage Museum",
+      "local": "Heritage Museum"
+    },
+    "names": {
+      "en": "Heritage Museum"
+    },
+    "searchText": "Heritage Museum Heritage Museum Heritage Museum museum Nilgiris TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6963465,
+      11.4052984
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904586"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904586",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn-node-14315904694",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6302293,
+      11.4338794
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904694"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904694",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "unnamed-wayside-shrine-near-nilgiris-nilgiris-tn-node-14315904759",
+    "name": {
+      "en": "Unnamed wayside shrine near Nilgiris",
+      "local": "Unnamed wayside shrine near Nilgiris"
+    },
+    "names": {
+      "en": "Unnamed wayside shrine near Nilgiris"
+    },
+    "searchText": "Unnamed wayside shrine near Nilgiris Unnamed wayside shrine near Nilgiris wayside shrine Nilgiris TN",
+    "type": "heritage",
+    "tags": [
+      "wayside_shrine",
+      "hindu",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "wayside shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6790581,
+      11.4177179
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904759"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904759",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  },
+  {
+    "slug": "ave-maria-nilgiris-tn",
+    "name": {
+      "en": "Ave Maria",
+      "local": "Ave Maria"
+    },
+    "names": {
+      "en": "Ave Maria"
+    },
+    "searchText": "Ave Maria Ave Maria Ave Maria church Nilgiris TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "nilgiris"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "nilgiris",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      76.6703642,
+      11.4395724
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14315904760"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14315904760",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:00:29.308Z"
+  }
+]

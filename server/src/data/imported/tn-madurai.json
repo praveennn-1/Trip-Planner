@@ -1,0 +1,3938 @@
+[
+  {
+    "slug": "madurai-madurai-tn",
+    "name": {
+      "en": "Madurai",
+      "ta": "மதுரை",
+      "hi": "मदुरई",
+      "local": "Madurai"
+    },
+    "names": {
+      "en": "Madurai",
+      "hi": "मदुरई",
+      "ja": "マドゥライ",
+      "kn": "ಮಧುರೈ",
+      "ko": "마두라이",
+      "ml": "മധുര",
+      "pa": "ਮਦੁਰਈ",
+      "ta": "மதுரை"
+    },
+    "searchText": "Madurai மதுரை मदुरई Madurai Madurai मदुरई マドゥライ ಮಧುರೈ 마두라이 മധുര ਮਦੁਰਈ மதுரை park Madurai TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.833333,
+      9.833333
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/316417308"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/316417308",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "gandhi-memorial-museum-madurai-tn",
+    "name": {
+      "en": "Gandhi Memorial Museum",
+      "ta": "காந்தி நினைவு அருங்காட்சியகம்",
+      "local": "Gandhi Ninaivu Arungatchiyagam"
+    },
+    "names": {
+      "en": "Gandhi Memorial Museum",
+      "ml": "ഗാന്ധി സ്മാരക മ്യൂസിയം",
+      "ta": "காந்தி நினைவு அருங்காட்சியகம்"
+    },
+    "searchText": "Gandhi Memorial Museum காந்தி நினைவு அருங்காட்சியகம் Gandhi Ninaivu Arungatchiyagam Gandhi Memorial Museum ഗാന്ധി സ്മാരക മ്യൂസിയം காந்தி நினைவு அருங்காட்சியகம் Madurai museum Madurai TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": null,
+    "coordinates": [
+      78.1386083,
+      9.9298787
+    ],
+    "verificationTier": "tier2_standard",
+    "verificationStatus": "auto_checked",
+    "curationWave": 1,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/518961467",
+      "wikidataId": "Q5520712"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/518961467",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gandhi_museum%2C_Madurai.jpg/960px-Gandhi_museum%2C_Madurai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Gandhi museum, Madurai",
+      "attribution": "Info-farmer",
+      "license": "CC0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5520712"
+    }
+  },
+  {
+    "slug": "temple-holy-car-shelter-madurai-tn",
+    "name": {
+      "en": "Temple Holy Car Shelter",
+      "local": "Temple Holy Car Shelter"
+    },
+    "names": {
+      "en": "Temple Holy Car Shelter"
+    },
+    "searchText": "Temple Holy Car Shelter Temple Holy Car Shelter Temple Holy Car Shelter attraction Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1232992,
+      9.9197522
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2152139500"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2152139500",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "ramar-temple-madurai-tn",
+    "name": {
+      "en": "Ramar Temple",
+      "local": "Ramar Temple"
+    },
+    "names": {
+      "en": "Ramar Temple"
+    },
+    "searchText": "Ramar Temple Ramar Temple Ramar Temple Vishnu hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.0992171,
+      9.900818
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2442736271"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2442736271",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "sai-baba-mandir-madurai-tn",
+    "name": {
+      "en": "Sai Baba Mandir",
+      "local": "Sai Baba Mandir"
+    },
+    "names": {
+      "en": "Sai Baba Mandir"
+    },
+    "searchText": "Sai Baba Mandir Sai Baba Mandir Sai Baba Mandir hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.102899,
+      9.9014213
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2442785257"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2442785257",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "nagamman-temple-madurai-tn",
+    "name": {
+      "en": "Nagamman Temple",
+      "local": "Nagamman Temple"
+    },
+    "names": {
+      "en": "Nagamman Temple"
+    },
+    "searchText": "Nagamman Temple Nagamman Temple Nagamman Temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1193095,
+      9.9058504
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2442792784"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2442792784",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "ramakrishna-madam-madurai-tn",
+    "name": {
+      "en": "Ramakrishna Madam",
+      "local": "Ramakrishna Madam"
+    },
+    "names": {
+      "en": "Ramakrishna Madam"
+    },
+    "searchText": "Ramakrishna Madam Ramakrishna Madam Ramakrishna Madam hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1323312,
+      9.9553582
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2858458014"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2858458014",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "viswanathapuram-ganesh-temple-madurai-tn",
+    "name": {
+      "en": "Viswanathapuram Ganesh temple",
+      "local": "Viswanathapuram Ganesh temple"
+    },
+    "names": {
+      "en": "Viswanathapuram Ganesh temple"
+    },
+    "searchText": "Viswanathapuram Ganesh temple Viswanathapuram Ganesh temple Viswanathapuram Ganesh temple Ganesha hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1270178,
+      9.95283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/2858492033"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/2858492033",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "mariamman-temple-madurai-tn",
+    "name": {
+      "en": "Mariamman Temple",
+      "local": "Mariamman Temple"
+    },
+    "names": {
+      "en": "Mariamman Temple"
+    },
+    "searchText": "Mariamman Temple Mariamman Temple Mariamman Temple Gopinayakkanpatti Local Goddess / Amman hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:gopinayakkanpatti",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Gopinayakkanpatti",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8320114,
+      9.6525494
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3272798564"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3272798564",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "kaliamman-temple-madurai-tn",
+    "name": {
+      "en": "Kaliamman Temple",
+      "local": "Kaliamman Temple"
+    },
+    "names": {
+      "en": "Kaliamman Temple"
+    },
+    "searchText": "Kaliamman Temple Kaliamman Temple Kaliamman Temple Local Goddess / Amman hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.8324359,
+      9.650883
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3272831369"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3272831369",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "senammal-temple-madurai-tn",
+    "name": {
+      "en": "Senammal Temple",
+      "local": "Senammal Temple"
+    },
+    "names": {
+      "en": "Senammal Temple"
+    },
+    "searchText": "Senammal Temple Senammal Temple Senammal Temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8321579,
+      9.6509845
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3272831370"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3272831370",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "temple-madurai-tn",
+    "name": {
+      "en": "Temple",
+      "local": "Temple"
+    },
+    "names": {
+      "en": "Temple"
+    },
+    "searchText": "Temple Temple Temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.832114,
+      9.6507681
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3272831371"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3272831371",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "sri-sai-baba-madurai-tn",
+    "name": {
+      "en": "Sri Sai Baba",
+      "local": "Sri Sai Baba"
+    },
+    "names": {
+      "en": "Sri Sai Baba"
+    },
+    "searchText": "Sri Sai Baba Sri Sai Baba Sri Sai Baba hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1889628,
+      9.9668639
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4438997132"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4438997132",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "asthagrisvara-temple-madurai-tn",
+    "name": {
+      "en": "Asthagrisvara temple",
+      "local": "Asthagrisvara temple"
+    },
+    "names": {
+      "en": "Asthagrisvara temple"
+    },
+    "searchText": "Asthagrisvara temple Asthagrisvara temple Asthagrisvara temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2518272,
+      9.9031979
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4439102110"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4439102110",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "jain-sculptures-and-jain-monks-rock-shelter-madurai-tn",
+    "name": {
+      "en": "Jain sculptures & Jain Monks rock shelter",
+      "local": "Jain sculptures & Jain Monks rock shelter"
+    },
+    "names": {
+      "en": "Jain sculptures & Jain Monks rock shelter"
+    },
+    "searchText": "Jain sculptures & Jain Monks rock shelter Jain sculptures & Jain Monks rock shelter Jain sculptures & Jain Monks rock shelter archaeological site Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "archaeological_site",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "archaeological site"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.186756,
+      9.9633692
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4439102111"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4439102111",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "laden-temple-madurai-tn",
+    "name": {
+      "en": "Laden Temple",
+      "local": "Laden Temple"
+    },
+    "names": {
+      "en": "Laden Temple"
+    },
+    "searchText": "Laden Temple Laden Temple Laden Temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1888581,
+      9.9659432
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4439102112"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4439102112",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "ponoor-kavalan-swamy-temple-madurai-tn",
+    "name": {
+      "en": "Ponoor Kavalan Swamy temple",
+      "local": "Ponoor Kavalan Swamy temple"
+    },
+    "names": {
+      "en": "Ponoor Kavalan Swamy temple"
+    },
+    "searchText": "Ponoor Kavalan Swamy temple Ponoor Kavalan Swamy temple Ponoor Kavalan Swamy temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2530684,
+      9.9019729
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4439102113"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4439102113",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "subramaniam-temple-madurai-tn",
+    "name": {
+      "en": "Subramaniam temple",
+      "local": "Subramaniam temple"
+    },
+    "names": {
+      "en": "Subramaniam temple"
+    },
+    "searchText": "Subramaniam temple Subramaniam temple Subramaniam temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2535974,
+      9.9030661
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4439102114"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4439102114",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "udayagirisvarar-temple-madurai-tn",
+    "name": {
+      "en": "Udayagirisvarar Temple",
+      "local": "Udayagirisvarar Temple"
+    },
+    "names": {
+      "en": "Udayagirisvarar Temple"
+    },
+    "searchText": "Udayagirisvarar Temple Udayagirisvarar Temple Udayagirisvarar Temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2541325,
+      9.9038237
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4439102115"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4439102115",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-madurai-madurai-tn",
+    "name": {
+      "en": "Unnamed mosque near Madurai",
+      "local": "Unnamed mosque near Madurai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Madurai"
+    },
+    "searchText": "Unnamed mosque near Madurai Unnamed mosque near Madurai mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1182259,
+      9.8560409
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4543308313"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4543308313",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "vaishnavi-guhana-madurai-tn",
+    "name": {
+      "en": "Vaishnavi Guhana",
+      "local": "Vaishnavi Guhana"
+    },
+    "names": {
+      "en": "Vaishnavi Guhana"
+    },
+    "searchText": "Vaishnavi Guhana Vaishnavi Guhana Vaishnavi Guhana attraction Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.145711,
+      9.9210149
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Fr 10:00-18:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4571968692"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4571968692",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "hanuman-temple-madurai-tn",
+    "name": {
+      "en": "Hanuman temple",
+      "local": "Hanuman temple"
+    },
+    "names": {
+      "en": "Hanuman temple"
+    },
+    "searchText": "Hanuman temple Hanuman temple Hanuman temple Hanuman hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:hanuman",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Hanuman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Hanuman",
+    "coordinates": [
+      78.1440985,
+      9.9134214
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4603530692"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4603530692",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-madurai-madurai-tn",
+    "name": {
+      "en": "Unnamed shrine near Madurai",
+      "local": "Unnamed shrine near Madurai"
+    },
+    "names": {
+      "en": "Unnamed shrine near Madurai"
+    },
+    "searchText": "Unnamed shrine near Madurai Unnamed shrine near Madurai shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1206183,
+      9.9211733
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4687999190"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4687999190",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-madurai-madurai-tn-node-4881692048",
+    "name": {
+      "en": "Unnamed shrine near Madurai",
+      "local": "Unnamed shrine near Madurai"
+    },
+    "names": {
+      "en": "Unnamed shrine near Madurai"
+    },
+    "searchText": "Unnamed shrine near Madurai Unnamed shrine near Madurai shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1505621,
+      9.9214544
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4881692048"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4881692048",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-madurai-madurai-tn-node-4881692109",
+    "name": {
+      "en": "Unnamed mosque near Madurai",
+      "local": "Unnamed mosque near Madurai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Madurai"
+    },
+    "searchText": "Unnamed mosque near Madurai Unnamed mosque near Madurai mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1595263,
+      9.9278232
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4881692109"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4881692109",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-church-near-madurai-madurai-tn",
+    "name": {
+      "en": "Unnamed church near Madurai",
+      "local": "Unnamed church near Madurai"
+    },
+    "names": {
+      "en": "Unnamed church near Madurai"
+    },
+    "searchText": "Unnamed church near Madurai Unnamed church near Madurai church Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1612248,
+      9.9284519
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4881692110"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4881692110",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "jain-temple-madurai-tn",
+    "name": {
+      "en": "Jain Temple",
+      "local": "Jain Temple"
+    },
+    "names": {
+      "en": "Jain Temple"
+    },
+    "searchText": "Jain Temple Jain Temple Jain Temple jain temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "jain_temple",
+      "jain",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "jain temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1619714,
+      9.9279692
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4881692111"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4881692111",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-madurai-madurai-tn-node-4881692112",
+    "name": {
+      "en": "Unnamed shrine near Madurai",
+      "local": "Unnamed shrine near Madurai"
+    },
+    "names": {
+      "en": "Unnamed shrine near Madurai"
+    },
+    "searchText": "Unnamed shrine near Madurai Unnamed shrine near Madurai shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1616771,
+      9.9275165
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4881692112"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4881692112",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-madurai-madurai-tn-node-4881692114",
+    "name": {
+      "en": "Unnamed mosque near Madurai",
+      "local": "Unnamed mosque near Madurai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Madurai"
+    },
+    "searchText": "Unnamed mosque near Madurai Unnamed mosque near Madurai mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1576141,
+      9.9230401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4881692114"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4881692114",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "surya-nagar-madurai-tn",
+    "name": {
+      "en": "Surya Nagar",
+      "local": "Surya Nagar"
+    },
+    "names": {
+      "en": "Surya Nagar"
+    },
+    "searchText": "Surya Nagar Surya Nagar Surya Nagar shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1593812,
+      9.9640455
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5195230424"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5195230424",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-madurai-madurai-tn-node-5365448424",
+    "name": {
+      "en": "Unnamed shrine near Madurai",
+      "local": "Unnamed shrine near Madurai"
+    },
+    "names": {
+      "fr": "Puhu Mandapa",
+      "en": "Unnamed shrine near Madurai"
+    },
+    "searchText": "Unnamed shrine near Madurai Puhu Mandapa Unnamed shrine near Madurai shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1252691,
+      9.9242683
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5365448424"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5365448424",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-madurai-madurai-tn-node-5365448425",
+    "name": {
+      "en": "Unnamed shrine near Madurai",
+      "local": "Unnamed shrine near Madurai"
+    },
+    "names": {
+      "fr": "Pudhu Mandapa",
+      "en": "Unnamed shrine near Madurai"
+    },
+    "searchText": "Unnamed shrine near Madurai Pudhu Mandapa Unnamed shrine near Madurai shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1208909,
+      9.9202819
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5365448425"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5365448425",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "pamayan-organic-form-house-madurai-tn",
+    "name": {
+      "en": "pamayan organic form house",
+      "local": "பாமயன் இயற்கை விவசாய பண்ணை"
+    },
+    "names": {
+      "en": "pamayan organic form house"
+    },
+    "searchText": "pamayan organic form house பாமயன் இயற்கை விவசாய பண்ணை pamayan organic form house attraction Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.874922,
+      9.7420758
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5494134321"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5494134321",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "arulmigu-koodalazhagar-thirukovil-madurai-tn",
+    "name": {
+      "en": "Arulmigu Koodalazhagar Thirukovil",
+      "local": "Arulmigu Koodalazhagar Thirukovil"
+    },
+    "names": {
+      "en": "Arulmigu Koodalazhagar Thirukovil"
+    },
+    "searchText": "Arulmigu Koodalazhagar Thirukovil Arulmigu Koodalazhagar Thirukovil Arulmigu Koodalazhagar Thirukovil hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1140603,
+      9.9146355
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5638228917"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5638228917",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "st-george-s-church-madurai-tn",
+    "name": {
+      "en": "St. George's Church",
+      "local": "St. George's Church"
+    },
+    "names": {
+      "en": "St. George's Church"
+    },
+    "searchText": "St. George's Church St. George's Church St. George's Church church Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.117162,
+      9.9170512
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5893889988"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5893889988",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "dasa-kali-amman-thirukovil-madurai-tn",
+    "name": {
+      "en": "Dasa kali amman thirukovil",
+      "local": "Dasa kali amman thirukovil"
+    },
+    "names": {
+      "en": "Dasa kali amman thirukovil"
+    },
+    "searchText": "Dasa kali amman thirukovil Dasa kali amman thirukovil Dasa kali amman thirukovil Local Goddess / Amman hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.1195956,
+      9.9145166
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5893892920"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5893892920",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "yogi-ramsuratkumar-gurukshethram-madurai-tn",
+    "name": {
+      "en": "Yogi Ramsuratkumar Gurukshethram",
+      "local": "Yogi Ramsuratkumar Gurukshethram"
+    },
+    "names": {
+      "en": "Yogi Ramsuratkumar Gurukshethram"
+    },
+    "searchText": "Yogi Ramsuratkumar Gurukshethram Yogi Ramsuratkumar Gurukshethram Yogi Ramsuratkumar Gurukshethram Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": null,
+    "coordinates": [
+      78.1092492,
+      9.8961274
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5921277989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5921277989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-madurai-madurai-tn-node-5928827527",
+    "name": {
+      "en": "Unnamed mosque near Madurai",
+      "local": "Unnamed mosque near Madurai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Madurai"
+    },
+    "searchText": "Unnamed mosque near Madurai Unnamed mosque near Madurai mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.11218,
+      9.9027426
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5928827527"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5928827527",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "town-hall-road-masjid-madurai-tn",
+    "name": {
+      "en": "Town Hall Road Masjid",
+      "local": "டவுண் ஹால் ரோடு பள்ளிவாசல்"
+    },
+    "names": {
+      "en": "Town Hall Road Masjid"
+    },
+    "searchText": "Town Hall Road Masjid டவுண் ஹால் ரோடு பள்ளிவாசல் Town Hall Road Masjid mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1119082,
+      9.9182159
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5929210202"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5929210202",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "al-masjid-aqsa-katrapalayam-madurai-tn",
+    "name": {
+      "en": "Al Masjid Aqsa, Katrapalayam",
+      "local": "கட்ரா பாளையும் அக்சா பள்ளி"
+    },
+    "names": {
+      "en": "Al Masjid Aqsa, Katrapalayam"
+    },
+    "searchText": "Al Masjid Aqsa, Katrapalayam கட்ரா பாளையும் அக்சா பள்ளி Al Masjid Aqsa, Katrapalayam mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.112989,
+      9.9159275
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5929210203"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5929210203",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "paripoorana-vinayagar-temple-madurai-tn",
+    "name": {
+      "en": "Paripoorana Vinayagar Temple",
+      "ta": "பரிபூரண விநாயகர் கோயில்",
+      "local": "Paripoorana Vinayagar Temple"
+    },
+    "names": {
+      "ta": "பரிபூரண விநாயகர் கோயில்",
+      "en": "Paripoorana Vinayagar Temple"
+    },
+    "searchText": "Paripoorana Vinayagar Temple பரிபூரண விநாயகர் கோயில் Paripoorana Vinayagar Temple பரிபூரண விநாயகர் கோயில் Paripoorana Vinayagar Temple Ganesha hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1150981,
+      9.9310283
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6556817185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6556817185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.110841,
+      9.9190974
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6633362829"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6633362829",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "yoga-madurai-tn",
+    "name": {
+      "en": "yoga",
+      "local": "yoga"
+    },
+    "names": {
+      "en": "yoga"
+    },
+    "searchText": "yoga yoga yoga attraction Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.159029,
+      10.0992996
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6908004985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6908004985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "yogaretreat-madurai-tn",
+    "name": {
+      "en": "Yogaretreat",
+      "local": "Yogaretreat"
+    },
+    "names": {
+      "en": "Yogaretreat"
+    },
+    "searchText": "Yogaretreat Yogaretreat Yogaretreat attraction Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1451509,
+      10.1046849
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6919770786"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6919770786",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "yoga-madurai-tn-node-6919771185",
+    "name": {
+      "en": "yoga",
+      "local": "yoga"
+    },
+    "names": {
+      "en": "yoga"
+    },
+    "searchText": "yoga yoga yoga attraction Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.160605,
+      10.0942011
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6919771185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6919771185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn-node-7022442284",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9685116,
+      9.7585505
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7022442284"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7022442284",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.857Z"
+  },
+  {
+    "slug": "madurai-maqbara-madurai-tn",
+    "name": {
+      "en": "Madurai Maqbara",
+      "local": "Madurai Maqbara"
+    },
+    "names": {
+      "en": "Madurai Maqbara"
+    },
+    "searchText": "Madurai Maqbara Madurai Maqbara Madurai Maqbara attraction Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1141991,
+      9.9128786
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7100577085"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7100577085",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "government-museum-madurai-madurai-tn",
+    "name": {
+      "en": "Government Museum - Madurai",
+      "ta": "அரசு அருங்காட்சியகம் - மதுரை",
+      "local": "Arasu Arungatchiyagam - Madurai"
+    },
+    "names": {
+      "en": "Government Museum - Madurai",
+      "ta": "அரசு அருங்காட்சியகம் - மதுரை"
+    },
+    "searchText": "Government Museum - Madurai அரசு அருங்காட்சியகம் - மதுரை Arasu Arungatchiyagam - Madurai Government Museum - Madurai அரசு அருங்காட்சியகம் - மதுரை museum Madurai TN",
+    "type": "museum",
+    "tags": [
+      "museum",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "museum"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.138719,
+      9.9303356
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7100854585"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7100854585",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "peraringar-anna-eco-park-madurai-tn",
+    "name": {
+      "en": "Peraringar Anna Eco Park",
+      "local": "Peraringar Anna Eco Park"
+    },
+    "names": {
+      "en": "Peraringar Anna Eco Park"
+    },
+    "searchText": "Peraringar Anna Eco Park Peraringar Anna Eco Park Peraringar Anna Eco Park park Madurai TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1369324,
+      9.9358875
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7243852385"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7243852385",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-peak-near-madurai-madurai-tn",
+    "name": {
+      "en": "Unnamed peak near Madurai",
+      "local": "Unnamed peak near Madurai"
+    },
+    "names": {
+      "en": "Unnamed peak near Madurai"
+    },
+    "searchText": "Unnamed peak near Madurai Unnamed peak near Madurai peak Madurai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0761826,
+      9.9056501
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7350525929"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7350525929",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-peak-near-madurai-madurai-tn-node-7350525930",
+    "name": {
+      "en": "Unnamed peak near Madurai",
+      "local": "Unnamed peak near Madurai"
+    },
+    "names": {
+      "en": "Unnamed peak near Madurai"
+    },
+    "searchText": "Unnamed peak near Madurai Unnamed peak near Madurai peak Madurai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0833521,
+      9.90027
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7350525930"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7350525930",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-peak-near-madurai-madurai-tn-node-7350525931",
+    "name": {
+      "en": "Unnamed peak near Madurai",
+      "local": "Unnamed peak near Madurai"
+    },
+    "names": {
+      "en": "Unnamed peak near Madurai"
+    },
+    "searchText": "Unnamed peak near Madurai Unnamed peak near Madurai peak Madurai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0765339,
+      9.8821235
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7350525931"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7350525931",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-peak-near-madurai-madurai-tn-node-7350525932",
+    "name": {
+      "en": "Unnamed peak near Madurai",
+      "local": "Unnamed peak near Madurai"
+    },
+    "names": {
+      "en": "Unnamed peak near Madurai"
+    },
+    "searchText": "Unnamed peak near Madurai Unnamed peak near Madurai peak Madurai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0706956,
+      9.8771673
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7350525932"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7350525932",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "sita-lakshmi-anjineya-temple-madurai-tn",
+    "name": {
+      "en": "Sita Lakshmi Anjineya Temple",
+      "local": "Sita Lakshmi Anjineya Temple"
+    },
+    "names": {
+      "en": "Sita Lakshmi Anjineya Temple"
+    },
+    "searchText": "Sita Lakshmi Anjineya Temple Sita Lakshmi Anjineya Temple Sita Lakshmi Anjineya Temple Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": null,
+    "coordinates": [
+      78.1178071,
+      9.912291
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7999030904"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7999030904",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-peak-near-madurai-madurai-tn-node-8223041149",
+    "name": {
+      "en": "Unnamed peak near Madurai",
+      "local": "Unnamed peak near Madurai"
+    },
+    "names": {
+      "en": "Unnamed peak near Madurai"
+    },
+    "searchText": "Unnamed peak near Madurai Unnamed peak near Madurai peak Madurai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0451258,
+      9.9238479
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8223041149"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8223041149",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "jenagai-mariamman-temple-madurai-tn",
+    "name": {
+      "en": "Jenagai Mariamman Temple",
+      "local": "Jenagai Mariamman Temple"
+    },
+    "names": {
+      "en": "Jenagai Mariamman Temple"
+    },
+    "searchText": "Jenagai Mariamman Temple Jenagai Mariamman Temple Jenagai Mariamman Temple Madurai Local Goddess / Amman hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9616753,
+      10.0203011
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8993827060"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8993827060",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "sri-jenagai-narayana-swami-temple-madurai-tn",
+    "name": {
+      "en": "Sri Jenagai Narayana Swami Temple",
+      "local": "Sri Jenagai Narayana Swami Temple"
+    },
+    "names": {
+      "en": "Sri Jenagai Narayana Swami Temple"
+    },
+    "searchText": "Sri Jenagai Narayana Swami Temple Sri Jenagai Narayana Swami Temple Sri Jenagai Narayana Swami Temple Madurai Vishnu hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": "Vishnu",
+    "coordinates": [
+      77.9616426,
+      10.0199545
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8994658267"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8994658267",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "csi-immanuel-church-madurai-tn",
+    "name": {
+      "en": "CSI Immanuel church",
+      "local": "CSI Immanuel church"
+    },
+    "names": {
+      "en": "CSI Immanuel church"
+    },
+    "searchText": "CSI Immanuel church CSI Immanuel church CSI Immanuel church Madurai church Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": null,
+    "coordinates": [
+      77.9630435,
+      10.0221562
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8994659069"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8994659069",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "jenagai-aiyappan-temple-madurai-tn",
+    "name": {
+      "en": "Jenagai Aiyappan Temple",
+      "local": "Jenagai Aiyappan Temple"
+    },
+    "names": {
+      "en": "Jenagai Aiyappan Temple"
+    },
+    "searchText": "Jenagai Aiyappan Temple Jenagai Aiyappan Temple Jenagai Aiyappan Temple Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": null,
+    "coordinates": [
+      77.9616923,
+      10.0201286
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8994659780"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8994659780",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "government-school-park-madurai-tn",
+    "name": {
+      "en": "Government School Park",
+      "local": "Government School Park"
+    },
+    "names": {
+      "en": "Government School Park"
+    },
+    "searchText": "Government School Park Government School Park Government School Park Madurai park Madurai TN",
+    "type": "nature",
+    "tags": [
+      "park",
+      "village:madurai",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Madurai",
+    "deity": null,
+    "coordinates": [
+      77.9619188,
+      10.0221144
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "sunrise-sunset",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8994659781"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8994659781",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "sholavandhan-mosque-madurai-tn",
+    "name": {
+      "en": "Sholavandhan Mosque",
+      "local": "Sholavandhan Mosque"
+    },
+    "names": {
+      "en": "Sholavandhan Mosque"
+    },
+    "searchText": "Sholavandhan Mosque Sholavandhan Mosque Sholavandhan Mosque Sholavandhan mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:sholavandhan",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Sholavandhan",
+    "deity": null,
+    "coordinates": [
+      77.9633826,
+      10.0188419
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8997445292"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8997445292",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "vatta-pillayar-temple-madurai-tn",
+    "name": {
+      "en": "Vatta Pillayar temple",
+      "local": "Vatta Pillayar temple"
+    },
+    "names": {
+      "en": "Vatta Pillayar temple"
+    },
+    "searchText": "Vatta Pillayar temple Vatta Pillayar temple Vatta Pillayar temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9589158,
+      10.0219702
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9001247016"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9001247016",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn-node-9153608651",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.947931,
+      9.9708108
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9153608651"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9153608651",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "karunai-sabai-madurai-tn",
+    "name": {
+      "en": "Karunai Sabai",
+      "local": "Karunai Sabai"
+    },
+    "names": {
+      "en": "Karunai Sabai"
+    },
+    "searchText": "Karunai Sabai Karunai Sabai Karunai Sabai Uthangudi hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "village:uthangudi",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": "Uthangudi",
+    "deity": null,
+    "coordinates": [
+      78.1734234,
+      9.9565981
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9300072320"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9300072320",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn-node-9508372551",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0738779,
+      9.9365835
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9508372551"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9508372551",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "stone-chariot-madurai-tn",
+    "name": {
+      "en": "Stone Chariot",
+      "local": "Stone Chariot"
+    },
+    "names": {
+      "en": "Stone Chariot"
+    },
+    "searchText": "Stone Chariot Stone Chariot Stone Chariot monument Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.099071,
+      9.946033
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9647962096"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9647962096",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-monument-near-madurai-madurai-tn",
+    "name": {
+      "en": "Unnamed monument near Madurai",
+      "local": "Unnamed monument near Madurai"
+    },
+    "names": {
+      "en": "Unnamed monument near Madurai"
+    },
+    "searchText": "Unnamed monument near Madurai Unnamed monument near Madurai monument Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0986472,
+      9.9056549
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9648122356"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9648122356",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-mosque-near-madurai-madurai-tn-node-9688980117",
+    "name": {
+      "en": "Unnamed mosque near Madurai",
+      "local": "Unnamed mosque near Madurai"
+    },
+    "names": {
+      "en": "Unnamed mosque near Madurai"
+    },
+    "searchText": "Unnamed mosque near Madurai Unnamed mosque near Madurai mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1876419,
+      9.9573268
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9688980117"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9688980117",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "karuppana-sami-temple-madurai-tn",
+    "name": {
+      "en": "Karuppana Sami Temple",
+      "ta": "கருப்பண்ண சாமி டெம்பிள்",
+      "local": "Karuppana Sami Temple"
+    },
+    "names": {
+      "en": "Karuppana Sami Temple",
+      "ta": "கருப்பண்ண சாமி டெம்பிள்"
+    },
+    "searchText": "Karuppana Sami Temple கருப்பண்ண சாமி டெம்பிள் Karuppana Sami Temple Karuppana Sami Temple கருப்பண்ண சாமி டெம்பிள் hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1240272,
+      9.9230048
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10197302718"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10197302718",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "shri-thulasimani-iyappan-thirukovil-madurai-tn",
+    "name": {
+      "en": "Shri Thulasimani Iyappan Thirukovil",
+      "ta": "ஶ்ரீ துலசிமணி ஐயப்பன் திருக்கோவில்",
+      "local": "Shri Thulasimani Iyappan Thirukovil"
+    },
+    "names": {
+      "ta": "ஶ்ரீ துலசிமணி ஐயப்பன் திருக்கோவில்",
+      "en": "Shri Thulasimani Iyappan Thirukovil"
+    },
+    "searchText": "Shri Thulasimani Iyappan Thirukovil ஶ்ரீ துலசிமணி ஐயப்பன் திருக்கோவில் Shri Thulasimani Iyappan Thirukovil ஶ்ரீ துலசிமணி ஐயப்பன் திருக்கோவில் Shri Thulasimani Iyappan Thirukovil hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9939128,
+      9.8282279
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10564213381"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10564213381",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn-node-11342637012",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0313648,
+      9.837694
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11342637012"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11342637012",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "arulmigu-kurichipatti-pillaiyar-temple-vadugapatti-madurai-tn",
+    "name": {
+      "en": "Arulmigu Kurichipatti Pillaiyar Temple, Vadugapatti",
+      "ta": "அருள்மிகு குறிச்சிப்பட்டி பிள்ளையார் திருக்கோயில், வடுகப்பட்டி",
+      "local": "Arulmigu Kurichipatti Pillaiyar Temple, Vadugapatti"
+    },
+    "names": {
+      "ta": "அருள்மிகு குறிச்சிப்பட்டி பிள்ளையார் திருக்கோயில், வடுகப்பட்டி",
+      "en": "Arulmigu Kurichipatti Pillaiyar Temple, Vadugapatti"
+    },
+    "searchText": "Arulmigu Kurichipatti Pillaiyar Temple, Vadugapatti அருள்மிகு குறிச்சிப்பட்டி பிள்ளையார் திருக்கோயில், வடுகப்பட்டி Arulmigu Kurichipatti Pillaiyar Temple, Vadugapatti அருள்மிகு குறிச்சிப்பட்டி பிள்ளையார் திருக்கோயில், வடுகப்பட்டி Arulmigu Kurichipatti Pillaiyar Temple, Vadugapatti Ganesha hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      77.9963168,
+      10.0502755
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11342650931"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11342650931",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "arulmigu-devi-sri-karumariyamman-temple-madurai-tn",
+    "name": {
+      "en": "Arulmigu Devi Sri Karumariyamman Temple",
+      "ta": "அருள்மிகு தேவி ஸ்ரீ கருமாரியம்மன் திருக்கோயில்",
+      "local": "Arulmigu Devi Sri Karumariyamman Temple"
+    },
+    "names": {
+      "ta": "அருள்மிகு தேவி ஸ்ரீ கருமாரியம்மன் திருக்கோயில்",
+      "en": "Arulmigu Devi Sri Karumariyamman Temple"
+    },
+    "searchText": "Arulmigu Devi Sri Karumariyamman Temple அருள்மிகு தேவி ஸ்ரீ கருமாரியம்மன் திருக்கோயில் Arulmigu Devi Sri Karumariyamman Temple அருள்மிகு தேவி ஸ்ரீ கருமாரியம்மன் திருக்கோயில் Arulmigu Devi Sri Karumariyamman Temple Local Goddess / Amman hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.0998832,
+      9.9125578
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11789411266"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11789411266",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn-node-12144428868",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9571262,
+      10.0995747
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144428868"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144428868",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "arulmigu-sri-perumal-thirukkovil-madurai-tn",
+    "name": {
+      "en": "Arulmigu Sri Perumal Thirukkovil",
+      "ta": "அருள்மிகு ஶ்ரீ பெருமாள் திருக்கோவில்",
+      "local": "Arulmigu Sri Perumal Thirukkovil"
+    },
+    "names": {
+      "ta": "அருள்மிகு ஶ்ரீ பெருமாள் திருக்கோவில்",
+      "en": "Arulmigu Sri Perumal Thirukkovil"
+    },
+    "searchText": "Arulmigu Sri Perumal Thirukkovil அருள்மிகு ஶ்ரீ பெருமாள் திருக்கோவில் Arulmigu Sri Perumal Thirukkovil அருள்மிகு ஶ்ரீ பெருமாள் திருக்கோவில் Arulmigu Sri Perumal Thirukkovil Vishnu hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.0919831,
+      9.767348
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144444411"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144444411",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn-node-12144444534",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.997288,
+      10.0492654
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12144444534"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12144444534",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "meenakishipuram-mangulam-inscription-madurai-tn",
+    "name": {
+      "en": "Meenakishipuram Mangulam inscription",
+      "local": "Meenakishipuram Mangulam inscription"
+    },
+    "names": {
+      "en": "Meenakishipuram Mangulam inscription"
+    },
+    "searchText": "Meenakishipuram Mangulam inscription Meenakishipuram Mangulam inscription Meenakishipuram Mangulam inscription monument Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2536716,
+      10.0190397
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12400402157"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12400402157",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "mangulam-tamil-inscription-madurai-tn",
+    "name": {
+      "en": "Mangulam Tamil inscription",
+      "local": "Mangulam Tamil inscription"
+    },
+    "names": {
+      "en": "Mangulam Tamil inscription"
+    },
+    "searchText": "Mangulam Tamil inscription Mangulam Tamil inscription Mangulam Tamil inscription monument Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2633287,
+      10.0275525
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12400413529"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12400413529",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "thamizhi-inscription-madurai-tn",
+    "name": {
+      "en": "Thamizhi inscription",
+      "local": "Thamizhi inscription"
+    },
+    "names": {
+      "en": "Thamizhi inscription"
+    },
+    "searchText": "Thamizhi inscription Thamizhi inscription Thamizhi inscription monument Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.255592,
+      10.021063
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12400416120"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12400416120",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "tamil-brahmi-inscriptions-madurai-tn",
+    "name": {
+      "en": "Tamil Brahmi inscriptions",
+      "local": "Tamil Brahmi inscriptions"
+    },
+    "names": {
+      "en": "Tamil Brahmi inscriptions"
+    },
+    "searchText": "Tamil Brahmi inscriptions Tamil Brahmi inscriptions Tamil Brahmi inscriptions monument Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2620508,
+      10.0267259
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12400416121"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12400416121",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "kalugumalai-ovamalai-madurai-tn",
+    "name": {
+      "en": "Kalugumalai (Ovamalai)",
+      "local": "Kalugumalai (Ovamalai)"
+    },
+    "names": {
+      "en": "Kalugumalai (Ovamalai)"
+    },
+    "searchText": "Kalugumalai (Ovamalai) Kalugumalai (Ovamalai) Kalugumalai (Ovamalai) peak Madurai TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2583678,
+      10.0223446
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12400421032"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12400421032",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "arulmigu-sri-pandi-muneeswaran-temple-madurai-tn",
+    "name": {
+      "en": "Arulmigu Sri Pandi Muneeswaran Temple",
+      "local": "Arulmigu Sri Pandi Muneeswaran Temple"
+    },
+    "names": {
+      "en": "Arulmigu Sri Pandi Muneeswaran Temple"
+    },
+    "searchText": "Arulmigu Sri Pandi Muneeswaran Temple Arulmigu Sri Pandi Muneeswaran Temple Arulmigu Sri Pandi Muneeswaran Temple hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1686229,
+      9.9343619
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "Mo-Su 06:00-20:00",
+    "wheelchairAccessible": true,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12496025402"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12496025402",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "sri-eganathar-ananthavalli-amman-temple-kinnimangalam-madurai-tn",
+    "name": {
+      "en": "Sri Eganathar AnanthaValli Amman Temple, Kinnimangalam",
+      "ta": "ஶ்ரீ ஏகநாதர் ஆனந்தவல்லி அம்மன் கோயில், கிண்ணிமங்கலம்",
+      "local": "Sri Eganathar AnanthaValli Amman Temple, Kinnimangalam"
+    },
+    "names": {
+      "ta": "ஶ்ரீ ஏகநாதர் ஆனந்தவல்லி அம்மன் கோயில், கிண்ணிமங்கலம்",
+      "en": "Sri Eganathar AnanthaValli Amman Temple, Kinnimangalam"
+    },
+    "searchText": "Sri Eganathar AnanthaValli Amman Temple, Kinnimangalam ஶ்ரீ ஏகநாதர் ஆனந்தவல்லி அம்மன் கோயில், கிண்ணிமங்கலம் Sri Eganathar AnanthaValli Amman Temple, Kinnimangalam ஶ்ரீ ஏகநாதர் ஆனந்தவல்லி அம்மன் கோயில், கிண்ணிமங்கலம் Sri Eganathar AnanthaValli Amman Temple, Kinnimangalam Local Goddess / Amman hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      77.9813857,
+      9.9229441
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": "07:00-12:00,17:00-20:30",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12735836722"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12735836722",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "vinayagar-temple-gandhi-nagar-madurai-tn",
+    "name": {
+      "en": "Vinayagar Temple, Gandhi Nagar",
+      "local": "Vinayagar Temple, Gandhi Nagar"
+    },
+    "names": {
+      "en": "Vinayagar Temple, Gandhi Nagar"
+    },
+    "searchText": "Vinayagar Temple, Gandhi Nagar Vinayagar Temple, Gandhi Nagar Vinayagar Temple, Gandhi Nagar Ganesha hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.0149174,
+      9.8489519
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13103219701"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13103219701",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "masjid-al-ansar-markaz-mosque-madurai-tn",
+    "name": {
+      "en": "Masjid Al Ansar Markaz Mosque",
+      "ta": "Masjid Al Ansar Markaz Mosque",
+      "local": "Masjid Al Ansar Markaz Mosque"
+    },
+    "names": {
+      "ta": "Masjid Al Ansar Markaz Mosque",
+      "en": "Masjid Al Ansar Markaz Mosque"
+    },
+    "searchText": "Masjid Al Ansar Markaz Mosque Masjid Al Ansar Markaz Mosque Masjid Al Ansar Markaz Mosque Masjid Al Ansar Markaz Mosque Masjid Al Ansar Markaz Mosque mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1033022,
+      9.9160401
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13265397951"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13265397951",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "eagle-park-madurai-tn",
+    "name": {
+      "en": "Eagle Park",
+      "local": "Eagle Park"
+    },
+    "names": {
+      "en": "Eagle Park"
+    },
+    "searchText": "Eagle Park Eagle Park Eagle Park theme park Madurai TN",
+    "type": "adventure",
+    "tags": [
+      "theme_park",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "theme park"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0934407,
+      9.9190357
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13266861683"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13266861683",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "pandi-bazzar-madurai-tn",
+    "name": {
+      "en": "Pandi Bazzar",
+      "local": "Pandi Bazzar"
+    },
+    "names": {
+      "en": "Pandi Bazzar"
+    },
+    "searchText": "Pandi Bazzar Pandi Bazzar Pandi Bazzar market Madurai TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.111427,
+      9.9170537
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13287684680"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13287684680",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "muniyappa-swamy-temple-madurai-tn",
+    "name": {
+      "en": "Muniyappa Swamy Temple",
+      "local": "முனியப்பசாமி கோவில்"
+    },
+    "names": {
+      "en": "Muniyappa Swamy Temple"
+    },
+    "searchText": "Muniyappa Swamy Temple முனியப்பசாமி கோவில் Muniyappa Swamy Temple shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1918373,
+      9.9843997
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13375422801"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13375422801",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "tntj-al-hidaya-islamic-call-and-guidance-center-for-men-madurai-tn",
+    "name": {
+      "en": "TNTJ AL Hidaya Islamic Call and Guidance Center for Men",
+      "local": "TNTJ AL Hidaya Islamic Call and Guidance Center for Men"
+    },
+    "names": {
+      "en": "TNTJ AL Hidaya Islamic Call and Guidance Center for Men"
+    },
+    "searchText": "TNTJ AL Hidaya Islamic Call and Guidance Center for Men TNTJ AL Hidaya Islamic Call and Guidance Center for Men TNTJ AL Hidaya Islamic Call and Guidance Center for Men mosque Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9837839,
+      9.7623797
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13588886451"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13588886451",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "maranatha-church-kallikudi-madurai-tn",
+    "name": {
+      "en": "Maranatha Church kallikudi",
+      "local": "Maranatha Church kallikudi"
+    },
+    "names": {
+      "en": "Maranatha Church kallikudi"
+    },
+    "searchText": "Maranatha Church kallikudi Maranatha Church kallikudi Maranatha Church kallikudi church Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9710721,
+      9.6988173
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13588886470"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13588886470",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "kamarajar-manimandapam-madurai-tn",
+    "name": {
+      "en": "Kamarajar Manimandapam",
+      "local": "Kamarajar Manimandapam"
+    },
+    "names": {
+      "en": "Kamarajar Manimandapam"
+    },
+    "searchText": "Kamarajar Manimandapam Kamarajar Manimandapam Kamarajar Manimandapam memorial Madurai TN",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.9673282,
+      9.6666679
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13588886482"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13588886482",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-madurai-madurai-tn-node-13607984920",
+    "name": {
+      "en": "Unnamed shrine near Madurai",
+      "local": "Unnamed shrine near Madurai"
+    },
+    "names": {
+      "en": "Unnamed shrine near Madurai"
+    },
+    "searchText": "Unnamed shrine near Madurai Unnamed shrine near Madurai shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1489655,
+      9.9270224
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13607984920"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13607984920",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-madurai-madurai-tn-node-13612853820",
+    "name": {
+      "en": "Unnamed hindu temple near Madurai",
+      "local": "Unnamed hindu temple near Madurai"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Madurai"
+    },
+    "searchText": "Unnamed hindu temple near Madurai Unnamed hindu temple near Madurai hindu temple Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1353959,
+      9.9164747
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13612853820"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13612853820",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "jain-caves-madurai-tn",
+    "name": {
+      "en": "Jain Caves",
+      "local": "Jain Caves"
+    },
+    "names": {
+      "en": "Jain Caves"
+    },
+    "searchText": "Jain Caves Jain Caves Jain Caves shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0675226,
+      9.8777625
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14463630393"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14463630393",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  },
+  {
+    "slug": "deepathoon-madurai-tn",
+    "name": {
+      "en": "Deepathoon",
+      "local": "Deepathoon"
+    },
+    "names": {
+      "en": "Deepathoon"
+    },
+    "searchText": "Deepathoon Deepathoon Deepathoon shrine Madurai TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "madurai"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "madurai",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0697268,
+      9.8773787
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14463630394"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14463630394",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:58:20.858Z"
+  }
+]

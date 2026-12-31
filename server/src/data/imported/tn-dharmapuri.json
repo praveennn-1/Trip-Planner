@@ -1,0 +1,2213 @@
+[
+  {
+    "slug": "sri-ragavendra-temple-paparpatti-dharmapuri-tn",
+    "name": {
+      "en": "Sri Ragavendra Temple, Paparpatti",
+      "ta": "ஸ்ரீ ராகவேந்திரா கோவில், பாப்பாரப்பட்டி",
+      "local": "Sri Ragavendra Temple, Paparpatti"
+    },
+    "names": {
+      "ta": "ஸ்ரீ ராகவேந்திரா கோவில், பாப்பாரப்பட்டி",
+      "en": "Sri Ragavendra Temple, Paparpatti"
+    },
+    "searchText": "Sri Ragavendra Temple, Paparpatti ஸ்ரீ ராகவேந்திரா கோவில், பாப்பாரப்பட்டி Sri Ragavendra Temple, Paparpatti ஸ்ரீ ராகவேந்திரா கோவில், பாப்பாரப்பட்டி Sri Ragavendra Temple, Paparpatti hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0564145,
+      12.2207676
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/243714289"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/243714289",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.683Z"
+  },
+  {
+    "slug": "unnamed-dam-near-dharmapuri-dharmapuri-tn",
+    "name": {
+      "en": "Unnamed dam near Dharmapuri",
+      "local": "Unnamed dam near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed dam near Dharmapuri"
+    },
+    "searchText": "Unnamed dam near Dharmapuri Unnamed dam near Dharmapuri dam Dharmapuri TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3544841,
+      12.221687
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1202133106"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1202133106",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.683Z"
+  },
+  {
+    "slug": "ramaswamy-koil-dharmapuri-tn",
+    "name": {
+      "en": "Ramaswamy koil",
+      "local": "Ramaswamy koil"
+    },
+    "names": {
+      "en": "Ramaswamy koil"
+    },
+    "searchText": "Ramaswamy koil Ramaswamy koil Ramaswamy koil dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2031484,
+      12.3060791
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/1803673661"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/1803673661",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.684Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-dharmapuri-dharmapuri-tn",
+    "name": {
+      "en": "Unnamed shrine near Dharmapuri",
+      "local": "Unnamed shrine near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed shrine near Dharmapuri"
+    },
+    "searchText": "Unnamed shrine near Dharmapuri Unnamed shrine near Dharmapuri shrine Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0356142,
+      11.994222
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4434017609"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4434017609",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.684Z"
+  },
+  {
+    "slug": "unnamed-shrine-near-dharmapuri-dharmapuri-tn-node-4674327788",
+    "name": {
+      "en": "Unnamed shrine near Dharmapuri",
+      "local": "Unnamed shrine near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed shrine near Dharmapuri"
+    },
+    "searchText": "Unnamed shrine near Dharmapuri Unnamed shrine near Dharmapuri shrine Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4465528,
+      12.1611185
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4674327788"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4674327788",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "aarupadai-murugan-dharmapuri-tn",
+    "name": {
+      "en": "Aarupadai Murugan",
+      "local": "Aarupadai Murugan"
+    },
+    "names": {
+      "en": "Aarupadai Murugan"
+    },
+    "searchText": "Aarupadai Murugan Aarupadai Murugan Aarupadai Murugan Murugan hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.0732255,
+      12.3025742
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/4920498723"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/4920498723",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "unnamed-waterfall-near-dharmapuri-dharmapuri-tn",
+    "name": {
+      "en": "Unnamed waterfall near Dharmapuri",
+      "local": "Unnamed waterfall near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed waterfall near Dharmapuri"
+    },
+    "searchText": "Unnamed waterfall near Dharmapuri Unnamed waterfall near Dharmapuri waterfall Dharmapuri TN",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4227356,
+      11.8928662
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5185525228"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5185525228",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "vaaniyar-dam-dharmapuri-tn",
+    "name": {
+      "en": "Vaaniyar Dam",
+      "local": "Vaaniyar Dam"
+    },
+    "names": {
+      "en": "Vaaniyar Dam"
+    },
+    "searchText": "Vaaniyar Dam Vaaniyar Dam Vaaniyar Dam dam Dharmapuri TN",
+    "type": "nature",
+    "tags": [
+      "dam",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "dam"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3296309,
+      11.9029512
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5267457882"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5267457882",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-dharmapuri-dharmapuri-tn",
+    "name": {
+      "en": "Unnamed hindu temple near Dharmapuri",
+      "local": "Unnamed hindu temple near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Dharmapuri"
+    },
+    "searchText": "Unnamed hindu temple near Dharmapuri Unnamed hindu temple near Dharmapuri hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.341379,
+      11.9576428
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5267458051"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5267458051",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "eshwaran-temple-dharmapuri-tn",
+    "name": {
+      "en": "Eshwaran Temple",
+      "local": "Eshwaran Temple"
+    },
+    "names": {
+      "en": "Eshwaran Temple"
+    },
+    "searchText": "Eshwaran Temple Eshwaran Temple Eshwaran Temple hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.3630003,
+      11.9750648
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5267458073"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5267458073",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "sunjeevarayan-temple-dharmapuri-tn",
+    "name": {
+      "en": "Sunjeevarayan Temple",
+      "local": "Sunjeevarayan Temple"
+    },
+    "names": {
+      "en": "Sunjeevarayan Temple"
+    },
+    "searchText": "Sunjeevarayan Temple Sunjeevarayan Temple Sunjeevarayan Temple hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0085004,
+      12.1909835
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5547397804"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5547397804",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "gopalsamy-temple-dharmapuri-tn",
+    "name": {
+      "en": "Gopalsamy temple",
+      "local": "Gopalsamy temple"
+    },
+    "names": {
+      "en": "Gopalsamy temple"
+    },
+    "searchText": "Gopalsamy temple Gopalsamy temple Gopalsamy temple hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0196781,
+      12.2184411
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5556293417"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5556293417",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "pillayar-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Pillayar Kovil",
+      "local": "Pillayar Kovil"
+    },
+    "names": {
+      "en": "Pillayar Kovil"
+    },
+    "searchText": "Pillayar Kovil Pillayar Kovil Pillayar Kovil hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5272372,
+      12.0553204
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5754411357"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5754411357",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.685Z"
+  },
+  {
+    "slug": "muthanoor-muthu-kumaran-temple-dharmapuri-tn",
+    "name": {
+      "en": "Muthanoor Muthu Kumaran Temple",
+      "local": "Muthanoor Muthu Kumaran Temple"
+    },
+    "names": {
+      "en": "Muthanoor Muthu Kumaran Temple"
+    },
+    "searchText": "Muthanoor Muthu Kumaran Temple Muthanoor Muthu Kumaran Temple Muthanoor Muthu Kumaran Temple hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.5310861,
+      12.0548744
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5754411360"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5754411360",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "selva-vinayagar-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Selva vinayagar Kovil",
+      "local": "Selva vinayagar Kovil"
+    },
+    "names": {
+      "en": "Selva vinayagar Kovil"
+    },
+    "searchText": "Selva vinayagar Kovil Selva vinayagar Kovil Selva vinayagar Kovil Ganesha dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri",
+      "deity:ganesha"
+    ],
+    "categories": [
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1649626,
+      12.1343682
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6359499515"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6359499515",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "chendraya-perumal-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Chendraya Perumal Kovil",
+      "local": "Chendraya Perumal Kovil"
+    },
+    "names": {
+      "en": "Chendraya Perumal Kovil"
+    },
+    "searchText": "Chendraya Perumal Kovil Chendraya Perumal Kovil Chendraya Perumal Kovil Vishnu hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.1106272,
+      12.3951685
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6359513308"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6359513308",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "perumal-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Perumal Kovil",
+      "local": "Perumal Kovil"
+    },
+    "names": {
+      "en": "Perumal Kovil"
+    },
+    "searchText": "Perumal Kovil Perumal Kovil Perumal Kovil Vishnu hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.0563118,
+      12.2154885
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367812206"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367812206",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "fair-price-shop-dharmapuri-tn",
+    "name": {
+      "en": "Fair price shop",
+      "local": "Fair price shop"
+    },
+    "names": {
+      "en": "Fair price shop"
+    },
+    "searchText": "Fair price shop Fair price shop Fair price shop attraction Dharmapuri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0766321,
+      12.3253879
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890841"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890841",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "palvanna-nathar-eswaran-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Palvanna Nathar (Eswaran) kovil",
+      "local": "Palvanna Nathar (Eswaran) kovil"
+    },
+    "names": {
+      "en": "Palvanna Nathar (Eswaran) kovil"
+    },
+    "searchText": "Palvanna Nathar (Eswaran) kovil Palvanna Nathar (Eswaran) kovil Palvanna Nathar (Eswaran) kovil hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0613426,
+      12.3207277
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890851"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890851",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "kalabairavar-temple-dharmapuri-tn",
+    "name": {
+      "en": "Kalabairavar Temple",
+      "local": "Kalabairavar Temple"
+    },
+    "names": {
+      "en": "Kalabairavar Temple"
+    },
+    "searchText": "Kalabairavar Temple Kalabairavar Temple Kalabairavar Temple hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1215137,
+      12.0767856
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890919"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890919",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "market-dharmapuri-tn",
+    "name": {
+      "en": "Market",
+      "local": "Market"
+    },
+    "names": {
+      "en": "Market"
+    },
+    "searchText": "Market Market Market attraction Dharmapuri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0557285,
+      12.2097087
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890936"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890936",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "paremeshwar-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Paremeshwar Kovil",
+      "local": "Paremeshwar Kovil"
+    },
+    "names": {
+      "en": "Paremeshwar Kovil"
+    },
+    "searchText": "Paremeshwar Kovil Paremeshwar Kovil Paremeshwar Kovil hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0753106,
+      12.3071613
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890937"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890937",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "tvs-mahalaksmi-store-dharmapuri-tn",
+    "name": {
+      "en": "TVS mahalaksmi store",
+      "local": "TVS mahalaksmi store"
+    },
+    "names": {
+      "en": "TVS mahalaksmi store"
+    },
+    "searchText": "TVS mahalaksmi store TVS mahalaksmi store TVS mahalaksmi store attraction Dharmapuri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.074253,
+      12.2941762
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890939"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890939",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "new-nellai-silks-dharmapuri-tn",
+    "name": {
+      "en": "New Nellai Silks",
+      "local": "New Nellai Silks"
+    },
+    "names": {
+      "en": "New Nellai Silks"
+    },
+    "searchText": "New Nellai Silks New Nellai Silks New Nellai Silks attraction Dharmapuri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0736092,
+      12.3030498
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890961"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890961",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "ganapathy-nagar-church-dharmapuri-tn",
+    "name": {
+      "en": "Ganapathy Nagar Church",
+      "local": "Ganapathy Nagar Church"
+    },
+    "names": {
+      "en": "Ganapathy Nagar Church"
+    },
+    "searchText": "Ganapathy Nagar Church Ganapathy Nagar Church Ganapathy Nagar Church attraction Dharmapuri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0745677,
+      12.3135117
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890963"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890963",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "vinayagar-temple-dharmapuri-tn",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri",
+      "deity:ganesha"
+    ],
+    "categories": [
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.0723412,
+      12.3261762
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367890989"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367890989",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "lakshmi-narayana-thirumana-mandapam-dharmapuri-tn",
+    "name": {
+      "en": "Lakshmi narayana Thirumana Mandapam",
+      "local": "Lakshmi narayana Thirumana Mandapam"
+    },
+    "names": {
+      "en": "Lakshmi narayana Thirumana Mandapam"
+    },
+    "searchText": "Lakshmi narayana Thirumana Mandapam Lakshmi narayana Thirumana Mandapam Lakshmi narayana Thirumana Mandapam attraction Dharmapuri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1290821,
+      12.1675854
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367891886"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367891886",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "sri-chenraya-perumal-temple-dharmapuri-tn",
+    "name": {
+      "en": "Sri Chenraya Perumal Temple",
+      "local": "Sri Chenraya Perumal Temple"
+    },
+    "names": {
+      "en": "Sri Chenraya Perumal Temple"
+    },
+    "searchText": "Sri Chenraya Perumal Temple Sri Chenraya Perumal Temple Sri Chenraya Perumal Temple Vishnu shrine Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:vishnu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "shrine",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.107083,
+      12.4511373
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367892608"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367892608",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "pattalamman-temple-dharmapuri-tn",
+    "name": {
+      "en": "Pattalamman Temple",
+      "local": "Pattalamman Temple"
+    },
+    "names": {
+      "en": "Pattalamman Temple"
+    },
+    "searchText": "Pattalamman Temple Pattalamman Temple Pattalamman Temple dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0736678,
+      12.3119788
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367892610"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367892610",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "vinayagar-temple-dharmapuri-tn-node-6367892618",
+    "name": {
+      "en": "Vinayagar Temple",
+      "local": "Vinayagar Temple"
+    },
+    "names": {
+      "en": "Vinayagar Temple"
+    },
+    "searchText": "Vinayagar Temple Vinayagar Temple Vinayagar Temple Ganesha dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri",
+      "deity:ganesha"
+    ],
+    "categories": [
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.0734165,
+      12.3038127
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367892618"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367892618",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "malaimel-marundhu-peruan-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Malaimel Marundhu peruan Kovil",
+      "local": "Malaimel Marundhu peruan Kovil"
+    },
+    "names": {
+      "en": "Malaimel Marundhu peruan Kovil"
+    },
+    "searchText": "Malaimel Marundhu peruan Kovil Malaimel Marundhu peruan Kovil Malaimel Marundhu peruan Kovil shrine Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0822966,
+      12.3298491
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367892622"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367892622",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "mariyamman-temple-dharmapuri-tn",
+    "name": {
+      "en": "Mariyamman Temple",
+      "local": "Mariyamman Temple"
+    },
+    "names": {
+      "en": "Mariyamman Temple"
+    },
+    "searchText": "Mariyamman Temple Mariyamman Temple Mariyamman Temple dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.071328,
+      12.3235
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367893407"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367893407",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "murugan-temple-dharmapuri-tn",
+    "name": {
+      "en": "Murugan Temple",
+      "local": "Murugan Temple"
+    },
+    "names": {
+      "en": "Murugan Temple"
+    },
+    "searchText": "Murugan Temple Murugan Temple Murugan Temple Murugan hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:murugan",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Murugan Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Murugan",
+    "coordinates": [
+      78.0650862,
+      12.3325051
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367893408"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367893408",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "raja-ganapathy-temple-dharmapuri-tn",
+    "name": {
+      "en": "Raja Ganapathy Temple",
+      "local": "Raja Ganapathy Temple"
+    },
+    "names": {
+      "en": "Raja Ganapathy Temple"
+    },
+    "searchText": "Raja Ganapathy Temple Raja Ganapathy Temple Raja Ganapathy Temple hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1458478,
+      12.1126843
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367899508"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367899508",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "murukalaya-silks-dharmapuri-tn",
+    "name": {
+      "en": "Murukalaya Silks",
+      "local": "Murukalaya Silks"
+    },
+    "names": {
+      "en": "Murukalaya Silks"
+    },
+    "searchText": "Murukalaya Silks Murukalaya Silks Murukalaya Silks attraction Dharmapuri TN",
+    "type": "heritage",
+    "tags": [
+      "attraction",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "attraction"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0744707,
+      12.3024086
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6367904185"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6367904185",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "saibaba-temple-dharmapuri-tn",
+    "name": {
+      "en": "Saibaba Temple",
+      "local": "Saibaba Temple"
+    },
+    "names": {
+      "en": "Saibaba Temple"
+    },
+    "searchText": "Saibaba Temple Saibaba Temple Saibaba Temple shrine Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1678137,
+      12.1241437
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7099216985"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7099216985",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "salai-vinayagar-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Salai Vinayagar Kovil",
+      "local": "Salai Vinayagar Kovil"
+    },
+    "names": {
+      "en": "Salai Vinayagar Kovil"
+    },
+    "searchText": "Salai Vinayagar Kovil Salai Vinayagar Kovil Salai Vinayagar Kovil Ganesha dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri",
+      "deity:ganesha"
+    ],
+    "categories": [
+      "Ganesha Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      78.1639885,
+      12.1286464
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7099216986"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7099216986",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "eswaran-temple-dharmapuri-tn",
+    "name": {
+      "en": "Eswaran Temple",
+      "local": "Eswaran Temple"
+    },
+    "names": {
+      "en": "Eswaran Temple"
+    },
+    "searchText": "Eswaran Temple Eswaran Temple Eswaran Temple hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1664301,
+      12.1428301
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7099283285"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7099283285",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "perumal-kovil-dharmapuri-tn-node-7099285685",
+    "name": {
+      "en": "Perumal Kovil",
+      "local": "Perumal Kovil"
+    },
+    "names": {
+      "en": "Perumal Kovil"
+    },
+    "searchText": "Perumal Kovil Perumal Kovil Perumal Kovil Vishnu hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.165813,
+      12.1426748
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7099285685"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7099285685",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "rayakottai-dharmapuri-tn",
+    "name": {
+      "en": "Rayakottai",
+      "local": "Rayakottai"
+    },
+    "names": {
+      "en": "Rayakottai"
+    },
+    "searchText": "Rayakottai Rayakottai Rayakottai peak Dharmapuri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.0370221,
+      12.5198449
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/8420307509"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/8420307509",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "unnamed-peak-near-dharmapuri-dharmapuri-tn",
+    "name": {
+      "en": "Unnamed peak near Dharmapuri",
+      "local": "Unnamed peak near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed peak near Dharmapuri"
+    },
+    "searchText": "Unnamed peak near Dharmapuri Unnamed peak near Dharmapuri peak Dharmapuri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4350872,
+      11.8638651
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9387287314"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9387287314",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "mariyamman-dharmapuri-tn",
+    "name": {
+      "en": "Mariyamman",
+      "local": "Mariyamman"
+    },
+    "names": {
+      "en": "Mariyamman"
+    },
+    "searchText": "Mariyamman Mariyamman Mariyamman dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.4517839,
+      12.0152457
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9790903217"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9790903217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "market-dharmapuri-tn-node-10921968492",
+    "name": {
+      "en": "Market",
+      "local": "Market"
+    },
+    "names": {
+      "en": "Market"
+    },
+    "searchText": "Market Market Market market Dharmapuri TN",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.170129,
+      12.1416822
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921968492"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921968492",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "semblo-gudde-dharmapuri-tn",
+    "name": {
+      "en": "Semblo gudde",
+      "local": "Semblo gudde"
+    },
+    "names": {
+      "en": "Semblo gudde"
+    },
+    "searchText": "Semblo gudde Semblo gudde Semblo gudde peak Dharmapuri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2005458,
+      12.1177887
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10921997123"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10921997123",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.686Z"
+  },
+  {
+    "slug": "thumkal-water-falls-dharmapuri-tn",
+    "name": {
+      "en": "சின்ன தும்கல் நீர் வீழ்ச்சி (thumkal water falls)",
+      "local": "சின்ன தும்கல் நீர் வீழ்ச்சி (thumkal water falls)"
+    },
+    "names": {
+      "en": "சின்ன தும்கல் நீர் வீழ்ச்சி (thumkal water falls)"
+    },
+    "searchText": "சின்ன தும்கல் நீர் வீழ்ச்சி (thumkal water falls) சின்ன தும்கல் நீர் வீழ்ச்சி (thumkal water falls) சின்ன தும்கல் நீர் வீழ்ச்சி (thumkal water falls) Pennagaram attraction Dharmapuri TN",
+    "type": "waterfall",
+    "tags": [
+      "attraction",
+      "village:pennagaram",
+      "osm_import",
+      "dharmapuri",
+      "waterfall"
+    ],
+    "categories": [
+      "attraction",
+      "waterfall"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": "Pennagaram",
+    "deity": null,
+    "coordinates": [
+      77.9150371,
+      12.1710143
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/11459328992"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/11459328992",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-dharmapuri-dharmapuri-tn-node-12564722201",
+    "name": {
+      "en": "Unnamed hindu temple near Dharmapuri",
+      "ta": "அய்யனாரப்பன் கோவில்",
+      "local": "அய்யனாரப்பன் கோவில்"
+    },
+    "names": {
+      "ta": "அய்யனாரப்பன் கோவில்",
+      "en": "Unnamed hindu temple near Dharmapuri"
+    },
+    "searchText": "Unnamed hindu temple near Dharmapuri அய்யனாரப்பன் கோவில் அய்யனாரப்பன் கோவில் அய்யனாரப்பன் கோவில் Unnamed hindu temple near Dharmapuri hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1671899,
+      12.1628813
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564722201"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564722201",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-dharmapuri-dharmapuri-tn-node-12564722202",
+    "name": {
+      "en": "Unnamed hindu temple near Dharmapuri",
+      "local": "Unnamed hindu temple near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Dharmapuri"
+    },
+    "searchText": "Unnamed hindu temple near Dharmapuri Unnamed hindu temple near Dharmapuri hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.167317,
+      12.1632262
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564722202"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564722202",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "unnamed-church-near-dharmapuri-dharmapuri-tn",
+    "name": {
+      "en": "Unnamed church near Dharmapuri",
+      "ta": "தூய அடைக்கல அன்னை ஆலயம்",
+      "local": "தூய அடைக்கல அன்னை ஆலயம்"
+    },
+    "names": {
+      "ta": "தூய அடைக்கல அன்னை ஆலயம்",
+      "en": "Unnamed church near Dharmapuri"
+    },
+    "searchText": "Unnamed church near Dharmapuri தூய அடைக்கல அன்னை ஆலயம் தூய அடைக்கல அன்னை ஆலயம் தூய அடைக்கல அன்னை ஆலயம் Unnamed church near Dharmapuri church Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "church",
+      "christian",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "church"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1520219,
+      12.1663195
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564722211"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564722211",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "unnamed-hindu-temple-near-dharmapuri-dharmapuri-tn-node-12564722212",
+    "name": {
+      "en": "Unnamed hindu temple near Dharmapuri",
+      "local": "Unnamed hindu temple near Dharmapuri"
+    },
+    "names": {
+      "en": "Unnamed hindu temple near Dharmapuri"
+    },
+    "searchText": "Unnamed hindu temple near Dharmapuri Unnamed hindu temple near Dharmapuri hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.1542702,
+      12.1665074
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12564722212"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12564722212",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "sennakesava-perumal-temple-dharmapuri-tn",
+    "name": {
+      "en": "Sennakesava Perumal Temple",
+      "local": "ஶ்ரீ சென்னகேசவ பெருமாள் கோவில்"
+    },
+    "names": {
+      "en": "Sennakesava Perumal Temple"
+    },
+    "searchText": "Sennakesava Perumal Temple ஶ்ரீ சென்னகேசவ பெருமாள் கோவில் Sennakesava Perumal Temple Vishnu hindu temple Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:vishnu",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "hindu temple",
+      "Vishnu Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Vishnu",
+    "coordinates": [
+      78.3928596,
+      12.1233938
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/12958792140"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/12958792140",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "guthirayan-peak-dharmapuri-tn",
+    "name": {
+      "en": "Guthirayan Peak",
+      "local": "Guthirayan Peak"
+    },
+    "names": {
+      "en": "Guthirayan Peak"
+    },
+    "searchText": "Guthirayan Peak Guthirayan Peak Guthirayan Peak peak Dharmapuri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      77.8543875,
+      12.2635009
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13373603662"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13373603662",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "massabielle-mountain-dharmapuri-tn",
+    "name": {
+      "en": "Massabielle Mountain",
+      "local": "Massabielle Mountain"
+    },
+    "names": {
+      "en": "Massabielle Mountain"
+    },
+    "searchText": "Massabielle Mountain Massabielle Mountain Massabielle Mountain peak Dharmapuri TN",
+    "type": "nature",
+    "tags": [
+      "peak",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "peak"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.2984125,
+      11.9528613
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13466558382"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13466558382",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "kuravan-kovil-dharmapuri-tn",
+    "name": {
+      "en": "Kuravan Kovil",
+      "local": "Kuravan Kovil"
+    },
+    "names": {
+      "en": "Kuravan Kovil"
+    },
+    "searchText": "Kuravan Kovil Kuravan Kovil Kuravan Kovil shrine Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      78.6164118,
+      11.8968272
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13884262233"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13884262233",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  },
+  {
+    "slug": "muthu-mariamman-temple-dharmapuri-tn",
+    "name": {
+      "en": "Muthu Mariamman Temple",
+      "local": "Muthu Mariamman Temple"
+    },
+    "names": {
+      "en": "Muthu Mariamman Temple"
+    },
+    "searchText": "Muthu Mariamman Temple Muthu Mariamman Temple Muthu Mariamman Temple Local Goddess / Amman shrine Dharmapuri TN",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "dharmapuri"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TN",
+    "districtSlug": "dharmapuri",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      78.2513741,
+      12.2696828
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 1,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13987309902"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13987309902",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T07:07:47.687Z"
+  }
+]

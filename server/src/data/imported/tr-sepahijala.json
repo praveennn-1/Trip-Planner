@@ -1,0 +1,410 @@
+[
+  {
+    "slug": "mandir-sepahijala-tr",
+    "name": {
+      "en": "Mandir",
+      "local": "Mandir"
+    },
+    "names": {
+      "en": "Mandir"
+    },
+    "searchText": "Mandir Mandir Mandir hindu temple Sepahijala TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2765856,
+      23.7799325
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5395583572"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5395583572",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.063Z"
+  },
+  {
+    "slug": "shim-pur-northern-para-baitul-mamur-jami-mosque-sepahijala-tr",
+    "name": {
+      "en": "Shim Pur Northern Para Baitul Mamur Jami Mosque",
+      "local": "Shim Pur Northern Para Baitul Mamur Jami Mosque"
+    },
+    "names": {
+      "en": "Shim Pur Northern Para Baitul Mamur Jami Mosque"
+    },
+    "searchText": "Shim Pur Northern Para Baitul Mamur Jami Mosque Shim Pur Northern Para Baitul Mamur Jami Mosque Shim Pur Northern Para Baitul Mamur Jami Mosque mosque Sepahijala TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.1733165,
+      23.502282
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6154742318"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6154742318",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.063Z"
+  },
+  {
+    "slug": "jashpur-jami-mosque-sepahijala-tr",
+    "name": {
+      "en": "Jashpur Jami Mosque",
+      "local": "Jashpur Jami Mosque"
+    },
+    "names": {
+      "en": "Jashpur Jami Mosque"
+    },
+    "searchText": "Jashpur Jami Mosque Jashpur Jami Mosque Jashpur Jami Mosque mosque Sepahijala TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.1846088,
+      23.494509
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6154755443"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6154755443",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.063Z"
+  },
+  {
+    "slug": "north-majigachha-sadar-gazi-para-central-jami-mosque-sepahijala-tr",
+    "name": {
+      "en": "North Majigachha Sadar Gazi Para Central Jami Mosque",
+      "local": "North Majigachha Sadar Gazi Para Central Jami Mosque"
+    },
+    "names": {
+      "en": "North Majigachha Sadar Gazi Para Central Jami Mosque"
+    },
+    "searchText": "North Majigachha Sadar Gazi Para Central Jami Mosque North Majigachha Sadar Gazi Para Central Jami Mosque North Majigachha Sadar Gazi Para Central Jami Mosque mosque Sepahijala TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.189699,
+      23.4935778
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6154816814"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6154816814",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.063Z"
+  },
+  {
+    "slug": "shopping-center-sepahijala-tr",
+    "name": {
+      "en": "Shopping Center",
+      "local": "Shopping Center"
+    },
+    "names": {
+      "en": "Shopping Center"
+    },
+    "searchText": "Shopping Center Shopping Center Shopping Center market Sepahijala TR",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2069498,
+      23.4953486
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6155030763"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6155030763",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.064Z"
+  },
+  {
+    "slug": "unnamed-memorial-near-sepahijala-sepahijala-tr",
+    "name": {
+      "en": "Unnamed memorial near Sepahijala",
+      "local": "Unnamed memorial near Sepahijala"
+    },
+    "names": {
+      "en": "Unnamed memorial near Sepahijala"
+    },
+    "searchText": "Unnamed memorial near Sepahijala Unnamed memorial near Sepahijala memorial Sepahijala TR",
+    "type": "heritage",
+    "tags": [
+      "memorial",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "memorial"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.1757101,
+      23.686302
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/6992274364"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/6992274364",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.064Z"
+  },
+  {
+    "slug": "shani-mandir-sepahijala-tr",
+    "name": {
+      "en": "Shani Mandir",
+      "local": "Shani Mandir"
+    },
+    "names": {
+      "en": "Shani Mandir"
+    },
+    "searchText": "Shani Mandir Shani Mandir Shani Mandir shrine Sepahijala TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.2672765,
+      23.7224542
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9237784417"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9237784417",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.064Z"
+  },
+  {
+    "slug": "sepahijala-zoological-park-sepahijala-tr",
+    "name": {
+      "en": "Sepahijala Zoological Park",
+      "local": "Sepahijala Zoological Park"
+    },
+    "names": {
+      "en": "Sepahijala Zoological Park"
+    },
+    "searchText": "Sepahijala Zoological Park Sepahijala Zoological Park Sepahijala Zoological Park zoo Sepahijala TR",
+    "type": "adventure",
+    "tags": [
+      "zoo",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "zoo"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.3200669,
+      23.6728689
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10264341178"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10264341178",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.064Z"
+  },
+  {
+    "slug": "shyamamayee-kali-mandir-sepahijala-tr",
+    "name": {
+      "en": "Shyamamayee Kali Mandir",
+      "local": "Shyamamayee Kali Mandir"
+    },
+    "names": {
+      "en": "Shyamamayee Kali Mandir"
+    },
+    "searchText": "Shyamamayee Kali Mandir Shyamamayee Kali Mandir Shyamamayee Kali Mandir Sonamura, Tripura Local Goddess / Amman hindu temple Sepahijala TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:sonamura, tripura",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": "Sonamura, Tripura",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      91.2796483,
+      23.4904484
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10587067248"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10587067248",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.064Z"
+  },
+  {
+    "slug": "aggapur-eidgah-ground-sepahijala-tr",
+    "name": {
+      "en": "Aggapur eidgah ground",
+      "local": "আজ্ঞাপুর ঈদগাহ মাঠ"
+    },
+    "names": {
+      "en": "Aggapur eidgah ground"
+    },
+    "searchText": "Aggapur eidgah ground আজ্ঞাপুর ঈদগাহ মাঠ Aggapur eidgah ground shrine Sepahijala TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "sepahijala"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "sepahijala",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.1763595,
+      23.5531072
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/13697701401"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/13697701401",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:01.066Z"
+  }
+]

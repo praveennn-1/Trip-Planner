@@ -1,0 +1,665 @@
+[
+  {
+    "slug": "shiva-unakoti-tr",
+    "name": {
+      "en": "Shiva",
+      "local": "Shiva"
+    },
+    "names": {
+      "en": "Shiva"
+    },
+    "searchText": "Shiva Shiva Shiva Shiva hindu temple Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:shiva",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "hindu temple",
+      "Shiva Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": "Shiva",
+    "coordinates": [
+      92.0670941,
+      24.3170788
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3701327730"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3701327730",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "rock-cut-ganesha-unakoti-tr",
+    "name": {
+      "en": "Rock Cut Ganesha",
+      "local": "Rock Cut Ganesha"
+    },
+    "names": {
+      "en": "Rock Cut Ganesha"
+    },
+    "searchText": "Rock Cut Ganesha Rock Cut Ganesha Rock Cut Ganesha Ganesha hindu temple Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:ganesha",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "hindu temple",
+      "Ganesha Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": "Ganesha",
+    "coordinates": [
+      92.0662827,
+      24.3168906
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3701327731"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3701327731",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "kailashahar-market-unakoti-tr",
+    "name": {
+      "en": "Kailashahar market",
+      "local": "Kailashahar market"
+    },
+    "names": {
+      "en": "Kailashahar market"
+    },
+    "searchText": "Kailashahar market Kailashahar market Kailashahar market market Unakoti TR",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.9972165,
+      24.3190775
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/3701333313"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/3701333313",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "unakoti-tr",
+    "name": {
+      "en": "চাঁন পুর জামে মসজিদ",
+      "local": "চাঁন পুর জামে মসজিদ"
+    },
+    "names": {
+      "en": "চাঁন পুর জামে মসজিদ"
+    },
+    "searchText": "চাঁন পুর জামে মসজিদ চাঁন পুর জামে মসজিদ চাঁন পুর জামে মসজিদ Moulvibazar mosque Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:moulvibazar",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": "Moulvibazar",
+    "deity": null,
+    "coordinates": [
+      91.991963,
+      24.336678
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/5301581824"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/5301581824",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "group-of-sivalinga-unakoti-tr",
+    "name": {
+      "en": "Group of Sivalinga",
+      "local": "Group of Sivalinga"
+    },
+    "names": {
+      "en": "Group of Sivalinga"
+    },
+    "searchText": "Group of Sivalinga Group of Sivalinga Group of Sivalinga hindu temple Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.0659392,
+      24.3168337
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7021481310"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7021481310",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "kalyanasundaramurty-unakoti-tr",
+    "name": {
+      "en": "Kalyanasundaramurty",
+      "local": "Kalyanasundaramurty"
+    },
+    "names": {
+      "en": "Kalyanasundaramurty"
+    },
+    "searchText": "Kalyanasundaramurty Kalyanasundaramurty Kalyanasundaramurty hindu temple Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "hindu temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.0657587,
+      24.3153564
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7021481311"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7021481311",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "amtolabazar-jame-mosque-unakoti-tr",
+    "name": {
+      "en": "Amtolabazar Jame Mosque",
+      "local": "আমতলাবাজার জামে মসজিদ"
+    },
+    "names": {
+      "en": "Amtolabazar Jame Mosque"
+    },
+    "searchText": "Amtolabazar Jame Mosque আমতলাবাজার জামে মসজিদ Amtolabazar Jame Mosque Mulvibazar mosque Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:mulvibazar",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": "Mulvibazar",
+    "deity": null,
+    "coordinates": [
+      91.9765617,
+      24.3451808
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7388623579"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7388623579",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "mosjid-market-unakoti-tr",
+    "name": {
+      "en": "Mosjid Market",
+      "local": "Mosjid Market"
+    },
+    "names": {
+      "en": "Mosjid Market"
+    },
+    "searchText": "Mosjid Market Mosjid Market Mosjid Market Mulvibazar market Unakoti TR",
+    "type": "market_food",
+    "tags": [
+      "market",
+      "village:mulvibazar",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "market"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": "Mulvibazar",
+    "deity": null,
+    "coordinates": [
+      91.9766202,
+      24.3452081
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": "Mo-Su 08:00-22:00",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7388687152"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7388687152",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "guraiphar-eidgah-unakoti-tr",
+    "name": {
+      "en": "GURAIPHAR EIDGAH",
+      "local": "GURAIPHAR EIDGAH"
+    },
+    "names": {
+      "en": "GURAIPHAR EIDGAH"
+    },
+    "searchText": "GURAIPHAR EIDGAH GURAIPHAR EIDGAH GURAIPHAR EIDGAH Mulvibazar mosque Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:mulvibazar",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": "Mulvibazar",
+    "deity": null,
+    "coordinates": [
+      91.9746208,
+      24.343534
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": "24/7",
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7391599418"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7391599418",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "guraiphar-mosjid-unakoti-tr",
+    "name": {
+      "en": "GURAIPHAR MOSJID",
+      "local": "GURAIPHAR MOSJID"
+    },
+    "names": {
+      "en": "GURAIPHAR MOSJID"
+    },
+    "searchText": "GURAIPHAR MOSJID GURAIPHAR MOSJID GURAIPHAR MOSJID Mulvibazar mosque Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "mosque",
+      "muslim",
+      "village:mulvibazar",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "mosque"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": "Mulvibazar",
+    "deity": null,
+    "coordinates": [
+      91.9746574,
+      24.3432339
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/7391599419"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/7391599419",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "statue-of-lord-shiva-unakoti-tr",
+    "name": {
+      "en": "Statue of Lord Shiva",
+      "local": "Statue of Lord Shiva"
+    },
+    "names": {
+      "en": "Statue of Lord Shiva"
+    },
+    "searchText": "Statue of Lord Shiva Statue of Lord Shiva Statue of Lord Shiva monument Unakoti TR",
+    "type": "heritage",
+    "tags": [
+      "monument",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "monument"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.1622007,
+      24.3799106
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9215488817"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9215488817",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "kali-bari-unakoti-tr",
+    "name": {
+      "en": "Kali bari",
+      "local": "Kali bari"
+    },
+    "names": {
+      "en": "Kali bari"
+    },
+    "searchText": "Kali bari Kali bari Kali bari Local Goddess / Amman shrine Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "deity:local goddess / amman",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "shrine",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      92.1626926,
+      24.3798726
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9215488818"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9215488818",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "iskcon-temple-unakoti-tr",
+    "name": {
+      "en": "Iskcon Temple",
+      "local": "Iskcon Temple"
+    },
+    "names": {
+      "en": "Iskcon Temple"
+    },
+    "searchText": "Iskcon Temple Iskcon Temple Iskcon Temple shrine Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.1643329,
+      24.3743323
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9217693017"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9217693017",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "bhabatarini-mondir-unakoti-tr",
+    "name": {
+      "en": "Bhabatarini Mondir",
+      "local": "Bhabatarini Mondir"
+    },
+    "names": {
+      "en": "Bhabatarini Mondir"
+    },
+    "searchText": "Bhabatarini Mondir Bhabatarini Mondir Bhabatarini Mondir shrine Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "shrine",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "shrine"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      92.0428181,
+      24.1618136
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/9256452217"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/9256452217",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "hum-ham-waterfall-unakoti-tr",
+    "name": {
+      "en": "Hum Ham Waterfall",
+      "local": "Hum Ham Waterfall"
+    },
+    "names": {
+      "en": "Hum Ham Waterfall"
+    },
+    "searchText": "Hum Ham Waterfall Hum Ham Waterfall Hum Ham Waterfall waterfall Unakoti TR",
+    "type": "waterfall",
+    "tags": [
+      "waterfall",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "waterfall"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": null,
+    "deity": null,
+    "coordinates": [
+      91.9119568,
+      24.1677322
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/10313158135"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/10313158135",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  },
+  {
+    "slug": "kali-mondir-unakoti-tr",
+    "name": {
+      "en": "Kali Mondir",
+      "local": "Kali Mondir"
+    },
+    "names": {
+      "en": "Kali Mondir"
+    },
+    "searchText": "Kali Mondir Kali Mondir Kali Mondir Kumarghat Local Goddess / Amman hindu temple Unakoti TR",
+    "type": "temple_pilgrimage",
+    "tags": [
+      "hindu_temple",
+      "hindu",
+      "deity:local goddess / amman",
+      "village:kumarghat",
+      "osm_import",
+      "unakoti"
+    ],
+    "categories": [
+      "hindu temple",
+      "Local Goddess / Amman Temple"
+    ],
+    "stateCode": "TR",
+    "districtSlug": "unakoti",
+    "village": "Kumarghat",
+    "deity": "Local Goddess / Amman",
+    "coordinates": [
+      92.007112,
+      24.1292994
+    ],
+    "verificationTier": "tier3_long_tail",
+    "verificationStatus": "needs_verification",
+    "curationWave": 4,
+    "openingHours": null,
+    "wheelchairAccessible": null,
+    "externalIds": {
+      "osmType": "node",
+      "osmId": "node/14014893477"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/node/14014893477",
+    "license": "ODbL-1.0",
+    "fetchedAt": "2026-12-31T08:09:26.905Z"
+  }
+]

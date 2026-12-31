@@ -1,0 +1,2729 @@
+[
+  {
+    "osmId": "node/289607494",
+    "name": "Kottakkurumba Bhagavathi Temple",
+    "coordinates": [
+      75.873899,
+      11.1864005
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/418861951",
+    "name": "Palakott Temple",
+    "coordinates": [
+      75.8474075,
+      11.2871663
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/418861952",
+    "name": "Palakot Temple pond",
+    "coordinates": [
+      75.8478949,
+      11.2874963
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/543665318",
+    "name": null,
+    "coordinates": [
+      76.3403206,
+      11.0704311
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/548342242",
+    "name": null,
+    "coordinates": [
+      76.3392814,
+      11.0600884
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/557996831",
+    "name": null,
+    "coordinates": [
+      76.3418415,
+      11.0640878
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/559456686",
+    "name": "Thirumathamkunnu Devi Temple",
+    "coordinates": [
+      76.3407374,
+      11.0446981
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/559519772",
+    "name": "Juma Masjid",
+    "coordinates": [
+      76.3462948,
+      11.0608083
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/582059330",
+    "name": "Vellarimala",
+    "coordinates": [
+      76.1433419,
+      11.451361
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/974336331",
+    "name": "Thiruthi Kavu",
+    "coordinates": [
+      75.8442911,
+      11.286395
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1420157595",
+    "name": "Anginda",
+    "coordinates": [
+      76.4583796,
+      11.187472
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1553237991",
+    "name": "Ration Shop",
+    "coordinates": [
+      76.0970884,
+      10.8639731
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1553237992",
+    "name": null,
+    "coordinates": [
+      76.0961523,
+      10.8627797
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1553244945",
+    "name": "Mele Mankeri",
+    "coordinates": [
+      76.0848916,
+      10.8539042
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1664459527",
+    "name": "Needle Rock View Point",
+    "coordinates": [
+      76.521,
+      11.4992
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1664462134",
+    "name": "Frog Hill Viewpoint",
+    "coordinates": [
+      76.5273,
+      11.4903
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1676542097",
+    "name": "View Point River Nila",
+    "coordinates": [
+      76.2399194,
+      10.7467359
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1677868770",
+    "name": "Vallathol Museum",
+    "coordinates": [
+      76.2746155,
+      10.7494557
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/1851766853",
+    "name": "Mavoor Juma Masjid",
+    "coordinates": [
+      75.9537231,
+      11.2608402
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2192235460",
+    "name": "Juma Masjid",
+    "coordinates": [
+      76.4415487,
+      10.8736019
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2298009859",
+    "name": null,
+    "coordinates": [
+      75.8276712,
+      11.3042008
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2435545202",
+    "name": "Arakkurussi Udayarkunnu Bagavathi Temple",
+    "coordinates": [
+      76.4577389,
+      10.9971001
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2492342130",
+    "name": null,
+    "coordinates": [
+      75.8271619,
+      11.4139734
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2657893117",
+    "name": null,
+    "coordinates": [
+      75.8314984,
+      11.4069802
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2657893144",
+    "name": null,
+    "coordinates": [
+      75.8311647,
+      11.4086209
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2661742235",
+    "name": "Kozhinji Parambath Narikkuthan Kavu",
+    "coordinates": [
+      75.8275893,
+      11.4128506
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2749996282",
+    "name": "Pediyatt Temple",
+    "coordinates": [
+      75.8335558,
+      11.1397075
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2831233605",
+    "name": "Pediyatt Devi Temple",
+    "coordinates": [
+      75.8338514,
+      11.1394487
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2894981952",
+    "name": null,
+    "coordinates": [
+      75.8326572,
+      11.3122818
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2925902798",
+    "name": "SMP Junction",
+    "coordinates": [
+      76.2761191,
+      10.7600913
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/2926210505",
+    "name": "Mele Pattambi Juma Masjid",
+    "coordinates": [
+      76.1969181,
+      10.805754
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3266261239",
+    "name": "Lakshminarayana Temple",
+    "coordinates": [
+      76.3041488,
+      10.7193827
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3278416242",
+    "name": "Ayyappankavu Temple",
+    "coordinates": [
+      76.2991749,
+      10.7211716
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3414510411",
+    "name": "Pazhasi Cave",
+    "coordinates": [
+      76.1013841,
+      11.3640551
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3663971666",
+    "name": "Temple",
+    "coordinates": [
+      76.4047108,
+      10.7615898
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3663971710",
+    "name": null,
+    "coordinates": [
+      76.406879,
+      10.7670309
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3663975959",
+    "name": "Mosque",
+    "coordinates": [
+      76.4051731,
+      10.8022375
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3664715506",
+    "name": "Church",
+    "coordinates": [
+      76.4031634,
+      10.8507455
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3666737477",
+    "name": null,
+    "coordinates": [
+      76.4105798,
+      10.8368214
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3668786229",
+    "name": "Kannanthara Temple,",
+    "coordinates": [
+      75.8764321,
+      11.1756682
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3670612276",
+    "name": "Church",
+    "coordinates": [
+      76.3742486,
+      10.7906964
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3738673109",
+    "name": "Devanga Chettiar Temple",
+    "coordinates": [
+      76.3980932,
+      10.7446702
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3740048458",
+    "name": "Sri Mahadeva Temple",
+    "coordinates": [
+      76.4775163,
+      10.7423772
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3757489352",
+    "name": "Muppatheru Sree Mahaganapathi Temple",
+    "coordinates": [
+      75.846645,
+      11.3969098
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3760322488",
+    "name": "St. George Church",
+    "coordinates": [
+      76.0340149,
+      11.4550294
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3760329319",
+    "name": "Arippara Waterfalls",
+    "coordinates": [
+      76.0465043,
+      11.4381033
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3765258598",
+    "name": "Elaanjikkal Devi Temple",
+    "coordinates": [
+      76.0143405,
+      11.3792741
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3872842214",
+    "name": "Kannannur Bhagavathi Temple",
+    "coordinates": [
+      76.1560112,
+      10.7951241
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/3922107494",
+    "name": null,
+    "coordinates": [
+      76.1138346,
+      11.4777142
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4025142966",
+    "name": "Mysore Mala Nithins place peak",
+    "coordinates": [
+      76.0189514,
+      11.2846384
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4106875589",
+    "name": "Kozhimam Parambu Temple",
+    "coordinates": [
+      76.2730012,
+      10.7391501
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4107528031",
+    "name": "Ardhanareeswara Temple",
+    "coordinates": [
+      76.4194276,
+      10.7339993
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4124941678",
+    "name": "salafi masjid",
+    "coordinates": [
+      75.9608713,
+      10.6945169
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4124951207",
+    "name": null,
+    "coordinates": [
+      75.9596214,
+      10.7031195
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4124951211",
+    "name": null,
+    "coordinates": [
+      75.958181,
+      10.7037415
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4283483590",
+    "name": "Juma Masjid, Karukaputhur",
+    "coordinates": [
+      76.1704038,
+      10.731535
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4283490190",
+    "name": "Vattolikkavu Temple",
+    "coordinates": [
+      76.1657586,
+      10.7749608
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4283497889",
+    "name": "Badariya Masjid, Peringannur",
+    "coordinates": [
+      76.1774786,
+      10.7438171
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4292205859",
+    "name": "Ganapathy Temple",
+    "coordinates": [
+      76.3390175,
+      10.6945692
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4407061292",
+    "name": "Rahmathul Islam Masjid",
+    "coordinates": [
+      76.4288035,
+      10.7735786
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4421773385",
+    "name": "Kuzhukotukavu",
+    "coordinates": [
+      76.2662922,
+      10.7619044
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4456722037",
+    "name": "Kumbidi Juma Masjid",
+    "coordinates": [
+      76.0540782,
+      10.8292839
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4469894294",
+    "name": "Puthukulangara Devi Kshetram",
+    "coordinates": [
+      76.4492233,
+      10.8248178
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4502595089",
+    "name": "Thozhuvanoor Bagavathi Temple",
+    "coordinates": [
+      76.0592834,
+      10.9008142
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/4597728407",
+    "name": "Juma Masjid",
+    "coordinates": [
+      75.8324527,
+      11.2510801
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4598279096",
+    "name": null,
+    "coordinates": [
+      76.4912853,
+      11.5016187
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4598279097",
+    "name": null,
+    "coordinates": [
+      76.4934365,
+      11.5000736
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4598288090",
+    "name": null,
+    "coordinates": [
+      76.4988147,
+      11.4939024
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4598291193",
+    "name": null,
+    "coordinates": [
+      76.4997485,
+      11.4945437
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4822604840",
+    "name": "Masjid",
+    "coordinates": [
+      76.2264617,
+      10.8617476
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/4822605028",
+    "name": null,
+    "coordinates": [
+      76.2232037,
+      10.8629373
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5032033607",
+    "name": null,
+    "coordinates": [
+      76.2782371,
+      10.7712629
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5040925746",
+    "name": "Vilwa Smrithi",
+    "coordinates": [
+      76.428592,
+      10.7324262
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5211742569",
+    "name": "Vavul Mala",
+    "coordinates": [
+      76.131268,
+      11.4272668
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5273602642",
+    "name": "angel",
+    "coordinates": [
+      75.8305013,
+      11.4205133
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5275111830",
+    "name": "North Nanminda Juma Masjid",
+    "coordinates": [
+      75.8313556,
+      11.4210785
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5441951802",
+    "name": "Kakkad Eco Tourism",
+    "coordinates": [
+      75.9618223,
+      11.4948966
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5501124665",
+    "name": "St.Thomas Forane Church",
+    "coordinates": [
+      76.0534702,
+      11.276471
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5501209093",
+    "name": "St. Mary's Church Anakkampoil",
+    "coordinates": [
+      76.0609963,
+      11.4370854
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5587437421",
+    "name": "Jerusalem Church",
+    "coordinates": [
+      76.0578127,
+      10.6878037
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5601009695",
+    "name": null,
+    "coordinates": [
+      75.8731,
+      11.2981237
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5648815423",
+    "name": "misariya thatha",
+    "coordinates": [
+      75.9304741,
+      10.7637088
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5747081822",
+    "name": null,
+    "coordinates": [
+      76.0930875,
+      10.7636774
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5786500578",
+    "name": "Juma Masjid Koduvanmuzhi",
+    "coordinates": [
+      75.9219621,
+      11.3363188
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5786500641",
+    "name": "THekkan veedu",
+    "coordinates": [
+      75.9031473,
+      11.3168137
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5786500649",
+    "name": null,
+    "coordinates": [
+      75.9012151,
+      11.3134784
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5786501360",
+    "name": "Aanapara masjid",
+    "coordinates": [
+      75.8897956,
+      11.3051141
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5845040627",
+    "name": "Samastha Masjid Murathumoola",
+    "coordinates": [
+      75.991127,
+      11.2804651
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5845040628",
+    "name": "Masjidul Ihsan Chathaparamb",
+    "coordinates": [
+      75.9907565,
+      11.2817682
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5845040673",
+    "name": "Karakkutty Juma Masjid",
+    "coordinates": [
+      75.992585,
+      11.2859104
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5845040695",
+    "name": "Salafi Juma Masjid",
+    "coordinates": [
+      75.9865721,
+      11.2802789
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5845040708",
+    "name": "Jamaathe Islami Juma Masjid",
+    "coordinates": [
+      75.9867658,
+      11.2794869
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/5916162894",
+    "name": "UM Stors",
+    "coordinates": [
+      76.079313,
+      10.8062696
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6125632295",
+    "name": "St.Mary's Church Manjakkadavu",
+    "coordinates": [
+      76.0691433,
+      11.3562447
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6269163301",
+    "name": "kalikadavu cave temple",
+    "coordinates": [
+      76.3126766,
+      10.9111009
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6269163302",
+    "name": "kalikadavu temple",
+    "coordinates": [
+      76.3131702,
+      10.9121491
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6275863528",
+    "name": "Punnamparambu Nalissery Bhagavathi Temple",
+    "coordinates": [
+      76.4336073,
+      10.8843982
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6276471675",
+    "name": "Thadampara",
+    "coordinates": [
+      76.3725165,
+      10.8372693
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6278219571",
+    "name": "kulakkad sri mariyaman temple",
+    "coordinates": [
+      76.3712829,
+      10.8872173
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6278219572",
+    "name": "Sri Mannath Ganapathi Temple",
+    "coordinates": [
+      76.3855903,
+      10.8932296
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6312063267",
+    "name": null,
+    "coordinates": [
+      76.3443178,
+      10.9035935
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6342847856",
+    "name": "Arippara Waterfall",
+    "coordinates": [
+      76.0463986,
+      11.4380841
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6345735203",
+    "name": "Kodikkal kunnu",
+    "coordinates": [
+      76.1047701,
+      11.4097141
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6359771238",
+    "name": "St. Anthony's Church Nayadampoyil",
+    "coordinates": [
+      76.0957999,
+      11.3593312
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6359790783",
+    "name": "Anakkallumpara Water Falls",
+    "coordinates": [
+      76.0740623,
+      11.3919907
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6367890992",
+    "name": null,
+    "coordinates": [
+      76.3359402,
+      11.4989466
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6406431470",
+    "name": "Mahayana",
+    "coordinates": [
+      76.2711816,
+      10.8508011
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6484441615",
+    "name": "Patham kayam",
+    "coordinates": [
+      76.0178827,
+      11.438864
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6564274332",
+    "name": "Noorul Islam Masjid",
+    "coordinates": [
+      75.8321753,
+      11.2709713
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6725781206",
+    "name": "St. Mary's Orthodox Church, Maikave",
+    "coordinates": [
+      75.9775227,
+      11.4028003
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6725859583",
+    "name": "Orthodox Church",
+    "coordinates": [
+      75.9418261,
+      11.4270103
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726165329",
+    "name": "Chamora Orthodox Church",
+    "coordinates": [
+      75.9676921,
+      11.3913419
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726180522",
+    "name": "St. Gregorios Orthodox Church",
+    "coordinates": [
+      75.9959042,
+      11.4057489
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726186772",
+    "name": "Vattal Church",
+    "coordinates": [
+      75.9833722,
+      11.4089885
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726218203",
+    "name": "Manamkunnu Temple",
+    "coordinates": [
+      75.9704262,
+      11.3995591
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726266219",
+    "name": "St. Peters Orthodox church",
+    "coordinates": [
+      75.963797,
+      11.4023789
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726279355",
+    "name": "Temple",
+    "coordinates": [
+      75.9579223,
+      11.4000933
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726279622",
+    "name": "Karimpalakunnu Mosque",
+    "coordinates": [
+      75.9736878,
+      11.4191858
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726281689",
+    "name": "Lourdes Matha Church,Koodathai",
+    "coordinates": [
+      75.9648354,
+      11.4027722
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726298879",
+    "name": "Koodathayi Temple",
+    "coordinates": [
+      75.956988,
+      11.4001318
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726343008",
+    "name": "Velamcode Church",
+    "coordinates": [
+      75.9911607,
+      11.4016087
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726365743",
+    "name": "St. Thomas Orthodox Church",
+    "coordinates": [
+      76.0388302,
+      11.4395914
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726376222",
+    "name": "St. Mary's Forane Church Kodanchery",
+    "coordinates": [
+      76.0047427,
+      11.4331349
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726380220",
+    "name": "Juma Masjid Kodencherry",
+    "coordinates": [
+      76.0073617,
+      11.4337703
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6726682551",
+    "name": "Parumala Mar Gregorios Orthodox Guidance Centre",
+    "coordinates": [
+      75.8267486,
+      11.2698933
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6728876543",
+    "name": "Kudukkilummaram Juma Masjid",
+    "coordinates": [
+      75.9455745,
+      11.4081842
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6728981380",
+    "name": "Holy Family Church",
+    "coordinates": [
+      75.9803609,
+      11.3758809
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6729032501",
+    "name": "Venappara",
+    "coordinates": [
+      75.9798276,
+      11.3732465
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6729042711",
+    "name": "Ambalathingal Kshethram Omassery",
+    "coordinates": [
+      75.9758188,
+      11.3695316
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6734895665",
+    "name": "St. Thomas orthodox Church",
+    "coordinates": [
+      75.9418031,
+      11.3181425
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735161305",
+    "name": "St. Pauls Ashram",
+    "coordinates": [
+      75.9579698,
+      11.4767491
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735169669",
+    "name": "Vanaparvam Biodiversity Park",
+    "coordinates": [
+      75.9711713,
+      11.4990871
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735186632",
+    "name": "Vanaparvam Biodiversity Park",
+    "coordinates": [
+      75.9725112,
+      11.5004443
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735188798",
+    "name": "Mar Gregorius Orthodox Church",
+    "coordinates": [
+      75.9711627,
+      11.4910191
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735190277",
+    "name": "Kakkavayal",
+    "coordinates": [
+      75.9707501,
+      11.4903268
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735195829",
+    "name": "Mattikunnu",
+    "coordinates": [
+      75.9937768,
+      11.5013204
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735198543",
+    "name": "Kannappankundu",
+    "coordinates": [
+      75.9899395,
+      11.4992976
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6735199882",
+    "name": "St. Thomas Orthodox Church",
+    "coordinates": [
+      75.9775152,
+      11.475875
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6736173430",
+    "name": "St. Mary's Orthodox Church",
+    "coordinates": [
+      75.9426631,
+      11.2676878
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6736180625",
+    "name": "St. Pauls Orthodox Church",
+    "coordinates": [
+      76.0420589,
+      11.3543217
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6736195055",
+    "name": "St. Mary's Orthodox Church",
+    "coordinates": [
+      76.4676813,
+      10.9950494
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6736227098",
+    "name": "St. Mary's Orthodox Syrian Church",
+    "coordinates": [
+      76.1882366,
+      10.8043026
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6743534999",
+    "name": "St. Thomas Orthodox Syrian Church, Kalladikode",
+    "coordinates": [
+      76.5326981,
+      10.8981373
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6743549687",
+    "name": "St. Johns Orthodox Church",
+    "coordinates": [
+      76.5282609,
+      10.9346619
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6743929231",
+    "name": "Kannoth Church",
+    "coordinates": [
+      76.0022459,
+      11.4577151
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6745307975",
+    "name": "Mor Baselios Cheriyapally",
+    "coordinates": [
+      75.9990932,
+      11.4036542
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6745320128",
+    "name": "Sree Mahavishnu Temple Maikave",
+    "coordinates": [
+      75.9842921,
+      11.4064533
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6749009540",
+    "name": "St. George Church",
+    "coordinates": [
+      75.9918337,
+      11.4444679
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6749047428",
+    "name": "Theyyapara Masjid",
+    "coordinates": [
+      75.9921698,
+      11.4459497
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6749689940",
+    "name": "Thamarassery Chantha",
+    "coordinates": [
+      75.937056,
+      11.413126
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6749693877",
+    "name": "Mary Matha Cathedral",
+    "coordinates": [
+      75.9376224,
+      11.4186382
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6749897839",
+    "name": "St. Joseph's Church",
+    "coordinates": [
+      75.9837295,
+      11.4577418
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6749929197",
+    "name": "Sree Lakshmi Bhagavathi Kshethram",
+    "coordinates": [
+      76.0030849,
+      11.4560617
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6753253253",
+    "name": "PenaKavu",
+    "coordinates": [
+      75.9717814,
+      11.4029405
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6754560923",
+    "name": "St. Joseph Church",
+    "coordinates": [
+      75.8365208,
+      11.2675421
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6754560927",
+    "name": "MCBS Zion Provincial House",
+    "coordinates": [
+      75.8380224,
+      11.2695812
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6774776903",
+    "name": null,
+    "coordinates": [
+      75.8791931,
+      11.1752787
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6774776958",
+    "name": null,
+    "coordinates": [
+      75.8768148,
+      11.1736416
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6777800179",
+    "name": null,
+    "coordinates": [
+      75.8522668,
+      11.182351
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6799852636",
+    "name": null,
+    "coordinates": [
+      75.8278564,
+      11.3052212
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6799852638",
+    "name": null,
+    "coordinates": [
+      75.8296636,
+      11.3079557
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6799852662",
+    "name": null,
+    "coordinates": [
+      75.8365361,
+      11.3131868
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6856585186",
+    "name": "Pichal Bettu",
+    "coordinates": [
+      76.547735,
+      11.3582138
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6856585385",
+    "name": "Mukurthi Peak",
+    "coordinates": [
+      76.5176401,
+      11.370785
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6872576580",
+    "name": "semithery",
+    "coordinates": [
+      76.2763313,
+      10.7074817
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6872596521",
+    "name": "Manjali Devi Temple",
+    "coordinates": [
+      76.4292877,
+      10.7869943
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6872604323",
+    "name": "Saint.Antony's Church",
+    "coordinates": [
+      76.5343112,
+      10.7599484
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6897449216",
+    "name": "kovoor vishnu temple",
+    "coordinates": [
+      75.8307484,
+      11.2691315
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6907745822",
+    "name": "panamanna old jumja masjid",
+    "coordinates": [
+      76.3604652,
+      10.8195613
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6907795444",
+    "name": "nellaya juma masjid",
+    "coordinates": [
+      76.2863491,
+      10.8714213
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6907808068",
+    "name": "periyanthode mosque",
+    "coordinates": [
+      75.9156251,
+      11.3606617
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6907808071",
+    "name": null,
+    "coordinates": [
+      75.9294233,
+      11.3489946
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6926872502",
+    "name": "lakshmi narasimha Temple",
+    "coordinates": [
+      76.3497426,
+      10.9079838
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6930045223",
+    "name": "Manaladi Juma Masjid",
+    "coordinates": [
+      76.474235,
+      11.004225
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6930055090",
+    "name": "Pariharapuram Temple",
+    "coordinates": [
+      75.8716306,
+      11.1773941
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6977435442",
+    "name": "punnakkal church",
+    "coordinates": [
+      76.0448017,
+      11.3772117
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6977435443",
+    "name": "mosque",
+    "coordinates": [
+      76.0450297,
+      11.3762441
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6977435444",
+    "name": "mosque",
+    "coordinates": [
+      76.0458049,
+      11.3756682
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/6977435445",
+    "name": "mosque",
+    "coordinates": [
+      76.0464164,
+      11.3759312
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7007637757",
+    "name": "Temple Ground",
+    "coordinates": [
+      76.459598,
+      10.7829158
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7035098021",
+    "name": "Pulikkal Juma Masjid",
+    "coordinates": [
+      75.9781867,
+      11.2636997
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074244019",
+    "name": "Masjid",
+    "coordinates": [
+      75.8916176,
+      11.4409351
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074253440",
+    "name": "Masjid",
+    "coordinates": [
+      75.8954976,
+      11.4388774
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074259758",
+    "name": "Masjid",
+    "coordinates": [
+      75.898766,
+      11.4218467
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074259856",
+    "name": "Kottamal sri bhagavathi temple",
+    "coordinates": [
+      75.8984445,
+      11.4242617
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074281927",
+    "name": "Masjid",
+    "coordinates": [
+      75.8885176,
+      11.4422335
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074292860",
+    "name": "Karumala sri mahadeva devi temple",
+    "coordinates": [
+      75.8652517,
+      11.4478927
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074295589",
+    "name": "Karumala Sri Mahavishnu Temple",
+    "coordinates": [
+      75.8640059,
+      11.4493408
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074299272",
+    "name": "shivapuram Old Juma Masjid",
+    "coordinates": [
+      75.863201,
+      11.4330265
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074299275",
+    "name": "Juma masjid",
+    "coordinates": [
+      75.8737882,
+      11.4320238
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7074535123",
+    "name": "Masjid",
+    "coordinates": [
+      75.8942131,
+      11.4190337
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7077273101",
+    "name": "Hillar Juma Masjid",
+    "coordinates": [
+      75.9241683,
+      10.7612071
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7104071878",
+    "name": "st.marys orthodox syrian",
+    "coordinates": [
+      76.0504332,
+      10.6888354
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7104071883",
+    "name": "pazhanji old church",
+    "coordinates": [
+      76.0509142,
+      10.6885403
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7104189430",
+    "name": "siva temple",
+    "coordinates": [
+      76.0579911,
+      10.690174
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111636620",
+    "name": "St. John's Cross Church",
+    "coordinates": [
+      76.0580211,
+      10.6889404
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111736010",
+    "name": "bilal mosque",
+    "coordinates": [
+      76.2144056,
+      10.7144844
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111736016",
+    "name": "our lad of divine love church ,varavoor",
+    "coordinates": [
+      76.2155994,
+      10.7222559
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111736035",
+    "name": "Thalassery chungam musjid",
+    "coordinates": [
+      76.2158164,
+      10.7476049
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111736038",
+    "name": "mele Thalassery juma masjid",
+    "coordinates": [
+      76.2166399,
+      10.740778
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111762908",
+    "name": "varavoor mukkam sherief",
+    "coordinates": [
+      76.2194092,
+      10.7137162
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111762909",
+    "name": "juma masjid",
+    "coordinates": [
+      76.2193168,
+      10.7137557
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111762910",
+    "name": "methrukovil shiva temple",
+    "coordinates": [
+      76.2207739,
+      10.7182493
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111762911",
+    "name": "pallakal temple",
+    "coordinates": [
+      76.2210176,
+      10.7207153
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111762916",
+    "name": "kumarappanal juma masjid",
+    "coordinates": [
+      76.2300627,
+      10.7158399
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7111809640",
+    "name": "irunilamkode temple",
+    "coordinates": [
+      76.257633,
+      10.7123271
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7118836347",
+    "name": "Bethania Centre",
+    "coordinates": [
+      76.0352266,
+      11.3998974
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119141079",
+    "name": "Hidaya Masjid",
+    "coordinates": [
+      76.0075622,
+      11.3590309
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119162416",
+    "name": "Thiruvambady Kurishu Palli",
+    "coordinates": [
+      76.0090982,
+      11.3609532
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119181626",
+    "name": "Juma Masjid Thiruvambady",
+    "coordinates": [
+      76.0059979,
+      11.3571503
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119320454",
+    "name": "kumbidan waterfall",
+    "coordinates": [
+      76.031261,
+      11.3971474
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119336320",
+    "name": "Sunni Juma masjid",
+    "coordinates": [
+      76.0409222,
+      11.4061809
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119336692",
+    "name": "Aquapet International",
+    "coordinates": [
+      76.0380732,
+      11.392341
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119427422",
+    "name": "Pullurampara Kurishupalli",
+    "coordinates": [
+      76.0399366,
+      11.4096551
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119563126",
+    "name": "Sri Narayana Guru Mandir",
+    "coordinates": [
+      76.0426253,
+      11.3925557
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119629345",
+    "name": "Ponnamkayam Temple",
+    "coordinates": [
+      76.0420788,
+      11.3914571
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119661411",
+    "name": "St. Sebastians Church Koodaranji",
+    "coordinates": [
+      76.0403758,
+      11.3434736
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7119676776",
+    "name": "Koodaranji Kurishu Palli",
+    "coordinates": [
+      76.0363468,
+      11.3452416
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121403883",
+    "name": "Masjidu Rahmah",
+    "coordinates": [
+      76.089191,
+      10.7039087
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121409034",
+    "name": "Sayyid afsal thangal makham",
+    "coordinates": [
+      76.2137037,
+      10.7484389
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121409040",
+    "name": "Karippali Bhagavathi Kshetram",
+    "coordinates": [
+      76.2115538,
+      10.7512992
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121409042",
+    "name": "Cherampala Kshethram",
+    "coordinates": [
+      76.2078397,
+      10.7530753
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121409063",
+    "name": "Juma Masjid Arangottukara",
+    "coordinates": [
+      76.2026605,
+      10.7585904
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121413886",
+    "name": "desamangalam masjid",
+    "coordinates": [
+      76.2319608,
+      10.7536578
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121413889",
+    "name": "sree kappiligad temple",
+    "coordinates": [
+      76.2299025,
+      10.7552583
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121413895",
+    "name": "Kaallakandeshwar Shiva Temple",
+    "coordinates": [
+      76.2347509,
+      10.7559626
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121427690",
+    "name": "Badhriya Juma Masjid",
+    "coordinates": [
+      76.0888018,
+      10.7089996
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121427695",
+    "name": "Palachuvadu Bhagavathi Temple",
+    "coordinates": [
+      76.0883395,
+      10.713551
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7121427699",
+    "name": "sree Kollanchery Bhagavahi Temple vattamave",
+    "coordinates": [
+      76.0824484,
+      10.7173763
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7123826517",
+    "name": "Manjeri Market",
+    "coordinates": [
+      76.1200793,
+      11.1199809
+    ],
+    "reason": "duplicate_100m"
+  },
+  {
+    "osmId": "node/7123878160",
+    "name": "Chruch of God in India",
+    "coordinates": [
+      76.4272656,
+      10.699244
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7123878162",
+    "name": "Butterfly Garden",
+    "coordinates": [
+      76.4257882,
+      10.6996792
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7213645246",
+    "name": "Juma masjid",
+    "coordinates": [
+      76.0064007,
+      11.3156682
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7308472671",
+    "name": "st.antonys",
+    "coordinates": [
+      76.5218452,
+      10.9482601
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7308490192",
+    "name": "aquarium",
+    "coordinates": [
+      76.5071066,
+      10.9591793
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7339771897",
+    "name": "juma masjid",
+    "coordinates": [
+      76.5098187,
+      10.9563302
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7339973892",
+    "name": "matha Catholic church",
+    "coordinates": [
+      76.4575288,
+      10.9924244
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7340004737",
+    "name": "fish market",
+    "coordinates": [
+      76.4536867,
+      10.9898036
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7340103361",
+    "name": "sri ganapathi temple",
+    "coordinates": [
+      76.4618511,
+      10.9926227
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7340103362",
+    "name": "Mariyamman temple",
+    "coordinates": [
+      76.4634144,
+      10.993329
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7352118704",
+    "name": "Narasimha Moorthy Santhana Gopala Kshetram",
+    "coordinates": [
+      75.9356892,
+      11.3742257
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7353269038",
+    "name": "Parakkundu temple",
+    "coordinates": [
+      76.4505872,
+      10.8677422
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7358134534",
+    "name": "Pachayil siva temple",
+    "coordinates": [
+      76.4340995,
+      10.8935012
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7358248309",
+    "name": "Kdayottukaav Bhagavathi temple",
+    "coordinates": [
+      76.4526303,
+      10.8634409
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7361592375",
+    "name": "Juma Masjid Manipuram",
+    "coordinates": [
+      75.935241,
+      11.3694603
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7368653403",
+    "name": "kovil",
+    "coordinates": [
+      76.328023,
+      10.89969
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7369827785",
+    "name": "സൈലന്റ് വാലി ദേശീയോദ്യാനം - அமைதி பள்ளத்தாக்கு தேசியப் பூங்கா",
+    "coordinates": [
+      76.4247418,
+      11.1371687
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7380025615",
+    "name": "Nooraniya juma masjid",
+    "coordinates": [
+      76.1347628,
+      10.8773975
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7380310057",
+    "name": "madrasa mosque",
+    "coordinates": [
+      76.1337751,
+      10.8810877
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7380658242",
+    "name": "muhyudheen juma masjid",
+    "coordinates": [
+      76.0869079,
+      10.7401685
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7382819151",
+    "name": "Al Falah Masjid",
+    "coordinates": [
+      76.1406827,
+      10.8785164
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7382819162",
+    "name": "Arafa Masjid",
+    "coordinates": [
+      76.1341956,
+      10.8733938
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7382833131",
+    "name": "temple",
+    "coordinates": [
+      76.1382987,
+      10.8752904
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7382880641",
+    "name": "Folklore Park , Thiruvegappura",
+    "coordinates": [
+      76.1147068,
+      10.8760846
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7383910850",
+    "name": "valavu Mazjid",
+    "coordinates": [
+      76.2842218,
+      10.697544
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7383910854",
+    "name": "manalady touch wood",
+    "coordinates": [
+      76.3053134,
+      10.7051791
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7383910855",
+    "name": "ST joseph church manalady",
+    "coordinates": [
+      76.3061341,
+      10.7075745
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7383910856",
+    "name": "chirangonam muslim palli",
+    "coordinates": [
+      76.3090085,
+      10.7087463
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7383910867",
+    "name": "Parapatta shiva temple",
+    "coordinates": [
+      76.3147318,
+      10.7075061
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7384437607",
+    "name": "masjid",
+    "coordinates": [
+      76.1355136,
+      10.8724156
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7384466831",
+    "name": "farook masjid",
+    "coordinates": [
+      76.1378485,
+      10.8768318
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7384480128",
+    "name": "kaippuram juma masjid",
+    "coordinates": [
+      76.1433397,
+      10.8705413
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7385582682",
+    "name": "Thalekkara Sree Bhadrakaali Temple.",
+    "coordinates": [
+      76.0324337,
+      10.6958492
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7385582683",
+    "name": "Chirayankadu Subramunya Temple.",
+    "coordinates": [
+      76.0335236,
+      10.6943472
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7385582684",
+    "name": "Ramapuram mosque.",
+    "coordinates": [
+      76.0326245,
+      10.694223
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7385623586",
+    "name": "Mar Ignatios Orthodox Syrian church.",
+    "coordinates": [
+      76.0332383,
+      10.6892906
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7385623587",
+    "name": "Carmel Mar Thoma Church,kattakampal.",
+    "coordinates": [
+      76.0315813,
+      10.6896361
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7385623588",
+    "name": "Kattakampal Temple.",
+    "coordinates": [
+      76.0374768,
+      10.689523
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7385623592",
+    "name": "Chirakkal Juma Masjid.",
+    "coordinates": [
+      76.0400898,
+      10.6875244
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7388342567",
+    "name": null,
+    "coordinates": [
+      75.8674485,
+      11.1781315
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7388342572",
+    "name": "Chammallil Juma Masjid",
+    "coordinates": [
+      75.8738027,
+      11.1709707
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7388342576",
+    "name": "Thali Mahavishnu Temple Azhinhilam",
+    "coordinates": [
+      75.8690471,
+      11.1946483
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7388377852",
+    "name": "Azhinhilam Juma masjid",
+    "coordinates": [
+      75.8695046,
+      11.200737
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7388593481",
+    "name": "Ohm",
+    "coordinates": [
+      76.2624218,
+      10.8515907
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7388646687",
+    "name": "Park",
+    "coordinates": [
+      76.3435607,
+      10.8998021
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7388652912",
+    "name": "land",
+    "coordinates": [
+      76.3394177,
+      10.9051571
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389331837",
+    "name": null,
+    "coordinates": [
+      76.3592915,
+      10.8879622
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389344075",
+    "name": null,
+    "coordinates": [
+      75.9648449,
+      11.3647481
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389344079",
+    "name": null,
+    "coordinates": [
+      75.9681496,
+      11.3672855
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389362323",
+    "name": null,
+    "coordinates": [
+      75.9638615,
+      11.3646037
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389407226",
+    "name": "Sree Palathara Bhagavathi Temple",
+    "coordinates": [
+      76.4620622,
+      10.8685104
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389458538",
+    "name": null,
+    "coordinates": [
+      76.4402531,
+      10.8753352
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389525994",
+    "name": null,
+    "coordinates": [
+      76.2995703,
+      10.7671404
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7389577955",
+    "name": "Sree Vayillamkunnu bhagavathi temple",
+    "coordinates": [
+      76.4542817,
+      10.8758902
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7396847037",
+    "name": "Nochimannil Masjid, Palakutty",
+    "coordinates": [
+      75.9087196,
+      11.3723128
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7396847038",
+    "name": null,
+    "coordinates": [
+      75.9089882,
+      11.3696881
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7396847055",
+    "name": "apple bakery",
+    "coordinates": [
+      75.9127623,
+      11.3581754
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7396847064",
+    "name": "siraj muslim mosque",
+    "coordinates": [
+      75.9098475,
+      11.3588922
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7400443331",
+    "name": "town juma masjid",
+    "coordinates": [
+      76.0355849,
+      11.3442796
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7402549596",
+    "name": "Chulliyatt Sree Subrahmanya Temple",
+    "coordinates": [
+      75.906894,
+      11.3718055
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7402549600",
+    "name": "pulpurambil masjid",
+    "coordinates": [
+      75.9122242,
+      11.3782665
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7402549604",
+    "name": "Nellamkandi Juma Masjid",
+    "coordinates": [
+      75.9104311,
+      11.3790599
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7402549605",
+    "name": "Mannilkadav Masjid",
+    "coordinates": [
+      75.9124086,
+      11.3827896
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7402616654",
+    "name": null,
+    "coordinates": [
+      75.9980228,
+      11.3170988
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7402616659",
+    "name": "ap juma masjid",
+    "coordinates": [
+      75.998653,
+      11.3133715
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7402616662",
+    "name": "Pazhoor Thottam Juma Masjid",
+    "coordinates": [
+      76.0007596,
+      11.3195932
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7406060245",
+    "name": null,
+    "coordinates": [
+      75.9608864,
+      11.3662339
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7413260086",
+    "name": "irattakulangara krishna temple",
+    "coordinates": [
+      75.9579641,
+      11.3508283
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7414122252",
+    "name": "Anakuykkara Parayil Juma Masjid",
+    "coordinates": [
+      75.8839548,
+      11.2667598
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7440448799",
+    "name": null,
+    "coordinates": [
+      76.359304,
+      11.0637144
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7448650523",
+    "name": "markaz",
+    "coordinates": [
+      75.8704194,
+      11.3061704
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7448713480",
+    "name": null,
+    "coordinates": [
+      75.949887,
+      11.2604677
+    ],
+    "reason": "outside_malappuram_polygon"
+  },
+  {
+    "osmId": "node/7457300461",
+    "name": "Kareetipparamba Juma Masjid",
+    "coordinates": [
+      75.9336263,
+      11.3614485
+    ],
+    "reason": "outside_malappuram_polygon"
+  }
+]
